@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "hdf4",
+            "payload": {
+              "__lazy_json__": "node_attrs/hdf4.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -801,6 +808,10 @@
           },
           {
             "source": "gridmarthe",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hdf4",
             "target": "conda-forge-pinning"
           },
           {
@@ -2168,6 +2179,12 @@
             "id": "gridmarthe",
             "payload": {
               "__lazy_json__": "node_attrs/gridmarthe.json"
+            }
+          },
+          {
+            "id": "hdf4",
+            "payload": {
+              "__lazy_json__": "node_attrs/hdf4.json"
             }
           },
           {
