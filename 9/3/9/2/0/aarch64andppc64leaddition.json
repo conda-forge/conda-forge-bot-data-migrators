@@ -2463,10 +2463,6 @@
           },
           {
             "source": "automake",
-            "target": "cusparselt"
-          },
-          {
-            "source": "automake",
             "target": "cutensor"
           },
           {
@@ -3012,6 +3008,10 @@
           {
             "source": "automake",
             "target": "pyqt"
+          },
+          {
+            "source": "automake",
+            "target": "pytorch-cpu"
           },
           {
             "source": "automake",
@@ -5055,10 +5055,6 @@
           },
           {
             "source": "bash",
-            "target": "cusparselt"
-          },
-          {
-            "source": "bash",
             "target": "cutde"
           },
           {
@@ -6824,10 +6820,6 @@
           {
             "source": "bash",
             "target": "metaio"
-          },
-          {
-            "source": "bash",
-            "target": "metis"
           },
           {
             "source": "bash",
@@ -11803,6 +11795,10 @@
           },
           {
             "source": "binutils",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "binutils",
             "target": "quippy"
           },
           {
@@ -15999,6 +15995,10 @@
           },
           {
             "source": "cctools-and-ld64",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "cctools-and-ld64",
             "target": "quippy"
           },
           {
@@ -17447,6 +17447,10 @@
           },
           {
             "source": "clangdev",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "clangdev",
             "target": "pywinpty"
           },
           {
@@ -18232,10 +18236,6 @@
           {
             "source": "cmake",
             "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "cmake",
-            "target": "cusparselt"
           },
           {
             "source": "cmake",
@@ -19552,10 +19552,6 @@
           {
             "source": "cmake",
             "target": "memray"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -23691,6 +23687,10 @@
           },
           {
             "source": "ctng-compilers",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "ctng-compilers",
             "target": "pywinpty"
           },
           {
@@ -24103,10 +24103,6 @@
           },
           {
             "source": "cuda-cudart",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cuda-cudart",
             "target": "cutensor"
           },
           {
@@ -24460,10 +24456,6 @@
           {
             "source": "cuda-nvrtc",
             "target": "cupy"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "cusparselt"
           },
           {
             "source": "cuda-nvrtc",
@@ -25016,10 +25008,6 @@
           {
             "source": "curl",
             "target": "zchunk"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -30487,6 +30475,10 @@
           },
           {
             "source": "gendef",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "gendef",
             "target": "quippy"
           },
           {
@@ -31415,6 +31407,10 @@
           },
           {
             "source": "gfortran_impl_osx-64",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "gfortran_impl_osx-64",
             "target": "quippy"
           },
           {
@@ -31971,6 +31967,10 @@
           },
           {
             "source": "gfortran_osx-64",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "gfortran_osx-64",
             "target": "quippy"
           },
           {
@@ -32291,10 +32291,6 @@
           },
           {
             "source": "git",
-            "target": "cusparselt"
-          },
-          {
-            "source": "git",
             "target": "cutensor"
           },
           {
@@ -32548,6 +32544,10 @@
           {
             "source": "git",
             "target": "python-symengine"
+          },
+          {
+            "source": "git",
+            "target": "pytorch-cpu"
           },
           {
             "source": "git",
@@ -39619,10 +39619,6 @@
           },
           {
             "source": "libcusparse",
-            "target": "cusparselt"
-          },
-          {
-            "source": "libcusparse",
             "target": "dgl"
           },
           {
@@ -40080,6 +40076,10 @@
           {
             "source": "libcxx",
             "target": "pykdtree"
+          },
+          {
+            "source": "libcxx",
+            "target": "pytorch-cpu"
           },
           {
             "source": "libcxx",
@@ -43907,10 +43907,6 @@
           },
           {
             "source": "libtool",
-            "target": "cusparselt"
-          },
-          {
-            "source": "libtool",
             "target": "cutde"
           },
           {
@@ -45672,10 +45668,6 @@
           {
             "source": "libtool",
             "target": "metaio"
-          },
-          {
-            "source": "libtool",
-            "target": "metis"
           },
           {
             "source": "libtool",
@@ -51447,6 +51439,10 @@
           },
           {
             "source": "libxml2",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "libxml2",
             "target": "pyvips"
           },
           {
@@ -52300,6 +52296,10 @@
           {
             "source": "llvmdev",
             "target": "pyside2"
+          },
+          {
+            "source": "llvmdev",
+            "target": "pytorch-cpu"
           },
           {
             "source": "llvmdev",
@@ -54390,62 +54390,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -56420,10 +56364,6 @@
           {
             "source": "ninja",
             "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "ninja",
-            "target": "cusparselt"
           },
           {
             "source": "ninja",
@@ -71460,10 +71400,6 @@
           {
             "source": "python",
             "target": "curated-tokenizers"
-          },
-          {
-            "source": "python",
-            "target": "cusparselt"
           },
           {
             "source": "python",
@@ -91267,6 +91203,10 @@
           },
           {
             "source": "shellcheck",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "shellcheck",
             "target": "quippy"
           },
           {
@@ -93904,6 +93844,10 @@
           {
             "source": "ucrt",
             "target": "pykdtree"
+          },
+          {
+            "source": "ucrt",
+            "target": "pytorch-cpu"
           },
           {
             "source": "ucrt",
@@ -97292,6 +97236,10 @@
           {
             "source": "winpthreads",
             "target": "pykdtree"
+          },
+          {
+            "source": "winpthreads",
+            "target": "pytorch-cpu"
           },
           {
             "source": "winpthreads",
@@ -106081,12 +106029,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cutde",
             "payload": {
               "__lazy_json__": "node_attrs/cutde.json"
@@ -110662,12 +110604,6 @@
             "id": "metaio",
             "payload": {
               "__lazy_json__": "node_attrs/metaio.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
