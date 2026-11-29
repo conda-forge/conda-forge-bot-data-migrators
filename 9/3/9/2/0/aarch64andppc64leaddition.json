@@ -1479,10 +1479,6 @@
           },
           {
             "source": "autoconf",
-            "target": "hdf4"
-          },
-          {
-            "source": "autoconf",
             "target": "hdfeos2"
           },
           {
@@ -2463,6 +2459,10 @@
           },
           {
             "source": "automake",
+            "target": "cusparselt"
+          },
+          {
+            "source": "automake",
             "target": "cutensor"
           },
           {
@@ -2568,10 +2568,6 @@
           {
             "source": "automake",
             "target": "gsoap"
-          },
-          {
-            "source": "automake",
-            "target": "hdf4"
           },
           {
             "source": "automake",
@@ -3008,10 +3004,6 @@
           {
             "source": "automake",
             "target": "pyqt"
-          },
-          {
-            "source": "automake",
-            "target": "pytorch-cpu"
           },
           {
             "source": "automake",
@@ -5055,6 +5047,10 @@
           },
           {
             "source": "bash",
+            "target": "cusparselt"
+          },
+          {
+            "source": "bash",
             "target": "cutde"
           },
           {
@@ -5712,10 +5708,6 @@
           {
             "source": "bash",
             "target": "harp"
-          },
-          {
-            "source": "bash",
-            "target": "hdf4"
           },
           {
             "source": "bash",
@@ -6820,6 +6812,10 @@
           {
             "source": "bash",
             "target": "metaio"
+          },
+          {
+            "source": "bash",
+            "target": "metis"
           },
           {
             "source": "bash",
@@ -18239,6 +18235,10 @@
           },
           {
             "source": "cmake",
+            "target": "cusparselt"
+          },
+          {
+            "source": "cmake",
             "target": "cutde"
           },
           {
@@ -18736,6 +18736,10 @@
           {
             "source": "cmake",
             "target": "harp"
+          },
+          {
+            "source": "cmake",
+            "target": "hdf4"
           },
           {
             "source": "cmake",
@@ -19552,6 +19556,10 @@
           {
             "source": "cmake",
             "target": "memray"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -24103,6 +24111,10 @@
           },
           {
             "source": "cuda-cudart",
+            "target": "cusparselt"
+          },
+          {
+            "source": "cuda-cudart",
             "target": "cutensor"
           },
           {
@@ -24456,6 +24468,10 @@
           {
             "source": "cuda-nvrtc",
             "target": "cupy"
+          },
+          {
+            "source": "cuda-nvrtc",
+            "target": "cusparselt"
           },
           {
             "source": "cuda-nvrtc",
@@ -25008,6 +25024,10 @@
           {
             "source": "curl",
             "target": "zchunk"
+          },
+          {
+            "source": "cusparselt",
+            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -32291,6 +32311,10 @@
           },
           {
             "source": "git",
+            "target": "cusparselt"
+          },
+          {
+            "source": "git",
             "target": "cutensor"
           },
           {
@@ -32544,10 +32568,6 @@
           {
             "source": "git",
             "target": "python-symengine"
-          },
-          {
-            "source": "git",
-            "target": "pytorch-cpu"
           },
           {
             "source": "git",
@@ -39619,6 +39639,10 @@
           },
           {
             "source": "libcusparse",
+            "target": "cusparselt"
+          },
+          {
+            "source": "libcusparse",
             "target": "dgl"
           },
           {
@@ -41939,6 +41963,10 @@
           },
           {
             "source": "libnetcdf",
+            "target": "hdf4"
+          },
+          {
+            "source": "libnetcdf",
             "target": "lammps"
           },
           {
@@ -43907,6 +43935,10 @@
           },
           {
             "source": "libtool",
+            "target": "cusparselt"
+          },
+          {
+            "source": "libtool",
             "target": "cutde"
           },
           {
@@ -44564,10 +44596,6 @@
           {
             "source": "libtool",
             "target": "harp"
-          },
-          {
-            "source": "libtool",
-            "target": "hdf4"
           },
           {
             "source": "libtool",
@@ -45668,6 +45696,10 @@
           {
             "source": "libtool",
             "target": "metaio"
+          },
+          {
+            "source": "libtool",
+            "target": "metis"
           },
           {
             "source": "libtool",
@@ -54390,6 +54422,62 @@
             "target": "lalmetaio"
           },
           {
+            "source": "metis",
+            "target": "ceres-solver"
+          },
+          {
+            "source": "metis",
+            "target": "cvxopt"
+          },
+          {
+            "source": "metis",
+            "target": "dgl"
+          },
+          {
+            "source": "metis",
+            "target": "gmsh"
+          },
+          {
+            "source": "metis",
+            "target": "julia"
+          },
+          {
+            "source": "metis",
+            "target": "kahip"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "octave"
+          },
+          {
+            "source": "metis",
+            "target": "opensees"
+          },
+          {
+            "source": "metis",
+            "target": "petsc"
+          },
+          {
+            "source": "metis",
+            "target": "pybammsolvers"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
+          },
+          {
+            "source": "metis",
+            "target": "sundials"
+          },
+          {
+            "source": "metis",
+            "target": "superlu_dist"
+          },
+          {
             "source": "metview",
             "target": "metplus"
           },
@@ -56367,6 +56455,10 @@
           },
           {
             "source": "ninja",
+            "target": "cusparselt"
+          },
+          {
+            "source": "ninja",
             "target": "cutde"
           },
           {
@@ -56804,6 +56896,10 @@
           {
             "source": "ninja",
             "target": "harfbuzz"
+          },
+          {
+            "source": "ninja",
+            "target": "hdf4"
           },
           {
             "source": "ninja",
@@ -71400,6 +71496,10 @@
           {
             "source": "python",
             "target": "curated-tokenizers"
+          },
+          {
+            "source": "python",
+            "target": "cusparselt"
           },
           {
             "source": "python",
@@ -106029,6 +106129,12 @@
             }
           },
           {
+            "id": "cusparselt",
+            "payload": {
+              "__lazy_json__": "node_attrs/cusparselt.json"
+            }
+          },
+          {
             "id": "cutde",
             "payload": {
               "__lazy_json__": "node_attrs/cutde.json"
@@ -110604,6 +110710,12 @@
             "id": "metaio",
             "payload": {
               "__lazy_json__": "node_attrs/metaio.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
