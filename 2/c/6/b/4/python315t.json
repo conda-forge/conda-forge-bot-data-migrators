@@ -59,6 +59,18 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "arrow-adbc-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/arrow-adbc-split.json"
+            }
+          },
+          {
+            "id": "psycopg2",
+            "payload": {
+              "__lazy_json__": "node_attrs/psycopg2.json"
+            }
+          },
+          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
@@ -3379,7 +3391,7 @@
           },
           {
             "source": "h5py",
-            "target": "phonopy"
+            "target": "phono3py"
           },
           {
             "source": "h5py",
@@ -4355,7 +4367,7 @@
           },
           {
             "source": "matplotlib",
-            "target": "phonopy"
+            "target": "phono3py"
           },
           {
             "source": "matplotlib",
@@ -5799,10 +5811,6 @@
           },
           {
             "source": "numpy",
-            "target": "phonopy"
-          },
-          {
-            "source": "numpy",
             "target": "phonors"
           },
           {
@@ -6706,20 +6714,12 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "phonopy",
+            "source": "phonors",
             "target": "conda-forge-pinning"
           },
           {
-            "source": "phonopy",
+            "source": "phonors",
             "target": "phono3py"
-          },
-          {
-            "source": "phonors",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "phonors",
-            "target": "phonopy"
           },
           {
             "source": "phreeqcrm",
@@ -8723,7 +8723,7 @@
           },
           {
             "source": "pyyaml",
-            "target": "phonopy"
+            "target": "phono3py"
           },
           {
             "source": "pyyaml",
@@ -9579,7 +9579,7 @@
           },
           {
             "source": "scipy",
-            "target": "phonopy"
+            "target": "phono3py"
           },
           {
             "source": "scipy",
@@ -9899,7 +9899,7 @@
           },
           {
             "source": "spglib",
-            "target": "phonopy"
+            "target": "phono3py"
           },
           {
             "source": "spherely",
@@ -11392,10 +11392,6 @@
           {
             "source": "tbb",
             "target": "phono3py"
-          },
-          {
-            "source": "tbb",
-            "target": "phonopy"
           },
           {
             "source": "tbb",
@@ -15810,12 +15806,6 @@
             "id": "phono3py",
             "payload": {
               "__lazy_json__": "node_attrs/phono3py.json"
-            }
-          },
-          {
-            "id": "phonopy",
-            "payload": {
-              "__lazy_json__": "node_attrs/phonopy.json"
             }
           },
           {
