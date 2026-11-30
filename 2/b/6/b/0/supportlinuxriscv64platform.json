@@ -47,9 +47,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "tiktoken",
+            "id": "regex",
             "payload": {
-              "__lazy_json__": "node_attrs/tiktoken.json"
+              "__lazy_json__": "node_attrs/regex.json"
             }
           }
         ]
@@ -3759,14 +3759,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9174,12 +9166,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -10922,7 +10908,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
