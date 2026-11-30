@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "rocroller",
+            "payload": {
+              "__lazy_json__": "node_attrs/rocroller.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1796,6 +1803,10 @@
             "target": "open3d"
           },
           {
+            "source": "msgpack-cxx",
+            "target": "rocroller"
+          },
+          {
             "source": "mshr",
             "target": "conda-forge-pinning"
           },
@@ -2358,6 +2369,10 @@
           {
             "source": "robotraconteur",
             "target": "robotraconteur_companion"
+          },
+          {
+            "source": "rocroller",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "rsgislib",
@@ -4690,6 +4705,12 @@
             "id": "openmvs-split",
             "payload": {
               "__lazy_json__": "node_attrs/openmvs-split.json"
+            }
+          },
+          {
+            "id": "rocroller",
+            "payload": {
+              "__lazy_json__": "node_attrs/rocroller.json"
             }
           }
         ]
