@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "cusparselt",
+            "payload": {
+              "__lazy_json__": "node_attrs/cusparselt.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -1256,6 +1263,10 @@
           {
             "source": "curl",
             "target": "r-base"
+          },
+          {
+            "source": "cusparselt",
+            "target": "pytorch-cpu"
           },
           {
             "source": "cyrus-sasl",
@@ -8261,6 +8272,12 @@
             }
           },
           {
+            "id": "cusparselt",
+            "payload": {
+              "__lazy_json__": "node_attrs/cusparselt.json"
+            }
+          },
+          {
             "id": "cyrus-sasl",
             "payload": {
               "__lazy_json__": "node_attrs/cyrus-sasl.json"
@@ -11003,6 +11020,7 @@
         "cuda-nvml-dev",
         "cuda-nvrtc",
         "cuda-nvtx",
+        "cusparselt",
         "dav1d",
         "double-conversion",
         "eigen",
