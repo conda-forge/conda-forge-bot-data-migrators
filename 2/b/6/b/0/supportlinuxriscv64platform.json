@@ -47,9 +47,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "cusparselt",
+            "id": "coal",
             "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
+              "__lazy_json__": "node_attrs/coal.json"
             }
           }
         ]
@@ -1263,10 +1263,6 @@
           {
             "source": "curl",
             "target": "r-base"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cyrus-sasl",
@@ -3859,14 +3855,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -8272,12 +8260,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cyrus-sasl",
             "payload": {
               "__lazy_json__": "node_attrs/cyrus-sasl.json"
@@ -9337,12 +9319,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
@@ -11020,7 +10996,6 @@
         "cuda-nvml-dev",
         "cuda-nvrtc",
         "cuda-nvtx",
-        "cusparselt",
         "dav1d",
         "double-conversion",
         "eigen",
@@ -11089,7 +11064,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
