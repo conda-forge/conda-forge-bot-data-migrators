@@ -24243,10 +24243,6 @@
           },
           {
             "source": "cuda-cudart",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-cudart",
             "target": "shap"
           },
           {
@@ -24308,10 +24304,6 @@
           {
             "source": "cuda-cupti",
             "target": "jaxlib"
-          },
-          {
-            "source": "cuda-cupti",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cuda-cupti",
@@ -24404,10 +24396,6 @@
           {
             "source": "cuda-nvml-dev",
             "target": "petsc"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cuda-nvml-dev",
@@ -24519,10 +24507,6 @@
           },
           {
             "source": "cuda-nvrtc",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-nvrtc",
             "target": "pyvkfft"
           },
           {
@@ -24583,10 +24567,6 @@
           },
           {
             "source": "cuda-nvtx",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-nvtx",
             "target": "slepc"
           },
           {
@@ -24636,10 +24616,6 @@
           {
             "source": "cuda-profiler-api",
             "target": "pyg-lib"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cuda-python",
@@ -24692,10 +24668,6 @@
           {
             "source": "cudnn",
             "target": "jaxlib"
-          },
-          {
-            "source": "cudnn",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cudnn",
@@ -25024,10 +24996,6 @@
           {
             "source": "curl",
             "target": "zchunk"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -37054,6 +37022,10 @@
             "target": "pytensor-suite"
           },
           {
+            "source": "intel_repack",
+            "target": "pytorch-cpu"
+          },
+          {
             "source": "ipopt",
             "target": "casadi"
           },
@@ -39259,10 +39231,6 @@
           },
           {
             "source": "libcublas",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcublas",
             "target": "pytorch_scatter"
           },
           {
@@ -39292,10 +39260,6 @@
           {
             "source": "libcudss",
             "target": "nvmath"
-          },
-          {
-            "source": "libcudss",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libcufft",
@@ -39355,10 +39319,6 @@
           },
           {
             "source": "libcufft",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcufft",
             "target": "slepc"
           },
           {
@@ -39392,10 +39352,6 @@
           {
             "source": "libcufile",
             "target": "libcuobjclient"
-          },
-          {
-            "source": "libcufile",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libcuobjclient",
@@ -39495,10 +39451,6 @@
           },
           {
             "source": "libcurand",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcurand",
             "target": "slepc"
           },
           {
@@ -39588,10 +39540,6 @@
           {
             "source": "libcusolver",
             "target": "pyg-lib"
-          },
-          {
-            "source": "libcusolver",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libcusolver",
@@ -39696,10 +39644,6 @@
           {
             "source": "libcusparse",
             "target": "pyg-lib"
-          },
-          {
-            "source": "libcusparse",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libcusparse",
@@ -41876,10 +41820,6 @@
           {
             "source": "libmagma",
             "target": "gauxc"
-          },
-          {
-            "source": "libmagma",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libmathdx",
@@ -55795,10 +55735,6 @@
           },
           {
             "source": "nccl",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "nccl",
             "target": "tensorflow"
           },
           {
@@ -61060,10 +60996,6 @@
           {
             "source": "nvtx-c",
             "target": "pyg-lib"
-          },
-          {
-            "source": "nvtx-c",
-            "target": "pytorch-cpu"
           },
           {
             "source": "obstore",
@@ -93532,10 +93464,6 @@
           {
             "source": "triton",
             "target": "pyg-lib"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch-cpu"
           },
           {
             "source": "tskit",
