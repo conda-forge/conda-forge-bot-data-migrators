@@ -66,6 +66,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/vrs.json"
             }
+          },
+          {
+            "id": "stablehlo",
+            "payload": {
+              "__lazy_json__": "node_attrs/stablehlo.json"
+            }
           }
         ]
       }
@@ -1195,6 +1201,10 @@
             "target": "mlir-python-bindings"
           },
           {
+            "source": "mlir",
+            "target": "stablehlo"
+          },
+          {
             "source": "mold",
             "target": "conda-forge-pinning"
           },
@@ -1760,6 +1770,10 @@
           },
           {
             "source": "python",
+            "target": "stablehlo"
+          },
+          {
+            "source": "python",
             "target": "symengine"
           },
           {
@@ -2188,6 +2202,10 @@
           },
           {
             "source": "squashfuse",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "stablehlo",
             "target": "conda-forge-pinning"
           },
           {
@@ -3135,6 +3153,12 @@
             "id": "matrix-sdk-python",
             "payload": {
               "__lazy_json__": "node_attrs/matrix-sdk-python.json"
+            }
+          },
+          {
+            "id": "stablehlo",
+            "payload": {
+              "__lazy_json__": "node_attrs/stablehlo.json"
             }
           }
         ]
