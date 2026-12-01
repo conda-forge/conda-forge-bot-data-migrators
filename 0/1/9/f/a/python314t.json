@@ -1530,6 +1530,10 @@
           },
           {
             "source": "cffi",
+            "target": "fluidimage"
+          },
+          {
+            "source": "cffi",
             "target": "freeze-core"
           },
           {
@@ -1666,11 +1670,11 @@
           },
           {
             "source": "cffi",
-            "target": "trio"
+            "target": "unicorn-binance-rest-api"
           },
           {
             "source": "cffi",
-            "target": "unicorn-binance-rest-api"
+            "target": "websockets"
           },
           {
             "source": "cffi",
@@ -13730,10 +13734,6 @@
           },
           {
             "source": "tbb",
-            "target": "trio"
-          },
-          {
-            "source": "tbb",
             "target": "triton"
           },
           {
@@ -14311,18 +14311,6 @@
           {
             "source": "transformations",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "trio",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "trio",
-            "target": "fluidimage"
-          },
-          {
-            "source": "trio",
-            "target": "websockets"
           },
           {
             "source": "triton",
@@ -18849,12 +18837,6 @@
             "id": "transformations",
             "payload": {
               "__lazy_json__": "node_attrs/transformations.json"
-            }
-          },
-          {
-            "id": "trio",
-            "payload": {
-              "__lazy_json__": "node_attrs/trio.json"
             }
           },
           {
