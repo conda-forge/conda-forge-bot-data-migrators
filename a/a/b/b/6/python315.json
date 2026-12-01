@@ -73,22 +73,6 @@
             "target": "mmcv-recipe"
           },
           {
-            "source": "scikit-image",
-            "target": "easyocr"
-          },
-          {
-            "source": "scikit-image",
-            "target": "insightface"
-          },
-          {
-            "source": "scikit-image",
-            "target": "kraken-ocr"
-          },
-          {
-            "source": "scikit-image",
-            "target": "sam-2"
-          },
-          {
             "source": "torchvision",
             "target": "aihwkit-gpu"
           },
@@ -383,12 +367,6 @@
             "id": "sam-2",
             "payload": {
               "__lazy_json__": "node_attrs/sam-2.json"
-            }
-          },
-          {
-            "id": "scikit-image",
-            "payload": {
-              "__lazy_json__": "node_attrs/scikit-image.json"
             }
           },
           {
@@ -21302,10 +21280,6 @@
           {
             "source": "grpc-cpp",
             "target": "vllm"
-          },
-          {
-            "source": "grpc-cpp",
-            "target": "wandb"
           },
           {
             "source": "grpc-cpp",
@@ -88906,10 +88880,6 @@
           {
             "source": "wrapt",
             "target": "vllm"
-          },
-          {
-            "source": "wrapt",
-            "target": "wandb"
           },
           {
             "source": "wrapt",
