@@ -54,10 +54,6 @@
         "links": [
           {
             "source": "openvino",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "openvino",
             "target": "av2"
           },
           {
@@ -95,10 +91,6 @@
           {
             "source": "torchvision",
             "target": "aihwkit-gpu"
-          },
-          {
-            "source": "torchvision",
-            "target": "arcjetcv"
           },
           {
             "source": "torchvision",
@@ -163,12 +155,6 @@
             "id": "aihwkit-gpu",
             "payload": {
               "__lazy_json__": "node_attrs/aihwkit-gpu.json"
-            }
-          },
-          {
-            "id": "arcjetcv",
-            "payload": {
-              "__lazy_json__": "node_attrs/arcjetcv.json"
             }
           },
           {
