@@ -21447,6 +21447,10 @@
           },
           {
             "source": "coreutils",
+            "target": "heaptrack"
+          },
+          {
+            "source": "coreutils",
             "target": "lcov"
           },
           {
@@ -33863,10 +33867,6 @@
           },
           {
             "source": "go-dep",
-            "target": "apptainer"
-          },
-          {
-            "source": "go-dep",
             "target": "jaeger"
           },
           {
@@ -33948,6 +33948,10 @@
           {
             "source": "go-licenses",
             "target": "go-yq"
+          },
+          {
+            "source": "go-licenses",
+            "target": "gocryptfs"
           },
           {
             "source": "go-licenses",
@@ -34120,6 +34124,10 @@
           {
             "source": "gobject-introspection",
             "target": "vala"
+          },
+          {
+            "source": "gocryptfs",
+            "target": "apptainer"
           },
           {
             "source": "go",
@@ -39200,10 +39208,6 @@
           {
             "source": "libaio",
             "target": "libxnvme"
-          },
-          {
-            "source": "libarchive",
-            "target": "apptainer"
           },
           {
             "source": "libarchive",
@@ -50172,10 +50176,6 @@
           {
             "source": "libutf8proc",
             "target": "julia"
-          },
-          {
-            "source": "libuuid",
-            "target": "apptainer"
           },
           {
             "source": "libuuid",
@@ -62123,10 +62123,6 @@
           },
           {
             "source": "openssl",
-            "target": "apptainer"
-          },
-          {
-            "source": "openssl",
             "target": "argtable2"
           },
           {
@@ -64711,10 +64707,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "apptainer"
-          },
-          {
-            "source": "pkg-config",
             "target": "argtable2"
           },
           {
@@ -67151,10 +67143,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "vectorscan"
-          },
-          {
-            "source": "pkg-config",
             "target": "vim"
           },
           {
@@ -67448,6 +67436,10 @@
           {
             "source": "pkg-config",
             "target": "zziplib"
+          },
+          {
+            "source": "pkgconf",
+            "target": "apptainer"
           },
           {
             "source": "pkgconf",
@@ -67868,6 +67860,10 @@
           {
             "source": "pkgconf",
             "target": "valgrind"
+          },
+          {
+            "source": "pkgconf",
+            "target": "vectorscan"
           },
           {
             "source": "pkgconf",
@@ -107556,6 +107552,12 @@
             "id": "gobject-introspection",
             "payload": {
               "__lazy_json__": "node_attrs/gobject-introspection.json"
+            }
+          },
+          {
+            "id": "gocryptfs",
+            "payload": {
+              "__lazy_json__": "node_attrs/gocryptfs.json"
             }
           },
           {
