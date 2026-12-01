@@ -375,6 +375,78 @@
             "target": "mypy"
           },
           {
+            "source": "astroid",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "astroid",
+            "target": "conda"
+          },
+          {
+            "source": "astroid",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "astroid",
+            "target": "conda-standalone"
+          },
+          {
+            "source": "astroid",
+            "target": "hypothesis"
+          },
+          {
+            "source": "astroid",
+            "target": "kealib"
+          },
+          {
+            "source": "astroid",
+            "target": "libcst"
+          },
+          {
+            "source": "astroid",
+            "target": "multidict"
+          },
+          {
+            "source": "astroid",
+            "target": "nh3"
+          },
+          {
+            "source": "astroid",
+            "target": "numba"
+          },
+          {
+            "source": "astroid",
+            "target": "pillow"
+          },
+          {
+            "source": "astroid",
+            "target": "py-rattler"
+          },
+          {
+            "source": "astroid",
+            "target": "pyarrow"
+          },
+          {
+            "source": "astroid",
+            "target": "pynacl"
+          },
+          {
+            "source": "astroid",
+            "target": "pyzmq"
+          },
+          {
+            "source": "astroid",
+            "target": "watchfiles"
+          },
+          {
+            "source": "astroid",
+            "target": "wcwidth"
+          },
+          {
+            "source": "astroid",
+            "target": "websockets"
+          },
+          {
             "source": "at-spi2-atk",
             "target": "gtk3"
           },
@@ -2472,10 +2544,6 @@
           },
           {
             "source": "cffi",
-            "target": "trio"
-          },
-          {
-            "source": "cffi",
             "target": "watchfiles"
           },
           {
@@ -2660,6 +2728,10 @@
           },
           {
             "source": "clang-compiler-activation",
+            "target": "pyright"
+          },
+          {
+            "source": "clang-compiler-activation",
             "target": "pytest-codspeed"
           },
           {
@@ -2701,10 +2773,6 @@
           {
             "source": "clang-compiler-activation",
             "target": "tornado"
-          },
-          {
-            "source": "clang-compiler-activation",
-            "target": "trio"
           },
           {
             "source": "clang-compiler-activation",
@@ -2948,6 +3016,10 @@
           },
           {
             "source": "clangdev",
+            "target": "pyright"
+          },
+          {
+            "source": "clangdev",
             "target": "pyside2"
           },
           {
@@ -3009,10 +3081,6 @@
           {
             "source": "clangdev",
             "target": "tornado"
-          },
-          {
-            "source": "clangdev",
-            "target": "trio"
           },
           {
             "source": "clangdev",
@@ -4828,6 +4896,10 @@
           },
           {
             "source": "ctng-compilers",
+            "target": "pyright"
+          },
+          {
+            "source": "ctng-compilers",
             "target": "pytest-codspeed"
           },
           {
@@ -4873,10 +4945,6 @@
           {
             "source": "ctng-compilers",
             "target": "tornado"
-          },
-          {
-            "source": "ctng-compilers",
-            "target": "trio"
           },
           {
             "source": "ctng-compilers",
@@ -5300,11 +5368,27 @@
           },
           {
             "source": "cython",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "cython",
             "target": "capstone"
           },
           {
             "source": "cython",
             "target": "chardet"
+          },
+          {
+            "source": "cython",
+            "target": "conda"
+          },
+          {
+            "source": "cython",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "cython",
+            "target": "conda-standalone"
           },
           {
             "source": "cython",
@@ -5340,6 +5424,14 @@
           },
           {
             "source": "cython",
+            "target": "hypothesis"
+          },
+          {
+            "source": "cython",
+            "target": "kealib"
+          },
+          {
+            "source": "cython",
             "target": "libcst"
           },
           {
@@ -5360,6 +5452,14 @@
           },
           {
             "source": "cython",
+            "target": "nh3"
+          },
+          {
+            "source": "cython",
+            "target": "numba"
+          },
+          {
+            "source": "cython",
             "target": "numpy"
           },
           {
@@ -5368,11 +5468,23 @@
           },
           {
             "source": "cython",
+            "target": "pillow"
+          },
+          {
+            "source": "cython",
             "target": "propcache"
           },
           {
             "source": "cython",
+            "target": "py-rattler"
+          },
+          {
+            "source": "cython",
             "target": "pyarrow"
+          },
+          {
+            "source": "cython",
+            "target": "pynacl"
           },
           {
             "source": "cython",
@@ -5401,6 +5513,18 @@
           {
             "source": "cython",
             "target": "uvloop"
+          },
+          {
+            "source": "cython",
+            "target": "watchfiles"
+          },
+          {
+            "source": "cython",
+            "target": "wcwidth"
+          },
+          {
+            "source": "cython",
+            "target": "websockets"
           },
           {
             "source": "cython",
@@ -13176,6 +13300,10 @@
           },
           {
             "source": "nodejs",
+            "target": "pyright"
+          },
+          {
+            "source": "nodejs",
             "target": "pyzmq"
           },
           {
@@ -15767,6 +15895,78 @@
             "target": "pocl"
           },
           {
+            "source": "pyright",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "pyright",
+            "target": "conda"
+          },
+          {
+            "source": "pyright",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "pyright",
+            "target": "conda-standalone"
+          },
+          {
+            "source": "pyright",
+            "target": "hypothesis"
+          },
+          {
+            "source": "pyright",
+            "target": "kealib"
+          },
+          {
+            "source": "pyright",
+            "target": "libcst"
+          },
+          {
+            "source": "pyright",
+            "target": "multidict"
+          },
+          {
+            "source": "pyright",
+            "target": "nh3"
+          },
+          {
+            "source": "pyright",
+            "target": "numba"
+          },
+          {
+            "source": "pyright",
+            "target": "pillow"
+          },
+          {
+            "source": "pyright",
+            "target": "py-rattler"
+          },
+          {
+            "source": "pyright",
+            "target": "pyarrow"
+          },
+          {
+            "source": "pyright",
+            "target": "pynacl"
+          },
+          {
+            "source": "pyright",
+            "target": "pyzmq"
+          },
+          {
+            "source": "pyright",
+            "target": "watchfiles"
+          },
+          {
+            "source": "pyright",
+            "target": "wcwidth"
+          },
+          {
+            "source": "pyright",
+            "target": "websockets"
+          },
+          {
             "source": "pyside2",
             "target": "matplotlib"
           },
@@ -16472,6 +16672,10 @@
           },
           {
             "source": "python",
+            "target": "pyright"
+          },
+          {
+            "source": "python",
             "target": "pyside2"
           },
           {
@@ -16629,10 +16833,6 @@
           {
             "source": "python",
             "target": "tornado"
-          },
-          {
-            "source": "python",
-            "target": "trio"
           },
           {
             "source": "python",
@@ -18092,6 +18292,10 @@
           },
           {
             "source": "rsync",
+            "target": "pyright"
+          },
+          {
+            "source": "rsync",
             "target": "pytest-codspeed"
           },
           {
@@ -18121,10 +18325,6 @@
           {
             "source": "rsync",
             "target": "tornado"
-          },
-          {
-            "source": "rsync",
-            "target": "trio"
           },
           {
             "source": "rsync",
@@ -18500,6 +18700,10 @@
           },
           {
             "source": "sed",
+            "target": "pyright"
+          },
+          {
+            "source": "sed",
             "target": "pytest-codspeed"
           },
           {
@@ -18653,10 +18857,6 @@
           {
             "source": "sed",
             "target": "tornado"
-          },
-          {
-            "source": "sed",
-            "target": "trio"
           },
           {
             "source": "sed",
@@ -19144,78 +19344,6 @@
           },
           {
             "source": "tornado",
-            "target": "websockets"
-          },
-          {
-            "source": "trio",
-            "target": "ast-serialize"
-          },
-          {
-            "source": "trio",
-            "target": "conda"
-          },
-          {
-            "source": "trio",
-            "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "trio",
-            "target": "conda-standalone"
-          },
-          {
-            "source": "trio",
-            "target": "hypothesis"
-          },
-          {
-            "source": "trio",
-            "target": "kealib"
-          },
-          {
-            "source": "trio",
-            "target": "libcst"
-          },
-          {
-            "source": "trio",
-            "target": "multidict"
-          },
-          {
-            "source": "trio",
-            "target": "nh3"
-          },
-          {
-            "source": "trio",
-            "target": "numba"
-          },
-          {
-            "source": "trio",
-            "target": "pillow"
-          },
-          {
-            "source": "trio",
-            "target": "py-rattler"
-          },
-          {
-            "source": "trio",
-            "target": "pyarrow"
-          },
-          {
-            "source": "trio",
-            "target": "pynacl"
-          },
-          {
-            "source": "trio",
-            "target": "pyzmq"
-          },
-          {
-            "source": "trio",
-            "target": "watchfiles"
-          },
-          {
-            "source": "trio",
-            "target": "wcwidth"
-          },
-          {
-            "source": "trio",
             "target": "websockets"
           },
           {
@@ -24916,6 +25044,12 @@
             }
           },
           {
+            "id": "pyright",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyright.json"
+            }
+          },
+          {
             "id": "pyside2",
             "payload": {
               "__lazy_json__": "node_attrs/pyside2.json"
@@ -25663,12 +25797,6 @@
             "id": "tornado",
             "payload": {
               "__lazy_json__": "node_attrs/tornado.json"
-            }
-          },
-          {
-            "id": "trio",
-            "payload": {
-              "__lazy_json__": "node_attrs/trio.json"
             }
           },
           {
