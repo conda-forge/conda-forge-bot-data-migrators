@@ -58,10 +58,6 @@
           },
           {
             "source": "openvino",
-            "target": "easyocr"
-          },
-          {
-            "source": "openvino",
             "target": "fcos"
           },
           {
@@ -83,10 +79,6 @@
           {
             "source": "torchvision",
             "target": "classy_vision"
-          },
-          {
-            "source": "torchvision",
-            "target": "easyocr"
           },
           {
             "source": "torchvision",
@@ -185,12 +177,6 @@
             "id": "classy_vision",
             "payload": {
               "__lazy_json__": "node_attrs/classy_vision.json"
-            }
-          },
-          {
-            "id": "easyocr",
-            "payload": {
-              "__lazy_json__": "node_attrs/easyocr.json"
             }
           },
           {
