@@ -57,7 +57,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pyright",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyright.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -9465,6 +9472,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pyright",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pyroaring",
             "target": "conda-forge-pinning"
           },
@@ -13147,6 +13158,10 @@
           {
             "source": "tbb",
             "target": "pyresample"
+          },
+          {
+            "source": "tbb",
+            "target": "pyright"
           },
           {
             "source": "tbb",
@@ -17955,6 +17970,12 @@
             "id": "pyresample",
             "payload": {
               "__lazy_json__": "node_attrs/pyresample.json"
+            }
+          },
+          {
+            "id": "pyright",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyright.json"
             }
           },
           {
