@@ -54,15 +54,107 @@
         "links": [
           {
             "source": "openvino",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "openvino",
             "target": "av2"
           },
           {
             "source": "openvino",
+            "target": "easyocr"
+          },
+          {
+            "source": "openvino",
+            "target": "fcos"
+          },
+          {
+            "source": "openvino",
             "target": "insightface"
+          },
+          {
+            "source": "openvino",
+            "target": "mmcv-recipe"
+          },
+          {
+            "source": "torchvision",
+            "target": "aihwkit-gpu"
+          },
+          {
+            "source": "torchvision",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "torchvision",
+            "target": "bregman-learning"
+          },
+          {
+            "source": "torchvision",
+            "target": "classy_vision"
+          },
+          {
+            "source": "torchvision",
+            "target": "easyocr"
+          },
+          {
+            "source": "torchvision",
+            "target": "fairscale"
+          },
+          {
+            "source": "torchvision",
+            "target": "fcos"
+          },
+          {
+            "source": "torchvision",
+            "target": "heat"
+          },
+          {
+            "source": "torchvision",
+            "target": "imagededup"
+          },
+          {
+            "source": "torchvision",
+            "target": "kraken-ocr"
+          },
+          {
+            "source": "torchvision",
+            "target": "mmcv-recipe"
+          },
+          {
+            "source": "torchvision",
+            "target": "norse"
+          },
+          {
+            "source": "torchvision",
+            "target": "pymde"
+          },
+          {
+            "source": "torchvision",
+            "target": "pytorch3d"
+          },
+          {
+            "source": "torchvision",
+            "target": "sam-2"
+          },
+          {
+            "source": "torchvision",
+            "target": "torchcodec"
           }
         ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "aihwkit-gpu",
+            "payload": {
+              "__lazy_json__": "node_attrs/aihwkit-gpu.json"
+            }
+          },
+          {
+            "id": "arcjetcv",
+            "payload": {
+              "__lazy_json__": "node_attrs/arcjetcv.json"
+            }
+          },
           {
             "id": "arcticdb",
             "payload": {
@@ -79,6 +171,12 @@
             "id": "av2",
             "payload": {
               "__lazy_json__": "node_attrs/av2.json"
+            }
+          },
+          {
+            "id": "bregman-learning",
+            "payload": {
+              "__lazy_json__": "node_attrs/bregman-learning.json"
             }
           },
           {
@@ -100,6 +198,30 @@
             }
           },
           {
+            "id": "classy_vision",
+            "payload": {
+              "__lazy_json__": "node_attrs/classy_vision.json"
+            }
+          },
+          {
+            "id": "easyocr",
+            "payload": {
+              "__lazy_json__": "node_attrs/easyocr.json"
+            }
+          },
+          {
+            "id": "fairscale",
+            "payload": {
+              "__lazy_json__": "node_attrs/fairscale.json"
+            }
+          },
+          {
+            "id": "fcos",
+            "payload": {
+              "__lazy_json__": "node_attrs/fcos.json"
+            }
+          },
+          {
             "id": "flash-attn",
             "payload": {
               "__lazy_json__": "node_attrs/flash-attn.json"
@@ -109,6 +231,18 @@
             "id": "fvdb-core",
             "payload": {
               "__lazy_json__": "node_attrs/fvdb-core.json"
+            }
+          },
+          {
+            "id": "heat",
+            "payload": {
+              "__lazy_json__": "node_attrs/heat.json"
+            }
+          },
+          {
+            "id": "imagededup",
+            "payload": {
+              "__lazy_json__": "node_attrs/imagededup.json"
             }
           },
           {
@@ -130,9 +264,21 @@
             }
           },
           {
+            "id": "kraken-ocr",
+            "payload": {
+              "__lazy_json__": "node_attrs/kraken-ocr.json"
+            }
+          },
+          {
             "id": "lfric_reader",
             "payload": {
               "__lazy_json__": "node_attrs/lfric_reader.json"
+            }
+          },
+          {
+            "id": "mmcv-recipe",
+            "payload": {
+              "__lazy_json__": "node_attrs/mmcv-recipe.json"
             }
           },
           {
@@ -151,6 +297,12 @@
             "id": "nnpops",
             "payload": {
               "__lazy_json__": "node_attrs/nnpops.json"
+            }
+          },
+          {
+            "id": "norse",
+            "payload": {
+              "__lazy_json__": "node_attrs/norse.json"
             }
           },
           {
@@ -178,6 +330,12 @@
             }
           },
           {
+            "id": "pymde",
+            "payload": {
+              "__lazy_json__": "node_attrs/pymde.json"
+            }
+          },
+          {
             "id": "pysurvival",
             "payload": {
               "__lazy_json__": "node_attrs/pysurvival.json"
@@ -187,6 +345,12 @@
             "id": "python-metatensor-torch",
             "payload": {
               "__lazy_json__": "node_attrs/python-metatensor-torch.json"
+            }
+          },
+          {
+            "id": "pytorch3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytorch3d.json"
             }
           },
           {
@@ -211,6 +375,12 @@
             "id": "pytorchrl",
             "payload": {
               "__lazy_json__": "node_attrs/pytorchrl.json"
+            }
+          },
+          {
+            "id": "sam-2",
+            "payload": {
+              "__lazy_json__": "node_attrs/sam-2.json"
             }
           },
           {
@@ -247,6 +417,12 @@
             "id": "torchao",
             "payload": {
               "__lazy_json__": "node_attrs/torchao.json"
+            }
+          },
+          {
+            "id": "torchcodec",
+            "payload": {
+              "__lazy_json__": "node_attrs/torchcodec.json"
             }
           },
           {
