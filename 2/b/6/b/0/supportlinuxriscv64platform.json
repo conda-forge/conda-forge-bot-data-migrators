@@ -47,9 +47,69 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "contourpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/contourpy.json"
+            }
+          },
+          {
             "id": "cusparselt",
             "payload": {
               "__lazy_json__": "node_attrs/cusparselt.json"
+            }
+          },
+          {
+            "id": "kiwisolver",
+            "payload": {
+              "__lazy_json__": "node_attrs/kiwisolver.json"
+            }
+          },
+          {
+            "id": "libgbm",
+            "payload": {
+              "__lazy_json__": "node_attrs/libgbm.json"
+            }
+          },
+          {
+            "id": "libhiredis",
+            "payload": {
+              "__lazy_json__": "node_attrs/libhiredis.json"
+            }
+          },
+          {
+            "id": "libraqm",
+            "payload": {
+              "__lazy_json__": "node_attrs/libraqm.json"
+            }
+          },
+          {
+            "id": "libxkbfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/libxkbfile.json"
+            }
+          },
+          {
+            "id": "minizip",
+            "payload": {
+              "__lazy_json__": "node_attrs/minizip.json"
+            }
+          },
+          {
+            "id": "nspr",
+            "payload": {
+              "__lazy_json__": "node_attrs/nspr.json"
+            }
+          },
+          {
+            "id": "unicodedata2",
+            "payload": {
+              "__lazy_json__": "node_attrs/unicodedata2.json"
+            }
+          },
+          {
+            "id": "xorg-libxshmfence",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-libxshmfence.json"
             }
           }
         ]
@@ -169,6 +229,14 @@
             "target": "qt-main"
           },
           {
+            "source": "alsa-lib",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "alsa-lib",
+            "target": "qt-webengine"
+          },
+          {
             "source": "ampl-asl",
             "target": "ipopt"
           },
@@ -195,6 +263,10 @@
           {
             "source": "assimp",
             "target": "coal"
+          },
+          {
+            "source": "assimp",
+            "target": "qt-3d"
           },
           {
             "source": "ast-serialize",
@@ -658,6 +730,10 @@
           },
           {
             "source": "brotli",
+            "target": "fonttools"
+          },
+          {
+            "source": "brotli",
             "target": "libjxl-split"
           },
           {
@@ -719,6 +795,10 @@
           {
             "source": "bzip2",
             "target": "libarchive"
+          },
+          {
+            "source": "bzip2",
+            "target": "minizip"
           },
           {
             "source": "bzip2",
@@ -922,6 +1002,10 @@
           },
           {
             "source": "clangdev",
+            "target": "pyside2"
+          },
+          {
+            "source": "clangdev",
             "target": "pytorch-cpu"
           },
           {
@@ -979,6 +1063,10 @@
           {
             "source": "console_bridge",
             "target": "urdfdom"
+          },
+          {
+            "source": "contourpy",
+            "target": "matplotlib"
           },
           {
             "source": "cpp-expected",
@@ -1286,6 +1374,10 @@
           },
           {
             "source": "cython",
+            "target": "fonttools"
+          },
+          {
+            "source": "cython",
             "target": "frozenlist"
           },
           {
@@ -1391,6 +1483,10 @@
           {
             "source": "dbus",
             "target": "qt-main"
+          },
+          {
+            "source": "dbus",
+            "target": "qt-webengine"
           },
           {
             "source": "dbus",
@@ -1534,6 +1630,10 @@
           },
           {
             "source": "expat",
+            "target": "matplotlib"
+          },
+          {
+            "source": "expat",
             "target": "opencv"
           },
           {
@@ -1547,6 +1647,10 @@
           {
             "source": "expat",
             "target": "python"
+          },
+          {
+            "source": "expat",
+            "target": "qt-webengine"
           },
           {
             "source": "expat",
@@ -1583,6 +1687,10 @@
           {
             "source": "ffmpeg",
             "target": "opencv"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "qt-multimedia"
           },
           {
             "source": "ffmpeg",
@@ -1658,6 +1766,10 @@
           },
           {
             "source": "fontconfig",
+            "target": "matplotlib"
+          },
+          {
+            "source": "fontconfig",
             "target": "pango"
           },
           {
@@ -1674,6 +1786,14 @@
           },
           {
             "source": "fontconfig",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "fontconfig",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "fontconfig",
             "target": "r-base"
           },
           {
@@ -1683,6 +1803,10 @@
           {
             "source": "fontconfig",
             "target": "xorg-libxft"
+          },
+          {
+            "source": "fonttools",
+            "target": "matplotlib"
           },
           {
             "source": "freetype",
@@ -1722,7 +1846,15 @@
           },
           {
             "source": "freetype",
+            "target": "libraqm"
+          },
+          {
+            "source": "freetype",
             "target": "librsvg"
+          },
+          {
+            "source": "freetype",
+            "target": "matplotlib"
           },
           {
             "source": "freetype",
@@ -1742,6 +1874,14 @@
           },
           {
             "source": "freetype",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "freetype",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "freetype",
             "target": "r-base"
           },
           {
@@ -1755,6 +1895,10 @@
           {
             "source": "fribidi",
             "target": "libass"
+          },
+          {
+            "source": "fribidi",
+            "target": "libraqm"
           },
           {
             "source": "fribidi",
@@ -1883,6 +2027,14 @@
           {
             "source": "glib",
             "target": "qt-main"
+          },
+          {
+            "source": "glib",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "glib",
+            "target": "qt-webengine"
           },
           {
             "source": "glib",
@@ -2126,6 +2278,10 @@
           },
           {
             "source": "harfbuzz",
+            "target": "libraqm"
+          },
+          {
+            "source": "harfbuzz",
             "target": "librsvg"
           },
           {
@@ -2139,6 +2295,10 @@
           {
             "source": "harfbuzz",
             "target": "qt-main"
+          },
+          {
+            "source": "harfbuzz",
+            "target": "qt-webengine"
           },
           {
             "source": "hdf5",
@@ -2313,6 +2473,10 @@
             "target": "krb5"
           },
           {
+            "source": "kiwisolver",
+            "target": "matplotlib"
+          },
+          {
             "source": "knem-headers",
             "target": "mvapich"
           },
@@ -2427,6 +2591,10 @@
           {
             "source": "lcms2",
             "target": "pillow"
+          },
+          {
+            "source": "lcms2",
+            "target": "qt-webengine"
           },
           {
             "source": "lerc",
@@ -2583,6 +2751,10 @@
           {
             "source": "libcups",
             "target": "qt-main"
+          },
+          {
+            "source": "libcups",
+            "target": "qt-webengine"
           },
           {
             "source": "libcurand",
@@ -2746,11 +2918,19 @@
           },
           {
             "source": "libdrm",
+            "target": "libgbm"
+          },
+          {
+            "source": "libdrm",
             "target": "libva"
           },
           {
             "source": "libdrm",
             "target": "qt-main"
+          },
+          {
+            "source": "libdrm",
+            "target": "qt-webengine"
           },
           {
             "source": "libdrm",
@@ -2775,6 +2955,10 @@
           {
             "source": "libevent",
             "target": "openpmix"
+          },
+          {
+            "source": "libevent",
+            "target": "qt-webengine"
           },
           {
             "source": "libevent",
@@ -2841,6 +3025,10 @@
             "target": "shs-libcxi"
           },
           {
+            "source": "libgbm",
+            "target": "qt-webengine"
+          },
+          {
             "source": "libgcrypt",
             "target": "systemd"
           },
@@ -2866,7 +3054,47 @@
           },
           {
             "source": "libglvnd",
+            "target": "pyside2"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-3d"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-charts"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-datavis3d"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-graphs"
+          },
+          {
+            "source": "libglvnd",
             "target": "qt-main"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-networkauth"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-quick3d"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "libglvnd",
+            "target": "qt-webengine"
           },
           {
             "source": "libglvnd",
@@ -2879,6 +3107,10 @@
           {
             "source": "libheif",
             "target": "torchcodec"
+          },
+          {
+            "source": "libhiredis",
+            "target": "ccache"
           },
           {
             "source": "libhwloc",
@@ -2967,6 +3199,10 @@
           {
             "source": "libiconv",
             "target": "lm-sensors"
+          },
+          {
+            "source": "libiconv",
+            "target": "minizip"
           },
           {
             "source": "libiconv",
@@ -3153,6 +3389,10 @@
             "target": "libsndfile"
           },
           {
+            "source": "libopus",
+            "target": "qt-webengine"
+          },
+          {
             "source": "libosqp",
             "target": "casadi"
           },
@@ -3211,6 +3451,10 @@
           {
             "source": "libpng",
             "target": "qt-main"
+          },
+          {
+            "source": "libpng",
+            "target": "qt-webengine"
           },
           {
             "source": "libpng",
@@ -3275,6 +3519,10 @@
           {
             "source": "libqdldl",
             "target": "libosqp"
+          },
+          {
+            "source": "libraqm",
+            "target": "matplotlib"
           },
           {
             "source": "librsvg",
@@ -3362,11 +3610,19 @@
           },
           {
             "source": "libtiff",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "libtiff",
             "target": "r-base"
           },
           {
             "source": "libtommath",
             "target": "bwidget"
+          },
+          {
+            "source": "libtommath",
+            "target": "matplotlib"
           },
           {
             "source": "libtommath",
@@ -3501,6 +3757,10 @@
             "target": "ffmpeg"
           },
           {
+            "source": "libvpx",
+            "target": "qt-webengine"
+          },
+          {
             "source": "libwebp-base",
             "target": "graphviz"
           },
@@ -3578,6 +3838,10 @@
           },
           {
             "source": "libxcb",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "libxcb",
             "target": "vulkan-loader"
           },
           {
@@ -3634,7 +3898,19 @@
           },
           {
             "source": "libxkbcommon",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "libxkbcommon",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "libxkbcommon",
             "target": "sdl"
+          },
+          {
+            "source": "libxkbfile",
+            "target": "qt-webengine"
           },
           {
             "source": "libxml2",
@@ -3698,11 +3974,19 @@
           },
           {
             "source": "libxml2",
+            "target": "pyside2"
+          },
+          {
+            "source": "libxml2",
             "target": "pytorch-cpu"
           },
           {
             "source": "libxml2",
             "target": "qt-main"
+          },
+          {
+            "source": "libxml2",
+            "target": "qt-webengine"
           },
           {
             "source": "libxml2",
@@ -3719,6 +4003,14 @@
           {
             "source": "libxslt",
             "target": "postgresql"
+          },
+          {
+            "source": "libxslt",
+            "target": "pyside2"
+          },
+          {
+            "source": "libxslt",
+            "target": "qt-webengine"
           },
           {
             "source": "lief",
@@ -3763,6 +4055,10 @@
           {
             "source": "llvmdev",
             "target": "pyarrow"
+          },
+          {
+            "source": "llvmdev",
+            "target": "pyside2"
           },
           {
             "source": "llvmdev",
@@ -3875,6 +4171,10 @@
           {
             "source": "minio-server",
             "target": "arrow-cpp"
+          },
+          {
+            "source": "minizip",
+            "target": "qt-webengine"
           },
           {
             "source": "ml_dtypes",
@@ -4158,6 +4458,14 @@
           },
           {
             "source": "ninja",
+            "target": "contourpy"
+          },
+          {
+            "source": "ninja",
+            "target": "matplotlib"
+          },
+          {
+            "source": "ninja",
             "target": "nanoarrow"
           },
           {
@@ -4233,6 +4541,18 @@
             "target": "vllm"
           },
           {
+            "source": "nspr",
+            "target": "nss"
+          },
+          {
+            "source": "nspr",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "nss",
+            "target": "qt-webengine"
+          },
+          {
             "source": "numactl",
             "target": "libcufile"
           },
@@ -4262,11 +4582,19 @@
           },
           {
             "source": "numpy",
+            "target": "contourpy"
+          },
+          {
+            "source": "numpy",
             "target": "eigenpy"
           },
           {
             "source": "numpy",
             "target": "llama-cpp-python"
+          },
+          {
+            "source": "numpy",
+            "target": "matplotlib"
           },
           {
             "source": "numpy",
@@ -4423,6 +4751,10 @@
           {
             "source": "openjpeg",
             "target": "pillow"
+          },
+          {
+            "source": "openjpeg",
+            "target": "qt-webengine"
           },
           {
             "source": "openjph",
@@ -4603,6 +4935,10 @@
           {
             "source": "openssl",
             "target": "micromamba"
+          },
+          {
+            "source": "openssl",
+            "target": "minizip"
           },
           {
             "source": "openssl",
@@ -4794,6 +5130,10 @@
           },
           {
             "source": "pillow",
+            "target": "matplotlib"
+          },
+          {
+            "source": "pillow",
             "target": "torchvision"
           },
           {
@@ -4811,6 +5151,10 @@
           {
             "source": "pkg-config",
             "target": "aiohttp"
+          },
+          {
+            "source": "pkg-config",
+            "target": "contourpy"
           },
           {
             "source": "pkg-config",
@@ -4922,7 +5266,15 @@
           },
           {
             "source": "pthread-stubs",
+            "target": "libxkbfile"
+          },
+          {
+            "source": "pthread-stubs",
             "target": "qt-main"
+          },
+          {
+            "source": "pthread-stubs",
+            "target": "qt-multimedia"
           },
           {
             "source": "pthread-stubs",
@@ -4966,6 +5318,10 @@
           },
           {
             "source": "pulseaudio",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "pulseaudio",
             "target": "sdl"
           },
           {
@@ -5003,6 +5359,10 @@
           {
             "source": "pydantic-core",
             "target": "xgrammar"
+          },
+          {
+            "source": "pyside2",
+            "target": "matplotlib"
           },
           {
             "source": "python-librt",
@@ -5086,6 +5446,10 @@
           },
           {
             "source": "python",
+            "target": "contourpy"
+          },
+          {
+            "source": "python",
             "target": "cython"
           },
           {
@@ -5103,6 +5467,10 @@
           {
             "source": "python",
             "target": "fastar"
+          },
+          {
+            "source": "python",
+            "target": "fonttools"
           },
           {
             "source": "python",
@@ -5146,11 +5514,19 @@
           },
           {
             "source": "python",
+            "target": "kiwisolver"
+          },
+          {
+            "source": "python",
             "target": "lazy-object-proxy"
           },
           {
             "source": "python",
             "target": "libcst"
+          },
+          {
+            "source": "python",
+            "target": "libraqm"
           },
           {
             "source": "python",
@@ -5191,6 +5567,10 @@
           {
             "source": "python",
             "target": "markupsafe"
+          },
+          {
+            "source": "python",
+            "target": "matplotlib"
           },
           {
             "source": "python",
@@ -5314,6 +5694,10 @@
           },
           {
             "source": "python",
+            "target": "pyside2"
+          },
+          {
+            "source": "python",
             "target": "python-librt"
           },
           {
@@ -5335,6 +5719,10 @@
           {
             "source": "python",
             "target": "pyzmq"
+          },
+          {
+            "source": "python",
+            "target": "qt-webengine"
           },
           {
             "source": "python",
@@ -5419,6 +5807,10 @@
           {
             "source": "python",
             "target": "ujson"
+          },
+          {
+            "source": "python",
+            "target": "unicodedata2"
           },
           {
             "source": "python",
@@ -5526,6 +5918,10 @@
           },
           {
             "source": "qhull",
+            "target": "matplotlib"
+          },
+          {
+            "source": "qhull",
             "target": "pinocchio"
           },
           {
@@ -5533,8 +5929,112 @@
             "target": "roboplan"
           },
           {
+            "source": "qt-3d",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-charts",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-datavis3d",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-graphs",
+            "target": "pyside2"
+          },
+          {
             "source": "qt-main",
             "target": "opencv"
+          },
+          {
+            "source": "qt-main",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-3d"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-charts"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-datavis3d"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-graphs"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-networkauth"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-quick3d"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-scxml"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-sensors"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt6-serialport"
+          },
+          {
+            "source": "qt-multimedia",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-networkauth",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-quick3d",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-quick3d",
+            "target": "qt-graphs"
+          },
+          {
+            "source": "qt-scxml",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-sensors",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-wayland",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-webengine",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt6-serialport",
+            "target": "pyside2"
           },
           {
             "source": "r-backports",
@@ -5913,6 +6413,10 @@
             "target": "grpc-cpp"
           },
           {
+            "source": "re2",
+            "target": "qt-webengine"
+          },
+          {
             "source": "readline",
             "target": "postgresql"
           },
@@ -6097,6 +6601,10 @@
             "target": "orc"
           },
           {
+            "source": "snappy",
+            "target": "qt-webengine"
+          },
+          {
             "source": "soxr",
             "target": "pulseaudio"
           },
@@ -6122,6 +6630,10 @@
           },
           {
             "source": "spirv-tools",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "spirv-tools",
             "target": "shaderc"
           },
           {
@@ -6135,6 +6647,10 @@
           {
             "source": "sqlite",
             "target": "nodejs"
+          },
+          {
+            "source": "sqlite",
+            "target": "nss"
           },
           {
             "source": "sqlite",
@@ -6163,6 +6679,14 @@
           {
             "source": "systemd",
             "target": "pulseaudio"
+          },
+          {
+            "source": "systemd",
+            "target": "qt-webengine"
+          },
+          {
+            "source": "systemd",
+            "target": "qt6-serialport"
           },
           {
             "source": "systemd",
@@ -6270,6 +6794,10 @@
           },
           {
             "source": "tornado",
+            "target": "matplotlib"
+          },
+          {
+            "source": "tornado",
             "target": "vllm"
           },
           {
@@ -6303,6 +6831,10 @@
           {
             "source": "ucx-split",
             "target": "ucc"
+          },
+          {
+            "source": "unicodedata2",
+            "target": "fonttools"
           },
           {
             "source": "urdfdom_headers",
@@ -6350,7 +6882,35 @@
           },
           {
             "source": "vulkan-headers",
+            "target": "pyside2"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-3d"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-graphs"
+          },
+          {
+            "source": "vulkan-headers",
             "target": "qt-main"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-quick3d"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "vulkan-headers",
+            "target": "qt-webengine"
           },
           {
             "source": "vulkan-headers",
@@ -6370,7 +6930,35 @@
           },
           {
             "source": "vulkan-loader",
+            "target": "pyside2"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-3d"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-graphs"
+          },
+          {
+            "source": "vulkan-loader",
             "target": "qt-main"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-quick3d"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "vulkan-loader",
+            "target": "qt-webengine"
           },
           {
             "source": "vulkan-loader",
@@ -6395,6 +6983,10 @@
           {
             "source": "wayland",
             "target": "qt-main"
+          },
+          {
+            "source": "wayland",
+            "target": "qt-wayland"
           },
           {
             "source": "wayland",
@@ -6610,6 +7202,14 @@
           },
           {
             "source": "xorg-libx11",
+            "target": "libxkbfile"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "matplotlib"
+          },
+          {
+            "source": "xorg-libx11",
             "target": "pillow"
           },
           {
@@ -6623,6 +7223,14 @@
           {
             "source": "xorg-libx11",
             "target": "qt-main"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "qt-wayland"
           },
           {
             "source": "xorg-libx11",
@@ -6717,6 +7325,14 @@
             "target": "qt-main"
           },
           {
+            "source": "xorg-libxcomposite",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "xorg-libxcomposite",
+            "target": "qt-wayland"
+          },
+          {
             "source": "xorg-libxcursor",
             "target": "gtk3"
           },
@@ -6739,6 +7355,10 @@
           {
             "source": "xorg-libxdamage",
             "target": "qt-main"
+          },
+          {
+            "source": "xorg-libxdamage",
+            "target": "qt-multimedia"
           },
           {
             "source": "xorg-libxdmcp",
@@ -6771,6 +7391,14 @@
           {
             "source": "xorg-libxext",
             "target": "qt-main"
+          },
+          {
+            "source": "xorg-libxext",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "xorg-libxext",
+            "target": "qt-wayland"
           },
           {
             "source": "xorg-libxext",
@@ -6846,6 +7474,10 @@
           },
           {
             "source": "xorg-libxft",
+            "target": "matplotlib"
+          },
+          {
+            "source": "xorg-libxft",
             "target": "pillow"
           },
           {
@@ -6890,6 +7522,14 @@
           },
           {
             "source": "xorg-libxrandr",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "xorg-libxrandr",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "xorg-libxrandr",
             "target": "vulkan-loader"
           },
           {
@@ -6917,6 +7557,10 @@
             "target": "sdl"
           },
           {
+            "source": "xorg-libxshmfence",
+            "target": "qt-webengine"
+          },
+          {
             "source": "xorg-libxt",
             "target": "r-base"
           },
@@ -6934,6 +7578,10 @@
           },
           {
             "source": "xorg-libxtst",
+            "target": "qt-multimedia"
+          },
+          {
+            "source": "xorg-libxtst",
             "target": "sdl"
           },
           {
@@ -6943,6 +7591,10 @@
           {
             "source": "xorg-libxxf86vm",
             "target": "qt-main"
+          },
+          {
+            "source": "xorg-libxxf86vm",
+            "target": "qt-multimedia"
           },
           {
             "source": "xorg-util-macros",
@@ -6987,6 +7639,14 @@
           {
             "source": "xorg-util-macros",
             "target": "libxcb"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "libxkbfile"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "matplotlib"
           },
           {
             "source": "xorg-util-macros",
@@ -7098,6 +7758,10 @@
           },
           {
             "source": "xorg-util-macros",
+            "target": "xorg-libxshmfence"
+          },
+          {
+            "source": "xorg-util-macros",
             "target": "xorg-libxt"
           },
           {
@@ -7123,6 +7787,10 @@
           {
             "source": "xorg-xf86vidmodeproto",
             "target": "epoxy"
+          },
+          {
+            "source": "xorg-xf86vidmodeproto",
+            "target": "qt-multimedia"
           },
           {
             "source": "xorg-xineramaproto",
@@ -7163,6 +7831,10 @@
           {
             "source": "xsimd",
             "target": "arrow-cpp"
+          },
+          {
+            "source": "xxhash",
+            "target": "ccache"
           },
           {
             "source": "xxhash",
@@ -7227,6 +7899,10 @@
           {
             "source": "xz",
             "target": "micromamba"
+          },
+          {
+            "source": "xz",
+            "target": "minizip"
           },
           {
             "source": "xz",
@@ -7506,7 +8182,15 @@
           },
           {
             "source": "zlib",
+            "target": "matplotlib"
+          },
+          {
+            "source": "zlib",
             "target": "micromamba"
+          },
+          {
+            "source": "zlib",
+            "target": "minizip"
           },
           {
             "source": "zlib",
@@ -7527,6 +8211,10 @@
           {
             "source": "zlib",
             "target": "nodejs"
+          },
+          {
+            "source": "zlib",
+            "target": "nss"
           },
           {
             "source": "zlib",
@@ -7598,7 +8286,23 @@
           },
           {
             "source": "zlib",
+            "target": "qt-3d"
+          },
+          {
+            "source": "zlib",
             "target": "qt-main"
+          },
+          {
+            "source": "zlib",
+            "target": "qt-quick3d"
+          },
+          {
+            "source": "zlib",
+            "target": "qt-wayland"
+          },
+          {
+            "source": "zlib",
+            "target": "qt-webengine"
           },
           {
             "source": "zlib",
@@ -7694,6 +8398,10 @@
           },
           {
             "source": "zstd",
+            "target": "ccache"
+          },
+          {
+            "source": "zstd",
             "target": "clangdev"
           },
           {
@@ -7735,6 +8443,10 @@
           {
             "source": "zstd",
             "target": "micromamba"
+          },
+          {
+            "source": "zstd",
+            "target": "minizip"
           },
           {
             "source": "zstd",
@@ -8098,6 +8810,12 @@
             }
           },
           {
+            "id": "ccache",
+            "payload": {
+              "__lazy_json__": "node_attrs/ccache.json"
+            }
+          },
+          {
             "id": "cctools-and-ld64",
             "payload": {
               "__lazy_json__": "node_attrs/cctools-and-ld64.json"
@@ -8179,6 +8897,12 @@
             "id": "console_bridge",
             "payload": {
               "__lazy_json__": "node_attrs/console_bridge.json"
+            }
+          },
+          {
+            "id": "contourpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/contourpy.json"
             }
           },
           {
@@ -8407,6 +9131,12 @@
             "id": "fontconfig",
             "payload": {
               "__lazy_json__": "node_attrs/fontconfig.json"
+            }
+          },
+          {
+            "id": "fonttools",
+            "payload": {
+              "__lazy_json__": "node_attrs/fonttools.json"
             }
           },
           {
@@ -8698,6 +9428,12 @@
             }
           },
           {
+            "id": "kiwisolver",
+            "payload": {
+              "__lazy_json__": "node_attrs/kiwisolver.json"
+            }
+          },
+          {
             "id": "knem-headers",
             "payload": {
               "__lazy_json__": "node_attrs/knem-headers.json"
@@ -8932,6 +9668,12 @@
             }
           },
           {
+            "id": "libgbm",
+            "payload": {
+              "__lazy_json__": "node_attrs/libgbm.json"
+            }
+          },
+          {
             "id": "libgcrypt",
             "payload": {
               "__lazy_json__": "node_attrs/libgcrypt.json"
@@ -8959,6 +9701,12 @@
             "id": "libheif",
             "payload": {
               "__lazy_json__": "node_attrs/libheif.json"
+            }
+          },
+          {
+            "id": "libhiredis",
+            "payload": {
+              "__lazy_json__": "node_attrs/libhiredis.json"
             }
           },
           {
@@ -9079,6 +9827,12 @@
             "id": "libqdldl",
             "payload": {
               "__lazy_json__": "node_attrs/libqdldl.json"
+            }
+          },
+          {
+            "id": "libraqm",
+            "payload": {
+              "__lazy_json__": "node_attrs/libraqm.json"
             }
           },
           {
@@ -9244,6 +9998,12 @@
             }
           },
           {
+            "id": "libxkbfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/libxkbfile.json"
+            }
+          },
+          {
             "id": "libxml2",
             "payload": {
               "__lazy_json__": "node_attrs/libxml2.json"
@@ -9328,6 +10088,12 @@
             }
           },
           {
+            "id": "matplotlib",
+            "payload": {
+              "__lazy_json__": "node_attrs/matplotlib.json"
+            }
+          },
+          {
             "id": "mbedtls",
             "payload": {
               "__lazy_json__": "node_attrs/mbedtls.json"
@@ -9361,6 +10127,12 @@
             "id": "minio-server",
             "payload": {
               "__lazy_json__": "node_attrs/minio-server.json"
+            }
+          },
+          {
+            "id": "minizip",
+            "payload": {
+              "__lazy_json__": "node_attrs/minizip.json"
             }
           },
           {
@@ -9505,6 +10277,18 @@
             "id": "nodejs",
             "payload": {
               "__lazy_json__": "node_attrs/nodejs.json"
+            }
+          },
+          {
+            "id": "nspr",
+            "payload": {
+              "__lazy_json__": "node_attrs/nspr.json"
+            }
+          },
+          {
+            "id": "nss",
+            "payload": {
+              "__lazy_json__": "node_attrs/nss.json"
             }
           },
           {
@@ -9874,6 +10658,12 @@
             }
           },
           {
+            "id": "pyside2",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyside2.json"
+            }
+          },
+          {
             "id": "python",
             "payload": {
               "__lazy_json__": "node_attrs/python.json"
@@ -9922,9 +10712,81 @@
             }
           },
           {
+            "id": "qt-3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-3d.json"
+            }
+          },
+          {
+            "id": "qt-charts",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-charts.json"
+            }
+          },
+          {
+            "id": "qt-datavis3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-datavis3d.json"
+            }
+          },
+          {
+            "id": "qt-graphs",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-graphs.json"
+            }
+          },
+          {
             "id": "qt-main",
             "payload": {
               "__lazy_json__": "node_attrs/qt-main.json"
+            }
+          },
+          {
+            "id": "qt-multimedia",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-multimedia.json"
+            }
+          },
+          {
+            "id": "qt-networkauth",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-networkauth.json"
+            }
+          },
+          {
+            "id": "qt-quick3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-quick3d.json"
+            }
+          },
+          {
+            "id": "qt-scxml",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-scxml.json"
+            }
+          },
+          {
+            "id": "qt-sensors",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-sensors.json"
+            }
+          },
+          {
+            "id": "qt-wayland",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-wayland.json"
+            }
+          },
+          {
+            "id": "qt-webengine",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-webengine.json"
+            }
+          },
+          {
+            "id": "qt6-serialport",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt6-serialport.json"
             }
           },
           {
@@ -10504,6 +11366,12 @@
             }
           },
           {
+            "id": "unicodedata2",
+            "payload": {
+              "__lazy_json__": "node_attrs/unicodedata2.json"
+            }
+          },
+          {
             "id": "urdfdom",
             "payload": {
               "__lazy_json__": "node_attrs/urdfdom.json"
@@ -10768,6 +11636,12 @@
             }
           },
           {
+            "id": "xorg-libxshmfence",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-libxshmfence.json"
+            }
+          },
+          {
             "id": "xorg-libxt",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxt.json"
@@ -10952,6 +11826,7 @@
         "brotli-python",
         "cargo-auditable",
         "cargo-bundle-licenses",
+        "ccache",
         "clang",
         "clangxx",
         "cmake",
@@ -10974,6 +11849,7 @@
         "llama.cpp",
         "lxml",
         "mamba",
+        "matplotlib",
         "maturin",
         "micromamba",
         "mold",
@@ -11063,6 +11939,7 @@
         "libev",
         "libffi",
         "libgpg-error",
+        "libhiredis",
         "libhwy",
         "libiconv",
         "libjpeg-turbo",
@@ -11098,6 +11975,7 @@
         "nccl",
         "ninja",
         "nlohmann_json",
+        "nspr",
         "numactl",
         "nvtx-c",
         "octomap",
