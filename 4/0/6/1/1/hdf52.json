@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "sz",
+            "payload": {
+              "__lazy_json__": "node_attrs/sz.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1312,6 +1319,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "sz",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "tempest-remap",
             "target": "conda-forge-pinning"
           },
@@ -2420,6 +2431,12 @@
             "id": "jpeg2000-hdf5-plugin",
             "payload": {
               "__lazy_json__": "node_attrs/jpeg2000-hdf5-plugin.json"
+            }
+          },
+          {
+            "id": "sz",
+            "payload": {
+              "__lazy_json__": "node_attrs/sz.json"
             }
           }
         ]
