@@ -54,20 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "openvino-tokenizers",
-            "payload": {
-              "__lazy_json__": "node_attrs/openvino-tokenizers.json"
-            }
-          },
-          {
-            "id": "onnxruntime-ep-openvino",
-            "payload": {
-              "__lazy_json__": "node_attrs/onnxruntime-ep-openvino.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -266,7 +253,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 10,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
