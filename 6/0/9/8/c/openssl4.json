@@ -1,0 +1,7430 @@
+{
+  "__migrator__": true,
+  "args": [
+    "__migrator:\n  build_number: 1\n  commit_message: Rebuild for openssl 4\n  kind: version\n  migration_number: 1\n  paused: true\nmigrator_ts: 1781075708.7406845\nopenssl:\n- '3.5'\n- '4'\n",
+    "openssl4"
+  ],
+  "class": "MigrationYaml",
+  "kwargs": {
+    "automerge": false,
+    "build_number": 1,
+    "bump_number": 1,
+    "check_solvable": false,
+    "commit_message": "Rebuild for openssl 4",
+    "conda_forge_yml_patches": null,
+    "effective_graph": {
+      "__nx_digraph__": true,
+      "node_link_data": {
+        "directed": true,
+        "graph": {
+          "outputs_lut": {
+            "__lazy_json__": "outputs_to_feedstocks.json"
+          },
+          "strong_exports": {
+            "__set__": true,
+            "elements": [
+              "arm-variant",
+              "c_compiler_stub",
+              "c_stdlib_stub",
+              "clang-compiler-activation",
+              "clang-win-activation",
+              "cross-python",
+              "ctng-compiler-activation",
+              "ctng-compilers",
+              "cuda_compiler_stub",
+              "cxx_compiler_stub",
+              "fenics-basix",
+              "flang-rt",
+              "fortran_compiler_stub",
+              "gfortran_osx-64",
+              "go",
+              "go-activation",
+              "intel-compiler-repack",
+              "kalpy",
+              "linux-sysroot",
+              "m2w64-sysroot",
+              "microarch-level",
+              "ocaml",
+              "openmp",
+              "osx-sysroot",
+              "symlink-exe-substitute",
+              "vc"
+            ]
+          }
+        },
+        "links": [],
+        "multigraph": false,
+        "nodes": [
+          {
+            "id": "activemq-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/activemq-cpp.json"
+            }
+          },
+          {
+            "id": "arti",
+            "payload": {
+              "__lazy_json__": "node_attrs/arti.json"
+            }
+          },
+          {
+            "id": "asm-lsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/asm-lsp.json"
+            }
+          },
+          {
+            "id": "aws-c-cal",
+            "payload": {
+              "__lazy_json__": "node_attrs/aws-c-cal.json"
+            }
+          },
+          {
+            "id": "axel",
+            "payload": {
+              "__lazy_json__": "node_attrs/axel.json"
+            }
+          },
+          {
+            "id": "bacon-ls",
+            "payload": {
+              "__lazy_json__": "node_attrs/bacon-ls.json"
+            }
+          },
+          {
+            "id": "brpc",
+            "payload": {
+              "__lazy_json__": "node_attrs/brpc.json"
+            }
+          },
+          {
+            "id": "capnproto",
+            "payload": {
+              "__lazy_json__": "node_attrs/capnproto.json"
+            }
+          },
+          {
+            "id": "cargo-leptos",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-leptos.json"
+            }
+          },
+          {
+            "id": "cargo-outdated",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-outdated.json"
+            }
+          },
+          {
+            "id": "cargo-patch",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-patch.json"
+            }
+          },
+          {
+            "id": "cb-clipboard",
+            "payload": {
+              "__lazy_json__": "node_attrs/cb-clipboard.json"
+            }
+          },
+          {
+            "id": "chunkah",
+            "payload": {
+              "__lazy_json__": "node_attrs/chunkah.json"
+            }
+          },
+          {
+            "id": "codex",
+            "payload": {
+              "__lazy_json__": "node_attrs/codex.json"
+            }
+          },
+          {
+            "id": "colgrep",
+            "payload": {
+              "__lazy_json__": "node_attrs/colgrep.json"
+            }
+          },
+          {
+            "id": "conda-deny",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-deny.json"
+            }
+          },
+          {
+            "id": "conda-mirror",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-mirror.json"
+            }
+          },
+          {
+            "id": "coreos-installer",
+            "payload": {
+              "__lazy_json__": "node_attrs/coreos-installer.json"
+            }
+          },
+          {
+            "id": "cpp-httplib",
+            "payload": {
+              "__lazy_json__": "node_attrs/cpp-httplib.json"
+            }
+          },
+          {
+            "id": "cyclonedds",
+            "payload": {
+              "__lazy_json__": "node_attrs/cyclonedds.json"
+            }
+          },
+          {
+            "id": "dcmtk",
+            "payload": {
+              "__lazy_json__": "node_attrs/dcmtk.json"
+            }
+          },
+          {
+            "id": "dura",
+            "payload": {
+              "__lazy_json__": "node_attrs/dura.json"
+            }
+          },
+          {
+            "id": "fend",
+            "payload": {
+              "__lazy_json__": "node_attrs/fend.json"
+            }
+          },
+          {
+            "id": "fossil",
+            "payload": {
+              "__lazy_json__": "node_attrs/fossil.json"
+            }
+          },
+          {
+            "id": "freerdp",
+            "payload": {
+              "__lazy_json__": "node_attrs/freerdp.json"
+            }
+          },
+          {
+            "id": "gitlab-ci-ls",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitlab-ci-ls.json"
+            }
+          },
+          {
+            "id": "gitoxide",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitoxide.json"
+            }
+          },
+          {
+            "id": "gitui",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitui.json"
+            }
+          },
+          {
+            "id": "gsoap",
+            "payload": {
+              "__lazy_json__": "node_attrs/gsoap.json"
+            }
+          },
+          {
+            "id": "gurk",
+            "payload": {
+              "__lazy_json__": "node_attrs/gurk.json"
+            }
+          },
+          {
+            "id": "hf-mount",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-mount.json"
+            }
+          },
+          {
+            "id": "himalaya",
+            "payload": {
+              "__lazy_json__": "node_attrs/himalaya.json"
+            }
+          },
+          {
+            "id": "hk",
+            "payload": {
+              "__lazy_json__": "node_attrs/hk.json"
+            }
+          },
+          {
+            "id": "ixwebsocket-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/ixwebsocket-split.json"
+            }
+          },
+          {
+            "id": "jimtcl",
+            "payload": {
+              "__lazy_json__": "node_attrs/jimtcl.json"
+            }
+          },
+          {
+            "id": "jujutsu",
+            "payload": {
+              "__lazy_json__": "node_attrs/jujutsu.json"
+            }
+          },
+          {
+            "id": "jwt-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/jwt-cpp.json"
+            }
+          },
+          {
+            "id": "kvrocks",
+            "payload": {
+              "__lazy_json__": "node_attrs/kvrocks.json"
+            }
+          },
+          {
+            "id": "languagetool-code-comments",
+            "payload": {
+              "__lazy_json__": "node_attrs/languagetool-code-comments.json"
+            }
+          },
+          {
+            "id": "languagetool-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/languagetool-rust.json"
+            }
+          },
+          {
+            "id": "ldid",
+            "payload": {
+              "__lazy_json__": "node_attrs/ldid.json"
+            }
+          },
+          {
+            "id": "libarchive",
+            "payload": {
+              "__lazy_json__": "node_attrs/libarchive.json"
+            }
+          },
+          {
+            "id": "libbip3x",
+            "payload": {
+              "__lazy_json__": "node_attrs/libbip3x.json"
+            }
+          },
+          {
+            "id": "libpcap",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpcap.json"
+            }
+          },
+          {
+            "id": "libsioclient",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsioclient.json"
+            }
+          },
+          {
+            "id": "libsrtp2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsrtp2.json"
+            }
+          },
+          {
+            "id": "libssh2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libssh2.json"
+            }
+          },
+          {
+            "id": "libusockets",
+            "payload": {
+              "__lazy_json__": "node_attrs/libusockets.json"
+            }
+          },
+          {
+            "id": "libvalkey",
+            "payload": {
+              "__lazy_json__": "node_attrs/libvalkey.json"
+            }
+          },
+          {
+            "id": "libwebsockets",
+            "payload": {
+              "__lazy_json__": "node_attrs/libwebsockets.json"
+            }
+          },
+          {
+            "id": "libxmlsec1",
+            "payload": {
+              "__lazy_json__": "node_attrs/libxmlsec1.json"
+            }
+          },
+          {
+            "id": "libzeep",
+            "payload": {
+              "__lazy_json__": "node_attrs/libzeep.json"
+            }
+          },
+          {
+            "id": "libzip",
+            "payload": {
+              "__lazy_json__": "node_attrs/libzip.json"
+            }
+          },
+          {
+            "id": "mdcat",
+            "payload": {
+              "__lazy_json__": "node_attrs/mdcat.json"
+            }
+          },
+          {
+            "id": "mdslw",
+            "payload": {
+              "__lazy_json__": "node_attrs/mdslw.json"
+            }
+          },
+          {
+            "id": "mgclient",
+            "payload": {
+              "__lazy_json__": "node_attrs/mgclient.json"
+            }
+          },
+          {
+            "id": "minizip",
+            "payload": {
+              "__lazy_json__": "node_attrs/minizip.json"
+            }
+          },
+          {
+            "id": "mise",
+            "payload": {
+              "__lazy_json__": "node_attrs/mise.json"
+            }
+          },
+          {
+            "id": "mosquitto",
+            "payload": {
+              "__lazy_json__": "node_attrs/mosquitto.json"
+            }
+          },
+          {
+            "id": "munge",
+            "payload": {
+              "__lazy_json__": "node_attrs/munge.json"
+            }
+          },
+          {
+            "id": "mysql-connector-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/mysql-connector-c.json"
+            }
+          },
+          {
+            "id": "nagios",
+            "payload": {
+              "__lazy_json__": "node_attrs/nagios.json"
+            }
+          },
+          {
+            "id": "nb-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/nb-cli.json"
+            }
+          },
+          {
+            "id": "net-snmp",
+            "payload": {
+              "__lazy_json__": "node_attrs/net-snmp.json"
+            }
+          },
+          {
+            "id": "nghttp2",
+            "payload": {
+              "__lazy_json__": "node_attrs/nghttp2.json"
+            }
+          },
+          {
+            "id": "onionize",
+            "payload": {
+              "__lazy_json__": "node_attrs/onionize.json"
+            }
+          },
+          {
+            "id": "opusfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/opusfile.json"
+            }
+          },
+          {
+            "id": "paho-mqtt-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/paho-mqtt-c.json"
+            }
+          },
+          {
+            "id": "pdfmm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pdfmm.json"
+            }
+          },
+          {
+            "id": "perl-net-ssleay",
+            "payload": {
+              "__lazy_json__": "node_attrs/perl-net-ssleay.json"
+            }
+          },
+          {
+            "id": "picoruby",
+            "payload": {
+              "__lazy_json__": "node_attrs/picoruby.json"
+            }
+          },
+          {
+            "id": "pixi",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi.json"
+            }
+          },
+          {
+            "id": "pixi-build-cmake",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-cmake.json"
+            }
+          },
+          {
+            "id": "pixi-build-mojo",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-mojo.json"
+            }
+          },
+          {
+            "id": "pixi-build-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-python.json"
+            }
+          },
+          {
+            "id": "pixi-build-r",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-r.json"
+            }
+          },
+          {
+            "id": "pixi-build-rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-rattler-build.json"
+            }
+          },
+          {
+            "id": "pixi-build-ros",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-ros.json"
+            }
+          },
+          {
+            "id": "pixi-build-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-rust.json"
+            }
+          },
+          {
+            "id": "pixi-inject",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-inject.json"
+            }
+          },
+          {
+            "id": "pixi-install-to-prefix",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-install-to-prefix.json"
+            }
+          },
+          {
+            "id": "pixi-pack",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-pack.json"
+            }
+          },
+          {
+            "id": "poco",
+            "payload": {
+              "__lazy_json__": "node_attrs/poco.json"
+            }
+          },
+          {
+            "id": "proxytunnel",
+            "payload": {
+              "__lazy_json__": "node_attrs/proxytunnel.json"
+            }
+          },
+          {
+            "id": "prr",
+            "payload": {
+              "__lazy_json__": "node_attrs/prr.json"
+            }
+          },
+          {
+            "id": "qpdf",
+            "payload": {
+              "__lazy_json__": "node_attrs/qpdf.json"
+            }
+          },
+          {
+            "id": "rathole",
+            "payload": {
+              "__lazy_json__": "node_attrs/rathole.json"
+            }
+          },
+          {
+            "id": "rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/rattler-build.json"
+            }
+          },
+          {
+            "id": "rattler-index",
+            "payload": {
+              "__lazy_json__": "node_attrs/rattler-index.json"
+            }
+          },
+          {
+            "id": "relay",
+            "payload": {
+              "__lazy_json__": "node_attrs/relay.json"
+            }
+          },
+          {
+            "id": "release-plz",
+            "payload": {
+              "__lazy_json__": "node_attrs/release-plz.json"
+            }
+          },
+          {
+            "id": "rotz",
+            "payload": {
+              "__lazy_json__": "node_attrs/rotz.json"
+            }
+          },
+          {
+            "id": "rqbit",
+            "payload": {
+              "__lazy_json__": "node_attrs/rqbit.json"
+            }
+          },
+          {
+            "id": "rsync",
+            "payload": {
+              "__lazy_json__": "node_attrs/rsync.json"
+            }
+          },
+          {
+            "id": "s2n",
+            "payload": {
+              "__lazy_json__": "node_attrs/s2n.json"
+            }
+          },
+          {
+            "id": "sccache",
+            "payload": {
+              "__lazy_json__": "node_attrs/sccache.json"
+            }
+          },
+          {
+            "id": "schema-engine-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/schema-engine-cli.json"
+            }
+          },
+          {
+            "id": "serf",
+            "payload": {
+              "__lazy_json__": "node_attrs/serf.json"
+            }
+          },
+          {
+            "id": "sigtool",
+            "payload": {
+              "__lazy_json__": "node_attrs/sigtool.json"
+            }
+          },
+          {
+            "id": "simple-http-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/simple-http-server.json"
+            }
+          },
+          {
+            "id": "spider_cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/spider_cli.json"
+            }
+          },
+          {
+            "id": "spr-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/spr-rust.json"
+            }
+          },
+          {
+            "id": "sprocket",
+            "payload": {
+              "__lazy_json__": "node_attrs/sprocket.json"
+            }
+          },
+          {
+            "id": "sqlx-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/sqlx-cli.json"
+            }
+          },
+          {
+            "id": "taplo",
+            "payload": {
+              "__lazy_json__": "node_attrs/taplo.json"
+            }
+          },
+          {
+            "id": "tinymist",
+            "payload": {
+              "__lazy_json__": "node_attrs/tinymist.json"
+            }
+          },
+          {
+            "id": "torc",
+            "payload": {
+              "__lazy_json__": "node_attrs/torc.json"
+            }
+          },
+          {
+            "id": "turbopack-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbopack-cli.json"
+            }
+          },
+          {
+            "id": "typst",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst.json"
+            }
+          },
+          {
+            "id": "typst-lsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst-lsp.json"
+            }
+          },
+          {
+            "id": "tytanic",
+            "payload": {
+              "__lazy_json__": "node_attrs/tytanic.json"
+            }
+          },
+          {
+            "id": "uftp",
+            "payload": {
+              "__lazy_json__": "node_attrs/uftp.json"
+            }
+          },
+          {
+            "id": "undoc",
+            "payload": {
+              "__lazy_json__": "node_attrs/undoc.json"
+            }
+          },
+          {
+            "id": "unpdf-rs",
+            "payload": {
+              "__lazy_json__": "node_attrs/unpdf-rs.json"
+            }
+          },
+          {
+            "id": "valkey-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/valkey-server.json"
+            }
+          },
+          {
+            "id": "virtuoso-opensource",
+            "payload": {
+              "__lazy_json__": "node_attrs/virtuoso-opensource.json"
+            }
+          },
+          {
+            "id": "voms-clients",
+            "payload": {
+              "__lazy_json__": "node_attrs/voms-clients.json"
+            }
+          },
+          {
+            "id": "wabt",
+            "payload": {
+              "__lazy_json__": "node_attrs/wabt.json"
+            }
+          },
+          {
+            "id": "weave-merge",
+            "payload": {
+              "__lazy_json__": "node_attrs/weave-merge.json"
+            }
+          },
+          {
+            "id": "wget",
+            "payload": {
+              "__lazy_json__": "node_attrs/wget.json"
+            }
+          },
+          {
+            "id": "wrk",
+            "payload": {
+              "__lazy_json__": "node_attrs/wrk.json"
+            }
+          },
+          {
+            "id": "xeus-zmq",
+            "payload": {
+              "__lazy_json__": "node_attrs/xeus-zmq.json"
+            }
+          },
+          {
+            "id": "xorg-xvfb-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-xvfb-server.json"
+            }
+          },
+          {
+            "id": "pixi-oci",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-oci.json"
+            }
+          },
+          {
+            "id": "gp-connect",
+            "payload": {
+              "__lazy_json__": "node_attrs/gp-connect.json"
+            }
+          },
+          {
+            "id": "typst-gather",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst-gather.json"
+            }
+          },
+          {
+            "id": "tabiew",
+            "payload": {
+              "__lazy_json__": "node_attrs/tabiew.json"
+            }
+          }
+        ]
+      }
+    },
+    "force_pr_after_solver_attempts": 10,
+    "graph": {
+      "__nx_digraph__": true,
+      "node_link_data": {
+        "directed": true,
+        "graph": {
+          "outputs_lut": {
+            "__lazy_json__": "outputs_to_feedstocks.json"
+          },
+          "strong_exports": {
+            "__set__": true,
+            "elements": [
+              "arm-variant",
+              "c_compiler_stub",
+              "c_stdlib_stub",
+              "clang-compiler-activation",
+              "clang-win-activation",
+              "cross-python",
+              "ctng-compiler-activation",
+              "ctng-compilers",
+              "cuda_compiler_stub",
+              "cxx_compiler_stub",
+              "fenics-basix",
+              "flang-rt",
+              "fortran_compiler_stub",
+              "gfortran_osx-64",
+              "go",
+              "go-activation",
+              "intel-compiler-repack",
+              "kalpy",
+              "linux-sysroot",
+              "m2w64-sysroot",
+              "microarch-level",
+              "ocaml",
+              "openmp",
+              "osx-sysroot",
+              "symlink-exe-substitute",
+              "vc"
+            ]
+          }
+        },
+        "links": [
+          {
+            "source": "activemq-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "adios2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ambertools",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "arcticdb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aria2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "arcticdb"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "csp"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "dora-rs-suite"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "gdal"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "getdaft"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "lancedb"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "libpdal"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "pylance"
+          },
+          {
+            "source": "arrow-cpp",
+            "target": "tokenizers"
+          },
+          {
+            "source": "arti",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "asm-lsp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "atuin",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aws-c-cal",
+            "target": "aws-c-s3"
+          },
+          {
+            "source": "aws-c-cal",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aws-c-cal",
+            "target": "tiledb"
+          },
+          {
+            "source": "aws-c-s3",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aws-c-s3",
+            "target": "hdf5"
+          },
+          {
+            "source": "aws-c-s3",
+            "target": "tiledb"
+          },
+          {
+            "source": "axel",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "arcticdb"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "azure-storage-common-cpp"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "azure-core-cpp",
+            "target": "tiledb"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "arcticdb"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "tiledb"
+          },
+          {
+            "source": "azure-storage-common-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "azure-storage-common-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "azure-storage-common-cpp",
+            "target": "tiledb"
+          },
+          {
+            "source": "bacon-ls",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "bfiocpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "brpc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "bytewax",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "capnproto",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "capnproto",
+            "target": "tiledb"
+          },
+          {
+            "source": "capnproto",
+            "target": "uda"
+          },
+          {
+            "source": "cargo-c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cargo-leptos",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cargo-outdated",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cargo-patch",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cargo-update",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "catboost",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cb-clipboard",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cern-sso-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cgsi-gsoap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cgsi-gsoap",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "chunkah",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "clickhouse-odbc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "codex",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "codex",
+            "target": "openinterpreter"
+          },
+          {
+            "source": "colgrep",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "conda-deny",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "conda-mirror",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "conduit",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "connectome-workbench-split",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "connectorx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "coreos-installer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "couchbase",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "couchdb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cpp-httplib",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cpr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "createrepo_c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "csp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "curl",
+            "target": "adios2"
+          },
+          {
+            "source": "curl",
+            "target": "arcticdb"
+          },
+          {
+            "source": "curl",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "curl",
+            "target": "azure-core-cpp"
+          },
+          {
+            "source": "curl",
+            "target": "bfiocpp"
+          },
+          {
+            "source": "curl",
+            "target": "cargo-c"
+          },
+          {
+            "source": "curl",
+            "target": "catboost"
+          },
+          {
+            "source": "curl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "curl",
+            "target": "cpr"
+          },
+          {
+            "source": "curl",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "curl",
+            "target": "cvmfs"
+          },
+          {
+            "source": "curl",
+            "target": "davix"
+          },
+          {
+            "source": "curl",
+            "target": "duckdb-split"
+          },
+          {
+            "source": "curl",
+            "target": "entwine"
+          },
+          {
+            "source": "curl",
+            "target": "fio"
+          },
+          {
+            "source": "curl",
+            "target": "gdal"
+          },
+          {
+            "source": "curl",
+            "target": "git"
+          },
+          {
+            "source": "curl",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "curl",
+            "target": "google-cloud-cpp-ai"
+          },
+          {
+            "source": "curl",
+            "target": "google-cloud-cpp-bigquery"
+          },
+          {
+            "source": "curl",
+            "target": "google-cloud-cpp-compute"
+          },
+          {
+            "source": "curl",
+            "target": "google-cloud-cpp-core"
+          },
+          {
+            "source": "curl",
+            "target": "hdf5"
+          },
+          {
+            "source": "curl",
+            "target": "htcondor"
+          },
+          {
+            "source": "curl",
+            "target": "hurl"
+          },
+          {
+            "source": "curl",
+            "target": "lastpass-cli"
+          },
+          {
+            "source": "curl",
+            "target": "libgit2"
+          },
+          {
+            "source": "curl",
+            "target": "libnetcdf"
+          },
+          {
+            "source": "curl",
+            "target": "libpdal"
+          },
+          {
+            "source": "curl",
+            "target": "libpulsar"
+          },
+          {
+            "source": "curl",
+            "target": "librdkafka"
+          },
+          {
+            "source": "curl",
+            "target": "librepo"
+          },
+          {
+            "source": "curl",
+            "target": "mamba"
+          },
+          {
+            "source": "curl",
+            "target": "mapserver"
+          },
+          {
+            "source": "curl",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "curl",
+            "target": "micromamba"
+          },
+          {
+            "source": "curl",
+            "target": "mongodb"
+          },
+          {
+            "source": "curl",
+            "target": "mysql"
+          },
+          {
+            "source": "curl",
+            "target": "nginx"
+          },
+          {
+            "source": "curl",
+            "target": "nix"
+          },
+          {
+            "source": "curl",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "curl",
+            "target": "octave"
+          },
+          {
+            "source": "curl",
+            "target": "odc"
+          },
+          {
+            "source": "curl",
+            "target": "open3d"
+          },
+          {
+            "source": "curl",
+            "target": "opensees"
+          },
+          {
+            "source": "curl",
+            "target": "paraprobe"
+          },
+          {
+            "source": "curl",
+            "target": "php"
+          },
+          {
+            "source": "curl",
+            "target": "pixsfm"
+          },
+          {
+            "source": "curl",
+            "target": "pyctest"
+          },
+          {
+            "source": "curl",
+            "target": "pycurl"
+          },
+          {
+            "source": "curl",
+            "target": "pygnome"
+          },
+          {
+            "source": "curl",
+            "target": "r-git2r"
+          },
+          {
+            "source": "curl",
+            "target": "r-openssl"
+          },
+          {
+            "source": "curl",
+            "target": "r-pki"
+          },
+          {
+            "source": "curl",
+            "target": "r-rsclient"
+          },
+          {
+            "source": "curl",
+            "target": "r-rserve"
+          },
+          {
+            "source": "curl",
+            "target": "r-s2"
+          },
+          {
+            "source": "curl",
+            "target": "r-websocket"
+          },
+          {
+            "source": "curl",
+            "target": "raspa3"
+          },
+          {
+            "source": "curl",
+            "target": "raspalib"
+          },
+          {
+            "source": "curl",
+            "target": "root"
+          },
+          {
+            "source": "curl",
+            "target": "rstudio"
+          },
+          {
+            "source": "curl",
+            "target": "s3fs-fuse"
+          },
+          {
+            "source": "curl",
+            "target": "scitokens-cpp"
+          },
+          {
+            "source": "curl",
+            "target": "sheldon"
+          },
+          {
+            "source": "curl",
+            "target": "slurm"
+          },
+          {
+            "source": "curl",
+            "target": "smspp-project"
+          },
+          {
+            "source": "curl",
+            "target": "spiceql"
+          },
+          {
+            "source": "curl",
+            "target": "stgit"
+          },
+          {
+            "source": "curl",
+            "target": "swi-prolog"
+          },
+          {
+            "source": "curl",
+            "target": "tensorflow"
+          },
+          {
+            "source": "curl",
+            "target": "tensorstore"
+          },
+          {
+            "source": "curl",
+            "target": "tiledb"
+          },
+          {
+            "source": "curl",
+            "target": "tokenizers"
+          },
+          {
+            "source": "curl",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "curl",
+            "target": "xilinx-runtime"
+          },
+          {
+            "source": "curl",
+            "target": "xmlrpc-c"
+          },
+          {
+            "source": "curl",
+            "target": "xrootd"
+          },
+          {
+            "source": "curl",
+            "target": "zchunk"
+          },
+          {
+            "source": "curl",
+            "target": "zed"
+          },
+          {
+            "source": "cvmfs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cyclonedds",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "bytewax"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "csp"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "libmongoc"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "librdkafka"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "mongodb"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "myproxy"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "openldap"
+          },
+          {
+            "source": "cyrus-sasl",
+            "target": "subversion"
+          },
+          {
+            "source": "datavzrd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "davix",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "davix",
+            "target": "root"
+          },
+          {
+            "source": "dcap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "dcmtk",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "dioxus",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "dora-rs-suite",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "drpm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "drpm",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "duckdb-split",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "dura",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "entwine",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "erlang",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "erlang",
+            "target": "couchdb"
+          },
+          {
+            "source": "fast-dds",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fend",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "open3d"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "panda3d"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "xpra"
+          },
+          {
+            "source": "ffmpeg",
+            "target": "yarp"
+          },
+          {
+            "source": "fio",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fnox",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "folly",
+            "target": "arcticdb"
+          },
+          {
+            "source": "folly",
+            "target": "clickhouse-odbc"
+          },
+          {
+            "source": "folly",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "forgejo-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fossil",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "freerdp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "freetds",
+            "target": "ambertools"
+          },
+          {
+            "source": "freetds",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "freetds",
+            "target": "csp"
+          },
+          {
+            "source": "freetds",
+            "target": "oso"
+          },
+          {
+            "source": "fselect",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gct",
+            "target": "cgsi-gsoap"
+          },
+          {
+            "source": "gct",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gct",
+            "target": "dcap"
+          },
+          {
+            "source": "gct",
+            "target": "myproxy"
+          },
+          {
+            "source": "gct",
+            "target": "nordugrid-arc"
+          },
+          {
+            "source": "gct",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "gdal",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gdal",
+            "target": "libpdal"
+          },
+          {
+            "source": "gdal",
+            "target": "mapserver"
+          },
+          {
+            "source": "gdal",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "gdal",
+            "target": "pygnome"
+          },
+          {
+            "source": "getdaft",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git-crypt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git-include",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git-xet",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git",
+            "target": "git-crypt"
+          },
+          {
+            "source": "git",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "gitlab-ci-ls",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gitoxide",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "git",
+            "target": "stgit"
+          },
+          {
+            "source": "gitui",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "glib-networking",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "glib-networking",
+            "target": "gstreamer"
+          },
+          {
+            "source": "gnss-sdr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "google-cloud-cpp-ai",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "google-cloud-cpp-ai",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "google-cloud-cpp-bigquery",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "google-cloud-cpp-bigquery",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "google-cloud-cpp-compute",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "google-cloud-cpp-compute",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "google-cloud-cpp-ai"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "google-cloud-cpp-bigquery"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "google-cloud-cpp-compute"
+          },
+          {
+            "source": "google-cloud-cpp-core",
+            "target": "tiledb"
+          },
+          {
+            "source": "google-cloud-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gp-connect",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "arcticdb"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "google-cloud-cpp"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "google-cloud-cpp-ai"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "google-cloud-cpp-bigquery"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "google-cloud-cpp-compute"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "google-cloud-cpp-core"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "jaxlib"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "tensorflow"
+          },
+          {
+            "source": "gsoap",
+            "target": "cgsi-gsoap"
+          },
+          {
+            "source": "gsoap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gsoap",
+            "target": "davix"
+          },
+          {
+            "source": "gsoap",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "gsoap",
+            "target": "voms"
+          },
+          {
+            "source": "gst-plugins-bad",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gstreamer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gstreamer",
+            "target": "gst-plugins-bad"
+          },
+          {
+            "source": "gstreamer",
+            "target": "libcamera"
+          },
+          {
+            "source": "gstreamer",
+            "target": "xpra"
+          },
+          {
+            "source": "gurk",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "halide",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hdf5",
+            "target": "adios2"
+          },
+          {
+            "source": "hdf5",
+            "target": "ambertools"
+          },
+          {
+            "source": "hdf5",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hdf5",
+            "target": "conduit"
+          },
+          {
+            "source": "hdf5",
+            "target": "gdal"
+          },
+          {
+            "source": "hdf5",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "hdf5",
+            "target": "libnetcdf"
+          },
+          {
+            "source": "hdf5",
+            "target": "libpdal"
+          },
+          {
+            "source": "hdf5",
+            "target": "octave"
+          },
+          {
+            "source": "hdf5",
+            "target": "opensees"
+          },
+          {
+            "source": "hdf5",
+            "target": "paraprobe"
+          },
+          {
+            "source": "hdf5",
+            "target": "pixsfm"
+          },
+          {
+            "source": "hdf5",
+            "target": "pygnome"
+          },
+          {
+            "source": "hdf5",
+            "target": "smspp-project"
+          },
+          {
+            "source": "hdf5",
+            "target": "spiceql"
+          },
+          {
+            "source": "hdf5",
+            "target": "tensorflow"
+          },
+          {
+            "source": "heyoka",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hf-mount",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hf-transfer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hf-xet",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hf-xet",
+            "target": "tokenizers"
+          },
+          {
+            "source": "himalaya",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hk",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "htcondor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hurl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ipsw",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ixwebsocket-split",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jaxlib",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jimtcl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jj",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jujutsu",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jwt-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "kanidm-clients",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "katago",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "kitty",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "krb5",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "krb5",
+            "target": "connectorx"
+          },
+          {
+            "source": "krb5",
+            "target": "curl"
+          },
+          {
+            "source": "krb5",
+            "target": "cyrus-sasl"
+          },
+          {
+            "source": "krb5",
+            "target": "dcap"
+          },
+          {
+            "source": "krb5",
+            "target": "freetds"
+          },
+          {
+            "source": "krb5",
+            "target": "htcondor"
+          },
+          {
+            "source": "krb5",
+            "target": "libcups"
+          },
+          {
+            "source": "krb5",
+            "target": "libssh"
+          },
+          {
+            "source": "krb5",
+            "target": "lighttpd"
+          },
+          {
+            "source": "krb5",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "krb5",
+            "target": "micromamba"
+          },
+          {
+            "source": "krb5",
+            "target": "myproxy"
+          },
+          {
+            "source": "krb5",
+            "target": "nu_plugin_connectorx"
+          },
+          {
+            "source": "krb5",
+            "target": "openldap"
+          },
+          {
+            "source": "krb5",
+            "target": "openssh"
+          },
+          {
+            "source": "krb5",
+            "target": "openvscode-server"
+          },
+          {
+            "source": "krb5",
+            "target": "postgresql"
+          },
+          {
+            "source": "krb5",
+            "target": "qt-main"
+          },
+          {
+            "source": "krb5",
+            "target": "slurm"
+          },
+          {
+            "source": "krb5",
+            "target": "xpra"
+          },
+          {
+            "source": "krb5",
+            "target": "xrootd"
+          },
+          {
+            "source": "kvrocks",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lancedb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "languagetool-code-comments",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "languagetool-rust",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lastpass-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ldas-tools-framecpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ldid",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lftp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libarchive",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libarchive",
+            "target": "gdal"
+          },
+          {
+            "source": "libarchive",
+            "target": "mamba"
+          },
+          {
+            "source": "libarchive",
+            "target": "micromamba"
+          },
+          {
+            "source": "libarchive",
+            "target": "nix"
+          },
+          {
+            "source": "libarchive",
+            "target": "singularityce"
+          },
+          {
+            "source": "libarchive",
+            "target": "swi-prolog"
+          },
+          {
+            "source": "libbip3x",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcamera",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcoro",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcups",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcups",
+            "target": "panda3d"
+          },
+          {
+            "source": "libcups",
+            "target": "qt-main"
+          },
+          {
+            "source": "libcups",
+            "target": "rstudio"
+          },
+          {
+            "source": "libcups",
+            "target": "xpra"
+          },
+          {
+            "source": "libcvcuda",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libevent",
+            "target": "arcticdb"
+          },
+          {
+            "source": "libevent",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libevent",
+            "target": "folly"
+          },
+          {
+            "source": "libevent",
+            "target": "libcamera"
+          },
+          {
+            "source": "libevent",
+            "target": "sstp-client"
+          },
+          {
+            "source": "libevent",
+            "target": "thrift-cpp"
+          },
+          {
+            "source": "libevent",
+            "target": "tor"
+          },
+          {
+            "source": "libfido2",
+            "target": "cern-sso-cli"
+          },
+          {
+            "source": "libfido2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libfido2",
+            "target": "openssh"
+          },
+          {
+            "source": "libgit2",
+            "target": "cargo-c"
+          },
+          {
+            "source": "libgit2",
+            "target": "cargo-update"
+          },
+          {
+            "source": "libgit2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libgit2",
+            "target": "forgejo-cli"
+          },
+          {
+            "source": "libgit2",
+            "target": "fselect"
+          },
+          {
+            "source": "libgit2",
+            "target": "git-include"
+          },
+          {
+            "source": "libgit2",
+            "target": "git-xet"
+          },
+          {
+            "source": "libgit2",
+            "target": "jj"
+          },
+          {
+            "source": "libgit2",
+            "target": "lux-cli"
+          },
+          {
+            "source": "libgit2",
+            "target": "nix"
+          },
+          {
+            "source": "libgit2",
+            "target": "nushell"
+          },
+          {
+            "source": "libgit2",
+            "target": "r-git2r"
+          },
+          {
+            "source": "libmongoc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "ambertools"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "gdal"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "pygnome"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "smspp-project"
+          },
+          {
+            "source": "libpcap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libpcap",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "libpcap",
+            "target": "libtins"
+          },
+          {
+            "source": "libpdal",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libpdal",
+            "target": "entwine"
+          },
+          {
+            "source": "libpulsar",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "librdkafka",
+            "target": "bytewax"
+          },
+          {
+            "source": "librdkafka",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "librdkafka",
+            "target": "csp"
+          },
+          {
+            "source": "librepo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libsioclient",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libsrtp2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libssh2",
+            "target": "aria2"
+          },
+          {
+            "source": "libssh2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libssh2",
+            "target": "curl"
+          },
+          {
+            "source": "libssh2",
+            "target": "dioxus"
+          },
+          {
+            "source": "libssh2",
+            "target": "forgejo-cli"
+          },
+          {
+            "source": "libssh2",
+            "target": "git-include"
+          },
+          {
+            "source": "libssh2",
+            "target": "libgit2"
+          },
+          {
+            "source": "libssh2",
+            "target": "micromamba"
+          },
+          {
+            "source": "libssh2",
+            "target": "r-git2r"
+          },
+          {
+            "source": "libssh",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libtins",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libusockets",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libvalkey",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libwebsockets",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libwebsockets",
+            "target": "ttyd"
+          },
+          {
+            "source": "libxmlsec1",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libzeep",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libzip",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libzip",
+            "target": "katago"
+          },
+          {
+            "source": "libzip",
+            "target": "libnetcdf"
+          },
+          {
+            "source": "libzip",
+            "target": "php"
+          },
+          {
+            "source": "libzip",
+            "target": "pygnome"
+          },
+          {
+            "source": "lighttpd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "linux-perf",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lux-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lynx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "m2crypto",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "magika-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mamba",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mapserver",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mariadb-connector-c",
+            "target": "ambertools"
+          },
+          {
+            "source": "mariadb-connector-c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mariadb-connector-c",
+            "target": "csp"
+          },
+          {
+            "source": "mariadb-connector-c",
+            "target": "oso"
+          },
+          {
+            "source": "maturin",
+            "target": "bytewax"
+          },
+          {
+            "source": "maturin",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "maturin",
+            "target": "connectorx"
+          },
+          {
+            "source": "maturin",
+            "target": "dora-rs-suite"
+          },
+          {
+            "source": "maturin",
+            "target": "getdaft"
+          },
+          {
+            "source": "maturin",
+            "target": "hf-transfer"
+          },
+          {
+            "source": "maturin",
+            "target": "hf-xet"
+          },
+          {
+            "source": "maturin",
+            "target": "lancedb"
+          },
+          {
+            "source": "maturin",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "maturin",
+            "target": "outlines-core"
+          },
+          {
+            "source": "maturin",
+            "target": "oxigraph"
+          },
+          {
+            "source": "maturin",
+            "target": "primp"
+          },
+          {
+            "source": "maturin",
+            "target": "py-pixi-build-backend"
+          },
+          {
+            "source": "maturin",
+            "target": "py-rattler"
+          },
+          {
+            "source": "maturin",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "maturin",
+            "target": "pylance"
+          },
+          {
+            "source": "maturin",
+            "target": "qh3"
+          },
+          {
+            "source": "maturin",
+            "target": "rfc3161-client"
+          },
+          {
+            "source": "maturin",
+            "target": "rudof"
+          },
+          {
+            "source": "maturin",
+            "target": "tokenizers"
+          },
+          {
+            "source": "mdcat",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mdslw",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mgclient",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "micromamba",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "minizip",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "minizip",
+            "target": "open3d"
+          },
+          {
+            "source": "mise",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mold",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mold",
+            "target": "zed"
+          },
+          {
+            "source": "mongodb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mosh",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mosquitto",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "munge",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "munge",
+            "target": "htcondor"
+          },
+          {
+            "source": "munge",
+            "target": "slurm"
+          },
+          {
+            "source": "myproxy",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mysql-connector-c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mysql-connector-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mysql",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mysql",
+            "target": "lighttpd"
+          },
+          {
+            "source": "mysql",
+            "target": "mapserver"
+          },
+          {
+            "source": "mysql",
+            "target": "mysql-connector-cpp"
+          },
+          {
+            "source": "mysql",
+            "target": "slurm"
+          },
+          {
+            "source": "nagios",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nb-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ndcctools",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "net-snmp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nghttp2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nghttp2",
+            "target": "curl"
+          },
+          {
+            "source": "nghttp2",
+            "target": "micromamba"
+          },
+          {
+            "source": "nghttp2",
+            "target": "nodejs"
+          },
+          {
+            "source": "nginx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nix",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nodejs",
+            "target": "arcticdb"
+          },
+          {
+            "source": "nodejs",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "nodejs",
+            "target": "catboost"
+          },
+          {
+            "source": "nodejs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nodejs",
+            "target": "openvscode-server"
+          },
+          {
+            "source": "nodejs",
+            "target": "paraprobe"
+          },
+          {
+            "source": "nodejs",
+            "target": "root"
+          },
+          {
+            "source": "nodejs",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "nordugrid-arc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nrel.routee.compass",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nu_plugin_connectorx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nushell",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "octave",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "odc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "omniorb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "onionize",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "open3d",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "open62541",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openinterpreter",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openldap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openldap",
+            "target": "htcondor"
+          },
+          {
+            "source": "openldap",
+            "target": "lighttpd"
+          },
+          {
+            "source": "openldap",
+            "target": "myproxy"
+          },
+          {
+            "source": "openldap",
+            "target": "mysql"
+          },
+          {
+            "source": "openldap",
+            "target": "postgresql"
+          },
+          {
+            "source": "openocd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "opensees",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openssh",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openssh",
+            "target": "pygnome"
+          },
+          {
+            "source": "openssh",
+            "target": "smspp-project"
+          },
+          {
+            "source": "openvscode-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "opusfile",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "opusfile",
+            "target": "panda3d"
+          },
+          {
+            "source": "oso",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "outlines-core",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "oxigraph",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "paho-mqtt-c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "paho-mqtt-c",
+            "target": "paho-mqtt-cpp"
+          },
+          {
+            "source": "paho-mqtt-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "panda3d",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "paraprobe",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pari",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pdfmm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "perl-net-ssleay",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "php",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "picoruby",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-cmake",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-mojo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-python",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-rattler-build",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-r",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-ros",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-build-rust",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-inject",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-install-to-prefix",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-oci",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi-pack",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pixsfm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "poco",
+            "target": "clickhouse-odbc"
+          },
+          {
+            "source": "poco",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "podofo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "postgresql",
+            "target": "ambertools"
+          },
+          {
+            "source": "postgresql",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "postgresql",
+            "target": "csp"
+          },
+          {
+            "source": "postgresql",
+            "target": "gdal"
+          },
+          {
+            "source": "postgresql",
+            "target": "libpdal"
+          },
+          {
+            "source": "postgresql",
+            "target": "mapserver"
+          },
+          {
+            "source": "postgresql",
+            "target": "oso"
+          },
+          {
+            "source": "postgresql",
+            "target": "php"
+          },
+          {
+            "source": "postgresql",
+            "target": "qt-main"
+          },
+          {
+            "source": "postgresql",
+            "target": "rstudio"
+          },
+          {
+            "source": "primp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "proxytunnel",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "prr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pulseaudio",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pulseaudio",
+            "target": "ffmpeg"
+          },
+          {
+            "source": "pulseaudio",
+            "target": "gstreamer"
+          },
+          {
+            "source": "py-pixi-build-backend",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "py-rattler-build",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "py-rattler",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "py-rattler",
+            "target": "mamba"
+          },
+          {
+            "source": "pyctest",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pycurl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pygnome",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pylance",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pylibscrypt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pyroscope-io",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "python",
+            "target": "adios2"
+          },
+          {
+            "source": "python",
+            "target": "ambertools"
+          },
+          {
+            "source": "python",
+            "target": "arcticdb"
+          },
+          {
+            "source": "python",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "python",
+            "target": "atuin"
+          },
+          {
+            "source": "python",
+            "target": "bfiocpp"
+          },
+          {
+            "source": "python",
+            "target": "bytewax"
+          },
+          {
+            "source": "python",
+            "target": "catboost"
+          },
+          {
+            "source": "python",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "python",
+            "target": "conduit"
+          },
+          {
+            "source": "python",
+            "target": "connectome-workbench-split"
+          },
+          {
+            "source": "python",
+            "target": "connectorx"
+          },
+          {
+            "source": "python",
+            "target": "couchbase"
+          },
+          {
+            "source": "python",
+            "target": "couchdb"
+          },
+          {
+            "source": "python",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "python",
+            "target": "csp"
+          },
+          {
+            "source": "python",
+            "target": "cyrus-sasl"
+          },
+          {
+            "source": "python",
+            "target": "datavzrd"
+          },
+          {
+            "source": "python",
+            "target": "dora-rs-suite"
+          },
+          {
+            "source": "python",
+            "target": "drpm"
+          },
+          {
+            "source": "python",
+            "target": "erlang"
+          },
+          {
+            "source": "python",
+            "target": "fast-dds"
+          },
+          {
+            "source": "python",
+            "target": "ffmpeg"
+          },
+          {
+            "source": "python",
+            "target": "folly"
+          },
+          {
+            "source": "python",
+            "target": "freetds"
+          },
+          {
+            "source": "python",
+            "target": "gct"
+          },
+          {
+            "source": "python",
+            "target": "gdal"
+          },
+          {
+            "source": "python",
+            "target": "getdaft"
+          },
+          {
+            "source": "python",
+            "target": "glib-networking"
+          },
+          {
+            "source": "python",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "python",
+            "target": "grpc-cpp"
+          },
+          {
+            "source": "python",
+            "target": "gst-plugins-bad"
+          },
+          {
+            "source": "python",
+            "target": "gstreamer"
+          },
+          {
+            "source": "python",
+            "target": "halide"
+          },
+          {
+            "source": "python",
+            "target": "hdf5"
+          },
+          {
+            "source": "python",
+            "target": "heyoka"
+          },
+          {
+            "source": "python",
+            "target": "hf-transfer"
+          },
+          {
+            "source": "python",
+            "target": "hf-xet"
+          },
+          {
+            "source": "python",
+            "target": "htcondor"
+          },
+          {
+            "source": "python",
+            "target": "ipsw"
+          },
+          {
+            "source": "python",
+            "target": "jaxlib"
+          },
+          {
+            "source": "python",
+            "target": "katago"
+          },
+          {
+            "source": "python",
+            "target": "kitty"
+          },
+          {
+            "source": "python",
+            "target": "krb5"
+          },
+          {
+            "source": "python",
+            "target": "lancedb"
+          },
+          {
+            "source": "python",
+            "target": "ldas-tools-framecpp"
+          },
+          {
+            "source": "python",
+            "target": "lftp"
+          },
+          {
+            "source": "python",
+            "target": "libcamera"
+          },
+          {
+            "source": "python",
+            "target": "libcoro"
+          },
+          {
+            "source": "python",
+            "target": "libcvcuda"
+          },
+          {
+            "source": "python",
+            "target": "libevent"
+          },
+          {
+            "source": "python",
+            "target": "libpdal"
+          },
+          {
+            "source": "python",
+            "target": "libpulsar"
+          },
+          {
+            "source": "python",
+            "target": "librepo"
+          },
+          {
+            "source": "python",
+            "target": "lighttpd"
+          },
+          {
+            "source": "python",
+            "target": "linux-perf"
+          },
+          {
+            "source": "python",
+            "target": "lynx"
+          },
+          {
+            "source": "python",
+            "target": "m2crypto"
+          },
+          {
+            "source": "python",
+            "target": "magika-cli"
+          },
+          {
+            "source": "python",
+            "target": "mamba"
+          },
+          {
+            "source": "python",
+            "target": "mapserver"
+          },
+          {
+            "source": "python",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "python",
+            "target": "maturin"
+          },
+          {
+            "source": "python",
+            "target": "micromamba"
+          },
+          {
+            "source": "python",
+            "target": "mold"
+          },
+          {
+            "source": "python",
+            "target": "mosh"
+          },
+          {
+            "source": "python",
+            "target": "mysql"
+          },
+          {
+            "source": "python",
+            "target": "mysql-connector-cpp"
+          },
+          {
+            "source": "python",
+            "target": "ndcctools"
+          },
+          {
+            "source": "python",
+            "target": "nginx"
+          },
+          {
+            "source": "python",
+            "target": "nix"
+          },
+          {
+            "source": "python",
+            "target": "nodejs"
+          },
+          {
+            "source": "python",
+            "target": "nordugrid-arc"
+          },
+          {
+            "source": "python",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "python",
+            "target": "octave"
+          },
+          {
+            "source": "python",
+            "target": "odc"
+          },
+          {
+            "source": "python",
+            "target": "omniorb"
+          },
+          {
+            "source": "python",
+            "target": "open3d"
+          },
+          {
+            "source": "python",
+            "target": "open62541"
+          },
+          {
+            "source": "python",
+            "target": "openinterpreter"
+          },
+          {
+            "source": "python",
+            "target": "openocd"
+          },
+          {
+            "source": "python",
+            "target": "opensees"
+          },
+          {
+            "source": "python",
+            "target": "openssh"
+          },
+          {
+            "source": "python",
+            "target": "openvscode-server"
+          },
+          {
+            "source": "python",
+            "target": "oso"
+          },
+          {
+            "source": "python",
+            "target": "outlines-core"
+          },
+          {
+            "source": "python",
+            "target": "oxigraph"
+          },
+          {
+            "source": "python",
+            "target": "panda3d"
+          },
+          {
+            "source": "python",
+            "target": "paraprobe"
+          },
+          {
+            "source": "python",
+            "target": "pari"
+          },
+          {
+            "source": "python",
+            "target": "php"
+          },
+          {
+            "source": "python",
+            "target": "pixsfm"
+          },
+          {
+            "source": "python",
+            "target": "podofo"
+          },
+          {
+            "source": "python",
+            "target": "postgresql"
+          },
+          {
+            "source": "python",
+            "target": "primp"
+          },
+          {
+            "source": "python",
+            "target": "pulseaudio"
+          },
+          {
+            "source": "python",
+            "target": "py-pixi-build-backend"
+          },
+          {
+            "source": "python",
+            "target": "py-rattler"
+          },
+          {
+            "source": "python",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "python",
+            "target": "pyctest"
+          },
+          {
+            "source": "python",
+            "target": "pycurl"
+          },
+          {
+            "source": "python",
+            "target": "pygnome"
+          },
+          {
+            "source": "python",
+            "target": "pylance"
+          },
+          {
+            "source": "python",
+            "target": "pylibscrypt"
+          },
+          {
+            "source": "python",
+            "target": "pyroscope-io"
+          },
+          {
+            "source": "python",
+            "target": "qh3"
+          },
+          {
+            "source": "python",
+            "target": "qt-main"
+          },
+          {
+            "source": "python",
+            "target": "r-git2r"
+          },
+          {
+            "source": "python",
+            "target": "r-openssl"
+          },
+          {
+            "source": "python",
+            "target": "r-pki"
+          },
+          {
+            "source": "python",
+            "target": "r-rsclient"
+          },
+          {
+            "source": "python",
+            "target": "r-rserve"
+          },
+          {
+            "source": "python",
+            "target": "r-s2"
+          },
+          {
+            "source": "python",
+            "target": "r-websocket"
+          },
+          {
+            "source": "python",
+            "target": "raspa3"
+          },
+          {
+            "source": "python",
+            "target": "raspalib"
+          },
+          {
+            "source": "python",
+            "target": "rattler"
+          },
+          {
+            "source": "python",
+            "target": "redis-server"
+          },
+          {
+            "source": "python",
+            "target": "rfc3161-client"
+          },
+          {
+            "source": "python",
+            "target": "robotraconteur"
+          },
+          {
+            "source": "python",
+            "target": "robotraconteur_companion"
+          },
+          {
+            "source": "python",
+            "target": "root"
+          },
+          {
+            "source": "python",
+            "target": "rstudio"
+          },
+          {
+            "source": "python",
+            "target": "ruby"
+          },
+          {
+            "source": "python",
+            "target": "rudof"
+          },
+          {
+            "source": "python",
+            "target": "s2geometry"
+          },
+          {
+            "source": "python",
+            "target": "scrypt"
+          },
+          {
+            "source": "python",
+            "target": "singularityce"
+          },
+          {
+            "source": "python",
+            "target": "sleef"
+          },
+          {
+            "source": "python",
+            "target": "slurm"
+          },
+          {
+            "source": "python",
+            "target": "smspp-project"
+          },
+          {
+            "source": "python",
+            "target": "socat"
+          },
+          {
+            "source": "python",
+            "target": "socketify"
+          },
+          {
+            "source": "python",
+            "target": "spiceql"
+          },
+          {
+            "source": "python",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "python",
+            "target": "subversion"
+          },
+          {
+            "source": "python",
+            "target": "swi-prolog"
+          },
+          {
+            "source": "python",
+            "target": "systemd"
+          },
+          {
+            "source": "python",
+            "target": "tectonic"
+          },
+          {
+            "source": "python",
+            "target": "tensorboard-data-server"
+          },
+          {
+            "source": "python",
+            "target": "tensorflow"
+          },
+          {
+            "source": "python",
+            "target": "tensorstore"
+          },
+          {
+            "source": "python",
+            "target": "thrift-cpp"
+          },
+          {
+            "source": "python",
+            "target": "tiledb"
+          },
+          {
+            "source": "python",
+            "target": "tokenizers"
+          },
+          {
+            "source": "python",
+            "target": "uda"
+          },
+          {
+            "source": "python",
+            "target": "uwsgi"
+          },
+          {
+            "source": "python",
+            "target": "w3m"
+          },
+          {
+            "source": "python",
+            "target": "wasmer"
+          },
+          {
+            "source": "python",
+            "target": "xeus-python-static"
+          },
+          {
+            "source": "python",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "python",
+            "target": "xilinx-runtime"
+          },
+          {
+            "source": "python",
+            "target": "xmlrpc-c"
+          },
+          {
+            "source": "python",
+            "target": "xpra"
+          },
+          {
+            "source": "python",
+            "target": "xrootd"
+          },
+          {
+            "source": "python",
+            "target": "yara-python"
+          },
+          {
+            "source": "python",
+            "target": "yarp"
+          },
+          {
+            "source": "python",
+            "target": "zed"
+          },
+          {
+            "source": "python",
+            "target": "zeroc-ice"
+          },
+          {
+            "source": "qca",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "qh3",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "qpdf",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "qt-main",
+            "target": "ambertools"
+          },
+          {
+            "source": "qt-main",
+            "target": "catboost"
+          },
+          {
+            "source": "qt-main",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "qt-main",
+            "target": "connectome-workbench-split"
+          },
+          {
+            "source": "qt-main",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "qt-main",
+            "target": "libcamera"
+          },
+          {
+            "source": "qt-main",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "qt-main",
+            "target": "octave"
+          },
+          {
+            "source": "qt-main",
+            "target": "open3d"
+          },
+          {
+            "source": "qt-main",
+            "target": "paraprobe"
+          },
+          {
+            "source": "qt-main",
+            "target": "pixsfm"
+          },
+          {
+            "source": "qt-main",
+            "target": "pygnome"
+          },
+          {
+            "source": "qt-main",
+            "target": "qca"
+          },
+          {
+            "source": "qt-main",
+            "target": "rstudio"
+          },
+          {
+            "source": "qt-main",
+            "target": "yarp"
+          },
+          {
+            "source": "r-git2r",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-openssl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-pki",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rsclient",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rserve",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-s2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-websocket",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "raspa3",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "raspalib",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rathole",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rattler-build",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rattler-index",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rattler",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rb-eventmachine",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "redis-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "relay",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "release-plz",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rfc3161-client",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "robotraconteur_companion",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "robotraconteur",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "robotraconteur",
+            "target": "robotraconteur_companion"
+          },
+          {
+            "source": "root",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rotz",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rqbit",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rstudio",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rsync",
+            "target": "adios2"
+          },
+          {
+            "source": "rsync",
+            "target": "ambertools"
+          },
+          {
+            "source": "rsync",
+            "target": "arcticdb"
+          },
+          {
+            "source": "rsync",
+            "target": "bfiocpp"
+          },
+          {
+            "source": "rsync",
+            "target": "bytewax"
+          },
+          {
+            "source": "rsync",
+            "target": "catboost"
+          },
+          {
+            "source": "rsync",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rsync",
+            "target": "conduit"
+          },
+          {
+            "source": "rsync",
+            "target": "connectome-workbench-split"
+          },
+          {
+            "source": "rsync",
+            "target": "connectorx"
+          },
+          {
+            "source": "rsync",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "rsync",
+            "target": "csp"
+          },
+          {
+            "source": "rsync",
+            "target": "datavzrd"
+          },
+          {
+            "source": "rsync",
+            "target": "dora-rs-suite"
+          },
+          {
+            "source": "rsync",
+            "target": "fast-dds"
+          },
+          {
+            "source": "rsync",
+            "target": "ffmpeg"
+          },
+          {
+            "source": "rsync",
+            "target": "gdal"
+          },
+          {
+            "source": "rsync",
+            "target": "getdaft"
+          },
+          {
+            "source": "rsync",
+            "target": "glib-networking"
+          },
+          {
+            "source": "rsync",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "rsync",
+            "target": "grpc-cpp"
+          },
+          {
+            "source": "rsync",
+            "target": "gst-plugins-bad"
+          },
+          {
+            "source": "rsync",
+            "target": "gstreamer"
+          },
+          {
+            "source": "rsync",
+            "target": "halide"
+          },
+          {
+            "source": "rsync",
+            "target": "hf-transfer"
+          },
+          {
+            "source": "rsync",
+            "target": "hf-xet"
+          },
+          {
+            "source": "rsync",
+            "target": "htcondor"
+          },
+          {
+            "source": "rsync",
+            "target": "jaxlib"
+          },
+          {
+            "source": "rsync",
+            "target": "kitty"
+          },
+          {
+            "source": "rsync",
+            "target": "lancedb"
+          },
+          {
+            "source": "rsync",
+            "target": "libcamera"
+          },
+          {
+            "source": "rsync",
+            "target": "librepo"
+          },
+          {
+            "source": "rsync",
+            "target": "m2crypto"
+          },
+          {
+            "source": "rsync",
+            "target": "magika-cli"
+          },
+          {
+            "source": "rsync",
+            "target": "mamba"
+          },
+          {
+            "source": "rsync",
+            "target": "mapserver"
+          },
+          {
+            "source": "rsync",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "rsync",
+            "target": "maturin"
+          },
+          {
+            "source": "rsync",
+            "target": "ndcctools"
+          },
+          {
+            "source": "rsync",
+            "target": "nordugrid-arc"
+          },
+          {
+            "source": "rsync",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "rsync",
+            "target": "octave"
+          },
+          {
+            "source": "rsync",
+            "target": "omniorb"
+          },
+          {
+            "source": "rsync",
+            "target": "open3d"
+          },
+          {
+            "source": "rsync",
+            "target": "open62541"
+          },
+          {
+            "source": "rsync",
+            "target": "openvscode-server"
+          },
+          {
+            "source": "rsync",
+            "target": "oso"
+          },
+          {
+            "source": "rsync",
+            "target": "outlines-core"
+          },
+          {
+            "source": "rsync",
+            "target": "oxigraph"
+          },
+          {
+            "source": "rsync",
+            "target": "panda3d"
+          },
+          {
+            "source": "rsync",
+            "target": "paraprobe"
+          },
+          {
+            "source": "rsync",
+            "target": "pixsfm"
+          },
+          {
+            "source": "rsync",
+            "target": "primp"
+          },
+          {
+            "source": "rsync",
+            "target": "pulseaudio"
+          },
+          {
+            "source": "rsync",
+            "target": "py-pixi-build-backend"
+          },
+          {
+            "source": "rsync",
+            "target": "py-rattler"
+          },
+          {
+            "source": "rsync",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "rsync",
+            "target": "pycurl"
+          },
+          {
+            "source": "rsync",
+            "target": "pygnome"
+          },
+          {
+            "source": "rsync",
+            "target": "pylance"
+          },
+          {
+            "source": "rsync",
+            "target": "qh3"
+          },
+          {
+            "source": "rsync",
+            "target": "qt-main"
+          },
+          {
+            "source": "rsync",
+            "target": "r-git2r"
+          },
+          {
+            "source": "rsync",
+            "target": "r-openssl"
+          },
+          {
+            "source": "rsync",
+            "target": "r-pki"
+          },
+          {
+            "source": "rsync",
+            "target": "r-rsclient"
+          },
+          {
+            "source": "rsync",
+            "target": "r-rserve"
+          },
+          {
+            "source": "rsync",
+            "target": "r-s2"
+          },
+          {
+            "source": "rsync",
+            "target": "r-websocket"
+          },
+          {
+            "source": "rsync",
+            "target": "raspalib"
+          },
+          {
+            "source": "rsync",
+            "target": "rattler"
+          },
+          {
+            "source": "rsync",
+            "target": "rfc3161-client"
+          },
+          {
+            "source": "rsync",
+            "target": "robotraconteur"
+          },
+          {
+            "source": "rsync",
+            "target": "robotraconteur_companion"
+          },
+          {
+            "source": "rsync",
+            "target": "root"
+          },
+          {
+            "source": "rsync",
+            "target": "rstudio"
+          },
+          {
+            "source": "rsync",
+            "target": "rudof"
+          },
+          {
+            "source": "rsync",
+            "target": "s2geometry"
+          },
+          {
+            "source": "rsync",
+            "target": "singularityce"
+          },
+          {
+            "source": "rsync",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "rsync",
+            "target": "tectonic"
+          },
+          {
+            "source": "rsync",
+            "target": "tensorflow"
+          },
+          {
+            "source": "rsync",
+            "target": "tensorstore"
+          },
+          {
+            "source": "rsync",
+            "target": "tokenizers"
+          },
+          {
+            "source": "rsync",
+            "target": "uda"
+          },
+          {
+            "source": "rsync",
+            "target": "uwsgi"
+          },
+          {
+            "source": "rsync",
+            "target": "xeus-python-static"
+          },
+          {
+            "source": "rsync",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "rsync",
+            "target": "xilinx-runtime"
+          },
+          {
+            "source": "rsync",
+            "target": "xpra"
+          },
+          {
+            "source": "rsync",
+            "target": "xrootd"
+          },
+          {
+            "source": "rsync",
+            "target": "yarp"
+          },
+          {
+            "source": "rsync",
+            "target": "zed"
+          },
+          {
+            "source": "ruby",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ruby",
+            "target": "rb-eventmachine"
+          },
+          {
+            "source": "rudof",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s2geography",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s2geometry",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s2geometry",
+            "target": "s2geography"
+          },
+          {
+            "source": "s2n",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s3fs-fuse",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sccache",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "schema-engine-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "scitokens-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "scitokens-cpp",
+            "target": "htcondor"
+          },
+          {
+            "source": "scitokens-cpp",
+            "target": "xrootd"
+          },
+          {
+            "source": "scrypt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "scrypt",
+            "target": "pylibscrypt"
+          },
+          {
+            "source": "serf",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "serf",
+            "target": "subversion"
+          },
+          {
+            "source": "sheldon",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sigtool",
+            "target": "adios2"
+          },
+          {
+            "source": "sigtool",
+            "target": "ambertools"
+          },
+          {
+            "source": "sigtool",
+            "target": "arcticdb"
+          },
+          {
+            "source": "sigtool",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "sigtool",
+            "target": "atuin"
+          },
+          {
+            "source": "sigtool",
+            "target": "bfiocpp"
+          },
+          {
+            "source": "sigtool",
+            "target": "bytewax"
+          },
+          {
+            "source": "sigtool",
+            "target": "catboost"
+          },
+          {
+            "source": "sigtool",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sigtool",
+            "target": "conduit"
+          },
+          {
+            "source": "sigtool",
+            "target": "connectome-workbench-split"
+          },
+          {
+            "source": "sigtool",
+            "target": "connectorx"
+          },
+          {
+            "source": "sigtool",
+            "target": "couchdb"
+          },
+          {
+            "source": "sigtool",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "sigtool",
+            "target": "csp"
+          },
+          {
+            "source": "sigtool",
+            "target": "datavzrd"
+          },
+          {
+            "source": "sigtool",
+            "target": "dora-rs-suite"
+          },
+          {
+            "source": "sigtool",
+            "target": "drpm"
+          },
+          {
+            "source": "sigtool",
+            "target": "erlang"
+          },
+          {
+            "source": "sigtool",
+            "target": "fast-dds"
+          },
+          {
+            "source": "sigtool",
+            "target": "ffmpeg"
+          },
+          {
+            "source": "sigtool",
+            "target": "freetds"
+          },
+          {
+            "source": "sigtool",
+            "target": "gct"
+          },
+          {
+            "source": "sigtool",
+            "target": "gdal"
+          },
+          {
+            "source": "sigtool",
+            "target": "getdaft"
+          },
+          {
+            "source": "sigtool",
+            "target": "glib-networking"
+          },
+          {
+            "source": "sigtool",
+            "target": "gnss-sdr"
+          },
+          {
+            "source": "sigtool",
+            "target": "grpc-cpp"
+          },
+          {
+            "source": "sigtool",
+            "target": "gst-plugins-bad"
+          },
+          {
+            "source": "sigtool",
+            "target": "gstreamer"
+          },
+          {
+            "source": "sigtool",
+            "target": "halide"
+          },
+          {
+            "source": "sigtool",
+            "target": "hdf5"
+          },
+          {
+            "source": "sigtool",
+            "target": "heyoka"
+          },
+          {
+            "source": "sigtool",
+            "target": "hf-transfer"
+          },
+          {
+            "source": "sigtool",
+            "target": "hf-xet"
+          },
+          {
+            "source": "sigtool",
+            "target": "htcondor"
+          },
+          {
+            "source": "sigtool",
+            "target": "jaxlib"
+          },
+          {
+            "source": "sigtool",
+            "target": "katago"
+          },
+          {
+            "source": "sigtool",
+            "target": "kitty"
+          },
+          {
+            "source": "sigtool",
+            "target": "krb5"
+          },
+          {
+            "source": "sigtool",
+            "target": "lancedb"
+          },
+          {
+            "source": "sigtool",
+            "target": "lftp"
+          },
+          {
+            "source": "sigtool",
+            "target": "libcamera"
+          },
+          {
+            "source": "sigtool",
+            "target": "libcoro"
+          },
+          {
+            "source": "sigtool",
+            "target": "libcvcuda"
+          },
+          {
+            "source": "sigtool",
+            "target": "libpdal"
+          },
+          {
+            "source": "sigtool",
+            "target": "librepo"
+          },
+          {
+            "source": "sigtool",
+            "target": "lighttpd"
+          },
+          {
+            "source": "sigtool",
+            "target": "linux-perf"
+          },
+          {
+            "source": "sigtool",
+            "target": "lynx"
+          },
+          {
+            "source": "sigtool",
+            "target": "m2crypto"
+          },
+          {
+            "source": "sigtool",
+            "target": "magika-cli"
+          },
+          {
+            "source": "sigtool",
+            "target": "mamba"
+          },
+          {
+            "source": "sigtool",
+            "target": "mapserver"
+          },
+          {
+            "source": "sigtool",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "sigtool",
+            "target": "maturin"
+          },
+          {
+            "source": "sigtool",
+            "target": "micromamba"
+          },
+          {
+            "source": "sigtool",
+            "target": "mold"
+          },
+          {
+            "source": "sigtool",
+            "target": "mosh"
+          },
+          {
+            "source": "sigtool",
+            "target": "mysql"
+          },
+          {
+            "source": "sigtool",
+            "target": "ndcctools"
+          },
+          {
+            "source": "sigtool",
+            "target": "nginx"
+          },
+          {
+            "source": "sigtool",
+            "target": "nordugrid-arc"
+          },
+          {
+            "source": "sigtool",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "sigtool",
+            "target": "octave"
+          },
+          {
+            "source": "sigtool",
+            "target": "odc"
+          },
+          {
+            "source": "sigtool",
+            "target": "omniorb"
+          },
+          {
+            "source": "sigtool",
+            "target": "open3d"
+          },
+          {
+            "source": "sigtool",
+            "target": "open62541"
+          },
+          {
+            "source": "sigtool",
+            "target": "opensees"
+          },
+          {
+            "source": "sigtool",
+            "target": "openssh"
+          },
+          {
+            "source": "sigtool",
+            "target": "openvscode-server"
+          },
+          {
+            "source": "sigtool",
+            "target": "oso"
+          },
+          {
+            "source": "sigtool",
+            "target": "outlines-core"
+          },
+          {
+            "source": "sigtool",
+            "target": "oxigraph"
+          },
+          {
+            "source": "sigtool",
+            "target": "panda3d"
+          },
+          {
+            "source": "sigtool",
+            "target": "paraprobe"
+          },
+          {
+            "source": "sigtool",
+            "target": "pari"
+          },
+          {
+            "source": "sigtool",
+            "target": "php"
+          },
+          {
+            "source": "sigtool",
+            "target": "pixsfm"
+          },
+          {
+            "source": "sigtool",
+            "target": "podofo"
+          },
+          {
+            "source": "sigtool",
+            "target": "postgresql"
+          },
+          {
+            "source": "sigtool",
+            "target": "primp"
+          },
+          {
+            "source": "sigtool",
+            "target": "pulseaudio"
+          },
+          {
+            "source": "sigtool",
+            "target": "py-pixi-build-backend"
+          },
+          {
+            "source": "sigtool",
+            "target": "py-rattler"
+          },
+          {
+            "source": "sigtool",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "sigtool",
+            "target": "pycurl"
+          },
+          {
+            "source": "sigtool",
+            "target": "pygnome"
+          },
+          {
+            "source": "sigtool",
+            "target": "pylance"
+          },
+          {
+            "source": "sigtool",
+            "target": "python"
+          },
+          {
+            "source": "sigtool",
+            "target": "qh3"
+          },
+          {
+            "source": "sigtool",
+            "target": "qt-main"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-git2r"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-openssl"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-pki"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-rsclient"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-rserve"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-s2"
+          },
+          {
+            "source": "sigtool",
+            "target": "r-websocket"
+          },
+          {
+            "source": "sigtool",
+            "target": "raspa3"
+          },
+          {
+            "source": "sigtool",
+            "target": "raspalib"
+          },
+          {
+            "source": "sigtool",
+            "target": "rattler"
+          },
+          {
+            "source": "sigtool",
+            "target": "rfc3161-client"
+          },
+          {
+            "source": "sigtool",
+            "target": "robotraconteur"
+          },
+          {
+            "source": "sigtool",
+            "target": "robotraconteur_companion"
+          },
+          {
+            "source": "sigtool",
+            "target": "root"
+          },
+          {
+            "source": "sigtool",
+            "target": "rstudio"
+          },
+          {
+            "source": "sigtool",
+            "target": "ruby"
+          },
+          {
+            "source": "sigtool",
+            "target": "rudof"
+          },
+          {
+            "source": "sigtool",
+            "target": "s2geometry"
+          },
+          {
+            "source": "sigtool",
+            "target": "singularityce"
+          },
+          {
+            "source": "sigtool",
+            "target": "sleef"
+          },
+          {
+            "source": "sigtool",
+            "target": "slurm"
+          },
+          {
+            "source": "sigtool",
+            "target": "smspp-project"
+          },
+          {
+            "source": "sigtool",
+            "target": "socat"
+          },
+          {
+            "source": "sigtool",
+            "target": "srm-ifce"
+          },
+          {
+            "source": "sigtool",
+            "target": "subversion"
+          },
+          {
+            "source": "sigtool",
+            "target": "swi-prolog"
+          },
+          {
+            "source": "sigtool",
+            "target": "tectonic"
+          },
+          {
+            "source": "sigtool",
+            "target": "tensorflow"
+          },
+          {
+            "source": "sigtool",
+            "target": "tensorstore"
+          },
+          {
+            "source": "sigtool",
+            "target": "tiledb"
+          },
+          {
+            "source": "sigtool",
+            "target": "tokenizers"
+          },
+          {
+            "source": "sigtool",
+            "target": "uda"
+          },
+          {
+            "source": "sigtool",
+            "target": "uwsgi"
+          },
+          {
+            "source": "sigtool",
+            "target": "w3m"
+          },
+          {
+            "source": "sigtool",
+            "target": "wasmer"
+          },
+          {
+            "source": "sigtool",
+            "target": "xeus-python-static"
+          },
+          {
+            "source": "sigtool",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "sigtool",
+            "target": "xilinx-runtime"
+          },
+          {
+            "source": "sigtool",
+            "target": "xmlrpc-c"
+          },
+          {
+            "source": "sigtool",
+            "target": "xpra"
+          },
+          {
+            "source": "sigtool",
+            "target": "xrootd"
+          },
+          {
+            "source": "sigtool",
+            "target": "yarp"
+          },
+          {
+            "source": "sigtool",
+            "target": "zed"
+          },
+          {
+            "source": "simple-http-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "singularityce",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sleef",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sleef",
+            "target": "heyoka"
+          },
+          {
+            "source": "slurm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "smspp-project",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "socat",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "socketify",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spiceql",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spider_cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spr-rust",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sprocket",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sqlx-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "srm-ifce",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sstp-client",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "stgit",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "subversion",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "swi-prolog",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "systemd",
+            "target": "cern-sso-cli"
+          },
+          {
+            "source": "systemd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "systemd",
+            "target": "fnox"
+          },
+          {
+            "source": "systemd",
+            "target": "grpc-cpp"
+          },
+          {
+            "source": "systemd",
+            "target": "kanidm-clients"
+          },
+          {
+            "source": "systemd",
+            "target": "libcamera"
+          },
+          {
+            "source": "systemd",
+            "target": "libfido2"
+          },
+          {
+            "source": "systemd",
+            "target": "pulseaudio"
+          },
+          {
+            "source": "tabiew",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "taplo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tectonic",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tensorboard-data-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tensorboard-data-server",
+            "target": "tensorflow"
+          },
+          {
+            "source": "tensorflow",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tensorstore",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "thrift-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "thrift-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tiledb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tiledb",
+            "target": "gdal"
+          },
+          {
+            "source": "tiledb",
+            "target": "libpdal"
+          },
+          {
+            "source": "tinymist",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tokenizers",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "torc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ttyd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "turbopack-cli",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "typst-gather",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "typst-gather",
+            "target": "rstudio"
+          },
+          {
+            "source": "typst-lsp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "typst",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "typst",
+            "target": "rstudio"
+          },
+          {
+            "source": "tytanic",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "uda",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "uftp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "undoc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "unpdf-rs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "uwsgi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "valkey-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "virtuoso-opensource",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "voms-clients",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "voms",
+            "target": "cgsi-gsoap"
+          },
+          {
+            "source": "voms",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "voms",
+            "target": "myproxy"
+          },
+          {
+            "source": "w3m",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "wabt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "wabt",
+            "target": "halide"
+          },
+          {
+            "source": "wasmer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "weave-merge",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "wget",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "wrk",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xeus-python-static",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xeus-python-static",
+            "target": "xeus-robot-static"
+          },
+          {
+            "source": "xeus-robot-static",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xeus-zmq",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xilinx-runtime",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xmlrpc-c",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xorg-xvfb-server",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xpra",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xrootd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "xrootd",
+            "target": "nordugrid-arc"
+          },
+          {
+            "source": "xrootd",
+            "target": "root"
+          },
+          {
+            "source": "yara-python",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "yarp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "zchunk",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "zchunk",
+            "target": "createrepo_c"
+          },
+          {
+            "source": "zchunk",
+            "target": "librepo"
+          },
+          {
+            "source": "zed",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "zeroc-ice",
+            "target": "conda-forge-pinning"
+          }
+        ],
+        "multigraph": false,
+        "nodes": [
+          {
+            "id": "activemq-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/activemq-cpp.json"
+            }
+          },
+          {
+            "id": "adios2",
+            "payload": {
+              "__lazy_json__": "node_attrs/adios2.json"
+            }
+          },
+          {
+            "id": "ambertools",
+            "payload": {
+              "__lazy_json__": "node_attrs/ambertools.json"
+            }
+          },
+          {
+            "id": "arcticdb",
+            "payload": {
+              "__lazy_json__": "node_attrs/arcticdb.json"
+            }
+          },
+          {
+            "id": "aria2",
+            "payload": {
+              "__lazy_json__": "node_attrs/aria2.json"
+            }
+          },
+          {
+            "id": "arrow-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/arrow-cpp.json"
+            }
+          },
+          {
+            "id": "arti",
+            "payload": {
+              "__lazy_json__": "node_attrs/arti.json"
+            }
+          },
+          {
+            "id": "asm-lsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/asm-lsp.json"
+            }
+          },
+          {
+            "id": "atuin",
+            "payload": {
+              "__lazy_json__": "node_attrs/atuin.json"
+            }
+          },
+          {
+            "id": "aws-c-cal",
+            "payload": {
+              "__lazy_json__": "node_attrs/aws-c-cal.json"
+            }
+          },
+          {
+            "id": "aws-c-s3",
+            "payload": {
+              "__lazy_json__": "node_attrs/aws-c-s3.json"
+            }
+          },
+          {
+            "id": "axel",
+            "payload": {
+              "__lazy_json__": "node_attrs/axel.json"
+            }
+          },
+          {
+            "id": "azure-core-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/azure-core-cpp.json"
+            }
+          },
+          {
+            "id": "azure-identity-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
+            }
+          },
+          {
+            "id": "azure-storage-common-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/azure-storage-common-cpp.json"
+            }
+          },
+          {
+            "id": "bacon-ls",
+            "payload": {
+              "__lazy_json__": "node_attrs/bacon-ls.json"
+            }
+          },
+          {
+            "id": "bfiocpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/bfiocpp.json"
+            }
+          },
+          {
+            "id": "brpc",
+            "payload": {
+              "__lazy_json__": "node_attrs/brpc.json"
+            }
+          },
+          {
+            "id": "bytewax",
+            "payload": {
+              "__lazy_json__": "node_attrs/bytewax.json"
+            }
+          },
+          {
+            "id": "capnproto",
+            "payload": {
+              "__lazy_json__": "node_attrs/capnproto.json"
+            }
+          },
+          {
+            "id": "cargo-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-c.json"
+            }
+          },
+          {
+            "id": "cargo-leptos",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-leptos.json"
+            }
+          },
+          {
+            "id": "cargo-outdated",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-outdated.json"
+            }
+          },
+          {
+            "id": "cargo-patch",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-patch.json"
+            }
+          },
+          {
+            "id": "cargo-update",
+            "payload": {
+              "__lazy_json__": "node_attrs/cargo-update.json"
+            }
+          },
+          {
+            "id": "catboost",
+            "payload": {
+              "__lazy_json__": "node_attrs/catboost.json"
+            }
+          },
+          {
+            "id": "cb-clipboard",
+            "payload": {
+              "__lazy_json__": "node_attrs/cb-clipboard.json"
+            }
+          },
+          {
+            "id": "cern-sso-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/cern-sso-cli.json"
+            }
+          },
+          {
+            "id": "cgsi-gsoap",
+            "payload": {
+              "__lazy_json__": "node_attrs/cgsi-gsoap.json"
+            }
+          },
+          {
+            "id": "chunkah",
+            "payload": {
+              "__lazy_json__": "node_attrs/chunkah.json"
+            }
+          },
+          {
+            "id": "clickhouse-odbc",
+            "payload": {
+              "__lazy_json__": "node_attrs/clickhouse-odbc.json"
+            }
+          },
+          {
+            "id": "codex",
+            "payload": {
+              "__lazy_json__": "node_attrs/codex.json"
+            }
+          },
+          {
+            "id": "colgrep",
+            "payload": {
+              "__lazy_json__": "node_attrs/colgrep.json"
+            }
+          },
+          {
+            "id": "conda-deny",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-deny.json"
+            }
+          },
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
+          {
+            "id": "conda-mirror",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-mirror.json"
+            }
+          },
+          {
+            "id": "conduit",
+            "payload": {
+              "__lazy_json__": "node_attrs/conduit.json"
+            }
+          },
+          {
+            "id": "connectome-workbench-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/connectome-workbench-split.json"
+            }
+          },
+          {
+            "id": "connectorx",
+            "payload": {
+              "__lazy_json__": "node_attrs/connectorx.json"
+            }
+          },
+          {
+            "id": "coreos-installer",
+            "payload": {
+              "__lazy_json__": "node_attrs/coreos-installer.json"
+            }
+          },
+          {
+            "id": "couchbase",
+            "payload": {
+              "__lazy_json__": "node_attrs/couchbase.json"
+            }
+          },
+          {
+            "id": "couchdb",
+            "payload": {
+              "__lazy_json__": "node_attrs/couchdb.json"
+            }
+          },
+          {
+            "id": "cpp-httplib",
+            "payload": {
+              "__lazy_json__": "node_attrs/cpp-httplib.json"
+            }
+          },
+          {
+            "id": "cpr",
+            "payload": {
+              "__lazy_json__": "node_attrs/cpr.json"
+            }
+          },
+          {
+            "id": "createrepo_c",
+            "payload": {
+              "__lazy_json__": "node_attrs/createrepo_c.json"
+            }
+          },
+          {
+            "id": "csp",
+            "payload": {
+              "__lazy_json__": "node_attrs/csp.json"
+            }
+          },
+          {
+            "id": "curl",
+            "payload": {
+              "__lazy_json__": "node_attrs/curl.json"
+            }
+          },
+          {
+            "id": "cvmfs",
+            "payload": {
+              "__lazy_json__": "node_attrs/cvmfs.json"
+            }
+          },
+          {
+            "id": "cyclonedds",
+            "payload": {
+              "__lazy_json__": "node_attrs/cyclonedds.json"
+            }
+          },
+          {
+            "id": "cyrus-sasl",
+            "payload": {
+              "__lazy_json__": "node_attrs/cyrus-sasl.json"
+            }
+          },
+          {
+            "id": "datavzrd",
+            "payload": {
+              "__lazy_json__": "node_attrs/datavzrd.json"
+            }
+          },
+          {
+            "id": "davix",
+            "payload": {
+              "__lazy_json__": "node_attrs/davix.json"
+            }
+          },
+          {
+            "id": "dcap",
+            "payload": {
+              "__lazy_json__": "node_attrs/dcap.json"
+            }
+          },
+          {
+            "id": "dcmtk",
+            "payload": {
+              "__lazy_json__": "node_attrs/dcmtk.json"
+            }
+          },
+          {
+            "id": "dioxus",
+            "payload": {
+              "__lazy_json__": "node_attrs/dioxus.json"
+            }
+          },
+          {
+            "id": "dora-rs-suite",
+            "payload": {
+              "__lazy_json__": "node_attrs/dora-rs-suite.json"
+            }
+          },
+          {
+            "id": "drpm",
+            "payload": {
+              "__lazy_json__": "node_attrs/drpm.json"
+            }
+          },
+          {
+            "id": "duckdb-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/duckdb-split.json"
+            }
+          },
+          {
+            "id": "dura",
+            "payload": {
+              "__lazy_json__": "node_attrs/dura.json"
+            }
+          },
+          {
+            "id": "entwine",
+            "payload": {
+              "__lazy_json__": "node_attrs/entwine.json"
+            }
+          },
+          {
+            "id": "erlang",
+            "payload": {
+              "__lazy_json__": "node_attrs/erlang.json"
+            }
+          },
+          {
+            "id": "fast-dds",
+            "payload": {
+              "__lazy_json__": "node_attrs/fast-dds.json"
+            }
+          },
+          {
+            "id": "fend",
+            "payload": {
+              "__lazy_json__": "node_attrs/fend.json"
+            }
+          },
+          {
+            "id": "ffmpeg",
+            "payload": {
+              "__lazy_json__": "node_attrs/ffmpeg.json"
+            }
+          },
+          {
+            "id": "fio",
+            "payload": {
+              "__lazy_json__": "node_attrs/fio.json"
+            }
+          },
+          {
+            "id": "fnox",
+            "payload": {
+              "__lazy_json__": "node_attrs/fnox.json"
+            }
+          },
+          {
+            "id": "folly",
+            "payload": {
+              "__lazy_json__": "node_attrs/folly.json"
+            }
+          },
+          {
+            "id": "fossil",
+            "payload": {
+              "__lazy_json__": "node_attrs/fossil.json"
+            }
+          },
+          {
+            "id": "freerdp",
+            "payload": {
+              "__lazy_json__": "node_attrs/freerdp.json"
+            }
+          },
+          {
+            "id": "freetds",
+            "payload": {
+              "__lazy_json__": "node_attrs/freetds.json"
+            }
+          },
+          {
+            "id": "fselect",
+            "payload": {
+              "__lazy_json__": "node_attrs/fselect.json"
+            }
+          },
+          {
+            "id": "gct",
+            "payload": {
+              "__lazy_json__": "node_attrs/gct.json"
+            }
+          },
+          {
+            "id": "gdal",
+            "payload": {
+              "__lazy_json__": "node_attrs/gdal.json"
+            }
+          },
+          {
+            "id": "getdaft",
+            "payload": {
+              "__lazy_json__": "node_attrs/getdaft.json"
+            }
+          },
+          {
+            "id": "git",
+            "payload": {
+              "__lazy_json__": "node_attrs/git.json"
+            }
+          },
+          {
+            "id": "git-crypt",
+            "payload": {
+              "__lazy_json__": "node_attrs/git-crypt.json"
+            }
+          },
+          {
+            "id": "git-xet",
+            "payload": {
+              "__lazy_json__": "node_attrs/git-xet.json"
+            }
+          },
+          {
+            "id": "gitlab-ci-ls",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitlab-ci-ls.json"
+            }
+          },
+          {
+            "id": "gitoxide",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitoxide.json"
+            }
+          },
+          {
+            "id": "gitui",
+            "payload": {
+              "__lazy_json__": "node_attrs/gitui.json"
+            }
+          },
+          {
+            "id": "glib-networking",
+            "payload": {
+              "__lazy_json__": "node_attrs/glib-networking.json"
+            }
+          },
+          {
+            "id": "gnss-sdr",
+            "payload": {
+              "__lazy_json__": "node_attrs/gnss-sdr.json"
+            }
+          },
+          {
+            "id": "google-cloud-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/google-cloud-cpp.json"
+            }
+          },
+          {
+            "id": "google-cloud-cpp-ai",
+            "payload": {
+              "__lazy_json__": "node_attrs/google-cloud-cpp-ai.json"
+            }
+          },
+          {
+            "id": "google-cloud-cpp-bigquery",
+            "payload": {
+              "__lazy_json__": "node_attrs/google-cloud-cpp-bigquery.json"
+            }
+          },
+          {
+            "id": "google-cloud-cpp-compute",
+            "payload": {
+              "__lazy_json__": "node_attrs/google-cloud-cpp-compute.json"
+            }
+          },
+          {
+            "id": "google-cloud-cpp-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/google-cloud-cpp-core.json"
+            }
+          },
+          {
+            "id": "grpc-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/grpc-cpp.json"
+            }
+          },
+          {
+            "id": "gsoap",
+            "payload": {
+              "__lazy_json__": "node_attrs/gsoap.json"
+            }
+          },
+          {
+            "id": "gst-plugins-bad",
+            "payload": {
+              "__lazy_json__": "node_attrs/gst-plugins-bad.json"
+            }
+          },
+          {
+            "id": "gstreamer",
+            "payload": {
+              "__lazy_json__": "node_attrs/gstreamer.json"
+            }
+          },
+          {
+            "id": "gurk",
+            "payload": {
+              "__lazy_json__": "node_attrs/gurk.json"
+            }
+          },
+          {
+            "id": "halide",
+            "payload": {
+              "__lazy_json__": "node_attrs/halide.json"
+            }
+          },
+          {
+            "id": "hdf5",
+            "payload": {
+              "__lazy_json__": "node_attrs/hdf5.json"
+            }
+          },
+          {
+            "id": "heyoka",
+            "payload": {
+              "__lazy_json__": "node_attrs/heyoka.json"
+            }
+          },
+          {
+            "id": "hf-mount",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-mount.json"
+            }
+          },
+          {
+            "id": "hf-transfer",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-transfer.json"
+            }
+          },
+          {
+            "id": "hf-xet",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-xet.json"
+            }
+          },
+          {
+            "id": "himalaya",
+            "payload": {
+              "__lazy_json__": "node_attrs/himalaya.json"
+            }
+          },
+          {
+            "id": "hk",
+            "payload": {
+              "__lazy_json__": "node_attrs/hk.json"
+            }
+          },
+          {
+            "id": "htcondor",
+            "payload": {
+              "__lazy_json__": "node_attrs/htcondor.json"
+            }
+          },
+          {
+            "id": "hurl",
+            "payload": {
+              "__lazy_json__": "node_attrs/hurl.json"
+            }
+          },
+          {
+            "id": "ipsw",
+            "payload": {
+              "__lazy_json__": "node_attrs/ipsw.json"
+            }
+          },
+          {
+            "id": "ixwebsocket-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/ixwebsocket-split.json"
+            }
+          },
+          {
+            "id": "jaxlib",
+            "payload": {
+              "__lazy_json__": "node_attrs/jaxlib.json"
+            }
+          },
+          {
+            "id": "jimtcl",
+            "payload": {
+              "__lazy_json__": "node_attrs/jimtcl.json"
+            }
+          },
+          {
+            "id": "jj",
+            "payload": {
+              "__lazy_json__": "node_attrs/jj.json"
+            }
+          },
+          {
+            "id": "jujutsu",
+            "payload": {
+              "__lazy_json__": "node_attrs/jujutsu.json"
+            }
+          },
+          {
+            "id": "jwt-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/jwt-cpp.json"
+            }
+          },
+          {
+            "id": "kanidm-clients",
+            "payload": {
+              "__lazy_json__": "node_attrs/kanidm-clients.json"
+            }
+          },
+          {
+            "id": "katago",
+            "payload": {
+              "__lazy_json__": "node_attrs/katago.json"
+            }
+          },
+          {
+            "id": "kitty",
+            "payload": {
+              "__lazy_json__": "node_attrs/kitty.json"
+            }
+          },
+          {
+            "id": "krb5",
+            "payload": {
+              "__lazy_json__": "node_attrs/krb5.json"
+            }
+          },
+          {
+            "id": "kvrocks",
+            "payload": {
+              "__lazy_json__": "node_attrs/kvrocks.json"
+            }
+          },
+          {
+            "id": "lancedb",
+            "payload": {
+              "__lazy_json__": "node_attrs/lancedb.json"
+            }
+          },
+          {
+            "id": "languagetool-code-comments",
+            "payload": {
+              "__lazy_json__": "node_attrs/languagetool-code-comments.json"
+            }
+          },
+          {
+            "id": "languagetool-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/languagetool-rust.json"
+            }
+          },
+          {
+            "id": "lastpass-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/lastpass-cli.json"
+            }
+          },
+          {
+            "id": "ldas-tools-framecpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/ldas-tools-framecpp.json"
+            }
+          },
+          {
+            "id": "ldid",
+            "payload": {
+              "__lazy_json__": "node_attrs/ldid.json"
+            }
+          },
+          {
+            "id": "lftp",
+            "payload": {
+              "__lazy_json__": "node_attrs/lftp.json"
+            }
+          },
+          {
+            "id": "libarchive",
+            "payload": {
+              "__lazy_json__": "node_attrs/libarchive.json"
+            }
+          },
+          {
+            "id": "libbip3x",
+            "payload": {
+              "__lazy_json__": "node_attrs/libbip3x.json"
+            }
+          },
+          {
+            "id": "libcamera",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcamera.json"
+            }
+          },
+          {
+            "id": "libcoro",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcoro.json"
+            }
+          },
+          {
+            "id": "libcups",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcups.json"
+            }
+          },
+          {
+            "id": "libcvcuda",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcvcuda.json"
+            }
+          },
+          {
+            "id": "libevent",
+            "payload": {
+              "__lazy_json__": "node_attrs/libevent.json"
+            }
+          },
+          {
+            "id": "libfido2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libfido2.json"
+            }
+          },
+          {
+            "id": "libgit2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libgit2.json"
+            }
+          },
+          {
+            "id": "libmongoc",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmongoc.json"
+            }
+          },
+          {
+            "id": "libnetcdf",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnetcdf.json"
+            }
+          },
+          {
+            "id": "libpcap",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpcap.json"
+            }
+          },
+          {
+            "id": "libpdal",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpdal.json"
+            }
+          },
+          {
+            "id": "libpulsar",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpulsar.json"
+            }
+          },
+          {
+            "id": "librdkafka",
+            "payload": {
+              "__lazy_json__": "node_attrs/librdkafka.json"
+            }
+          },
+          {
+            "id": "librepo",
+            "payload": {
+              "__lazy_json__": "node_attrs/librepo.json"
+            }
+          },
+          {
+            "id": "libsioclient",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsioclient.json"
+            }
+          },
+          {
+            "id": "libsrtp2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsrtp2.json"
+            }
+          },
+          {
+            "id": "libssh",
+            "payload": {
+              "__lazy_json__": "node_attrs/libssh.json"
+            }
+          },
+          {
+            "id": "libssh2",
+            "payload": {
+              "__lazy_json__": "node_attrs/libssh2.json"
+            }
+          },
+          {
+            "id": "libtins",
+            "payload": {
+              "__lazy_json__": "node_attrs/libtins.json"
+            }
+          },
+          {
+            "id": "libusockets",
+            "payload": {
+              "__lazy_json__": "node_attrs/libusockets.json"
+            }
+          },
+          {
+            "id": "libvalkey",
+            "payload": {
+              "__lazy_json__": "node_attrs/libvalkey.json"
+            }
+          },
+          {
+            "id": "libwebsockets",
+            "payload": {
+              "__lazy_json__": "node_attrs/libwebsockets.json"
+            }
+          },
+          {
+            "id": "libxmlsec1",
+            "payload": {
+              "__lazy_json__": "node_attrs/libxmlsec1.json"
+            }
+          },
+          {
+            "id": "libzeep",
+            "payload": {
+              "__lazy_json__": "node_attrs/libzeep.json"
+            }
+          },
+          {
+            "id": "libzip",
+            "payload": {
+              "__lazy_json__": "node_attrs/libzip.json"
+            }
+          },
+          {
+            "id": "lighttpd",
+            "payload": {
+              "__lazy_json__": "node_attrs/lighttpd.json"
+            }
+          },
+          {
+            "id": "linux-perf",
+            "payload": {
+              "__lazy_json__": "node_attrs/linux-perf.json"
+            }
+          },
+          {
+            "id": "lux-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/lux-cli.json"
+            }
+          },
+          {
+            "id": "lynx",
+            "payload": {
+              "__lazy_json__": "node_attrs/lynx.json"
+            }
+          },
+          {
+            "id": "m2crypto",
+            "payload": {
+              "__lazy_json__": "node_attrs/m2crypto.json"
+            }
+          },
+          {
+            "id": "magika-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/magika-cli.json"
+            }
+          },
+          {
+            "id": "mamba",
+            "payload": {
+              "__lazy_json__": "node_attrs/mamba.json"
+            }
+          },
+          {
+            "id": "mapserver",
+            "payload": {
+              "__lazy_json__": "node_attrs/mapserver.json"
+            }
+          },
+          {
+            "id": "mariadb-connector-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/mariadb-connector-c.json"
+            }
+          },
+          {
+            "id": "maturin",
+            "payload": {
+              "__lazy_json__": "node_attrs/maturin.json"
+            }
+          },
+          {
+            "id": "mdcat",
+            "payload": {
+              "__lazy_json__": "node_attrs/mdcat.json"
+            }
+          },
+          {
+            "id": "mdslw",
+            "payload": {
+              "__lazy_json__": "node_attrs/mdslw.json"
+            }
+          },
+          {
+            "id": "mgclient",
+            "payload": {
+              "__lazy_json__": "node_attrs/mgclient.json"
+            }
+          },
+          {
+            "id": "micromamba",
+            "payload": {
+              "__lazy_json__": "node_attrs/micromamba.json"
+            }
+          },
+          {
+            "id": "minizip",
+            "payload": {
+              "__lazy_json__": "node_attrs/minizip.json"
+            }
+          },
+          {
+            "id": "mise",
+            "payload": {
+              "__lazy_json__": "node_attrs/mise.json"
+            }
+          },
+          {
+            "id": "mold",
+            "payload": {
+              "__lazy_json__": "node_attrs/mold.json"
+            }
+          },
+          {
+            "id": "mongodb",
+            "payload": {
+              "__lazy_json__": "node_attrs/mongodb.json"
+            }
+          },
+          {
+            "id": "mosh",
+            "payload": {
+              "__lazy_json__": "node_attrs/mosh.json"
+            }
+          },
+          {
+            "id": "mosquitto",
+            "payload": {
+              "__lazy_json__": "node_attrs/mosquitto.json"
+            }
+          },
+          {
+            "id": "munge",
+            "payload": {
+              "__lazy_json__": "node_attrs/munge.json"
+            }
+          },
+          {
+            "id": "myproxy",
+            "payload": {
+              "__lazy_json__": "node_attrs/myproxy.json"
+            }
+          },
+          {
+            "id": "mysql",
+            "payload": {
+              "__lazy_json__": "node_attrs/mysql.json"
+            }
+          },
+          {
+            "id": "mysql-connector-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/mysql-connector-c.json"
+            }
+          },
+          {
+            "id": "mysql-connector-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/mysql-connector-cpp.json"
+            }
+          },
+          {
+            "id": "nagios",
+            "payload": {
+              "__lazy_json__": "node_attrs/nagios.json"
+            }
+          },
+          {
+            "id": "nb-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/nb-cli.json"
+            }
+          },
+          {
+            "id": "ndcctools",
+            "payload": {
+              "__lazy_json__": "node_attrs/ndcctools.json"
+            }
+          },
+          {
+            "id": "net-snmp",
+            "payload": {
+              "__lazy_json__": "node_attrs/net-snmp.json"
+            }
+          },
+          {
+            "id": "nghttp2",
+            "payload": {
+              "__lazy_json__": "node_attrs/nghttp2.json"
+            }
+          },
+          {
+            "id": "nginx",
+            "payload": {
+              "__lazy_json__": "node_attrs/nginx.json"
+            }
+          },
+          {
+            "id": "nix",
+            "payload": {
+              "__lazy_json__": "node_attrs/nix.json"
+            }
+          },
+          {
+            "id": "nodejs",
+            "payload": {
+              "__lazy_json__": "node_attrs/nodejs.json"
+            }
+          },
+          {
+            "id": "nordugrid-arc",
+            "payload": {
+              "__lazy_json__": "node_attrs/nordugrid-arc.json"
+            }
+          },
+          {
+            "id": "nrel.routee.compass",
+            "payload": {
+              "__lazy_json__": "node_attrs/nrel.routee.compass.json"
+            }
+          },
+          {
+            "id": "nu_plugin_connectorx",
+            "payload": {
+              "__lazy_json__": "node_attrs/nu_plugin_connectorx.json"
+            }
+          },
+          {
+            "id": "nushell",
+            "payload": {
+              "__lazy_json__": "node_attrs/nushell.json"
+            }
+          },
+          {
+            "id": "octave",
+            "payload": {
+              "__lazy_json__": "node_attrs/octave.json"
+            }
+          },
+          {
+            "id": "odc",
+            "payload": {
+              "__lazy_json__": "node_attrs/odc.json"
+            }
+          },
+          {
+            "id": "omniorb",
+            "payload": {
+              "__lazy_json__": "node_attrs/omniorb.json"
+            }
+          },
+          {
+            "id": "onionize",
+            "payload": {
+              "__lazy_json__": "node_attrs/onionize.json"
+            }
+          },
+          {
+            "id": "open3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/open3d.json"
+            }
+          },
+          {
+            "id": "open62541",
+            "payload": {
+              "__lazy_json__": "node_attrs/open62541.json"
+            }
+          },
+          {
+            "id": "openldap",
+            "payload": {
+              "__lazy_json__": "node_attrs/openldap.json"
+            }
+          },
+          {
+            "id": "openocd",
+            "payload": {
+              "__lazy_json__": "node_attrs/openocd.json"
+            }
+          },
+          {
+            "id": "opensees",
+            "payload": {
+              "__lazy_json__": "node_attrs/opensees.json"
+            }
+          },
+          {
+            "id": "openssh",
+            "payload": {
+              "__lazy_json__": "node_attrs/openssh.json"
+            }
+          },
+          {
+            "id": "openvscode-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/openvscode-server.json"
+            }
+          },
+          {
+            "id": "opusfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/opusfile.json"
+            }
+          },
+          {
+            "id": "oso",
+            "payload": {
+              "__lazy_json__": "node_attrs/oso.json"
+            }
+          },
+          {
+            "id": "outlines-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/outlines-core.json"
+            }
+          },
+          {
+            "id": "oxigraph",
+            "payload": {
+              "__lazy_json__": "node_attrs/oxigraph.json"
+            }
+          },
+          {
+            "id": "paho-mqtt-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/paho-mqtt-c.json"
+            }
+          },
+          {
+            "id": "paho-mqtt-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/paho-mqtt-cpp.json"
+            }
+          },
+          {
+            "id": "panda3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/panda3d.json"
+            }
+          },
+          {
+            "id": "paraprobe",
+            "payload": {
+              "__lazy_json__": "node_attrs/paraprobe.json"
+            }
+          },
+          {
+            "id": "pari",
+            "payload": {
+              "__lazy_json__": "node_attrs/pari.json"
+            }
+          },
+          {
+            "id": "pdfmm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pdfmm.json"
+            }
+          },
+          {
+            "id": "perl-net-ssleay",
+            "payload": {
+              "__lazy_json__": "node_attrs/perl-net-ssleay.json"
+            }
+          },
+          {
+            "id": "php",
+            "payload": {
+              "__lazy_json__": "node_attrs/php.json"
+            }
+          },
+          {
+            "id": "picoruby",
+            "payload": {
+              "__lazy_json__": "node_attrs/picoruby.json"
+            }
+          },
+          {
+            "id": "pixi",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi.json"
+            }
+          },
+          {
+            "id": "pixi-build-cmake",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-cmake.json"
+            }
+          },
+          {
+            "id": "pixi-build-mojo",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-mojo.json"
+            }
+          },
+          {
+            "id": "pixi-build-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-python.json"
+            }
+          },
+          {
+            "id": "pixi-build-r",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-r.json"
+            }
+          },
+          {
+            "id": "pixi-build-rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-rattler-build.json"
+            }
+          },
+          {
+            "id": "pixi-build-ros",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-ros.json"
+            }
+          },
+          {
+            "id": "pixi-build-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-build-rust.json"
+            }
+          },
+          {
+            "id": "pixi-inject",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-inject.json"
+            }
+          },
+          {
+            "id": "pixi-install-to-prefix",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-install-to-prefix.json"
+            }
+          },
+          {
+            "id": "pixi-pack",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-pack.json"
+            }
+          },
+          {
+            "id": "pixsfm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixsfm.json"
+            }
+          },
+          {
+            "id": "poco",
+            "payload": {
+              "__lazy_json__": "node_attrs/poco.json"
+            }
+          },
+          {
+            "id": "podofo",
+            "payload": {
+              "__lazy_json__": "node_attrs/podofo.json"
+            }
+          },
+          {
+            "id": "postgresql",
+            "payload": {
+              "__lazy_json__": "node_attrs/postgresql.json"
+            }
+          },
+          {
+            "id": "primp",
+            "payload": {
+              "__lazy_json__": "node_attrs/primp.json"
+            }
+          },
+          {
+            "id": "proxytunnel",
+            "payload": {
+              "__lazy_json__": "node_attrs/proxytunnel.json"
+            }
+          },
+          {
+            "id": "prr",
+            "payload": {
+              "__lazy_json__": "node_attrs/prr.json"
+            }
+          },
+          {
+            "id": "pulseaudio",
+            "payload": {
+              "__lazy_json__": "node_attrs/pulseaudio.json"
+            }
+          },
+          {
+            "id": "py-pixi-build-backend",
+            "payload": {
+              "__lazy_json__": "node_attrs/py-pixi-build-backend.json"
+            }
+          },
+          {
+            "id": "py-rattler",
+            "payload": {
+              "__lazy_json__": "node_attrs/py-rattler.json"
+            }
+          },
+          {
+            "id": "py-rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/py-rattler-build.json"
+            }
+          },
+          {
+            "id": "pyctest",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyctest.json"
+            }
+          },
+          {
+            "id": "pycurl",
+            "payload": {
+              "__lazy_json__": "node_attrs/pycurl.json"
+            }
+          },
+          {
+            "id": "pygnome",
+            "payload": {
+              "__lazy_json__": "node_attrs/pygnome.json"
+            }
+          },
+          {
+            "id": "pylance",
+            "payload": {
+              "__lazy_json__": "node_attrs/pylance.json"
+            }
+          },
+          {
+            "id": "pylibscrypt",
+            "payload": {
+              "__lazy_json__": "node_attrs/pylibscrypt.json"
+            }
+          },
+          {
+            "id": "pyroscope-io",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyroscope-io.json"
+            }
+          },
+          {
+            "id": "python",
+            "payload": {
+              "__lazy_json__": "node_attrs/python.json"
+            }
+          },
+          {
+            "id": "qca",
+            "payload": {
+              "__lazy_json__": "node_attrs/qca.json"
+            }
+          },
+          {
+            "id": "qh3",
+            "payload": {
+              "__lazy_json__": "node_attrs/qh3.json"
+            }
+          },
+          {
+            "id": "qpdf",
+            "payload": {
+              "__lazy_json__": "node_attrs/qpdf.json"
+            }
+          },
+          {
+            "id": "qt-main",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-main.json"
+            }
+          },
+          {
+            "id": "r-git2r",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-git2r.json"
+            }
+          },
+          {
+            "id": "r-openssl",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-openssl.json"
+            }
+          },
+          {
+            "id": "r-pki",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pki.json"
+            }
+          },
+          {
+            "id": "r-rsclient",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rsclient.json"
+            }
+          },
+          {
+            "id": "r-rserve",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rserve.json"
+            }
+          },
+          {
+            "id": "r-s2",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-s2.json"
+            }
+          },
+          {
+            "id": "r-websocket",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-websocket.json"
+            }
+          },
+          {
+            "id": "raspa3",
+            "payload": {
+              "__lazy_json__": "node_attrs/raspa3.json"
+            }
+          },
+          {
+            "id": "raspalib",
+            "payload": {
+              "__lazy_json__": "node_attrs/raspalib.json"
+            }
+          },
+          {
+            "id": "rathole",
+            "payload": {
+              "__lazy_json__": "node_attrs/rathole.json"
+            }
+          },
+          {
+            "id": "rattler",
+            "payload": {
+              "__lazy_json__": "node_attrs/rattler.json"
+            }
+          },
+          {
+            "id": "rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/rattler-build.json"
+            }
+          },
+          {
+            "id": "rattler-index",
+            "payload": {
+              "__lazy_json__": "node_attrs/rattler-index.json"
+            }
+          },
+          {
+            "id": "rb-eventmachine",
+            "payload": {
+              "__lazy_json__": "node_attrs/rb-eventmachine.json"
+            }
+          },
+          {
+            "id": "redis-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/redis-server.json"
+            }
+          },
+          {
+            "id": "relay",
+            "payload": {
+              "__lazy_json__": "node_attrs/relay.json"
+            }
+          },
+          {
+            "id": "release-plz",
+            "payload": {
+              "__lazy_json__": "node_attrs/release-plz.json"
+            }
+          },
+          {
+            "id": "rfc3161-client",
+            "payload": {
+              "__lazy_json__": "node_attrs/rfc3161-client.json"
+            }
+          },
+          {
+            "id": "robotraconteur",
+            "payload": {
+              "__lazy_json__": "node_attrs/robotraconteur.json"
+            }
+          },
+          {
+            "id": "robotraconteur_companion",
+            "payload": {
+              "__lazy_json__": "node_attrs/robotraconteur_companion.json"
+            }
+          },
+          {
+            "id": "root",
+            "payload": {
+              "__lazy_json__": "node_attrs/root.json"
+            }
+          },
+          {
+            "id": "rotz",
+            "payload": {
+              "__lazy_json__": "node_attrs/rotz.json"
+            }
+          },
+          {
+            "id": "rqbit",
+            "payload": {
+              "__lazy_json__": "node_attrs/rqbit.json"
+            }
+          },
+          {
+            "id": "rstudio",
+            "payload": {
+              "__lazy_json__": "node_attrs/rstudio.json"
+            }
+          },
+          {
+            "id": "rsync",
+            "payload": {
+              "__lazy_json__": "node_attrs/rsync.json"
+            }
+          },
+          {
+            "id": "ruby",
+            "payload": {
+              "__lazy_json__": "node_attrs/ruby.json"
+            }
+          },
+          {
+            "id": "rudof",
+            "payload": {
+              "__lazy_json__": "node_attrs/rudof.json"
+            }
+          },
+          {
+            "id": "s2geography",
+            "payload": {
+              "__lazy_json__": "node_attrs/s2geography.json"
+            }
+          },
+          {
+            "id": "s2geometry",
+            "payload": {
+              "__lazy_json__": "node_attrs/s2geometry.json"
+            }
+          },
+          {
+            "id": "s2n",
+            "payload": {
+              "__lazy_json__": "node_attrs/s2n.json"
+            }
+          },
+          {
+            "id": "s3fs-fuse",
+            "payload": {
+              "__lazy_json__": "node_attrs/s3fs-fuse.json"
+            }
+          },
+          {
+            "id": "sccache",
+            "payload": {
+              "__lazy_json__": "node_attrs/sccache.json"
+            }
+          },
+          {
+            "id": "schema-engine-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/schema-engine-cli.json"
+            }
+          },
+          {
+            "id": "scitokens-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/scitokens-cpp.json"
+            }
+          },
+          {
+            "id": "scrypt",
+            "payload": {
+              "__lazy_json__": "node_attrs/scrypt.json"
+            }
+          },
+          {
+            "id": "serf",
+            "payload": {
+              "__lazy_json__": "node_attrs/serf.json"
+            }
+          },
+          {
+            "id": "sheldon",
+            "payload": {
+              "__lazy_json__": "node_attrs/sheldon.json"
+            }
+          },
+          {
+            "id": "sigtool",
+            "payload": {
+              "__lazy_json__": "node_attrs/sigtool.json"
+            }
+          },
+          {
+            "id": "simple-http-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/simple-http-server.json"
+            }
+          },
+          {
+            "id": "singularityce",
+            "payload": {
+              "__lazy_json__": "node_attrs/singularityce.json"
+            }
+          },
+          {
+            "id": "sleef",
+            "payload": {
+              "__lazy_json__": "node_attrs/sleef.json"
+            }
+          },
+          {
+            "id": "slurm",
+            "payload": {
+              "__lazy_json__": "node_attrs/slurm.json"
+            }
+          },
+          {
+            "id": "smspp-project",
+            "payload": {
+              "__lazy_json__": "node_attrs/smspp-project.json"
+            }
+          },
+          {
+            "id": "socat",
+            "payload": {
+              "__lazy_json__": "node_attrs/socat.json"
+            }
+          },
+          {
+            "id": "socketify",
+            "payload": {
+              "__lazy_json__": "node_attrs/socketify.json"
+            }
+          },
+          {
+            "id": "spiceql",
+            "payload": {
+              "__lazy_json__": "node_attrs/spiceql.json"
+            }
+          },
+          {
+            "id": "spider_cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/spider_cli.json"
+            }
+          },
+          {
+            "id": "spr-rust",
+            "payload": {
+              "__lazy_json__": "node_attrs/spr-rust.json"
+            }
+          },
+          {
+            "id": "sprocket",
+            "payload": {
+              "__lazy_json__": "node_attrs/sprocket.json"
+            }
+          },
+          {
+            "id": "sqlx-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/sqlx-cli.json"
+            }
+          },
+          {
+            "id": "srm-ifce",
+            "payload": {
+              "__lazy_json__": "node_attrs/srm-ifce.json"
+            }
+          },
+          {
+            "id": "sstp-client",
+            "payload": {
+              "__lazy_json__": "node_attrs/sstp-client.json"
+            }
+          },
+          {
+            "id": "stgit",
+            "payload": {
+              "__lazy_json__": "node_attrs/stgit.json"
+            }
+          },
+          {
+            "id": "subversion",
+            "payload": {
+              "__lazy_json__": "node_attrs/subversion.json"
+            }
+          },
+          {
+            "id": "swi-prolog",
+            "payload": {
+              "__lazy_json__": "node_attrs/swi-prolog.json"
+            }
+          },
+          {
+            "id": "systemd",
+            "payload": {
+              "__lazy_json__": "node_attrs/systemd.json"
+            }
+          },
+          {
+            "id": "taplo",
+            "payload": {
+              "__lazy_json__": "node_attrs/taplo.json"
+            }
+          },
+          {
+            "id": "tectonic",
+            "payload": {
+              "__lazy_json__": "node_attrs/tectonic.json"
+            }
+          },
+          {
+            "id": "tensorboard-data-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/tensorboard-data-server.json"
+            }
+          },
+          {
+            "id": "tensorflow",
+            "payload": {
+              "__lazy_json__": "node_attrs/tensorflow.json"
+            }
+          },
+          {
+            "id": "tensorstore",
+            "payload": {
+              "__lazy_json__": "node_attrs/tensorstore.json"
+            }
+          },
+          {
+            "id": "thrift-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/thrift-cpp.json"
+            }
+          },
+          {
+            "id": "tiledb",
+            "payload": {
+              "__lazy_json__": "node_attrs/tiledb.json"
+            }
+          },
+          {
+            "id": "tinymist",
+            "payload": {
+              "__lazy_json__": "node_attrs/tinymist.json"
+            }
+          },
+          {
+            "id": "tokenizers",
+            "payload": {
+              "__lazy_json__": "node_attrs/tokenizers.json"
+            }
+          },
+          {
+            "id": "tor",
+            "payload": {
+              "__lazy_json__": "node_attrs/tor.json"
+            }
+          },
+          {
+            "id": "torc",
+            "payload": {
+              "__lazy_json__": "node_attrs/torc.json"
+            }
+          },
+          {
+            "id": "ttyd",
+            "payload": {
+              "__lazy_json__": "node_attrs/ttyd.json"
+            }
+          },
+          {
+            "id": "turbopack-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbopack-cli.json"
+            }
+          },
+          {
+            "id": "typst",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst.json"
+            }
+          },
+          {
+            "id": "typst-lsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst-lsp.json"
+            }
+          },
+          {
+            "id": "tytanic",
+            "payload": {
+              "__lazy_json__": "node_attrs/tytanic.json"
+            }
+          },
+          {
+            "id": "uda",
+            "payload": {
+              "__lazy_json__": "node_attrs/uda.json"
+            }
+          },
+          {
+            "id": "uftp",
+            "payload": {
+              "__lazy_json__": "node_attrs/uftp.json"
+            }
+          },
+          {
+            "id": "undoc",
+            "payload": {
+              "__lazy_json__": "node_attrs/undoc.json"
+            }
+          },
+          {
+            "id": "unpdf-rs",
+            "payload": {
+              "__lazy_json__": "node_attrs/unpdf-rs.json"
+            }
+          },
+          {
+            "id": "uwsgi",
+            "payload": {
+              "__lazy_json__": "node_attrs/uwsgi.json"
+            }
+          },
+          {
+            "id": "valkey-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/valkey-server.json"
+            }
+          },
+          {
+            "id": "virtuoso-opensource",
+            "payload": {
+              "__lazy_json__": "node_attrs/virtuoso-opensource.json"
+            }
+          },
+          {
+            "id": "voms",
+            "payload": {
+              "__lazy_json__": "node_attrs/voms.json"
+            }
+          },
+          {
+            "id": "voms-clients",
+            "payload": {
+              "__lazy_json__": "node_attrs/voms-clients.json"
+            }
+          },
+          {
+            "id": "w3m",
+            "payload": {
+              "__lazy_json__": "node_attrs/w3m.json"
+            }
+          },
+          {
+            "id": "wabt",
+            "payload": {
+              "__lazy_json__": "node_attrs/wabt.json"
+            }
+          },
+          {
+            "id": "wasmer",
+            "payload": {
+              "__lazy_json__": "node_attrs/wasmer.json"
+            }
+          },
+          {
+            "id": "weave-merge",
+            "payload": {
+              "__lazy_json__": "node_attrs/weave-merge.json"
+            }
+          },
+          {
+            "id": "wget",
+            "payload": {
+              "__lazy_json__": "node_attrs/wget.json"
+            }
+          },
+          {
+            "id": "wrk",
+            "payload": {
+              "__lazy_json__": "node_attrs/wrk.json"
+            }
+          },
+          {
+            "id": "xeus-python-static",
+            "payload": {
+              "__lazy_json__": "node_attrs/xeus-python-static.json"
+            }
+          },
+          {
+            "id": "xeus-robot-static",
+            "payload": {
+              "__lazy_json__": "node_attrs/xeus-robot-static.json"
+            }
+          },
+          {
+            "id": "xeus-zmq",
+            "payload": {
+              "__lazy_json__": "node_attrs/xeus-zmq.json"
+            }
+          },
+          {
+            "id": "xilinx-runtime",
+            "payload": {
+              "__lazy_json__": "node_attrs/xilinx-runtime.json"
+            }
+          },
+          {
+            "id": "xmlrpc-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/xmlrpc-c.json"
+            }
+          },
+          {
+            "id": "xorg-xvfb-server",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-xvfb-server.json"
+            }
+          },
+          {
+            "id": "xpra",
+            "payload": {
+              "__lazy_json__": "node_attrs/xpra.json"
+            }
+          },
+          {
+            "id": "xrootd",
+            "payload": {
+              "__lazy_json__": "node_attrs/xrootd.json"
+            }
+          },
+          {
+            "id": "yarp",
+            "payload": {
+              "__lazy_json__": "node_attrs/yarp.json"
+            }
+          },
+          {
+            "id": "zchunk",
+            "payload": {
+              "__lazy_json__": "node_attrs/zchunk.json"
+            }
+          },
+          {
+            "id": "zed",
+            "payload": {
+              "__lazy_json__": "node_attrs/zed.json"
+            }
+          },
+          {
+            "id": "zeroc-ice",
+            "payload": {
+              "__lazy_json__": "node_attrs/zeroc-ice.json"
+            }
+          },
+          {
+            "id": "forgejo-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/forgejo-cli.json"
+            }
+          },
+          {
+            "id": "git-include",
+            "payload": {
+              "__lazy_json__": "node_attrs/git-include.json"
+            }
+          },
+          {
+            "id": "pixi-oci",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixi-oci.json"
+            }
+          },
+          {
+            "id": "gp-connect",
+            "payload": {
+              "__lazy_json__": "node_attrs/gp-connect.json"
+            }
+          },
+          {
+            "id": "yara-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/yara-python.json"
+            }
+          },
+          {
+            "id": "typst-gather",
+            "payload": {
+              "__lazy_json__": "node_attrs/typst-gather.json"
+            }
+          },
+          {
+            "id": "tabiew",
+            "payload": {
+              "__lazy_json__": "node_attrs/tabiew.json"
+            }
+          },
+          {
+            "id": "openinterpreter",
+            "payload": {
+              "__lazy_json__": "node_attrs/openinterpreter.json"
+            }
+          }
+        ]
+      }
+    },
+    "ignored_deps_per_node": null,
+    "kind": "version",
+    "longterm": false,
+    "migration_number": 1,
+    "package_names": {
+      "__set__": true,
+      "elements": [
+        "openssl"
+      ]
+    },
+    "paused": true,
+    "piggy_back_migrations": [
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "CrossCompilationForARMAndPower",
+        "kwargs": {},
+        "name": "crosscompilationforarmandpower"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "StdlibMigrator",
+        "kwargs": {},
+        "name": "stdlibmigrator"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "CondaForgeYAMLCleanup",
+        "kwargs": {},
+        "name": "condaforgeyamlcleanup"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "Jinja2VarsCleanup",
+        "kwargs": {},
+        "name": "jinja2varscleanup"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "DuplicateLinesCleanup",
+        "kwargs": {},
+        "name": "duplicatelinescleanup"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "PipMigrator",
+        "kwargs": {},
+        "name": "pipmigrator"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "LicenseMigrator",
+        "kwargs": {},
+        "name": "licensemigrator"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "CrossToNativeMigrator",
+        "kwargs": {},
+        "name": "crosstonativemigrator"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "ExtraJinja2KeysCleanup",
+        "kwargs": {},
+        "name": "extrajinja2keyscleanup"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "NoCondaInspectMigrator",
+        "kwargs": {},
+        "name": "nocondainspectmigrator"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "MPIPinRunAsBuildCleanup",
+        "kwargs": {},
+        "name": "mpipinrunasbuildcleanup"
+      },
+      {
+        "__mini_migrator__": true,
+        "args": [],
+        "class": "PyPIOrgMigrator",
+        "kwargs": {},
+        "name": "pypiorgmigrator"
+      }
+    ],
+    "pr_limit": 2,
+    "top_level": {
+      "__set__": true,
+      "elements": []
+    },
+    "total_graph": null
+  },
+  "name": "openssl4"
+}
