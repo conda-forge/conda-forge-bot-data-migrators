@@ -420,6 +420,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/extensionclass.json"
             }
+          },
+          {
+            "id": "pysz",
+            "payload": {
+              "__lazy_json__": "node_attrs/pysz.json"
+            }
           }
         ]
       }
@@ -15282,6 +15288,10 @@
           {
             "source": "cython",
             "target": "pysteps"
+          },
+          {
+            "source": "cython",
+            "target": "pysz"
           },
           {
             "source": "cython",
@@ -40501,6 +40511,10 @@
           },
           {
             "source": "numpy",
+            "target": "pysz"
+          },
+          {
+            "source": "numpy",
             "target": "pytables"
           },
           {
@@ -54969,6 +54983,10 @@
           },
           {
             "source": "pysyntect",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pysz",
             "target": "conda-forge-pinning"
           },
           {
@@ -79654,6 +79672,10 @@
           {
             "source": "tbb",
             "target": "pysyntect"
+          },
+          {
+            "source": "tbb",
+            "target": "pysz"
           },
           {
             "source": "tbb",
@@ -109022,6 +109044,12 @@
             "id": "acquisition",
             "payload": {
               "__lazy_json__": "node_attrs/acquisition.json"
+            }
+          },
+          {
+            "id": "pysz",
+            "payload": {
+              "__lazy_json__": "node_attrs/pysz.json"
             }
           }
         ]
