@@ -314,12 +314,24 @@
             "target": "uhd"
           },
           {
+            "source": "accesscontrol",
+            "target": "sasview"
+          },
+          {
             "source": "ace",
             "target": "icub-main"
           },
           {
             "source": "ace",
             "target": "yarp"
+          },
+          {
+            "source": "acquisition",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "acquisition",
+            "target": "sasview"
           },
           {
             "source": "adcc",
@@ -5515,6 +5527,10 @@
           },
           {
             "source": "backward-cpp",
+            "target": "libausaxs"
+          },
+          {
+            "source": "backward-cpp",
             "target": "libignition-launch"
           },
           {
@@ -6904,6 +6920,10 @@
           {
             "source": "blas",
             "target": "julia"
+          },
+          {
+            "source": "blas",
+            "target": "libausaxs"
           },
           {
             "source": "blas",
@@ -8980,6 +9000,22 @@
           {
             "source": "brush",
             "target": "quantizr"
+          },
+          {
+            "source": "btrees",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "btrees",
+            "target": "sasview"
+          },
+          {
+            "source": "btrees",
+            "target": "zope.container"
+          },
+          {
+            "source": "btrees",
+            "target": "zope.security"
           },
           {
             "source": "buf",
@@ -12915,6 +12951,10 @@
           },
           {
             "source": "cli11",
+            "target": "libausaxs"
+          },
+          {
+            "source": "cli11",
             "target": "libignition-utils"
           },
           {
@@ -14576,6 +14616,10 @@
           {
             "source": "cmake",
             "target": "libarchive"
+          },
+          {
+            "source": "cmake",
+            "target": "libausaxs"
           },
           {
             "source": "cmake",
@@ -16963,6 +17007,10 @@
           },
           {
             "source": "compilers",
+            "target": "libausaxs"
+          },
+          {
+            "source": "compilers",
             "target": "libxmlpp"
           },
           {
@@ -17160,6 +17208,10 @@
           {
             "source": "coverage",
             "target": "accelerator-toolbox"
+          },
+          {
+            "source": "coverage",
+            "target": "accesscontrol"
           },
           {
             "source": "coverage",
@@ -19559,7 +19611,15 @@
           },
           {
             "source": "coverage",
+            "target": "zope.container"
+          },
+          {
+            "source": "coverage",
             "target": "zope.proxy"
+          },
+          {
+            "source": "coverage",
+            "target": "zope.security"
           },
           {
             "source": "coverage",
@@ -20556,6 +20616,10 @@
           {
             "source": "curl",
             "target": "ldc"
+          },
+          {
+            "source": "curl",
+            "target": "libausaxs"
           },
           {
             "source": "curl",
@@ -23558,6 +23622,10 @@
             "target": "psi4"
           },
           {
+            "source": "dlib-cpp",
+            "target": "libausaxs"
+          },
+          {
             "source": "dlpack",
             "target": "dgl"
           },
@@ -25248,6 +25316,22 @@
           {
             "source": "exprtk",
             "target": "vtk"
+          },
+          {
+            "source": "extensionclass",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "extensionclass",
+            "target": "acquisition"
+          },
+          {
+            "source": "extensionclass",
+            "target": "persistence"
+          },
+          {
+            "source": "extensionclass",
+            "target": "sasview"
           },
           {
             "source": "extinction",
@@ -28183,6 +28267,10 @@
           },
           {
             "source": "gettext",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "gettext",
             "target": "atk"
           },
           {
@@ -28496,6 +28584,10 @@
           {
             "source": "gettext",
             "target": "zbar"
+          },
+          {
+            "source": "gettext",
+            "target": "zope.container"
           },
           {
             "source": "gevent",
@@ -30404,6 +30496,10 @@
           {
             "source": "gmp",
             "target": "pybammsolvers"
+          },
+          {
+            "source": "gmp",
+            "target": "pycryptodomex"
           },
           {
             "source": "gmp",
@@ -36383,6 +36479,10 @@
           },
           {
             "source": "lapack",
+            "target": "libausaxs"
+          },
+          {
+            "source": "lapack",
             "target": "libdlfind"
           },
           {
@@ -37660,6 +37760,10 @@
           {
             "source": "libatomic_ops",
             "target": "sage"
+          },
+          {
+            "source": "libausaxs",
+            "target": "sasview"
           },
           {
             "source": "libavif",
@@ -55235,6 +55339,10 @@
           },
           {
             "source": "ninja",
+            "target": "libausaxs"
+          },
+          {
+            "source": "ninja",
             "target": "libavif"
           },
           {
@@ -66238,8 +66346,24 @@
             "target": "zoltan"
           },
           {
+            "source": "persistence",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "persistence",
+            "target": "sasview"
+          },
+          {
             "source": "persistent",
             "target": "btrees"
+          },
+          {
+            "source": "persistent",
+            "target": "persistence"
+          },
+          {
+            "source": "persistent",
+            "target": "zope.container"
           },
           {
             "source": "petsc",
@@ -71855,6 +71979,10 @@
           },
           {
             "source": "psutil",
+            "target": "pycryptodomex"
+          },
+          {
+            "source": "psutil",
             "target": "pyemma"
           },
           {
@@ -74363,6 +74491,10 @@
           },
           {
             "source": "pyopencl",
+            "target": "sasview"
+          },
+          {
+            "source": "pyopencl",
             "target": "silx"
           },
           {
@@ -75356,6 +75488,14 @@
           {
             "source": "python",
             "target": "accelerator-toolbox"
+          },
+          {
+            "source": "python",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "python",
+            "target": "acquisition"
           },
           {
             "source": "python",
@@ -76563,6 +76703,10 @@
           },
           {
             "source": "python",
+            "target": "extensionclass"
+          },
+          {
+            "source": "python",
             "target": "extinction"
           },
           {
@@ -77611,6 +77755,10 @@
           },
           {
             "source": "python",
+            "target": "libausaxs"
+          },
+          {
+            "source": "python",
             "target": "libblitz"
           },
           {
@@ -78651,6 +78799,10 @@
           },
           {
             "source": "python",
+            "target": "persistence"
+          },
+          {
+            "source": "python",
             "target": "persistent"
           },
           {
@@ -79016,6 +79168,10 @@
           {
             "source": "python",
             "target": "pycryptodome"
+          },
+          {
+            "source": "python",
+            "target": "pycryptodomex"
           },
           {
             "source": "python",
@@ -81159,11 +81315,27 @@
           },
           {
             "source": "python",
+            "target": "zope.container"
+          },
+          {
+            "source": "python",
+            "target": "zope.hookable"
+          },
+          {
+            "source": "python",
+            "target": "zope.i18nmessageid"
+          },
+          {
+            "source": "python",
             "target": "zope.interface"
           },
           {
             "source": "python",
             "target": "zope.proxy"
+          },
+          {
+            "source": "python",
+            "target": "zope.security"
           },
           {
             "source": "python",
@@ -109446,8 +109618,52 @@
             "target": "btrees"
           },
           {
+            "source": "zodbpickle",
+            "target": "zope.container"
+          },
+          {
             "source": "zoltan",
             "target": "moab"
+          },
+          {
+            "source": "zope.container",
+            "target": "sasview"
+          },
+          {
+            "source": "zope.hookable",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "zope.hookable",
+            "target": "zope.container"
+          },
+          {
+            "source": "zope.hookable",
+            "target": "zope.security"
+          },
+          {
+            "source": "zope.i18nmessageid",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "zope.i18nmessageid",
+            "target": "sasview"
+          },
+          {
+            "source": "zope.i18nmessageid",
+            "target": "zope.container"
+          },
+          {
+            "source": "zope.i18nmessageid",
+            "target": "zope.security"
+          },
+          {
+            "source": "zope.interface",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "zope.interface",
+            "target": "acquisition"
           },
           {
             "source": "zope.interface",
@@ -109475,11 +109691,51 @@
           },
           {
             "source": "zope.interface",
+            "target": "zope.container"
+          },
+          {
+            "source": "zope.interface",
+            "target": "zope.i18nmessageid"
+          },
+          {
+            "source": "zope.interface",
             "target": "zope.proxy"
+          },
+          {
+            "source": "zope.interface",
+            "target": "zope.security"
+          },
+          {
+            "source": "zope.proxy",
+            "target": "accesscontrol"
           },
           {
             "source": "zope.proxy",
             "target": "persistent"
+          },
+          {
+            "source": "zope.proxy",
+            "target": "sasview"
+          },
+          {
+            "source": "zope.proxy",
+            "target": "zope.container"
+          },
+          {
+            "source": "zope.proxy",
+            "target": "zope.security"
+          },
+          {
+            "source": "zope.security",
+            "target": "accesscontrol"
+          },
+          {
+            "source": "zope.security",
+            "target": "sasview"
+          },
+          {
+            "source": "zope.security",
+            "target": "zope.container"
           },
           {
             "source": "zstandard",
@@ -120591,6 +120847,12 @@
             }
           },
           {
+            "id": "pycryptodomex",
+            "payload": {
+              "__lazy_json__": "node_attrs/pycryptodomex.json"
+            }
+          },
+          {
             "id": "pycurl",
             "payload": {
               "__lazy_json__": "node_attrs/pycurl.json"
@@ -127599,6 +127861,12 @@
             }
           },
           {
+            "id": "zope.hookable",
+            "payload": {
+              "__lazy_json__": "node_attrs/zope.hookable.json"
+            }
+          },
+          {
             "id": "zope.interface",
             "payload": {
               "__lazy_json__": "node_attrs/zope.interface.json"
@@ -127683,15 +127951,63 @@
             }
           },
           {
+            "id": "zope.i18nmessageid",
+            "payload": {
+              "__lazy_json__": "node_attrs/zope.i18nmessageid.json"
+            }
+          },
+          {
             "id": "asyncmy",
             "payload": {
               "__lazy_json__": "node_attrs/asyncmy.json"
             }
           },
           {
+            "id": "zope.security",
+            "payload": {
+              "__lazy_json__": "node_attrs/zope.security.json"
+            }
+          },
+          {
             "id": "quantizr",
             "payload": {
               "__lazy_json__": "node_attrs/quantizr.json"
+            }
+          },
+          {
+            "id": "zope.container",
+            "payload": {
+              "__lazy_json__": "node_attrs/zope.container.json"
+            }
+          },
+          {
+            "id": "extensionclass",
+            "payload": {
+              "__lazy_json__": "node_attrs/extensionclass.json"
+            }
+          },
+          {
+            "id": "accesscontrol",
+            "payload": {
+              "__lazy_json__": "node_attrs/accesscontrol.json"
+            }
+          },
+          {
+            "id": "persistence",
+            "payload": {
+              "__lazy_json__": "node_attrs/persistence.json"
+            }
+          },
+          {
+            "id": "acquisition",
+            "payload": {
+              "__lazy_json__": "node_attrs/acquisition.json"
+            }
+          },
+          {
+            "id": "libausaxs",
+            "payload": {
+              "__lazy_json__": "node_attrs/libausaxs.json"
             }
           }
         ]
