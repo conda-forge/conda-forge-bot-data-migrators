@@ -164,15 +164,33 @@
             }
           },
           {
+            "id": "causalml",
+            "payload": {
+              "__lazy_json__": "node_attrs/causalml.json"
+            }
+          },
+          {
             "id": "classy_vision",
             "payload": {
               "__lazy_json__": "node_attrs/classy_vision.json"
             }
           },
           {
+            "id": "econml",
+            "payload": {
+              "__lazy_json__": "node_attrs/econml.json"
+            }
+          },
+          {
             "id": "fairscale",
             "payload": {
               "__lazy_json__": "node_attrs/fairscale.json"
+            }
+          },
+          {
+            "id": "fasttreeshap",
+            "payload": {
+              "__lazy_json__": "node_attrs/fasttreeshap.json"
             }
           },
           {
@@ -9398,10 +9416,6 @@
           {
             "source": "catboost",
             "target": "scikit-learn-intelex"
-          },
-          {
-            "source": "catboost",
-            "target": "shap"
           },
           {
             "source": "catimg",
@@ -20129,10 +20143,6 @@
           },
           {
             "source": "gmpy2",
-            "target": "shap"
-          },
-          {
-            "source": "gmpy2",
             "target": "shenfun"
           },
           {
@@ -25677,10 +25687,6 @@
           },
           {
             "source": "llvmlite",
-            "target": "shap"
-          },
-          {
-            "source": "llvmlite",
             "target": "threeml"
           },
           {
@@ -27722,10 +27728,6 @@
           {
             "source": "markupsafe",
             "target": "sevenn"
-          },
-          {
-            "source": "markupsafe",
-            "target": "shap"
           },
           {
             "source": "markupsafe",
@@ -29774,10 +29776,6 @@
           {
             "source": "matplotlib",
             "target": "shadow3"
-          },
-          {
-            "source": "matplotlib",
-            "target": "shap"
           },
           {
             "source": "matplotlib",
@@ -34790,10 +34788,6 @@
           {
             "source": "numba",
             "target": "scipp"
-          },
-          {
-            "source": "numba",
-            "target": "shap"
           },
           {
             "source": "numba",
@@ -41253,10 +41247,6 @@
           },
           {
             "source": "numpy",
-            "target": "shap"
-          },
-          {
-            "source": "numpy",
             "target": "shapely"
           },
           {
@@ -45081,10 +45071,6 @@
           },
           {
             "source": "pandas",
-            "target": "shap"
-          },
-          {
-            "source": "pandas",
             "target": "shapiq"
           },
           {
@@ -46654,10 +46640,6 @@
           {
             "source": "pillow",
             "target": "scikit-plots"
-          },
-          {
-            "source": "pillow",
-            "target": "shap"
           },
           {
             "source": "pillow",
@@ -49349,10 +49331,6 @@
           },
           {
             "source": "psutil",
-            "target": "shap"
-          },
-          {
-            "source": "psutil",
             "target": "sherlockml-dataclean"
           },
           {
@@ -51650,10 +51628,6 @@
           {
             "source": "pydantic-core",
             "target": "seml"
-          },
-          {
-            "source": "pydantic-core",
-            "target": "shap"
           },
           {
             "source": "pydantic-core",
@@ -57005,10 +56979,6 @@
           },
           {
             "source": "pytorch-cpu",
-            "target": "shap"
-          },
-          {
-            "source": "pytorch-cpu",
             "target": "sinabs-exodus"
           },
           {
@@ -59941,10 +59911,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "shap"
-          },
-          {
-            "source": "pyyaml",
             "target": "shenfun"
           },
           {
@@ -61673,10 +61639,6 @@
           },
           {
             "source": "regex",
-            "target": "shap"
-          },
-          {
-            "source": "regex",
             "target": "spacy-transformers"
           },
           {
@@ -63333,10 +63295,6 @@
           },
           {
             "source": "safetensors",
-            "target": "shap"
-          },
-          {
-            "source": "safetensors",
             "target": "spacy-transformers"
           },
           {
@@ -64522,10 +64480,6 @@
           {
             "source": "scikit-learn",
             "target": "sevenn"
-          },
-          {
-            "source": "scikit-learn",
-            "target": "shap"
           },
           {
             "source": "scikit-learn",
@@ -67461,10 +67415,6 @@
           },
           {
             "source": "scipy",
-            "target": "shap"
-          },
-          {
-            "source": "scipy",
             "target": "shapiq"
           },
           {
@@ -68133,10 +68083,6 @@
           },
           {
             "source": "sentencepiece",
-            "target": "shap"
-          },
-          {
-            "source": "sentencepiece",
             "target": "spacy-transformers"
           },
           {
@@ -68258,22 +68204,6 @@
           {
             "source": "shadow3",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "shap",
-            "target": "atom-ml"
-          },
-          {
-            "source": "shap",
-            "target": "causalml"
-          },
-          {
-            "source": "shap",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "shap",
-            "target": "econml"
           },
           {
             "source": "shapely",
@@ -68600,16 +68530,8 @@
             "target": "word-image"
           },
           {
-            "source": "shap",
-            "target": "fasttreeshap"
-          },
-          {
             "source": "shapiq",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "shap",
-            "target": "scikit-learn-intelex"
           },
           {
             "source": "sharedarray",
@@ -81161,10 +81083,6 @@
           },
           {
             "source": "tbb",
-            "target": "shap"
-          },
-          {
-            "source": "tbb",
             "target": "shapely"
           },
           {
@@ -83778,10 +83696,6 @@
           {
             "source": "tokenizers",
             "target": "pyserini"
-          },
-          {
-            "source": "tokenizers",
-            "target": "shap"
           },
           {
             "source": "tokenizers",
@@ -87833,10 +87747,6 @@
           },
           {
             "source": "wcwidth",
-            "target": "shap"
-          },
-          {
-            "source": "wcwidth",
             "target": "sherlockml-dataclean"
           },
           {
@@ -88758,10 +88668,6 @@
           {
             "source": "wrapt",
             "target": "seml"
-          },
-          {
-            "source": "wrapt",
-            "target": "shap"
           },
           {
             "source": "wrapt",
@@ -105556,12 +105462,6 @@
             "id": "shadow3",
             "payload": {
               "__lazy_json__": "node_attrs/shadow3.json"
-            }
-          },
-          {
-            "id": "shap",
-            "payload": {
-              "__lazy_json__": "node_attrs/shap.json"
             }
           },
           {
