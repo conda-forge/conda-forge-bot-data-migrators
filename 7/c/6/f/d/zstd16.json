@@ -80,12 +80,6 @@
             }
           },
           {
-            "id": "open3d",
-            "payload": {
-              "__lazy_json__": "node_attrs/open3d.json"
-            }
-          },
-          {
             "id": "root",
             "payload": {
               "__lazy_json__": "node_attrs/root.json"
@@ -695,6 +689,10 @@
           {
             "source": "clangdev",
             "target": "pyqir"
+          },
+          {
+            "source": "clangdev",
+            "target": "pysz"
           },
           {
             "source": "clangdev",
@@ -1409,6 +1407,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pysz",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "python-rocksdb",
             "target": "conda-forge-pinning"
           },
@@ -1739,6 +1741,10 @@
           {
             "source": "python",
             "target": "pyqir"
+          },
+          {
+            "source": "python",
+            "target": "pysz"
           },
           {
             "source": "python",
@@ -2126,6 +2132,10 @@
           },
           {
             "source": "rsync",
+            "target": "pysz"
+          },
+          {
+            "source": "rsync",
             "target": "python-rocksdb"
           },
           {
@@ -2267,6 +2277,10 @@
           {
             "source": "sz",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sz",
+            "target": "pysz"
           },
           {
             "source": "tiledb",
@@ -3201,6 +3215,12 @@
             "id": "sz",
             "payload": {
               "__lazy_json__": "node_attrs/sz.json"
+            }
+          },
+          {
+            "id": "pysz",
+            "payload": {
+              "__lazy_json__": "node_attrs/pysz.json"
             }
           }
         ]
