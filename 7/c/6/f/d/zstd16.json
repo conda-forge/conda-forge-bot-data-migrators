@@ -90,6 +90,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/root.json"
             }
+          },
+          {
+            "id": "sz",
+            "payload": {
+              "__lazy_json__": "node_attrs/sz.json"
+            }
           }
         ]
       }
@@ -749,6 +755,10 @@
           {
             "source": "clangdev",
             "target": "symengine"
+          },
+          {
+            "source": "clangdev",
+            "target": "sz"
           },
           {
             "source": "clangdev",
@@ -1800,6 +1810,10 @@
           },
           {
             "source": "python",
+            "target": "sz"
+          },
+          {
+            "source": "python",
             "target": "tiledb"
           },
           {
@@ -2249,6 +2263,10 @@
           {
             "source": "systemd",
             "target": "tiledb"
+          },
+          {
+            "source": "sz",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "tiledb",
@@ -3177,6 +3195,12 @@
             "id": "stablehlo",
             "payload": {
               "__lazy_json__": "node_attrs/stablehlo.json"
+            }
+          },
+          {
+            "id": "sz",
+            "payload": {
+              "__lazy_json__": "node_attrs/sz.json"
             }
           }
         ]
