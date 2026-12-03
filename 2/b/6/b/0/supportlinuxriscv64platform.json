@@ -47,9 +47,117 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "cusparselt",
+            "id": "r-backports",
             "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
+              "__lazy_json__": "node_attrs/r-backports.json"
+            }
+          },
+          {
+            "id": "r-base64enc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-base64enc.json"
+            }
+          },
+          {
+            "id": "r-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cli.json"
+            }
+          },
+          {
+            "id": "r-collections",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-collections.json"
+            }
+          },
+          {
+            "id": "r-commonmark",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-commonmark.json"
+            }
+          },
+          {
+            "id": "r-digest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-digest.json"
+            }
+          },
+          {
+            "id": "r-fansi",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fansi.json"
+            }
+          },
+          {
+            "id": "r-fastmap",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fastmap.json"
+            }
+          },
+          {
+            "id": "r-fs",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fs.json"
+            }
+          },
+          {
+            "id": "r-glue",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-glue.json"
+            }
+          },
+          {
+            "id": "r-jsonlite",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jsonlite.json"
+            }
+          },
+          {
+            "id": "r-magrittr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-magrittr.json"
+            }
+          },
+          {
+            "id": "r-ps",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ps.json"
+            }
+          },
+          {
+            "id": "r-rdtools",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rdtools.json"
+            }
+          },
+          {
+            "id": "r-rlang",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rlang.json"
+            }
+          },
+          {
+            "id": "r-stringi",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-stringi.json"
+            }
+          },
+          {
+            "id": "r-utf8",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-utf8.json"
+            }
+          },
+          {
+            "id": "r-xfun",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-xfun.json"
+            }
+          },
+          {
+            "id": "r-yaml",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-yaml.json"
             }
           }
         ]
@@ -1293,10 +1401,6 @@
             "target": "r-base"
           },
           {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "cyrus-sasl",
             "target": "openldap"
           },
@@ -2075,6 +2179,10 @@
           {
             "source": "gobject-introspection",
             "target": "at-spi2-core"
+          },
+          {
+            "source": "gobject-introspection",
+            "target": "gdk-pixbuf"
           },
           {
             "source": "gobject-introspection",
@@ -4099,14 +4207,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -8940,12 +9040,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cyrus-sasl",
             "payload": {
               "__lazy_json__": "node_attrs/cyrus-sasl.json"
@@ -10047,12 +10141,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
@@ -11840,7 +11928,6 @@
         "cuda-nvml-dev",
         "cuda-nvrtc",
         "cuda-nvtx",
-        "cusparselt",
         "dav1d",
         "double-conversion",
         "eigen",
@@ -11910,7 +11997,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
