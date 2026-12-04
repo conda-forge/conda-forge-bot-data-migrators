@@ -438,6 +438,24 @@
             "payload": {
               "__lazy_json__": "node_attrs/natten.json"
             }
+          },
+          {
+            "id": "triqs_hartree_fock",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_hartree_fock.json"
+            }
+          },
+          {
+            "id": "triqs_dftkit",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_dftkit.json"
+            }
+          },
+          {
+            "id": "triqs_modest",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_modest.json"
+            }
           }
         ]
       }
@@ -6791,11 +6809,27 @@
           },
           {
             "source": "boost",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "boost",
             "target": "triqs_ctseg"
           },
           {
             "source": "boost",
             "target": "triqs_dft_tools"
+          },
+          {
+            "source": "boost",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "boost",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "boost",
+            "target": "triqs_modest"
           },
           {
             "source": "boost",
@@ -41947,11 +41981,27 @@
           },
           {
             "source": "numpy",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "numpy",
             "target": "triqs_ctseg"
           },
           {
             "source": "numpy",
             "target": "triqs_dft_tools"
+          },
+          {
+            "source": "numpy",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "numpy",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "numpy",
+            "target": "triqs_modest"
           },
           {
             "source": "numpy",
@@ -67787,6 +67837,10 @@
           },
           {
             "source": "scipy",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "scipy",
             "target": "triton"
           },
           {
@@ -82339,11 +82393,27 @@
           },
           {
             "source": "tbb",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "tbb",
             "target": "triqs_ctseg"
           },
           {
             "source": "tbb",
             "target": "triqs_dft_tools"
+          },
+          {
+            "source": "tbb",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "tbb",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "tbb",
+            "target": "triqs_modest"
           },
           {
             "source": "tbb",
@@ -84914,11 +84984,31 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "triqs_ctint",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "triqs_ctseg",
             "target": "conda-forge-pinning"
           },
           {
             "source": "triqs_dft_tools",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "triqs_dftkit",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "triqs_hartree_fock",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "triqs_hartree_fock",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "triqs_modest",
             "target": "conda-forge-pinning"
           },
           {
@@ -84935,11 +85025,27 @@
           },
           {
             "source": "triqs",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "triqs",
             "target": "triqs_ctseg"
           },
           {
             "source": "triqs",
             "target": "triqs_dft_tools"
+          },
+          {
+            "source": "triqs",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "triqs",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "triqs",
+            "target": "triqs_modest"
           },
           {
             "source": "triqs",
@@ -109054,6 +109160,30 @@
             "id": "uwtools",
             "payload": {
               "__lazy_json__": "node_attrs/uwtools.json"
+            }
+          },
+          {
+            "id": "triqs_ctint",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_ctint.json"
+            }
+          },
+          {
+            "id": "triqs_hartree_fock",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_hartree_fock.json"
+            }
+          },
+          {
+            "id": "triqs_dftkit",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_dftkit.json"
+            }
+          },
+          {
+            "id": "triqs_modest",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_modest.json"
             }
           }
         ]
