@@ -45,20 +45,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "aws-c-io",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-io.json"
-            }
-          },
-          {
-            "id": "cpp-opentelemetry-sdk",
-            "payload": {
-              "__lazy_json__": "node_attrs/cpp-opentelemetry-sdk.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "graph": {
@@ -6397,10 +6384,6 @@
           {
             "source": "winpthreads",
             "target": "vllm"
-          },
-          {
-            "source": "wrapt",
-            "target": "conda-forge-ci-setup"
           },
           {
             "source": "wrapt",
