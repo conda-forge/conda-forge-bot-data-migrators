@@ -52,7 +52,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "gdal",
+            "target": "grass"
+          },
+          {
+            "source": "gdal",
+            "target": "mapserver"
+          },
+          {
+            "source": "gdal",
+            "target": "pygnome"
+          }
+        ],
         "multigraph": false,
         "nodes": [
           {
@@ -74,15 +87,51 @@
             }
           },
           {
+            "id": "grass",
+            "payload": {
+              "__lazy_json__": "node_attrs/grass.json"
+            }
+          },
+          {
             "id": "heyoka",
             "payload": {
               "__lazy_json__": "node_attrs/heyoka.json"
             }
           },
           {
+            "id": "lighttpd",
+            "payload": {
+              "__lazy_json__": "node_attrs/lighttpd.json"
+            }
+          },
+          {
+            "id": "mapserver",
+            "payload": {
+              "__lazy_json__": "node_attrs/mapserver.json"
+            }
+          },
+          {
+            "id": "mysql-connector-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/mysql-connector-cpp.json"
+            }
+          },
+          {
+            "id": "pygnome",
+            "payload": {
+              "__lazy_json__": "node_attrs/pygnome.json"
+            }
+          },
+          {
             "id": "root",
             "payload": {
               "__lazy_json__": "node_attrs/root.json"
+            }
+          },
+          {
+            "id": "slurm",
+            "payload": {
+              "__lazy_json__": "node_attrs/slurm.json"
             }
           }
         ]
