@@ -2121,10 +2121,6 @@
             "target": "mvapich"
           },
           {
-            "source": "json-c",
-            "target": "ttyd"
-          },
-          {
             "source": "jsoncpp",
             "target": "libprotobuf"
           },
@@ -3166,10 +3162,6 @@
           },
           {
             "source": "libuv",
-            "target": "libwebsockets"
-          },
-          {
-            "source": "libuv",
             "target": "nodejs"
           },
           {
@@ -3183,10 +3175,6 @@
           {
             "source": "libuv",
             "target": "shs-libcxi"
-          },
-          {
-            "source": "libuv",
-            "target": "ttyd"
           },
           {
             "source": "libuv",
@@ -3267,10 +3255,6 @@
           {
             "source": "libwebp",
             "target": "torchvision"
-          },
-          {
-            "source": "libwebsockets",
-            "target": "ttyd"
           },
           {
             "source": "libxcb",
@@ -4314,10 +4298,6 @@
           },
           {
             "source": "openssl",
-            "target": "libwebsockets"
-          },
-          {
-            "source": "openssl",
             "target": "mamba"
           },
           {
@@ -4411,10 +4391,6 @@
           {
             "source": "openssl",
             "target": "tokenizers"
-          },
-          {
-            "source": "openssl",
-            "target": "ttyd"
           },
           {
             "source": "openvino",
@@ -6193,10 +6169,6 @@
             "target": "xgrammar"
           },
           {
-            "source": "ttyd",
-            "target": "vhs"
-          },
-          {
             "source": "tzcode",
             "target": "postgresql"
           },
@@ -7710,10 +7682,6 @@
           },
           {
             "source": "zlib",
-            "target": "ttyd"
-          },
-          {
-            "source": "zlib",
             "target": "util-linux"
           },
           {
@@ -9192,12 +9160,6 @@
             }
           },
           {
-            "id": "libwebsockets",
-            "payload": {
-              "__lazy_json__": "node_attrs/libwebsockets.json"
-            }
-          },
-          {
             "id": "libxcb",
             "payload": {
               "__lazy_json__": "node_attrs/libxcb.json"
@@ -10533,12 +10495,6 @@
             "id": "triton",
             "payload": {
               "__lazy_json__": "node_attrs/triton.json"
-            }
-          },
-          {
-            "id": "ttyd",
-            "payload": {
-              "__lazy_json__": "node_attrs/ttyd.json"
             }
           },
           {
