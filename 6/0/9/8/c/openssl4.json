@@ -54,6 +54,14 @@
         },
         "links": [
           {
+            "source": "libssh2",
+            "target": "aria2"
+          },
+          {
+            "source": "libssh2",
+            "target": "dioxus"
+          },
+          {
             "source": "sigtool",
             "target": "libcups"
           },
@@ -72,6 +80,12 @@
             "id": "activemq-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/activemq-cpp.json"
+            }
+          },
+          {
+            "id": "aria2",
+            "payload": {
+              "__lazy_json__": "node_attrs/aria2.json"
             }
           },
           {
@@ -192,6 +206,12 @@
             "id": "dcmtk",
             "payload": {
               "__lazy_json__": "node_attrs/dcmtk.json"
+            }
+          },
+          {
+            "id": "dioxus",
+            "payload": {
+              "__lazy_json__": "node_attrs/dioxus.json"
             }
           },
           {
