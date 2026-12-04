@@ -53,12 +53,6 @@
             }
           },
           {
-            "id": "libidn2",
-            "payload": {
-              "__lazy_json__": "node_attrs/libidn2.json"
-            }
-          },
-          {
             "id": "metis",
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
@@ -787,6 +781,10 @@
           {
             "source": "automake",
             "target": "ocl-icd"
+          },
+          {
+            "source": "automake",
+            "target": "openpmix"
           },
           {
             "source": "automake",
@@ -9650,6 +9648,10 @@
           },
           {
             "source": "libtool",
+            "target": "openpmix"
+          },
+          {
+            "source": "libtool",
             "target": "p11-kit"
           },
           {
@@ -14798,10 +14800,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "openpmix"
-          },
-          {
-            "source": "pkg-config",
             "target": "openssl"
           },
           {
@@ -15179,6 +15177,10 @@
           {
             "source": "pkgconf",
             "target": "openmpi"
+          },
+          {
+            "source": "pkgconf",
+            "target": "openpmix"
           },
           {
             "source": "pkgconf",
