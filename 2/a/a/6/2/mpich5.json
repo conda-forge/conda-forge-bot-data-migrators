@@ -52,9 +52,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "triqs_hartree_fock",
+            "target": "triqs_ctint"
+          }
+        ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "triqs_ctint",
+            "payload": {
+              "__lazy_json__": "node_attrs/triqs_ctint.json"
+            }
+          },
           {
             "id": "triqs_hartree_fock",
             "payload": {
