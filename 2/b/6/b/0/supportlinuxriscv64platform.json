@@ -47,9 +47,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "cusparselt",
+            "id": "triton",
             "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
+              "__lazy_json__": "node_attrs/triton.json"
+            }
+          },
+          {
+            "id": "ucx-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/ucx-split.json"
             }
           }
         ]
@@ -518,18 +524,6 @@
           },
           {
             "source": "binutils",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "binutils",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "binutils",
-            "target": "libcudss"
-          },
-          {
-            "source": "binutils",
             "target": "llama.cpp"
           },
           {
@@ -595,10 +589,6 @@
           {
             "source": "blas",
             "target": "kaldi"
-          },
-          {
-            "source": "blas",
-            "target": "libmagma"
           },
           {
             "source": "blas",
@@ -822,18 +812,6 @@
           },
           {
             "source": "cctools-and-ld64",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "cctools-and-ld64",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "cctools-and-ld64",
-            "target": "libcudss"
-          },
-          {
-            "source": "cctools-and-ld64",
             "target": "llama.cpp"
           },
           {
@@ -894,10 +872,6 @@
           },
           {
             "source": "clang-compiler-activation",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "clang-compiler-activation",
             "target": "llama.cpp"
           },
           {
@@ -911,18 +885,6 @@
           {
             "source": "clangdev",
             "target": "clang-compiler-activation"
-          },
-          {
-            "source": "clangdev",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "clangdev",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "clangdev",
-            "target": "libcudss"
           },
           {
             "source": "clangdev",
@@ -1029,214 +991,6 @@
             "target": "google-cloud-cpp-core"
           },
           {
-            "source": "cuda-cccl",
-            "target": "cuda-cudart"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "cuda-profiler-api"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "kaldi"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "libcublas"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "libmagma"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "libnvjpeg"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "llama.cpp"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "tensorrt"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "triton"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "ucc"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "ucx-split"
-          },
-          {
-            "source": "cuda-cudart",
-            "target": "vllm"
-          },
-          {
-            "source": "cuda-cuobjdump",
-            "target": "triton"
-          },
-          {
-            "source": "cuda-cupti",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-cupti",
-            "target": "triton"
-          },
-          {
-            "source": "cuda-nvcc-impl",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "cuda-nvcc-impl",
-            "target": "libcublas"
-          },
-          {
-            "source": "cuda-nvcc-impl",
-            "target": "llama.cpp"
-          },
-          {
-            "source": "cuda-nvcc-impl",
-            "target": "tensorrt"
-          },
-          {
-            "source": "cuda-nvcc-impl",
-            "target": "triton"
-          },
-          {
-            "source": "cuda-nvcc",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-nvdisasm",
-            "target": "cuda-cuobjdump"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "ucc"
-          },
-          {
-            "source": "cuda-nvml-dev",
-            "target": "ucx-split"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "cudnn"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "kaldi"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "libcublas"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "libcudss"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "tensorrt"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "vllm"
-          },
-          {
-            "source": "cuda-nvtx",
-            "target": "kaldi"
-          },
-          {
-            "source": "cuda-nvtx",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-nvtx",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-nvtx",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "kaldi"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "libmagma"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "torchaudio"
-          },
-          {
-            "source": "cuda-profiler-api",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cudnn",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cudnn",
-            "target": "torchvision"
-          },
-          {
             "source": "curl",
             "target": "aws-sdk-cpp"
           },
@@ -1291,10 +1045,6 @@
           {
             "source": "curl",
             "target": "r-base"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cyrus-sasl",
@@ -1862,10 +1612,6 @@
           },
           {
             "source": "gendef",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "gendef",
             "target": "llama.cpp"
           },
           {
@@ -1994,14 +1740,6 @@
           },
           {
             "source": "gmp",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "gmp",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "gmp",
             "target": "ffmpeg"
           },
           {
@@ -2011,10 +1749,6 @@
           {
             "source": "gmp",
             "target": "isl"
-          },
-          {
-            "source": "gmp",
-            "target": "libcudss"
           },
           {
             "source": "gmp",
@@ -2342,18 +2076,6 @@
           },
           {
             "source": "isl",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "isl",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "isl",
-            "target": "libcudss"
-          },
-          {
-            "source": "isl",
             "target": "llama.cpp"
           },
           {
@@ -2490,10 +2212,6 @@
           },
           {
             "source": "lapack",
-            "target": "libmagma"
-          },
-          {
-            "source": "lapack",
             "target": "llama.cpp"
           },
           {
@@ -2625,74 +2343,6 @@
             "target": "pyarrow"
           },
           {
-            "source": "libcublas",
-            "target": "cudnn"
-          },
-          {
-            "source": "libcublas",
-            "target": "kaldi"
-          },
-          {
-            "source": "libcublas",
-            "target": "libcudss"
-          },
-          {
-            "source": "libcublas",
-            "target": "libcusolver"
-          },
-          {
-            "source": "libcublas",
-            "target": "libmagma"
-          },
-          {
-            "source": "libcublas",
-            "target": "llama.cpp"
-          },
-          {
-            "source": "libcublas",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcublas",
-            "target": "torchaudio"
-          },
-          {
-            "source": "libcublas",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libcublas",
-            "target": "torchvision"
-          },
-          {
-            "source": "libcublas",
-            "target": "vllm"
-          },
-          {
-            "source": "libcudss",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcufft",
-            "target": "kaldi"
-          },
-          {
-            "source": "libcufft",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcufft",
-            "target": "torchaudio"
-          },
-          {
-            "source": "libcufft",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libcufile",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "libcups",
             "target": "gtk3"
           },
@@ -2705,100 +2355,12 @@
             "target": "qt-webengine"
           },
           {
-            "source": "libcurand",
-            "target": "kaldi"
-          },
-          {
-            "source": "libcurand",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcurand",
-            "target": "torchaudio"
-          },
-          {
-            "source": "libcurand",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libcurand",
-            "target": "vllm"
-          },
-          {
-            "source": "libcusolver",
-            "target": "kaldi"
-          },
-          {
-            "source": "libcusolver",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcusolver",
-            "target": "torchaudio"
-          },
-          {
-            "source": "libcusolver",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libcusolver",
-            "target": "torchvision"
-          },
-          {
-            "source": "libcusolver",
-            "target": "vllm"
-          },
-          {
-            "source": "libcusparse",
-            "target": "kaldi"
-          },
-          {
-            "source": "libcusparse",
-            "target": "libcusolver"
-          },
-          {
-            "source": "libcusparse",
-            "target": "libmagma"
-          },
-          {
-            "source": "libcusparse",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcusparse",
-            "target": "torchaudio"
-          },
-          {
-            "source": "libcusparse",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libcusparse",
-            "target": "torchvision"
-          },
-          {
-            "source": "libcusparse",
-            "target": "vllm"
-          },
-          {
             "source": "libcxx",
             "target": "clang-compiler-activation"
           },
           {
             "source": "libcxx",
             "target": "clangdev"
-          },
-          {
-            "source": "libcxx",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "libcxx",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "libcxx",
-            "target": "libcudss"
           },
           {
             "source": "libcxx",
@@ -3102,14 +2664,6 @@
           },
           {
             "source": "libiconv",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "libiconv",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "libiconv",
             "target": "ffmpeg"
           },
           {
@@ -3123,10 +2677,6 @@
           {
             "source": "libiconv",
             "target": "libass"
-          },
-          {
-            "source": "libiconv",
-            "target": "libcudss"
           },
           {
             "source": "libiconv",
@@ -3261,18 +2811,6 @@
             "target": "opencv"
           },
           {
-            "source": "libmagma",
-            "target": "kaldi"
-          },
-          {
-            "source": "libmagma",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libmagma",
-            "target": "torchcodec"
-          },
-          {
             "source": "libnl",
             "target": "libfabric"
           },
@@ -3295,22 +2833,6 @@
           {
             "source": "libntlm",
             "target": "cyrus-sasl"
-          },
-          {
-            "source": "libnvjitlink",
-            "target": "libcusolver"
-          },
-          {
-            "source": "libnvjitlink",
-            "target": "libcusparse"
-          },
-          {
-            "source": "libnvjpeg",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libnvjpeg",
-            "target": "torchvision"
           },
           {
             "source": "libogg",
@@ -3878,10 +3400,6 @@
           },
           {
             "source": "libxml2",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "libxml2",
             "target": "ffmpeg"
           },
           {
@@ -3983,10 +3501,6 @@
           {
             "source": "llvmdev",
             "target": "clangdev"
-          },
-          {
-            "source": "llvmdev",
-            "target": "cuda-nvcc"
           },
           {
             "source": "llvmdev",
@@ -4138,19 +3652,7 @@
           },
           {
             "source": "mpc",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "mpc",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "mpc",
             "target": "gmpy2"
-          },
-          {
-            "source": "mpc",
-            "target": "libcudss"
           },
           {
             "source": "mpc",
@@ -4198,19 +3700,7 @@
           },
           {
             "source": "mpfr",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "mpfr",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "mpfr",
             "target": "gmpy2"
-          },
-          {
-            "source": "mpfr",
-            "target": "libcudss"
           },
           {
             "source": "mpfr",
@@ -4343,22 +3833,6 @@
           {
             "source": "nanoflann",
             "target": "roboplan"
-          },
-          {
-            "source": "nccl",
-            "target": "libcudss"
-          },
-          {
-            "source": "nccl",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "nccl",
-            "target": "torchcodec"
-          },
-          {
-            "source": "nccl",
-            "target": "ucc"
           },
           {
             "source": "ncurses",
@@ -4506,10 +3980,6 @@
           },
           {
             "source": "numactl",
-            "target": "libcufile"
-          },
-          {
-            "source": "numactl",
             "target": "shs-libcxi"
           },
           {
@@ -4617,18 +4087,6 @@
             "target": "xgrammar"
           },
           {
-            "source": "nvtx-c",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "nvtx-c",
-            "target": "torchcodec"
-          },
-          {
-            "source": "nvtx-c",
-            "target": "vllm"
-          },
-          {
             "source": "ocl-icd",
             "target": "llama.cpp"
           },
@@ -4721,24 +4179,12 @@
             "target": "clangdev"
           },
           {
-            "source": "openmp",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "openmp",
-            "target": "cuda-nvcc-impl"
-          },
-          {
             "source": "openmpi",
             "target": "fftw"
           },
           {
             "source": "openmpi",
             "target": "hdf5"
-          },
-          {
-            "source": "openmpi",
-            "target": "libcudss"
           },
           {
             "source": "openmpi",
@@ -4755,10 +4201,6 @@
           {
             "source": "openmpi",
             "target": "scotch"
-          },
-          {
-            "source": "openmp",
-            "target": "libcudss"
           },
           {
             "source": "openmp",
@@ -6338,10 +5780,6 @@
           },
           {
             "source": "rdma-core",
-            "target": "libcufile"
-          },
-          {
-            "source": "rdma-core",
             "target": "libfabric"
           },
           {
@@ -6951,18 +6389,6 @@
           {
             "source": "winpthreads",
             "target": "clangdev"
-          },
-          {
-            "source": "winpthreads",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "winpthreads",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "winpthreads",
-            "target": "libcudss"
           },
           {
             "source": "winpthreads",
@@ -7978,18 +7404,6 @@
           },
           {
             "source": "zlib",
-            "target": "cuda-nvcc"
-          },
-          {
-            "source": "zlib",
-            "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "zlib",
-            "target": "cudnn"
-          },
-          {
-            "source": "zlib",
             "target": "curl"
           },
           {
@@ -8067,10 +7481,6 @@
           {
             "source": "zlib",
             "target": "libass"
-          },
-          {
-            "source": "zlib",
-            "target": "libcudss"
           },
           {
             "source": "zlib",
@@ -8870,87 +8280,9 @@
             }
           },
           {
-            "id": "cuda-cccl",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-cccl.json"
-            }
-          },
-          {
-            "id": "cuda-cudart",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-cudart.json"
-            }
-          },
-          {
-            "id": "cuda-cuobjdump",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-cuobjdump.json"
-            }
-          },
-          {
-            "id": "cuda-cupti",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-cupti.json"
-            }
-          },
-          {
-            "id": "cuda-nvcc",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvcc.json"
-            }
-          },
-          {
-            "id": "cuda-nvcc-impl",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvcc-impl.json"
-            }
-          },
-          {
-            "id": "cuda-nvdisasm",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvdisasm.json"
-            }
-          },
-          {
-            "id": "cuda-nvml-dev",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvml-dev.json"
-            }
-          },
-          {
-            "id": "cuda-nvrtc",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvrtc.json"
-            }
-          },
-          {
-            "id": "cuda-nvtx",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-nvtx.json"
-            }
-          },
-          {
-            "id": "cuda-profiler-api",
-            "payload": {
-              "__lazy_json__": "node_attrs/cuda-profiler-api.json"
-            }
-          },
-          {
-            "id": "cudnn",
-            "payload": {
-              "__lazy_json__": "node_attrs/cudnn.json"
-            }
-          },
-          {
             "id": "curl",
             "payload": {
               "__lazy_json__": "node_attrs/curl.json"
-            }
-          },
-          {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
             }
           },
           {
@@ -9488,51 +8820,9 @@
             }
           },
           {
-            "id": "libcublas",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcublas.json"
-            }
-          },
-          {
-            "id": "libcudss",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcudss.json"
-            }
-          },
-          {
-            "id": "libcufft",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcufft.json"
-            }
-          },
-          {
-            "id": "libcufile",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcufile.json"
-            }
-          },
-          {
             "id": "libcups",
             "payload": {
               "__lazy_json__": "node_attrs/libcups.json"
-            }
-          },
-          {
-            "id": "libcurand",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcurand.json"
-            }
-          },
-          {
-            "id": "libcusolver",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcusolver.json"
-            }
-          },
-          {
-            "id": "libcusparse",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcusparse.json"
             }
           },
           {
@@ -9698,12 +8988,6 @@
             }
           },
           {
-            "id": "libmagma",
-            "payload": {
-              "__lazy_json__": "node_attrs/libmagma.json"
-            }
-          },
-          {
             "id": "libnl",
             "payload": {
               "__lazy_json__": "node_attrs/libnl.json"
@@ -9713,18 +8997,6 @@
             "id": "libntlm",
             "payload": {
               "__lazy_json__": "node_attrs/libntlm.json"
-            }
-          },
-          {
-            "id": "libnvjitlink",
-            "payload": {
-              "__lazy_json__": "node_attrs/libnvjitlink.json"
-            }
-          },
-          {
-            "id": "libnvjpeg",
-            "payload": {
-              "__lazy_json__": "node_attrs/libnvjpeg.json"
             }
           },
           {
@@ -10190,12 +9462,6 @@
             }
           },
           {
-            "id": "nccl",
-            "payload": {
-              "__lazy_json__": "node_attrs/nccl.json"
-            }
-          },
-          {
             "id": "ncurses",
             "payload": {
               "__lazy_json__": "node_attrs/ncurses.json"
@@ -10259,12 +9525,6 @@
             "id": "numpy",
             "payload": {
               "__lazy_json__": "node_attrs/numpy.json"
-            }
-          },
-          {
-            "id": "nvtx-c",
-            "payload": {
-              "__lazy_json__": "node_attrs/nvtx-c.json"
             }
           },
           {
@@ -11204,12 +10464,6 @@
             }
           },
           {
-            "id": "tensorrt",
-            "payload": {
-              "__lazy_json__": "node_attrs/tensorrt.json"
-            }
-          },
-          {
             "id": "termcolor-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/termcolor-cpp.json"
@@ -11842,13 +11096,6 @@
         "cli11",
         "console_bridge",
         "cpp-expected",
-        "cuda-cccl",
-        "cuda-cupti",
-        "cuda-nvdisasm",
-        "cuda-nvml-dev",
-        "cuda-nvrtc",
-        "cuda-nvtx",
-        "cusparselt",
         "dav1d",
         "double-conversion",
         "eigen",
@@ -11881,8 +11128,6 @@
         "libcap",
         "libconfig",
         "libcrc32c",
-        "libcufft",
-        "libcurand",
         "libcxx",
         "libdate",
         "libde265",
@@ -11897,7 +11142,6 @@
         "libjpeg-turbo",
         "libnl",
         "libntlm",
-        "libnvjitlink",
         "libogg",
         "libopus",
         "libqdldl",
@@ -11924,12 +11168,10 @@
         "mpdecimal",
         "mpg123",
         "nanoflann",
-        "nccl",
         "ninja",
         "nlohmann_json",
         "nspr",
         "numactl",
-        "nvtx-c",
         "octomap",
         "oniguruma",
         "openblas",
