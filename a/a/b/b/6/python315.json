@@ -4359,7 +4359,7 @@
           },
           {
             "source": "backports.zstd",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "backports.zstd",
@@ -8255,7 +8255,7 @@
           },
           {
             "source": "brotli",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "brotli",
@@ -15075,10 +15075,6 @@
           },
           {
             "source": "cython",
-            "target": "pymatgen-core"
-          },
-          {
-            "source": "cython",
             "target": "pymaxflow"
           },
           {
@@ -20111,7 +20107,7 @@
           },
           {
             "source": "gmpy2",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "gmpy2",
@@ -20216,6 +20212,10 @@
           {
             "source": "gmpy2",
             "target": "veerer"
+          },
+          {
+            "source": "gmpy2",
+            "target": "xraylarch"
           },
           {
             "source": "gmpy2",
@@ -26027,6 +26027,10 @@
           },
           {
             "source": "lxml",
+            "target": "mattersim"
+          },
+          {
+            "source": "lxml",
             "target": "mdfreader"
           },
           {
@@ -26119,7 +26123,7 @@
           },
           {
             "source": "lxml",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "lxml",
@@ -26208,6 +26212,10 @@
           {
             "source": "lxml",
             "target": "xmlsec"
+          },
+          {
+            "source": "lxml",
+            "target": "xraylarch"
           },
           {
             "source": "lxml",
@@ -29447,7 +29455,7 @@
           },
           {
             "source": "matplotlib",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "matplotlib",
@@ -40127,10 +40135,6 @@
           },
           {
             "source": "numpy",
-            "target": "pymatgen-core"
-          },
-          {
-            "source": "numpy",
             "target": "pymatnest"
           },
           {
@@ -43519,7 +43523,7 @@
           },
           {
             "source": "orjson",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "orjson",
@@ -44823,7 +44827,7 @@
           },
           {
             "source": "pandas",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "pandas",
@@ -52680,22 +52684,6 @@
           {
             "source": "pymartini",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pymatgen-core",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pymatgen-core",
-            "target": "mattersim"
-          },
-          {
-            "source": "pymatgen-core",
-            "target": "pymatgen"
-          },
-          {
-            "source": "pymatgen-core",
-            "target": "xraylarch"
           },
           {
             "source": "pymatgen",
@@ -63043,7 +63031,7 @@
           },
           {
             "source": "ruamel.yaml.clib",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "ruamel.yaml.clib",
@@ -66903,7 +66891,7 @@
           },
           {
             "source": "scipy",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "scipy",
@@ -69459,7 +69447,7 @@
           },
           {
             "source": "spglib",
-            "target": "pymatgen-core"
+            "target": "pymatgen"
           },
           {
             "source": "spglib",
@@ -69472,6 +69460,10 @@
           {
             "source": "spglib",
             "target": "sovapy"
+          },
+          {
+            "source": "spglib",
+            "target": "xraylarch"
           },
           {
             "source": "spherely",
@@ -78944,10 +78936,6 @@
           {
             "source": "tbb",
             "target": "pymatgen"
-          },
-          {
-            "source": "tbb",
-            "target": "pymatgen-core"
           },
           {
             "source": "tbb",
@@ -102310,12 +102298,6 @@
             "id": "pymatgen",
             "payload": {
               "__lazy_json__": "node_attrs/pymatgen.json"
-            }
-          },
-          {
-            "id": "pymatgen-core",
-            "payload": {
-              "__lazy_json__": "node_attrs/pymatgen-core.json"
             }
           },
           {
