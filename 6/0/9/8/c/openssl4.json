@@ -52,7 +52,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "sigtool",
+            "target": "libcups"
+          },
+          {
+            "source": "sigtool",
+            "target": "libssh"
+          },
+          {
+            "source": "sigtool",
+            "target": "nu_plugin_connectorx"
+          }
+        ],
         "multigraph": false,
         "nodes": [
           {
@@ -314,6 +327,12 @@
             }
           },
           {
+            "id": "libcups",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcups.json"
+            }
+          },
+          {
             "id": "libpcap",
             "payload": {
               "__lazy_json__": "node_attrs/libpcap.json"
@@ -329,6 +348,12 @@
             "id": "libsrtp2",
             "payload": {
               "__lazy_json__": "node_attrs/libsrtp2.json"
+            }
+          },
+          {
+            "id": "libssh",
+            "payload": {
+              "__lazy_json__": "node_attrs/libssh.json"
             }
           },
           {
@@ -443,6 +468,12 @@
             "id": "nghttp2",
             "payload": {
               "__lazy_json__": "node_attrs/nghttp2.json"
+            }
+          },
+          {
+            "id": "nu_plugin_connectorx",
+            "payload": {
+              "__lazy_json__": "node_attrs/nu_plugin_connectorx.json"
             }
           },
           {
