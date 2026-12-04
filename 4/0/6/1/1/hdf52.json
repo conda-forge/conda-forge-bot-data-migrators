@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "lucifer",
+            "payload": {
+              "__lazy_json__": "node_attrs/lucifer.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -142,6 +149,10 @@
           {
             "source": "bmad",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "bmad",
+            "target": "lucifer"
           },
           {
             "source": "bodo",
@@ -513,6 +524,10 @@
           },
           {
             "source": "h5py",
+            "target": "lucifer"
+          },
+          {
+            "source": "h5py",
             "target": "mpas_tools"
           },
           {
@@ -878,6 +893,10 @@
           {
             "source": "libpninexus",
             "target": "pninexus"
+          },
+          {
+            "source": "lucifer",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "lue",
@@ -2430,6 +2449,12 @@
             "id": "sz",
             "payload": {
               "__lazy_json__": "node_attrs/sz.json"
+            }
+          },
+          {
+            "id": "lucifer",
+            "payload": {
+              "__lazy_json__": "node_attrs/lucifer.json"
             }
           }
         ]
