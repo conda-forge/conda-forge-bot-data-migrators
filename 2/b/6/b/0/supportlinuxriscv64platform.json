@@ -51,12 +51,6 @@
             "payload": {
               "__lazy_json__": "node_attrs/aws-c-io.json"
             }
-          },
-          {
-            "id": "grpc-cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/grpc-cpp.json"
-            }
           }
         ]
       }
@@ -3605,14 +3599,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9292,12 +9278,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11118,7 +11098,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
