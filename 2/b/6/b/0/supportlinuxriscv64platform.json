@@ -47,33 +47,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aws-c-event-stream",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-event-stream.json"
-            }
-          },
-          {
-            "id": "aws-c-http",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-http.json"
-            }
-          },
-          {
-            "id": "google-cloud-cpp-core",
-            "payload": {
-              "__lazy_json__": "node_attrs/google-cloud-cpp-core.json"
-            }
-          },
-          {
             "id": "mpich",
             "payload": {
               "__lazy_json__": "node_attrs/mpich.json"
-            }
-          },
-          {
-            "id": "onnx",
-            "payload": {
-              "__lazy_json__": "node_attrs/onnx.json"
             }
           },
           {
@@ -3641,14 +3617,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9324,12 +9292,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11150,7 +11112,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
