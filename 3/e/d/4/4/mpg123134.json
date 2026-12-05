@@ -56,21 +56,21 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "lame",
+            "id": "gstreamer",
             "payload": {
-              "__lazy_json__": "node_attrs/lame.json"
+              "__lazy_json__": "node_attrs/gstreamer.json"
+            }
+          },
+          {
+            "id": "libsndfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsndfile.json"
             }
           },
           {
             "id": "love2d",
             "payload": {
               "__lazy_json__": "node_attrs/love2d.json"
-            }
-          },
-          {
-            "id": "sdl2_mixer",
-            "payload": {
-              "__lazy_json__": "node_attrs/sdl2_mixer.json"
             }
           }
         ]
@@ -285,7 +285,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 2,
+    "pr_limit": 8,
     "top_level": {
       "__set__": true,
       "elements": []
