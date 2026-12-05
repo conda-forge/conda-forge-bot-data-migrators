@@ -54,32 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "aestream",
-            "payload": {
-              "__lazy_json__": "node_attrs/aestream.json"
-            }
-          },
-          {
-            "id": "halide",
-            "payload": {
-              "__lazy_json__": "node_attrs/halide.json"
-            }
-          },
-          {
-            "id": "sentencepiece",
-            "payload": {
-              "__lazy_json__": "node_attrs/sentencepiece.json"
-            }
-          },
-          {
-            "id": "intel-driver-compiler-npu",
-            "payload": {
-              "__lazy_json__": "node_attrs/intel-driver-compiler-npu.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -307,7 +282,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 10,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
