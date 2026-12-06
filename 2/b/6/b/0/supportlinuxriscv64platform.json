@@ -57,6 +57,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/aws-c-mqtt.json"
             }
+          },
+          {
+            "id": "libflac",
+            "payload": {
+              "__lazy_json__": "node_attrs/libflac.json"
+            }
+          },
+          {
+            "id": "libvorbis",
+            "payload": {
+              "__lazy_json__": "node_attrs/libvorbis.json"
+            }
           }
         ]
       }
@@ -3609,14 +3621,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9292,12 +9296,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11117,7 +11115,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
