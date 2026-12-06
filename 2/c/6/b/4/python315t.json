@@ -1,7 +1,7 @@
 {
   "__migrator__": true,
   "args": [
-    "migrator_ts: 1755739500\n__migrator:\n    commit_message: Rebuild for python 3.15 freethreading\n    migration_number: 1\n    operation: key_add\n    primary_key: python\n    ordering:\n        python:\n            - 3.9.* *_cpython\n            - 3.10.* *_cpython\n            - 3.11.* *_cpython\n            - 3.12.* *_cpython\n            - 3.13.* *_cp313\n            - 3.13.* *_cp313t\n            - 3.14.* *_cp314\n            - 3.14.* *_cp314t\n            - 3.15.* *_cp315\n            - 3.15.* *_cp315t   # new entry\n    longterm: true\n    pr_limit: 20\n    max_solver_attempts: 3  # this will make the bot retry \"not solvable\" stuff 12 times\n    exclude:\n        # this shouldn't attempt to modify the python feedstocks\n        - python\n        - pypy3.6\n        - pypy-meta\n        - cross-python\n        - python_abi\n        # abi3 build that can already be installed with 3.15t\n        - hypothesis\n        - maturin\n        # abi3 build that got built manually\n        - pynacl\n        # python is build-only dep\n        - microarch-level\n        # https://github.com/conda-forge/conda-forge-bot/issues/7237\n        - brotli\n    exclude_pinned_pkgs: false\n    # if feedstock already has 3.14t migrator this is redundant, but harmless\n    additional_zip_keys:\n        - is_freethreading\n        - is_abi3\n    wait_for_migrators:\n        - python315\n    # intentionally using the same set of packages as 3.14t, at least to start\n    allowlist_file: free-threaded-314.txt\n\npython:\n- 3.15.* *_cp315t\n# additional entries to add for zip_keys\nis_freethreading:\n- true\nis_python_min:\n- false\nis_abi3:\n- false\n",
+    "migrator_ts: 1755739500\n__migrator:\n    commit_message: Rebuild for python 3.15 freethreading\n    migration_number: 1\n    operation: key_add\n    primary_key: python\n    ordering:\n        python:\n            - 3.9.* *_cpython\n            - 3.10.* *_cpython\n            - 3.11.* *_cpython\n            - 3.12.* *_cpython\n            - 3.13.* *_cp313\n            - 3.13.* *_cp313t\n            - 3.14.* *_cp314\n            - 3.14.* *_cp314t\n            - 3.15.* *_cp315\n            - 3.15.* *_cp315t   # new entry\n    longterm: true\n    pr_limit: 20\n    max_solver_attempts: 3  # this will make the bot retry \"not solvable\" stuff 12 times\n    exclude:\n        # this shouldn't attempt to modify the python feedstocks\n        - python\n        - pypy3.6\n        - pypy-meta\n        - cross-python\n        - python_abi\n        # abi3 build that can already be installed with 3.15t\n        - hypothesis\n        - maturin\n        # abi3 build that got built manually\n        - pynacl\n        # python is build-only dep\n        - microarch-level\n        # https://github.com/conda-forge/conda-forge-bot/issues/7237\n        - brotli\n        # https://github.com/conda-forge/conda-forge-bot/issues/7339\n        - scipy\n    exclude_pinned_pkgs: false\n    # if feedstock already has 3.14t migrator this is redundant, but harmless\n    additional_zip_keys:\n        - is_freethreading\n        - is_abi3\n    wait_for_migrators:\n        - python315\n    # intentionally using the same set of packages as 3.14t, at least to start\n    allowlist_file: free-threaded-314.txt\n\npython:\n- 3.15.* *_cp315t\n# additional entries to add for zip_keys\nis_freethreading:\n- true\nis_python_min:\n- false\nis_abi3:\n- false\n",
     "python315t"
   ],
   "class": "MigrationYaml",
@@ -55,16 +55,7 @@
             ]
           }
         },
-        "links": [
-          {
-            "source": "scipy",
-            "target": "astra-toolbox"
-          },
-          {
-            "source": "scipy",
-            "target": "lal"
-          }
-        ],
+        "links": [],
         "multigraph": false,
         "nodes": [
           {
@@ -77,12 +68,6 @@
             "id": "lal",
             "payload": {
               "__lazy_json__": "node_attrs/lal.json"
-            }
-          },
-          {
-            "id": "scipy",
-            "payload": {
-              "__lazy_json__": "node_attrs/scipy.json"
             }
           },
           {
@@ -104,7 +89,8 @@
       "maturin",
       "pynacl",
       "microarch-level",
-      "brotli"
+      "brotli",
+      "scipy"
     ],
     "exclude_pinned_pkgs": false,
     "force_pr_after_solver_attempts": 10,
@@ -499,7 +485,15 @@
           },
           {
             "source": "backports.zstd",
+            "target": "abess"
+          },
+          {
+            "source": "backports.zstd",
             "target": "antio"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "anuga"
           },
           {
             "source": "backports.zstd",
@@ -515,7 +509,31 @@
           },
           {
             "source": "backports.zstd",
+            "target": "astra-toolbox"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "batoid"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "bilby.cython"
+          },
+          {
+            "source": "backports.zstd",
             "target": "breezy"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "brian2"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "cached_interpolate"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "capytaine"
           },
           {
             "source": "backports.zstd",
@@ -524,6 +542,10 @@
           {
             "source": "backports.zstd",
             "target": "cftime"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "clarabel"
           },
           {
             "source": "backports.zstd",
@@ -543,11 +565,55 @@
           },
           {
             "source": "backports.zstd",
+            "target": "coremltools"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "cpnest"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "cvxpy"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "cylp"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "cyrk"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "danish"
+          },
+          {
+            "source": "backports.zstd",
             "target": "dclab"
           },
           {
             "source": "backports.zstd",
+            "target": "dftd3-python"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "dipy"
+          },
+          {
+            "source": "backports.zstd",
             "target": "discretize"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "dscribe"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "dtaidistance"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "dtw-python"
           },
           {
             "source": "backports.zstd",
@@ -560,6 +626,10 @@
           {
             "source": "backports.zstd",
             "target": "fastar"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "fdasrsf"
           },
           {
             "source": "backports.zstd",
@@ -579,11 +649,23 @@
           },
           {
             "source": "backports.zstd",
+            "target": "galsim"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "gammapy"
+          },
+          {
+            "source": "backports.zstd",
             "target": "geoana"
           },
           {
             "source": "backports.zstd",
             "target": "geventhttpclient"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "glum"
           },
           {
             "source": "backports.zstd",
@@ -595,7 +677,19 @@
           },
           {
             "source": "backports.zstd",
+            "target": "healpy"
+          },
+          {
+            "source": "backports.zstd",
             "target": "hf-xet"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "jax-finufft"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "jaxlib"
           },
           {
             "source": "backports.zstd",
@@ -603,7 +697,19 @@
           },
           {
             "source": "backports.zstd",
+            "target": "lal"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "lalburst"
+          },
+          {
+            "source": "backports.zstd",
             "target": "lalinference"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "lalpulsar"
           },
           {
             "source": "backports.zstd",
@@ -619,11 +725,31 @@
           },
           {
             "source": "backports.zstd",
+            "target": "matid"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "minorminer"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "mkl_fft"
+          },
+          {
+            "source": "backports.zstd",
             "target": "mne-lsl"
           },
           {
             "source": "backports.zstd",
             "target": "msal_extensions"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "mujoco"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "ndsplines"
           },
           {
             "source": "backports.zstd",
@@ -635,7 +761,15 @@
           },
           {
             "source": "backports.zstd",
+            "target": "numba"
+          },
+          {
+            "source": "backports.zstd",
             "target": "numcodecs"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "odrpack"
           },
           {
             "source": "backports.zstd",
@@ -651,7 +785,19 @@
           },
           {
             "source": "backports.zstd",
+            "target": "opentsne"
+          },
+          {
+            "source": "backports.zstd",
             "target": "orange3"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "orange3-associate"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "osqp"
           },
           {
             "source": "backports.zstd",
@@ -671,11 +817,23 @@
           },
           {
             "source": "backports.zstd",
+            "target": "pot"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "potpourri3d"
+          },
+          {
+            "source": "backports.zstd",
             "target": "primp"
           },
           {
             "source": "backports.zstd",
             "target": "py-rattler"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "pyafv"
           },
           {
             "source": "backports.zstd",
@@ -687,6 +845,10 @@
           },
           {
             "source": "backports.zstd",
+            "target": "pycalphad"
+          },
+          {
+            "source": "backports.zstd",
             "target": "pyepr"
           },
           {
@@ -695,7 +857,19 @@
           },
           {
             "source": "backports.zstd",
+            "target": "pyfai"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "pyg4ometry"
+          },
+          {
+            "source": "backports.zstd",
             "target": "pygame-ce"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "pylablib"
           },
           {
             "source": "backports.zstd",
@@ -719,7 +893,15 @@
           },
           {
             "source": "backports.zstd",
+            "target": "pysolid"
+          },
+          {
+            "source": "backports.zstd",
             "target": "python-box"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "python-geotiepoints"
           },
           {
             "source": "backports.zstd",
@@ -732,6 +914,18 @@
           {
             "source": "backports.zstd",
             "target": "pyzmq"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "qdldl-python"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "qpoint"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "randomgen"
           },
           {
             "source": "backports.zstd",
@@ -755,6 +949,14 @@
           },
           {
             "source": "backports.zstd",
+            "target": "ripser"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "robust-laplacian"
+          },
+          {
+            "source": "backports.zstd",
             "target": "rosettasciio"
           },
           {
@@ -767,11 +969,27 @@
           },
           {
             "source": "backports.zstd",
+            "target": "scikit-digital-health"
+          },
+          {
+            "source": "backports.zstd",
             "target": "scikit-image"
           },
           {
             "source": "backports.zstd",
-            "target": "scipy"
+            "target": "scikit-learn"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "scikit-surprise"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "scipp"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "scs"
           },
           {
             "source": "backports.zstd",
@@ -780,6 +998,22 @@
           {
             "source": "backports.zstd",
             "target": "silx"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "sisl"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "statsmodels"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "tabmat"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "tblite-python"
           },
           {
             "source": "backports.zstd",
@@ -800,6 +1034,10 @@
           {
             "source": "backports.zstd",
             "target": "torchvision"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "triton"
           },
           {
             "source": "backports.zstd",
@@ -855,7 +1093,51 @@
           },
           {
             "source": "bcrypt",
+            "target": "abess"
+          },
+          {
+            "source": "bcrypt",
+            "target": "anuga"
+          },
+          {
+            "source": "bcrypt",
+            "target": "apache-beam"
+          },
+          {
+            "source": "bcrypt",
+            "target": "astra-toolbox"
+          },
+          {
+            "source": "bcrypt",
             "target": "autobahn"
+          },
+          {
+            "source": "bcrypt",
+            "target": "batoid"
+          },
+          {
+            "source": "bcrypt",
+            "target": "bilby.cython"
+          },
+          {
+            "source": "bcrypt",
+            "target": "brian2"
+          },
+          {
+            "source": "bcrypt",
+            "target": "cached_interpolate"
+          },
+          {
+            "source": "bcrypt",
+            "target": "capytaine"
+          },
+          {
+            "source": "bcrypt",
+            "target": "catboost"
+          },
+          {
+            "source": "bcrypt",
+            "target": "clarabel"
           },
           {
             "source": "bcrypt",
@@ -863,7 +1145,119 @@
           },
           {
             "source": "bcrypt",
+            "target": "coremltools"
+          },
+          {
+            "source": "bcrypt",
+            "target": "cpnest"
+          },
+          {
+            "source": "bcrypt",
+            "target": "cvxpy"
+          },
+          {
+            "source": "bcrypt",
+            "target": "cylp"
+          },
+          {
+            "source": "bcrypt",
+            "target": "cyrk"
+          },
+          {
+            "source": "bcrypt",
+            "target": "danish"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dclab"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dftd3-python"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dipy"
+          },
+          {
+            "source": "bcrypt",
+            "target": "discretize"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dscribe"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dtaidistance"
+          },
+          {
+            "source": "bcrypt",
+            "target": "dtw-python"
+          },
+          {
+            "source": "bcrypt",
             "target": "dulwich"
+          },
+          {
+            "source": "bcrypt",
+            "target": "fdasrsf"
+          },
+          {
+            "source": "bcrypt",
+            "target": "fluidfft"
+          },
+          {
+            "source": "bcrypt",
+            "target": "fluidimage"
+          },
+          {
+            "source": "bcrypt",
+            "target": "fluidsim"
+          },
+          {
+            "source": "bcrypt",
+            "target": "galsim"
+          },
+          {
+            "source": "bcrypt",
+            "target": "gammapy"
+          },
+          {
+            "source": "bcrypt",
+            "target": "geoana"
+          },
+          {
+            "source": "bcrypt",
+            "target": "glum"
+          },
+          {
+            "source": "bcrypt",
+            "target": "gridmarthe"
+          },
+          {
+            "source": "bcrypt",
+            "target": "gymnasium"
+          },
+          {
+            "source": "bcrypt",
+            "target": "healpy"
+          },
+          {
+            "source": "bcrypt",
+            "target": "jax-finufft"
+          },
+          {
+            "source": "bcrypt",
+            "target": "jaxlib"
+          },
+          {
+            "source": "bcrypt",
+            "target": "lal"
+          },
+          {
+            "source": "bcrypt",
+            "target": "lalburst"
           },
           {
             "source": "bcrypt",
@@ -871,7 +1265,27 @@
           },
           {
             "source": "bcrypt",
+            "target": "lalpulsar"
+          },
+          {
+            "source": "bcrypt",
             "target": "lalsimulation"
+          },
+          {
+            "source": "bcrypt",
+            "target": "light-curve-python"
+          },
+          {
+            "source": "bcrypt",
+            "target": "matid"
+          },
+          {
+            "source": "bcrypt",
+            "target": "minorminer"
+          },
+          {
+            "source": "bcrypt",
+            "target": "mkl_fft"
           },
           {
             "source": "bcrypt",
@@ -879,7 +1293,55 @@
           },
           {
             "source": "bcrypt",
+            "target": "mujoco"
+          },
+          {
+            "source": "bcrypt",
+            "target": "ndsplines"
+          },
+          {
+            "source": "bcrypt",
+            "target": "numba"
+          },
+          {
+            "source": "bcrypt",
+            "target": "odrpack"
+          },
+          {
+            "source": "bcrypt",
+            "target": "opentsne"
+          },
+          {
+            "source": "bcrypt",
+            "target": "orange3"
+          },
+          {
+            "source": "bcrypt",
+            "target": "orange3-associate"
+          },
+          {
+            "source": "bcrypt",
+            "target": "osqp"
+          },
+          {
+            "source": "bcrypt",
             "target": "phasorpy"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pot"
+          },
+          {
+            "source": "bcrypt",
+            "target": "potpourri3d"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pyafv"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pyarrow"
           },
           {
             "source": "bcrypt",
@@ -887,7 +1349,23 @@
           },
           {
             "source": "bcrypt",
+            "target": "pycalphad"
+          },
+          {
+            "source": "bcrypt",
             "target": "pyepr"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pyfai"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pyg4ometry"
+          },
+          {
+            "source": "bcrypt",
+            "target": "pylablib"
           },
           {
             "source": "bcrypt",
@@ -895,7 +1373,35 @@
           },
           {
             "source": "bcrypt",
+            "target": "pysolid"
+          },
+          {
+            "source": "bcrypt",
+            "target": "python-geotiepoints"
+          },
+          {
+            "source": "bcrypt",
+            "target": "qdldl-python"
+          },
+          {
+            "source": "bcrypt",
+            "target": "qpoint"
+          },
+          {
+            "source": "bcrypt",
+            "target": "randomgen"
+          },
+          {
+            "source": "bcrypt",
             "target": "ray-packages"
+          },
+          {
+            "source": "bcrypt",
+            "target": "ripser"
+          },
+          {
+            "source": "bcrypt",
+            "target": "robust-laplacian"
           },
           {
             "source": "bcrypt",
@@ -903,11 +1409,31 @@
           },
           {
             "source": "bcrypt",
+            "target": "scikit-digital-health"
+          },
+          {
+            "source": "bcrypt",
             "target": "scikit-image"
           },
           {
             "source": "bcrypt",
-            "target": "scipy"
+            "target": "scikit-learn"
+          },
+          {
+            "source": "bcrypt",
+            "target": "scikit-surprise"
+          },
+          {
+            "source": "bcrypt",
+            "target": "scipp"
+          },
+          {
+            "source": "bcrypt",
+            "target": "scs"
+          },
+          {
+            "source": "bcrypt",
+            "target": "shap"
           },
           {
             "source": "bcrypt",
@@ -915,7 +1441,35 @@
           },
           {
             "source": "bcrypt",
+            "target": "sisl"
+          },
+          {
+            "source": "bcrypt",
+            "target": "statsmodels"
+          },
+          {
+            "source": "bcrypt",
+            "target": "tabmat"
+          },
+          {
+            "source": "bcrypt",
+            "target": "tblite-python"
+          },
+          {
+            "source": "bcrypt",
             "target": "torchaudio"
+          },
+          {
+            "source": "bcrypt",
+            "target": "torchvision"
+          },
+          {
+            "source": "bcrypt",
+            "target": "triton"
+          },
+          {
+            "source": "bcrypt",
+            "target": "wisdem"
           },
           {
             "source": "beancount",
@@ -1159,7 +1713,15 @@
           },
           {
             "source": "cffi",
+            "target": "abess"
+          },
+          {
+            "source": "cffi",
             "target": "aiohttp"
+          },
+          {
+            "source": "cffi",
+            "target": "anuga"
           },
           {
             "source": "cffi",
@@ -1171,11 +1733,39 @@
           },
           {
             "source": "cffi",
+            "target": "astra-toolbox"
+          },
+          {
+            "source": "cffi",
             "target": "autobahn"
           },
           {
             "source": "cffi",
+            "target": "batoid"
+          },
+          {
+            "source": "cffi",
+            "target": "bilby.cython"
+          },
+          {
+            "source": "cffi",
+            "target": "brian2"
+          },
+          {
+            "source": "cffi",
             "target": "brotlicffi"
+          },
+          {
+            "source": "cffi",
+            "target": "cached_interpolate"
+          },
+          {
+            "source": "cffi",
+            "target": "capytaine"
+          },
+          {
+            "source": "cffi",
+            "target": "catboost"
           },
           {
             "source": "cffi",
@@ -1191,11 +1781,59 @@
           },
           {
             "source": "cffi",
+            "target": "coremltools"
+          },
+          {
+            "source": "cffi",
+            "target": "cpnest"
+          },
+          {
+            "source": "cffi",
             "target": "curl-cffi"
           },
           {
             "source": "cffi",
+            "target": "cvxpy"
+          },
+          {
+            "source": "cffi",
+            "target": "cylp"
+          },
+          {
+            "source": "cffi",
+            "target": "cyrk"
+          },
+          {
+            "source": "cffi",
+            "target": "danish"
+          },
+          {
+            "source": "cffi",
+            "target": "dclab"
+          },
+          {
+            "source": "cffi",
             "target": "dftd3-python"
+          },
+          {
+            "source": "cffi",
+            "target": "dipy"
+          },
+          {
+            "source": "cffi",
+            "target": "discretize"
+          },
+          {
+            "source": "cffi",
+            "target": "dscribe"
+          },
+          {
+            "source": "cffi",
+            "target": "dtaidistance"
+          },
+          {
+            "source": "cffi",
+            "target": "dtw-python"
           },
           {
             "source": "cffi",
@@ -1207,7 +1845,15 @@
           },
           {
             "source": "cffi",
+            "target": "fluidfft"
+          },
+          {
+            "source": "cffi",
             "target": "fluidimage"
+          },
+          {
+            "source": "cffi",
+            "target": "fluidsim"
           },
           {
             "source": "cffi",
@@ -1215,7 +1861,51 @@
           },
           {
             "source": "cffi",
+            "target": "galsim"
+          },
+          {
+            "source": "cffi",
+            "target": "gammapy"
+          },
+          {
+            "source": "cffi",
+            "target": "geoana"
+          },
+          {
+            "source": "cffi",
             "target": "gevent"
+          },
+          {
+            "source": "cffi",
+            "target": "glum"
+          },
+          {
+            "source": "cffi",
+            "target": "gridmarthe"
+          },
+          {
+            "source": "cffi",
+            "target": "gymnasium"
+          },
+          {
+            "source": "cffi",
+            "target": "healpy"
+          },
+          {
+            "source": "cffi",
+            "target": "jax-finufft"
+          },
+          {
+            "source": "cffi",
+            "target": "jaxlib"
+          },
+          {
+            "source": "cffi",
+            "target": "lal"
+          },
+          {
+            "source": "cffi",
+            "target": "lalburst"
           },
           {
             "source": "cffi",
@@ -1223,11 +1913,31 @@
           },
           {
             "source": "cffi",
+            "target": "lalpulsar"
+          },
+          {
+            "source": "cffi",
             "target": "lalsimulation"
           },
           {
             "source": "cffi",
+            "target": "light-curve-python"
+          },
+          {
+            "source": "cffi",
             "target": "lsstdesc.coord"
+          },
+          {
+            "source": "cffi",
+            "target": "matid"
+          },
+          {
+            "source": "cffi",
+            "target": "minorminer"
+          },
+          {
+            "source": "cffi",
+            "target": "mkl_fft"
           },
           {
             "source": "cffi",
@@ -1239,11 +1949,27 @@
           },
           {
             "source": "cffi",
+            "target": "mujoco"
+          },
+          {
+            "source": "cffi",
+            "target": "ndsplines"
+          },
+          {
+            "source": "cffi",
             "target": "numba"
           },
           {
             "source": "cffi",
+            "target": "odrpack"
+          },
+          {
+            "source": "cffi",
             "target": "opening-hours-py"
+          },
+          {
+            "source": "cffi",
+            "target": "opentsne"
           },
           {
             "source": "cffi",
@@ -1255,7 +1981,27 @@
           },
           {
             "source": "cffi",
+            "target": "orange3-associate"
+          },
+          {
+            "source": "cffi",
+            "target": "osqp"
+          },
+          {
+            "source": "cffi",
             "target": "phasorpy"
+          },
+          {
+            "source": "cffi",
+            "target": "pot"
+          },
+          {
+            "source": "cffi",
+            "target": "potpourri3d"
+          },
+          {
+            "source": "cffi",
+            "target": "pyafv"
           },
           {
             "source": "cffi",
@@ -1267,6 +2013,10 @@
           },
           {
             "source": "cffi",
+            "target": "pycalphad"
+          },
+          {
+            "source": "cffi",
             "target": "pycares"
           },
           {
@@ -1275,11 +2025,23 @@
           },
           {
             "source": "cffi",
+            "target": "pyfai"
+          },
+          {
+            "source": "cffi",
+            "target": "pyg4ometry"
+          },
+          {
+            "source": "cffi",
             "target": "pygit2"
           },
           {
             "source": "cffi",
             "target": "pykrb5"
+          },
+          {
+            "source": "cffi",
+            "target": "pylablib"
           },
           {
             "source": "cffi",
@@ -1295,11 +2057,31 @@
           },
           {
             "source": "cffi",
+            "target": "pysolid"
+          },
+          {
+            "source": "cffi",
             "target": "python-box"
           },
           {
             "source": "cffi",
+            "target": "python-geotiepoints"
+          },
+          {
+            "source": "cffi",
             "target": "python-suitesparse-graphblas"
+          },
+          {
+            "source": "cffi",
+            "target": "qdldl-python"
+          },
+          {
+            "source": "cffi",
+            "target": "qpoint"
+          },
+          {
+            "source": "cffi",
+            "target": "randomgen"
           },
           {
             "source": "cffi",
@@ -1311,6 +2093,14 @@
           },
           {
             "source": "cffi",
+            "target": "ripser"
+          },
+          {
+            "source": "cffi",
+            "target": "robust-laplacian"
+          },
+          {
+            "source": "cffi",
             "target": "rosettasciio"
           },
           {
@@ -1319,11 +2109,23 @@
           },
           {
             "source": "cffi",
+            "target": "scikit-digital-health"
+          },
+          {
+            "source": "cffi",
             "target": "scikit-image"
           },
           {
             "source": "cffi",
-            "target": "scipy"
+            "target": "scikit-learn"
+          },
+          {
+            "source": "cffi",
+            "target": "scikit-surprise"
+          },
+          {
+            "source": "cffi",
+            "target": "scipp"
           },
           {
             "source": "cffi",
@@ -1331,11 +2133,31 @@
           },
           {
             "source": "cffi",
+            "target": "scs"
+          },
+          {
+            "source": "cffi",
+            "target": "shap"
+          },
+          {
+            "source": "cffi",
             "target": "silx"
           },
           {
             "source": "cffi",
+            "target": "sisl"
+          },
+          {
+            "source": "cffi",
             "target": "snowflake-connector-python"
+          },
+          {
+            "source": "cffi",
+            "target": "statsmodels"
+          },
+          {
+            "source": "cffi",
+            "target": "tabmat"
           },
           {
             "source": "cffi",
@@ -1347,11 +2169,23 @@
           },
           {
             "source": "cffi",
+            "target": "torchvision"
+          },
+          {
+            "source": "cffi",
+            "target": "triton"
+          },
+          {
+            "source": "cffi",
             "target": "unicorn-binance-rest-api"
           },
           {
             "source": "cffi",
             "target": "websockets"
+          },
+          {
+            "source": "cffi",
+            "target": "wisdem"
           },
           {
             "source": "cffi",
@@ -2524,10 +3358,6 @@
           {
             "source": "cython",
             "target": "scikit-surprise"
-          },
-          {
-            "source": "cython",
-            "target": "scipy"
           },
           {
             "source": "cython",
@@ -6043,10 +6873,6 @@
           },
           {
             "source": "numpy",
-            "target": "scipy"
-          },
-          {
-            "source": "numpy",
             "target": "scs"
           },
           {
@@ -6136,6 +6962,10 @@
           {
             "source": "numpy",
             "target": "transformations"
+          },
+          {
+            "source": "numpy",
+            "target": "triton"
           },
           {
             "source": "numpy",
@@ -8267,7 +9097,191 @@
           },
           {
             "source": "python-xxhash",
+            "target": "abess"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "anuga"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "apache-beam"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "astra-toolbox"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "batoid"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "bilby.cython"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "brian2"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "cached_interpolate"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "capytaine"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "catboost"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "clarabel"
+          },
+          {
+            "source": "python-xxhash",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "coremltools"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "cpnest"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "cvxpy"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "cylp"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "cyrk"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "danish"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dclab"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dftd3-python"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dipy"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "discretize"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dscribe"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dtaidistance"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "dtw-python"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "fdasrsf"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "fluidfft"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "fluidimage"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "fluidsim"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "galsim"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "gammapy"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "geoana"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "glum"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "gridmarthe"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "gymnasium"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "healpy"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "jax-finufft"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "jaxlib"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "lal"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "lalburst"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "lalinference"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "lalpulsar"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "lalsimulation"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "light-curve-python"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "matid"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "minorminer"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "mkl_fft"
           },
           {
             "source": "python-xxhash",
@@ -8275,7 +9289,55 @@
           },
           {
             "source": "python-xxhash",
+            "target": "mujoco"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "ndsplines"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "numba"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "odrpack"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "opentsne"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "orange3"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "orange3-associate"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "osqp"
+          },
+          {
+            "source": "python-xxhash",
             "target": "phasorpy"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pot"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "potpourri3d"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pyafv"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pyarrow"
           },
           {
             "source": "python-xxhash",
@@ -8283,7 +9345,23 @@
           },
           {
             "source": "python-xxhash",
+            "target": "pycalphad"
+          },
+          {
+            "source": "python-xxhash",
             "target": "pyepr"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pyfai"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pyg4ometry"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "pylablib"
           },
           {
             "source": "python-xxhash",
@@ -8291,7 +9369,43 @@
           },
           {
             "source": "python-xxhash",
+            "target": "pysolid"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "python-geotiepoints"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "qdldl-python"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "qpoint"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "randomgen"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "ray-packages"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "ripser"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "robust-laplacian"
+          },
+          {
+            "source": "python-xxhash",
             "target": "rosettasciio"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "scikit-digital-health"
           },
           {
             "source": "python-xxhash",
@@ -8299,11 +9413,43 @@
           },
           {
             "source": "python-xxhash",
-            "target": "scipy"
+            "target": "scikit-learn"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "scikit-surprise"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "scipp"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "scs"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "shap"
           },
           {
             "source": "python-xxhash",
             "target": "silx"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "sisl"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "statsmodels"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "tabmat"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "tblite-python"
           },
           {
             "source": "python-xxhash",
@@ -8312,6 +9458,18 @@
           {
             "source": "python-xxhash",
             "target": "torchaudio"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "torchvision"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "triton"
+          },
+          {
+            "source": "python-xxhash",
+            "target": "wisdem"
           },
           {
             "source": "python-zlib-ng",
@@ -9328,370 +10486,6 @@
           {
             "source": "scipp",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "scipy",
-            "target": "abess"
-          },
-          {
-            "source": "scipy",
-            "target": "anuga"
-          },
-          {
-            "source": "scipy",
-            "target": "apache-beam"
-          },
-          {
-            "source": "scipy",
-            "target": "astra-toolbox"
-          },
-          {
-            "source": "scipy",
-            "target": "batoid"
-          },
-          {
-            "source": "scipy",
-            "target": "bilby.cython"
-          },
-          {
-            "source": "scipy",
-            "target": "brian2"
-          },
-          {
-            "source": "scipy",
-            "target": "cached_interpolate"
-          },
-          {
-            "source": "scipy",
-            "target": "capytaine"
-          },
-          {
-            "source": "scipy",
-            "target": "catboost"
-          },
-          {
-            "source": "scipy",
-            "target": "clarabel"
-          },
-          {
-            "source": "scipy",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "scipy",
-            "target": "coremltools"
-          },
-          {
-            "source": "scipy",
-            "target": "cpnest"
-          },
-          {
-            "source": "scipy",
-            "target": "cvxpy"
-          },
-          {
-            "source": "scipy",
-            "target": "cylp"
-          },
-          {
-            "source": "scipy",
-            "target": "cyrk"
-          },
-          {
-            "source": "scipy",
-            "target": "danish"
-          },
-          {
-            "source": "scipy",
-            "target": "dclab"
-          },
-          {
-            "source": "scipy",
-            "target": "dftd3-python"
-          },
-          {
-            "source": "scipy",
-            "target": "dipy"
-          },
-          {
-            "source": "scipy",
-            "target": "discretize"
-          },
-          {
-            "source": "scipy",
-            "target": "dscribe"
-          },
-          {
-            "source": "scipy",
-            "target": "dtaidistance"
-          },
-          {
-            "source": "scipy",
-            "target": "dtw-python"
-          },
-          {
-            "source": "scipy",
-            "target": "fdasrsf"
-          },
-          {
-            "source": "scipy",
-            "target": "fluidfft"
-          },
-          {
-            "source": "scipy",
-            "target": "fluidimage"
-          },
-          {
-            "source": "scipy",
-            "target": "fluidsim"
-          },
-          {
-            "source": "scipy",
-            "target": "galsim"
-          },
-          {
-            "source": "scipy",
-            "target": "gammapy"
-          },
-          {
-            "source": "scipy",
-            "target": "geoana"
-          },
-          {
-            "source": "scipy",
-            "target": "glum"
-          },
-          {
-            "source": "scipy",
-            "target": "gridmarthe"
-          },
-          {
-            "source": "scipy",
-            "target": "gymnasium"
-          },
-          {
-            "source": "scipy",
-            "target": "healpy"
-          },
-          {
-            "source": "scipy",
-            "target": "jax-finufft"
-          },
-          {
-            "source": "scipy",
-            "target": "jaxlib"
-          },
-          {
-            "source": "scipy",
-            "target": "lal"
-          },
-          {
-            "source": "scipy",
-            "target": "lalburst"
-          },
-          {
-            "source": "scipy",
-            "target": "lalinference"
-          },
-          {
-            "source": "scipy",
-            "target": "lalpulsar"
-          },
-          {
-            "source": "scipy",
-            "target": "lalsimulation"
-          },
-          {
-            "source": "scipy",
-            "target": "light-curve-python"
-          },
-          {
-            "source": "scipy",
-            "target": "matid"
-          },
-          {
-            "source": "scipy",
-            "target": "minorminer"
-          },
-          {
-            "source": "scipy",
-            "target": "mkl_fft"
-          },
-          {
-            "source": "scipy",
-            "target": "mne-lsl"
-          },
-          {
-            "source": "scipy",
-            "target": "mujoco"
-          },
-          {
-            "source": "scipy",
-            "target": "ndsplines"
-          },
-          {
-            "source": "scipy",
-            "target": "numba"
-          },
-          {
-            "source": "scipy",
-            "target": "odrpack"
-          },
-          {
-            "source": "scipy",
-            "target": "opentsne"
-          },
-          {
-            "source": "scipy",
-            "target": "orange3"
-          },
-          {
-            "source": "scipy",
-            "target": "orange3-associate"
-          },
-          {
-            "source": "scipy",
-            "target": "osqp"
-          },
-          {
-            "source": "scipy",
-            "target": "phasorpy"
-          },
-          {
-            "source": "scipy",
-            "target": "pot"
-          },
-          {
-            "source": "scipy",
-            "target": "potpourri3d"
-          },
-          {
-            "source": "scipy",
-            "target": "pyafv"
-          },
-          {
-            "source": "scipy",
-            "target": "pyarrow"
-          },
-          {
-            "source": "scipy",
-            "target": "pyart_mch"
-          },
-          {
-            "source": "scipy",
-            "target": "pycalphad"
-          },
-          {
-            "source": "scipy",
-            "target": "pyfai"
-          },
-          {
-            "source": "scipy",
-            "target": "pyg4ometry"
-          },
-          {
-            "source": "scipy",
-            "target": "pylablib"
-          },
-          {
-            "source": "scipy",
-            "target": "pyshtools"
-          },
-          {
-            "source": "scipy",
-            "target": "pysolid"
-          },
-          {
-            "source": "scipy",
-            "target": "python-geotiepoints"
-          },
-          {
-            "source": "scipy",
-            "target": "qdldl-python"
-          },
-          {
-            "source": "scipy",
-            "target": "qpoint"
-          },
-          {
-            "source": "scipy",
-            "target": "randomgen"
-          },
-          {
-            "source": "scipy",
-            "target": "ray-packages"
-          },
-          {
-            "source": "scipy",
-            "target": "ripser"
-          },
-          {
-            "source": "scipy",
-            "target": "robust-laplacian"
-          },
-          {
-            "source": "scipy",
-            "target": "scikit-digital-health"
-          },
-          {
-            "source": "scipy",
-            "target": "scikit-image"
-          },
-          {
-            "source": "scipy",
-            "target": "scikit-learn"
-          },
-          {
-            "source": "scipy",
-            "target": "scikit-surprise"
-          },
-          {
-            "source": "scipy",
-            "target": "scipp"
-          },
-          {
-            "source": "scipy",
-            "target": "scs"
-          },
-          {
-            "source": "scipy",
-            "target": "shap"
-          },
-          {
-            "source": "scipy",
-            "target": "silx"
-          },
-          {
-            "source": "scipy",
-            "target": "sisl"
-          },
-          {
-            "source": "scipy",
-            "target": "statsmodels"
-          },
-          {
-            "source": "scipy",
-            "target": "tabmat"
-          },
-          {
-            "source": "scipy",
-            "target": "tblite-python"
-          },
-          {
-            "source": "scipy",
-            "target": "torchaudio"
-          },
-          {
-            "source": "scipy",
-            "target": "torchvision"
-          },
-          {
-            "source": "scipy",
-            "target": "triton"
-          },
-          {
-            "source": "scipy",
-            "target": "wisdem"
           },
           {
             "source": "scons",
@@ -12164,10 +12958,6 @@
           {
             "source": "tbb",
             "target": "scipp"
-          },
-          {
-            "source": "tbb",
-            "target": "scipy"
           },
           {
             "source": "tbb",
@@ -16974,12 +17764,6 @@
             "id": "scipp",
             "payload": {
               "__lazy_json__": "node_attrs/scipp.json"
-            }
-          },
-          {
-            "id": "scipy",
-            "payload": {
-              "__lazy_json__": "node_attrs/scipy.json"
             }
           },
           {
