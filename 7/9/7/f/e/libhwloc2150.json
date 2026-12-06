@@ -54,7 +54,26 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "flux-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/flux-core.json"
+            }
+          },
+          {
+            "id": "gromacs",
+            "payload": {
+              "__lazy_json__": "node_attrs/gromacs.json"
+            }
+          },
+          {
+            "id": "libplanc",
+            "payload": {
+              "__lazy_json__": "node_attrs/libplanc.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
