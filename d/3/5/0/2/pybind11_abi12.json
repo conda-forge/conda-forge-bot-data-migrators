@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pixsfm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixsfm.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -138,6 +145,10 @@
           {
             "source": "colmap",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "colmap",
+            "target": "pixsfm"
           },
           {
             "source": "copc-lib",
@@ -444,12 +455,20 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "openimageio",
+            "target": "pixsfm"
+          },
+          {
             "source": "optima",
             "target": "conda-forge-pinning"
           },
           {
             "source": "optima",
             "target": "reaktoro"
+          },
+          {
+            "source": "pixsfm",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "prrng",
@@ -508,6 +527,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pyceres",
+            "target": "pixsfm"
+          },
+          {
             "source": "pygmo_plugins_nonfree",
             "target": "conda-forge-pinning"
           },
@@ -538,6 +561,10 @@
           {
             "source": "pytorch-cpu",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pixsfm"
           },
           {
             "source": "pytorch-cpu",
@@ -976,6 +1003,12 @@
             "id": "optima",
             "payload": {
               "__lazy_json__": "node_attrs/optima.json"
+            }
+          },
+          {
+            "id": "pixsfm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pixsfm.json"
             }
           },
           {
