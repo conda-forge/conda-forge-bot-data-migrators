@@ -94,10 +94,6 @@
           },
           {
             "source": "cudnn",
-            "target": "fvdb-core"
-          },
-          {
-            "source": "cudnn",
             "target": "gsplat"
           },
           {
@@ -231,10 +227,6 @@
           {
             "source": "cusparselt",
             "target": "flash-attn"
-          },
-          {
-            "source": "cusparselt",
-            "target": "fvdb-core"
           },
           {
             "source": "cusparselt",
@@ -374,10 +366,6 @@
           },
           {
             "source": "libhwloc",
-            "target": "fvdb-core"
-          },
-          {
-            "source": "libhwloc",
             "target": "gsplat"
           },
           {
@@ -511,10 +499,6 @@
           {
             "source": "libmagma",
             "target": "flash-attn"
-          },
-          {
-            "source": "libmagma",
-            "target": "fvdb-core"
           },
           {
             "source": "libmagma",
@@ -678,10 +662,6 @@
           },
           {
             "source": "nccl",
-            "target": "fvdb-core"
-          },
-          {
-            "source": "nccl",
             "target": "gsplat"
           },
           {
@@ -826,10 +806,6 @@
           },
           {
             "source": "triton",
-            "target": "fvdb-core"
-          },
-          {
-            "source": "triton",
             "target": "gsplat"
           },
           {
@@ -959,10 +935,6 @@
           {
             "source": "ucx-split",
             "target": "flash-attn"
-          },
-          {
-            "source": "ucx-split",
-            "target": "fvdb-core"
           },
           {
             "source": "ucx-split",
@@ -1245,12 +1217,6 @@
             "id": "flash-attn",
             "payload": {
               "__lazy_json__": "node_attrs/flash-attn.json"
-            }
-          },
-          {
-            "id": "fvdb-core",
-            "payload": {
-              "__lazy_json__": "node_attrs/fvdb-core.json"
             }
           },
           {
@@ -1756,6 +1722,10 @@
           },
           {
             "source": "cccl",
+            "target": "fvdb-core"
+          },
+          {
+            "source": "cccl",
             "target": "libholoscan"
           },
           {
@@ -1925,6 +1895,10 @@
           {
             "source": "cutlass",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cutlass",
+            "target": "fvdb-core"
           },
           {
             "source": "cutlass",
