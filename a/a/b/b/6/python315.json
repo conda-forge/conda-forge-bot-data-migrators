@@ -69,6 +69,10 @@
             "target": "mmcv-recipe"
           },
           {
+            "source": "openvino",
+            "target": "pysteps"
+          },
+          {
             "source": "torchvision",
             "target": "aihwkit-gpu"
           },
@@ -281,6 +285,12 @@
             "id": "pyg-lib",
             "payload": {
               "__lazy_json__": "node_attrs/pyg-lib.json"
+            }
+          },
+          {
+            "id": "pysteps",
+            "payload": {
+              "__lazy_json__": "node_attrs/pysteps.json"
             }
           },
           {
@@ -6928,10 +6938,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "brisc",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "brotli",
             "target": "aihwkit-gpu"
           },
@@ -9674,10 +9680,6 @@
           {
             "source": "cffi",
             "target": "bioimage-cpp"
-          },
-          {
-            "source": "cffi",
-            "target": "brisc"
           },
           {
             "source": "cffi",
@@ -13166,10 +13168,6 @@
           {
             "source": "cython",
             "target": "brian2"
-          },
-          {
-            "source": "cython",
-            "target": "brisc"
           },
           {
             "source": "cython",
@@ -20373,10 +20371,6 @@
           },
           {
             "source": "google-crc32c",
-            "target": "brisc"
-          },
-          {
-            "source": "google-crc32c",
             "target": "btrack"
           },
           {
@@ -21594,10 +21588,6 @@
           {
             "source": "h5py",
             "target": "bonsu"
-          },
-          {
-            "source": "h5py",
-            "target": "brisc"
           },
           {
             "source": "h5py",
@@ -28249,10 +28239,6 @@
           },
           {
             "source": "matplotlib",
-            "target": "brisc"
-          },
-          {
-            "source": "matplotlib",
             "target": "bruco"
           },
           {
@@ -32653,10 +32639,6 @@
           },
           {
             "source": "msgspec",
-            "target": "brisc"
-          },
-          {
-            "source": "msgspec",
             "target": "btrack"
           },
           {
@@ -34913,10 +34895,6 @@
           },
           {
             "source": "numcodecs",
-            "target": "brisc"
-          },
-          {
-            "source": "numcodecs",
             "target": "btrack"
           },
           {
@@ -35834,10 +35812,6 @@
           {
             "source": "numpy",
             "target": "brian2"
-          },
-          {
-            "source": "numpy",
-            "target": "brisc"
           },
           {
             "source": "numpy",
@@ -43909,10 +43883,6 @@
           },
           {
             "source": "pandas",
-            "target": "brisc"
-          },
-          {
-            "source": "pandas",
             "target": "bt"
           },
           {
@@ -50113,10 +50083,6 @@
           },
           {
             "source": "pyarrow",
-            "target": "brisc"
-          },
-          {
-            "source": "pyarrow",
             "target": "buildpy"
           },
           {
@@ -51114,10 +51080,6 @@
           {
             "source": "pydantic-core",
             "target": "beakerx"
-          },
-          {
-            "source": "pydantic-core",
-            "target": "brisc"
           },
           {
             "source": "pydantic-core",
@@ -58593,10 +58555,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "brisc"
-          },
-          {
-            "source": "pyyaml",
             "target": "btrack"
           },
           {
@@ -65041,10 +64999,6 @@
           },
           {
             "source": "scipy",
-            "target": "brisc"
-          },
-          {
-            "source": "scipy",
             "target": "bruco"
           },
           {
@@ -71414,10 +71368,6 @@
           {
             "source": "tbb",
             "target": "brian2"
-          },
-          {
-            "source": "tbb",
-            "target": "brisc"
           },
           {
             "source": "tbb",
@@ -91300,12 +91250,6 @@
             "id": "brian2",
             "payload": {
               "__lazy_json__": "node_attrs/brian2.json"
-            }
-          },
-          {
-            "id": "brisc",
-            "payload": {
-              "__lazy_json__": "node_attrs/brisc.json"
             }
           },
           {
