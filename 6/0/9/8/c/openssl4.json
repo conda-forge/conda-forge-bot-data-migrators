@@ -59,7 +59,19 @@
           },
           {
             "source": "libssh2",
+            "target": "curl"
+          },
+          {
+            "source": "libssh2",
             "target": "dioxus"
+          },
+          {
+            "source": "nghttp2",
+            "target": "curl"
+          },
+          {
+            "source": "sigtool",
+            "target": "curl"
           },
           {
             "source": "sigtool",
@@ -194,6 +206,12 @@
             "id": "cpp-httplib",
             "payload": {
               "__lazy_json__": "node_attrs/cpp-httplib.json"
+            }
+          },
+          {
+            "id": "curl",
+            "payload": {
+              "__lazy_json__": "node_attrs/curl.json"
             }
           },
           {
