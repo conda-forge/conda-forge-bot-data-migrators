@@ -1709,6 +1709,10 @@
           },
           {
             "source": "cyrus-sasl",
+            "target": "libvncserver"
+          },
+          {
+            "source": "cyrus-sasl",
             "target": "mongodb"
           },
           {
@@ -2642,6 +2646,14 @@
           {
             "source": "libvalkey",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libvncserver",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libvncserver",
+            "target": "x11vnc"
           },
           {
             "source": "libwebsockets",
@@ -5364,6 +5376,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "x11vnc",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "xeus-python-static",
             "target": "conda-forge-pinning"
           },
@@ -7536,6 +7552,18 @@
             "id": "squawk",
             "payload": {
               "__lazy_json__": "node_attrs/squawk.json"
+            }
+          },
+          {
+            "id": "x11vnc",
+            "payload": {
+              "__lazy_json__": "node_attrs/x11vnc.json"
+            }
+          },
+          {
+            "id": "libvncserver",
+            "payload": {
+              "__lazy_json__": "node_attrs/libvncserver.json"
             }
           }
         ]
