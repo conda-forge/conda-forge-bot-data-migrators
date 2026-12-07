@@ -56,12 +56,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "libboost-mpi",
-            "payload": {
-              "__lazy_json__": "node_attrs/libboost-mpi.json"
-            }
-          },
-          {
             "id": "ospray",
             "payload": {
               "__lazy_json__": "node_attrs/ospray.json"
@@ -71,12 +65,6 @@
             "id": "pti-gpu-unitrace",
             "payload": {
               "__lazy_json__": "node_attrs/pti-gpu-unitrace.json"
-            }
-          },
-          {
-            "id": "scotch",
-            "payload": {
-              "__lazy_json__": "node_attrs/scotch.json"
             }
           }
         ]
@@ -401,7 +389,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 10,
+    "pr_limit": 8,
     "top_level": {
       "__set__": true,
       "elements": []
