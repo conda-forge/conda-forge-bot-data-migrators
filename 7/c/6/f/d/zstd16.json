@@ -1,7 +1,7 @@
 {
   "__migrator__": true,
   "args": [
-    "__migrator:\n  build_number: 1\n  commit_message: Rebuild for zstd 1.6\n  kind: version\n  migration_number: 1\n  exclude:\n    # bot misdetects a cycle\n    - binutils  # build-only dep for python\n    - cmake\n    - curl\n    - llvmdev\nmigrator_ts: 1795498666.105089\nzstd:\n- '1.6'\n",
+    "__migrator:\n  build_number: 1\n  commit_message: Rebuild for zstd 1.6\n  kind: version\n  migration_number: 1\n  exclude:\n    # bot misdetects a cycle\n    - binutils  # build-only dep for python\n    - cmake\n    - curl\n    - llvmdev\n    # https://github.com/conda-forge/conda-forge-bot/issues/7339\n    - gdal\nmigrator_ts: 1795498666.105089\nzstd:\n- '1.6'\n",
     "zstd16"
   ],
   "class": "MigrationYaml",
@@ -52,28 +52,13 @@
             ]
           }
         },
-        "links": [
-          {
-            "source": "gdal",
-            "target": "grass"
-          },
-          {
-            "source": "gdal",
-            "target": "pygnome"
-          }
-        ],
+        "links": [],
         "multigraph": false,
         "nodes": [
           {
             "id": "arcticdb",
             "payload": {
               "__lazy_json__": "node_attrs/arcticdb.json"
-            }
-          },
-          {
-            "id": "gdal",
-            "payload": {
-              "__lazy_json__": "node_attrs/gdal.json"
             }
           },
           {
@@ -101,7 +86,8 @@
       "binutils",
       "cmake",
       "curl",
-      "llvmdev"
+      "llvmdev",
+      "gdal"
     ],
     "force_pr_after_solver_attempts": 10,
     "graph": {
@@ -172,10 +158,6 @@
           {
             "source": "arrow-cpp",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "arrow-cpp",
-            "target": "gdal"
           },
           {
             "source": "backports.zstd",
@@ -263,10 +245,6 @@
           },
           {
             "source": "blosc",
-            "target": "gdal"
-          },
-          {
-            "source": "blosc",
             "target": "hdf5plugin"
           },
           {
@@ -323,7 +301,7 @@
           },
           {
             "source": "boost",
-            "target": "gdal"
+            "target": "grass"
           },
           {
             "source": "boost",
@@ -347,6 +325,10 @@
           },
           {
             "source": "boost",
+            "target": "mapserver"
+          },
+          {
+            "source": "boost",
             "target": "mysql-connector-cpp"
           },
           {
@@ -360,6 +342,10 @@
           {
             "source": "boost",
             "target": "ovito"
+          },
+          {
+            "source": "boost",
+            "target": "pygnome"
           },
           {
             "source": "boost",
@@ -504,10 +490,6 @@
           {
             "source": "clangdev",
             "target": "gaudi"
-          },
-          {
-            "source": "clangdev",
-            "target": "gdal"
           },
           {
             "source": "clangdev",
@@ -902,22 +884,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "gdal",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "gdal",
-            "target": "grass"
-          },
-          {
-            "source": "gdal",
-            "target": "mapserver"
-          },
-          {
-            "source": "gdal",
-            "target": "pygnome"
-          },
-          {
             "source": "gdb",
             "target": "conda-forge-pinning"
           },
@@ -987,10 +953,6 @@
           },
           {
             "source": "libarchive",
-            "target": "gdal"
-          },
-          {
-            "source": "libarchive",
             "target": "mamba"
           },
           {
@@ -1024,10 +986,6 @@
           {
             "source": "libnetcdf",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "libnetcdf",
-            "target": "gdal"
           },
           {
             "source": "libnetcdf",
@@ -1072,10 +1030,6 @@
           {
             "source": "libtiff",
             "target": "emacs"
-          },
-          {
-            "source": "libtiff",
-            "target": "gdal"
           },
           {
             "source": "libtiff",
@@ -1371,15 +1325,15 @@
           },
           {
             "source": "postgresql",
-            "target": "gdal"
-          },
-          {
-            "source": "postgresql",
             "target": "grass"
           },
           {
             "source": "postgresql",
             "target": "mapserver"
+          },
+          {
+            "source": "postgresql",
+            "target": "pygnome"
           },
           {
             "source": "postgresql",
@@ -1520,10 +1474,6 @@
           {
             "source": "python",
             "target": "gaudi"
-          },
-          {
-            "source": "python",
-            "target": "gdal"
           },
           {
             "source": "python",
@@ -1999,10 +1949,6 @@
           },
           {
             "source": "rsync",
-            "target": "gdal"
-          },
-          {
-            "source": "rsync",
             "target": "gdb"
           },
           {
@@ -2272,10 +2218,6 @@
           {
             "source": "tiledb",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "tiledb",
-            "target": "gdal"
           },
           {
             "source": "tor",
@@ -2548,12 +2490,6 @@
             "id": "gaudi",
             "payload": {
               "__lazy_json__": "node_attrs/gaudi.json"
-            }
-          },
-          {
-            "id": "gdal",
-            "payload": {
-              "__lazy_json__": "node_attrs/gdal.json"
             }
           },
           {
