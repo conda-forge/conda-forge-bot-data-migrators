@@ -8803,6 +8803,10 @@
           },
           {
             "source": "bash",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "bash",
             "target": "r-hexbin"
           },
           {
@@ -19976,10 +19980,6 @@
           {
             "source": "cmake",
             "target": "openal-soft"
-          },
-          {
-            "source": "cmake",
-            "target": "opencl-headers"
           },
           {
             "source": "cmake",
@@ -47707,6 +47707,10 @@
           },
           {
             "source": "libtool",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "libtool",
             "target": "r-hexbin"
           },
           {
@@ -57955,10 +57959,6 @@
           },
           {
             "source": "ninja",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "ninja",
             "target": "opencv"
           },
           {
@@ -61258,6 +61258,10 @@
             "target": "skia"
           },
           {
+            "source": "nushell",
+            "target": "texlive-core"
+          },
+          {
             "source": "nvidia-cutlass-dsl",
             "target": "mamba-ssm"
           },
@@ -61544,18 +61548,6 @@
           {
             "source": "opencensus-context",
             "target": "ray-packages"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "intel-compiler-repack"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "khronos-opencl-icd-loader"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "ocl-icd"
           },
           {
             "source": "opencv",
@@ -66879,10 +66871,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "shapely"
-          },
-          {
-            "source": "pkg-config",
             "target": "sharedlibpp"
           },
           {
@@ -67855,6 +67843,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "shapely"
+          },
+          {
+            "source": "pkgconf",
             "target": "singular"
           },
           {
@@ -68328,10 +68320,6 @@
           {
             "source": "poppler",
             "target": "libvips"
-          },
-          {
-            "source": "poppler",
-            "target": "texlive-core"
           },
           {
             "source": "popt",
@@ -73875,10 +73863,6 @@
           },
           {
             "source": "python",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "python",
             "target": "opencv"
           },
           {
@@ -78191,7 +78175,7 @@
           },
           {
             "source": "r-ash",
-            "target": "r-robcompositions"
+            "target": "r-hdrcde"
           },
           {
             "source": "r-askpass",
@@ -78972,6 +78956,10 @@
           {
             "source": "r-base",
             "target": "r-hdf5r"
+          },
+          {
+            "source": "r-base",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-base",
@@ -80675,6 +80663,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-cli",
             "target": "r-hmisc"
           },
           {
@@ -80988,6 +80980,10 @@
           {
             "source": "r-colorspace",
             "target": "r-harmony"
+          },
+          {
+            "source": "r-colorspace",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-colorspace",
@@ -81675,6 +81671,10 @@
           },
           {
             "source": "r-farver",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-farver",
             "target": "r-hmisc"
           },
           {
@@ -82075,6 +82075,10 @@
           },
           {
             "source": "r-glue",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-glue",
             "target": "r-hmisc"
           },
           {
@@ -82348,6 +82352,10 @@
           {
             "source": "r-hdf5r",
             "target": "r-seurat"
+          },
+          {
+            "source": "r-hdrcde",
+            "target": "r-robcompositions"
           },
           {
             "source": "r-hexbin",
@@ -82635,6 +82643,10 @@
           },
           {
             "source": "r-isoband",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-isoband",
             "target": "r-hmisc"
           },
           {
@@ -82871,15 +82883,15 @@
           },
           {
             "source": "r-kernsmooth",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-kernsmooth",
             "target": "r-ks"
           },
           {
             "source": "r-kernsmooth",
             "target": "r-prodlim"
-          },
-          {
-            "source": "r-kernsmooth",
-            "target": "r-robcompositions"
           },
           {
             "source": "r-kernsmooth",
@@ -82892,6 +82904,10 @@
           {
             "source": "r-ksamples",
             "target": "r-pmcmrplus"
+          },
+          {
+            "source": "r-ks",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-ks",
@@ -83163,7 +83179,7 @@
           },
           {
             "source": "r-locfit",
-            "target": "r-robcompositions"
+            "target": "r-hdrcde"
           },
           {
             "source": "r-lpsolve",
@@ -85531,6 +85547,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-hmisc"
           },
           {
@@ -85984,6 +86004,10 @@
           {
             "source": "r-s7",
             "target": "r-harmony"
+          },
+          {
+            "source": "r-s7",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-s7",
@@ -87128,6 +87152,10 @@
           {
             "source": "r-vctrs",
             "target": "r-haven"
+          },
+          {
+            "source": "r-vctrs",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-vctrs",
@@ -111299,12 +111327,6 @@
             }
           },
           {
-            "id": "opencl-headers",
-            "payload": {
-              "__lazy_json__": "node_attrs/opencl-headers.json"
-            }
-          },
-          {
             "id": "opencv",
             "payload": {
               "__lazy_json__": "node_attrs/opencv.json"
@@ -114428,6 +114450,12 @@
             "id": "r-hdf5r",
             "payload": {
               "__lazy_json__": "node_attrs/r-hdf5r.json"
+            }
+          },
+          {
+            "id": "r-hdrcde",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hdrcde.json"
             }
           },
           {
