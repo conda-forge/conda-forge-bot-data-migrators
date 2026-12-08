@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "cabal",
+            "payload": {
+              "__lazy_json__": "node_attrs/cabal.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -1583,6 +1590,10 @@
           },
           {
             "source": "attr",
+            "target": "cabal"
+          },
+          {
+            "source": "attr",
             "target": "libacl"
           },
           {
@@ -2816,6 +2827,10 @@
           {
             "source": "automake",
             "target": "ghc"
+          },
+          {
+            "source": "automake",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "automake",
@@ -4979,6 +4994,10 @@
           },
           {
             "source": "bash",
+            "target": "cabal"
+          },
+          {
+            "source": "bash",
             "target": "cairo"
           },
           {
@@ -5732,6 +5751,10 @@
           {
             "source": "bash",
             "target": "ghc"
+          },
+          {
+            "source": "bash",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "bash",
@@ -11619,6 +11642,10 @@
           },
           {
             "source": "binutils",
+            "target": "cabal"
+          },
+          {
+            "source": "binutils",
             "target": "cantera"
           },
           {
@@ -11724,6 +11751,10 @@
           {
             "source": "binutils",
             "target": "ghc"
+          },
+          {
+            "source": "binutils",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "binutils",
@@ -14390,6 +14421,10 @@
             "target": "tiledb"
           },
           {
+            "source": "cabal",
+            "target": "ghc"
+          },
+          {
             "source": "cairo",
             "target": "cairomm"
           },
@@ -16515,10 +16550,6 @@
           },
           {
             "source": "cffi",
-            "target": "ghc"
-          },
-          {
-            "source": "cffi",
             "target": "glum"
           },
           {
@@ -17024,6 +17055,10 @@
           {
             "source": "clang-compiler-activation",
             "target": "gfortran_osx-64"
+          },
+          {
+            "source": "clang-compiler-activation",
+            "target": "ghc"
           },
           {
             "source": "clang-compiler-activation",
@@ -21387,6 +21422,10 @@
           },
           {
             "source": "coreutils",
+            "target": "cabal"
+          },
+          {
+            "source": "coreutils",
             "target": "fvdb-core"
           },
           {
@@ -21396,6 +21435,10 @@
           {
             "source": "coreutils",
             "target": "gfortran_impl_osx-64"
+          },
+          {
+            "source": "coreutils",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "coreutils",
@@ -29103,6 +29146,18 @@
           },
           {
             "source": "file",
+            "target": "cabal"
+          },
+          {
+            "source": "file",
+            "target": "ghc"
+          },
+          {
+            "source": "file",
+            "target": "ghc-bootstrap"
+          },
+          {
+            "source": "file",
             "target": "keyutils"
           },
           {
@@ -29140,6 +29195,10 @@
           {
             "source": "file",
             "target": "pnpm"
+          },
+          {
+            "source": "findutils",
+            "target": "cabal"
           },
           {
             "source": "findutils",
@@ -32390,6 +32449,14 @@
             "target": "zfpy"
           },
           {
+            "source": "ghc-bootstrap",
+            "target": "cabal"
+          },
+          {
+            "source": "ghc-bootstrap",
+            "target": "ghc"
+          },
+          {
             "source": "ghostscript",
             "target": "gmt"
           },
@@ -33387,6 +33454,10 @@
           },
           {
             "source": "gmp",
+            "target": "cabal"
+          },
+          {
+            "source": "gmp",
             "target": "cddlib"
           },
           {
@@ -33464,6 +33535,10 @@
           {
             "source": "gmp",
             "target": "ghc"
+          },
+          {
+            "source": "gmp",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "gmp",
@@ -34512,6 +34587,10 @@
           {
             "source": "greenlet",
             "target": "z5py"
+          },
+          {
+            "source": "grep",
+            "target": "cabal"
           },
           {
             "source": "grep",
@@ -39267,6 +39346,10 @@
           },
           {
             "source": "libcap",
+            "target": "cabal"
+          },
+          {
+            "source": "libcap",
             "target": "pulseaudio"
           },
           {
@@ -40699,6 +40782,10 @@
           },
           {
             "source": "libffi",
+            "target": "cabal"
+          },
+          {
+            "source": "libffi",
             "target": "cffi"
           },
           {
@@ -40708,6 +40795,10 @@
           {
             "source": "libffi",
             "target": "ghc"
+          },
+          {
+            "source": "libffi",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "libffi",
@@ -41492,6 +41583,14 @@
           {
             "source": "libiconv",
             "target": "gfortran_impl_osx-64"
+          },
+          {
+            "source": "libiconv",
+            "target": "ghc"
+          },
+          {
+            "source": "libiconv",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "libiconv",
@@ -44548,6 +44647,10 @@
           {
             "source": "libtool",
             "target": "ghc"
+          },
+          {
+            "source": "libtool",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "libtool",
@@ -50575,6 +50678,10 @@
           },
           {
             "source": "libxcrypt",
+            "target": "ghc-bootstrap"
+          },
+          {
+            "source": "libxcrypt",
             "target": "git"
           },
           {
@@ -51999,6 +52106,10 @@
           },
           {
             "source": "lld",
+            "target": "ghc"
+          },
+          {
+            "source": "lld",
             "target": "kanidm-clients"
           },
           {
@@ -53020,6 +53131,10 @@
           {
             "source": "m4",
             "target": "gf2x"
+          },
+          {
+            "source": "m4",
+            "target": "ghc"
           },
           {
             "source": "m4",
@@ -55972,6 +56087,10 @@
           {
             "source": "ncurses",
             "target": "ghc"
+          },
+          {
+            "source": "ncurses",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "ncurses",
@@ -64703,6 +64822,10 @@
           },
           {
             "source": "pkg-config",
+            "target": "cabal"
+          },
+          {
+            "source": "pkg-config",
             "target": "cairo"
           },
           {
@@ -67332,6 +67455,14 @@
           {
             "source": "pkgconf",
             "target": "gfal2"
+          },
+          {
+            "source": "pkgconf",
+            "target": "ghc"
+          },
+          {
+            "source": "pkgconf",
+            "target": "ghc-bootstrap"
           },
           {
             "source": "pkgconf",
@@ -87655,6 +87786,10 @@
           },
           {
             "source": "readline",
+            "target": "cabal"
+          },
+          {
+            "source": "readline",
             "target": "cds-crtools"
           },
           {
@@ -90311,6 +90446,10 @@
           },
           {
             "source": "sed",
+            "target": "cabal"
+          },
+          {
+            "source": "sed",
             "target": "catboost"
           },
           {
@@ -90436,6 +90575,10 @@
           {
             "source": "sed",
             "target": "gfal2"
+          },
+          {
+            "source": "sed",
+            "target": "ghc"
           },
           {
             "source": "sed",
@@ -92476,6 +92619,10 @@
           {
             "source": "tapi",
             "target": "cctools-and-ld64"
+          },
+          {
+            "source": "tar",
+            "target": "cabal"
           },
           {
             "source": "tardigrade_constitutive_tools",
@@ -100747,10 +100894,6 @@
           },
           {
             "source": "xz",
-            "target": "ghc"
-          },
-          {
-            "source": "xz",
             "target": "giac"
           },
           {
@@ -101368,6 +101511,10 @@
           {
             "source": "zlib",
             "target": "bxdecay0"
+          },
+          {
+            "source": "zlib",
+            "target": "cabal"
           },
           {
             "source": "zlib",
@@ -104775,6 +104922,12 @@
             }
           },
           {
+            "id": "cabal",
+            "payload": {
+              "__lazy_json__": "node_attrs/cabal.json"
+            }
+          },
+          {
             "id": "cachebox",
             "payload": {
               "__lazy_json__": "node_attrs/cachebox.json"
@@ -107004,6 +107157,12 @@
             "id": "ghc",
             "payload": {
               "__lazy_json__": "node_attrs/ghc.json"
+            }
+          },
+          {
+            "id": "ghc-bootstrap",
+            "payload": {
+              "__lazy_json__": "node_attrs/ghc-bootstrap.json"
             }
           },
           {
