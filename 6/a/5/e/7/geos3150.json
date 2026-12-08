@@ -52,24 +52,13 @@
             ]
           }
         },
-        "links": [
-          {
-            "source": "shapely",
-            "target": "sedonadb"
-          }
-        ],
+        "links": [],
         "multigraph": false,
         "nodes": [
           {
             "id": "sedonadb",
             "payload": {
               "__lazy_json__": "node_attrs/sedonadb.json"
-            }
-          },
-          {
-            "id": "shapely",
-            "payload": {
-              "__lazy_json__": "node_attrs/shapely.json"
             }
           }
         ]
@@ -464,7 +453,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 5,
     "top_level": {
       "__set__": true,
       "elements": []
