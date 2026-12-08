@@ -530,12 +530,6 @@
             }
           },
           {
-            "id": "r-callr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-callr.json"
-            }
-          },
-          {
             "id": "r-cancerr",
             "payload": {
               "__lazy_json__": "node_attrs/r-cancerr.json"
@@ -905,6 +899,12 @@
             "id": "r-curry",
             "payload": {
               "__lazy_json__": "node_attrs/r-curry.json"
+            }
+          },
+          {
+            "id": "r-cyclocomp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cyclocomp.json"
             }
           },
           {
@@ -1943,12 +1943,6 @@
             "id": "r-gsw",
             "payload": {
               "__lazy_json__": "node_attrs/r-gsw.json"
-            }
-          },
-          {
-            "id": "r-gtable",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-gtable.json"
             }
           },
           {
@@ -2996,12 +2990,6 @@
             }
           },
           {
-            "id": "r-munsell",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-munsell.json"
-            }
-          },
-          {
             "id": "r-mvnormtest",
             "payload": {
               "__lazy_json__": "node_attrs/r-mvnormtest.json"
@@ -3542,6 +3530,12 @@
             }
           },
           {
+            "id": "r-pkgbuild",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pkgbuild.json"
+            }
+          },
+          {
             "id": "r-pkgcond",
             "payload": {
               "__lazy_json__": "node_attrs/r-pkgcond.json"
@@ -3836,6 +3830,12 @@
             }
           },
           {
+            "id": "r-protviz",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-protviz.json"
+            }
+          },
+          {
             "id": "r-proxy",
             "payload": {
               "__lazy_json__": "node_attrs/r-proxy.json"
@@ -3950,12 +3950,6 @@
             }
           },
           {
-            "id": "r-r.cache",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-r.cache.json"
-            }
-          },
-          {
             "id": "r-r.huge",
             "payload": {
               "__lazy_json__": "node_attrs/r-r.huge.json"
@@ -3965,6 +3959,12 @@
             "id": "r-r.matlab",
             "payload": {
               "__lazy_json__": "node_attrs/r-r.matlab.json"
+            }
+          },
+          {
+            "id": "r-r.rsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-r.rsp.json"
             }
           },
           {
@@ -5480,12 +5480,6 @@
             }
           },
           {
-            "id": "r-vctrs",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-vctrs.json"
-            }
-          },
-          {
             "id": "r-vgam",
             "payload": {
               "__lazy_json__": "node_attrs/r-vgam.json"
@@ -5537,6 +5531,12 @@
             "id": "r-wdm",
             "payload": {
               "__lazy_json__": "node_attrs/r-wdm.json"
+            }
+          },
+          {
+            "id": "r-webshot",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-webshot.json"
             }
           },
           {
@@ -57317,6 +57317,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-protviz",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-proxyc",
             "target": "conda-forge-pinning"
           },
@@ -64571,6 +64575,10 @@
           {
             "source": "r-rcpp",
             "target": "r-protolite"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-protviz"
           },
           {
             "source": "r-rcpp",
@@ -106229,6 +106237,12 @@
             "id": "r-protr",
             "payload": {
               "__lazy_json__": "node_attrs/r-protr.json"
+            }
+          },
+          {
+            "id": "r-protviz",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-protviz.json"
             }
           },
           {
