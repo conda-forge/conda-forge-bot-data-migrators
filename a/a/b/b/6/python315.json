@@ -25798,6 +25798,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "libusb-package",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "libvalkey-py",
             "target": "conda-forge-pinning"
           },
@@ -75071,6 +75075,10 @@
           },
           {
             "source": "tbb",
+            "target": "libusb-package"
+          },
+          {
+            "source": "tbb",
             "target": "libvalkey-py"
           },
           {
@@ -96940,6 +96948,12 @@
             "id": "libthermo",
             "payload": {
               "__lazy_json__": "node_attrs/libthermo.json"
+            }
+          },
+          {
+            "id": "libusb-package",
+            "payload": {
+              "__lazy_json__": "node_attrs/libusb-package.json"
             }
           },
           {
