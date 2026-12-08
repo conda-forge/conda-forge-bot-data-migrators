@@ -60,10 +60,6 @@
           {
             "source": "gdal",
             "target": "meos"
-          },
-          {
-            "source": "gdal",
-            "target": "pgrouting"
           }
         ],
         "multigraph": false,
@@ -84,12 +80,6 @@
             "id": "meos",
             "payload": {
               "__lazy_json__": "node_attrs/meos.json"
-            }
-          },
-          {
-            "id": "pgrouting",
-            "payload": {
-              "__lazy_json__": "node_attrs/pgrouting.json"
             }
           }
         ]
