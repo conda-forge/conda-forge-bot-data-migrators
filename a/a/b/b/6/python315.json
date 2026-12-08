@@ -438,6 +438,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
             }
+          },
+          {
+            "id": "softioc",
+            "payload": {
+              "__lazy_json__": "node_attrs/softioc.json"
+            }
           }
         ]
       }
@@ -976,6 +982,10 @@
           {
             "source": "aiohttp",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "aiohttp",
+            "target": "napari-tiler"
           },
           {
             "source": "aiohttp",
@@ -4039,6 +4049,10 @@
           },
           {
             "source": "backports.zstd",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "backports.zstd",
             "target": "natcap.invest"
           },
           {
@@ -5379,6 +5393,10 @@
           },
           {
             "source": "bcrypt",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "bcrypt",
             "target": "new-fave"
           },
           {
@@ -5612,6 +5630,10 @@
           {
             "source": "bermuda",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "bermuda",
+            "target": "napari-tiler"
           },
           {
             "source": "bertha",
@@ -7931,6 +7953,10 @@
           },
           {
             "source": "brotli",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "brotli",
             "target": "natcap.invest"
           },
           {
@@ -10180,6 +10206,10 @@
           {
             "source": "cffi",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "cffi",
+            "target": "napari-tiler"
           },
           {
             "source": "cffi",
@@ -16347,6 +16377,10 @@
           },
           {
             "source": "cytoolz",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "cytoolz",
             "target": "nomad-camels"
           },
           {
@@ -16864,6 +16898,10 @@
           {
             "source": "debugpy",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "debugpy",
+            "target": "napari-tiler"
           },
           {
             "source": "debugpy",
@@ -20500,6 +20538,10 @@
           {
             "source": "google-crc32c",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "google-crc32c",
+            "target": "napari-tiler"
           },
           {
             "source": "google-crc32c",
@@ -26116,6 +26158,10 @@
           {
             "source": "lxml",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "lxml",
+            "target": "napari-tiler"
           },
           {
             "source": "lxml",
@@ -32799,6 +32845,10 @@
           },
           {
             "source": "msgspec",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "msgspec",
             "target": "nomad-camels"
           },
           {
@@ -33663,6 +33713,10 @@
           },
           {
             "source": "napari-nd-annotator",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "napari-tiler",
             "target": "conda-forge-pinning"
           },
           {
@@ -34703,6 +34757,10 @@
           },
           {
             "source": "numba",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "numba",
             "target": "new-fave"
           },
           {
@@ -35064,6 +35122,10 @@
           {
             "source": "numcodecs",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "numcodecs",
+            "target": "napari-tiler"
           },
           {
             "source": "numcodecs",
@@ -38803,6 +38865,10 @@
           },
           {
             "source": "numpy",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "numpy",
             "target": "natcap.invest"
           },
           {
@@ -41452,6 +41518,10 @@
           {
             "source": "numpy",
             "target": "sofa-python3"
+          },
+          {
+            "source": "numpy",
+            "target": "softioc"
           },
           {
             "source": "numpy",
@@ -44547,6 +44617,10 @@
           },
           {
             "source": "pandas",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "pandas",
             "target": "natcap.invest"
           },
           {
@@ -45538,6 +45612,10 @@
             "target": "napari-nd-annotator"
           },
           {
+            "source": "partsegcore-compiled-backend",
+            "target": "napari-tiler"
+          },
+          {
             "source": "patchworkpp",
             "target": "conda-forge-pinning"
           },
@@ -46412,6 +46490,10 @@
           {
             "source": "pillow",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "pillow",
+            "target": "napari-tiler"
           },
           {
             "source": "pillow",
@@ -48816,6 +48898,10 @@
           {
             "source": "psutil",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "psutil",
+            "target": "napari-tiler"
           },
           {
             "source": "psutil",
@@ -51488,6 +51574,10 @@
           {
             "source": "pydantic-core",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "napari-tiler"
           },
           {
             "source": "pydantic-core",
@@ -54363,6 +54453,10 @@
           },
           {
             "source": "pyqt",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "pyqt",
             "target": "ondamonitor"
           },
           {
@@ -56123,6 +56217,10 @@
           },
           {
             "source": "python-xxhash",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "python-xxhash",
             "target": "new-fave"
           },
           {
@@ -57847,6 +57945,10 @@
           },
           {
             "source": "pywin32",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "pywin32",
             "target": "nb_anacondacloud"
           },
           {
@@ -59375,6 +59477,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "pyyaml",
             "target": "natcap.invest"
           },
           {
@@ -60003,6 +60109,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "softioc"
+          },
+          {
+            "source": "pyyaml",
             "target": "sortmerna"
           },
           {
@@ -60543,6 +60653,10 @@
           },
           {
             "source": "pyzmq",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "pyzmq",
             "target": "nb_anacondacloud"
           },
           {
@@ -61052,6 +61166,10 @@
           {
             "source": "rapidfuzz",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "rapidfuzz",
+            "target": "napari-tiler"
           },
           {
             "source": "rapidfuzz",
@@ -62419,6 +62537,10 @@
           },
           {
             "source": "rpds-py",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "rpds-py",
             "target": "natcap.invest"
           },
           {
@@ -63728,6 +63850,10 @@
           {
             "source": "scikit-image",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "scikit-image",
+            "target": "napari-tiler"
           },
           {
             "source": "scikit-image",
@@ -66344,6 +66470,10 @@
           {
             "source": "scipy",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "scipy",
+            "target": "napari-tiler"
           },
           {
             "source": "scipy",
@@ -69160,6 +69290,10 @@
           {
             "source": "sofa-stlib",
             "target": "sofa-softrobotsinverse"
+          },
+          {
+            "source": "softioc",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "solarutils",
@@ -76563,6 +76697,10 @@
           },
           {
             "source": "tbb",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "tbb",
             "target": "natasha"
           },
           {
@@ -81431,6 +81569,10 @@
           },
           {
             "source": "tbb",
+            "target": "softioc"
+          },
+          {
+            "source": "tbb",
             "target": "solarutils"
           },
           {
@@ -84447,6 +84589,10 @@
           },
           {
             "source": "tornado",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "tornado",
             "target": "nb_anacondacloud"
           },
           {
@@ -86247,6 +86393,10 @@
           },
           {
             "source": "vispy",
+            "target": "napari-tiler"
+          },
+          {
+            "source": "vispy",
             "target": "uwsift"
           },
           {
@@ -87428,6 +87578,10 @@
           {
             "source": "wcwidth",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "wcwidth",
+            "target": "napari-tiler"
           },
           {
             "source": "wcwidth",
@@ -88664,6 +88818,10 @@
           {
             "source": "wrapt",
             "target": "napari-nd-annotator"
+          },
+          {
+            "source": "wrapt",
+            "target": "napari-tiler"
           },
           {
             "source": "wrapt",
@@ -98880,6 +99038,12 @@
             "id": "napari-nd-annotator",
             "payload": {
               "__lazy_json__": "node_attrs/napari-nd-annotator.json"
+            }
+          },
+          {
+            "id": "napari-tiler",
+            "payload": {
+              "__lazy_json__": "node_attrs/napari-tiler.json"
             }
           },
           {
@@ -109152,6 +109316,12 @@
             "id": "nv-openmm-plugin",
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
+            }
+          },
+          {
+            "id": "softioc",
+            "payload": {
+              "__lazy_json__": "node_attrs/softioc.json"
             }
           }
         ]
