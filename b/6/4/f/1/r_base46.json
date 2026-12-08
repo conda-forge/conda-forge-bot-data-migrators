@@ -1766,6 +1766,12 @@
             }
           },
           {
+            "id": "r-gpseq",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-gpseq.json"
+            }
+          },
+          {
             "id": "r-graddescent",
             "payload": {
               "__lazy_json__": "node_attrs/r-graddescent.json"
@@ -2375,6 +2381,12 @@
             "id": "r-listarrays",
             "payload": {
               "__lazy_json__": "node_attrs/r-listarrays.json"
+            }
+          },
+          {
+            "id": "r-listenv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-listenv.json"
             }
           },
           {
@@ -6283,6 +6295,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-aod",
+            "target": "r-riskclustr"
+          },
+          {
             "source": "r-aods3",
             "target": "conda-forge-pinning"
           },
@@ -6760,7 +6776,7 @@
           },
           {
             "source": "r-ash",
-            "target": "r-rainbow"
+            "target": "r-hdrcde"
           },
           {
             "source": "r-ashr",
@@ -13272,7 +13288,7 @@
           },
           {
             "source": "r-cmm",
-            "target": "r-synthpop"
+            "target": "r-mipfp"
           },
           {
             "source": "r-cmplot",
@@ -28252,6 +28268,10 @@
           },
           {
             "source": "r-ggplot2",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-ggplot2",
             "target": "r-heatmaply"
           },
           {
@@ -28761,10 +28781,6 @@
           {
             "source": "r-ggplot2",
             "target": "r-raceid"
-          },
-          {
-            "source": "r-ggplot2",
-            "target": "r-rainbow"
           },
           {
             "source": "r-ggplot2",
@@ -31615,6 +31631,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-gpseq",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-gptk",
             "target": "conda-forge-pinning"
           },
@@ -32536,6 +32556,10 @@
           },
           {
             "source": "r-gtools",
+            "target": "r-riskclustr"
+          },
+          {
+            "source": "r-gtools",
             "target": "r-rsyncrosim"
           },
           {
@@ -32945,6 +32969,14 @@
           {
             "source": "r-hdm",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-hdrcde",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-hdrcde",
+            "target": "r-rainbow"
           },
           {
             "source": "r-hdtweedie",
@@ -38476,6 +38508,10 @@
           },
           {
             "source": "r-kernsmooth",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-kernsmooth",
             "target": "r-hrw"
           },
           {
@@ -38505,10 +38541,6 @@
           {
             "source": "r-kernsmooth",
             "target": "r-qualv"
-          },
-          {
-            "source": "r-kernsmooth",
-            "target": "r-rainbow"
           },
           {
             "source": "r-kernsmooth",
@@ -39201,6 +39233,10 @@
           {
             "source": "r-ks",
             "target": "r-feature"
+          },
+          {
+            "source": "r-ks",
+            "target": "r-hdrcde"
           },
           {
             "source": "r-ks",
@@ -41311,6 +41347,18 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-listenv",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-listenv",
+            "target": "r-future"
+          },
+          {
+            "source": "r-listenv",
+            "target": "r-origami"
+          },
+          {
             "source": "r-listviewer",
             "target": "conda-forge-pinning"
           },
@@ -41848,6 +41896,10 @@
           },
           {
             "source": "r-locfit",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-locfit",
             "target": "r-kdecopula"
           },
           {
@@ -41857,10 +41909,6 @@
           {
             "source": "r-locfit",
             "target": "r-raceid"
-          },
-          {
-            "source": "r-locfit",
-            "target": "r-rainbow"
           },
           {
             "source": "r-locpol",
@@ -46468,6 +46516,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-riskclustr"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-rmagic"
           },
           {
@@ -48191,6 +48243,14 @@
             "target": "r-readods"
           },
           {
+            "source": "r-mipfp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mipfp",
+            "target": "r-synthpop"
+          },
+          {
             "source": "r-mi",
             "target": "r-sem"
           },
@@ -48433,6 +48493,10 @@
           {
             "source": "r-mlogit",
             "target": "r-demerelate"
+          },
+          {
+            "source": "r-mlogit",
+            "target": "r-riskclustr"
           },
           {
             "source": "r-mlpack",
@@ -51316,6 +51380,10 @@
           },
           {
             "source": "r-numderiv",
+            "target": "r-mipfp"
+          },
+          {
+            "source": "r-numderiv",
             "target": "r-mlogit"
           },
           {
@@ -51381,10 +51449,6 @@
           {
             "source": "r-numderiv",
             "target": "r-survey"
-          },
-          {
-            "source": "r-numderiv",
-            "target": "r-synthpop"
           },
           {
             "source": "r-numderiv",
@@ -61016,6 +61080,10 @@
           },
           {
             "source": "r-rcolorbrewer",
+            "target": "r-hdrcde"
+          },
+          {
+            "source": "r-rcolorbrewer",
             "target": "r-heatmaply"
           },
           {
@@ -61129,10 +61197,6 @@
           {
             "source": "r-rcolorbrewer",
             "target": "r-rafalib"
-          },
-          {
-            "source": "r-rcolorbrewer",
-            "target": "r-rainbow"
           },
           {
             "source": "r-rcolorbrewer",
@@ -67287,6 +67351,10 @@
             "target": "r-userfriendlyscience"
           },
           {
+            "source": "r-riskclustr",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-riskmetric",
             "target": "conda-forge-pinning"
           },
@@ -71564,11 +71632,11 @@
           },
           {
             "source": "r-rsolnp",
-            "target": "r-regsem"
+            "target": "r-mipfp"
           },
           {
             "source": "r-rsolnp",
-            "target": "r-synthpop"
+            "target": "r-regsem"
           },
           {
             "source": "r-rsparse",
@@ -79241,6 +79309,10 @@
           {
             "source": "r-stringr",
             "target": "r-rioja"
+          },
+          {
+            "source": "r-stringr",
+            "target": "r-riskclustr"
           },
           {
             "source": "r-stringr",
@@ -98552,6 +98624,12 @@
             }
           },
           {
+            "id": "r-gpseq",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-gpseq.json"
+            }
+          },
+          {
             "id": "r-gptk",
             "payload": {
               "__lazy_json__": "node_attrs/r-gptk.json"
@@ -98981,6 +99059,12 @@
             "id": "r-hdm",
             "payload": {
               "__lazy_json__": "node_attrs/r-hdm.json"
+            }
+          },
+          {
+            "id": "r-hdrcde",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hdrcde.json"
             }
           },
           {
@@ -100886,6 +100970,12 @@
             }
           },
           {
+            "id": "r-listenv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-listenv.json"
+            }
+          },
+          {
             "id": "r-listviewer",
             "payload": {
               "__lazy_json__": "node_attrs/r-listviewer.json"
@@ -102119,6 +102209,12 @@
             "id": "r-minty",
             "payload": {
               "__lazy_json__": "node_attrs/r-minty.json"
+            }
+          },
+          {
+            "id": "r-mipfp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mipfp.json"
             }
           },
           {
@@ -107405,6 +107501,12 @@
             "id": "r-rioja",
             "payload": {
               "__lazy_json__": "node_attrs/r-rioja.json"
+            }
+          },
+          {
+            "id": "r-riskclustr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-riskclustr.json"
             }
           },
           {
