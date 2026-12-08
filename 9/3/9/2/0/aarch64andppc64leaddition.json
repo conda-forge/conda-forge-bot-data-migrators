@@ -7787,6 +7787,10 @@
           },
           {
             "source": "bash",
+            "target": "perl-unix-processors"
+          },
+          {
+            "source": "bash",
             "target": "perl-variable-magic"
           },
           {
@@ -46687,6 +46691,10 @@
           },
           {
             "source": "libtool",
+            "target": "perl-unix-processors"
+          },
+          {
+            "source": "libtool",
             "target": "perl-variable-magic"
           },
           {
@@ -50976,6 +50984,10 @@
           {
             "source": "libxcrypt",
             "target": "perl-try-tiny"
+          },
+          {
+            "source": "libxcrypt",
+            "target": "perl-unix-processors"
           },
           {
             "source": "libxcrypt",
@@ -112022,6 +112034,12 @@
             "id": "perl-try-tiny",
             "payload": {
               "__lazy_json__": "node_attrs/perl-try-tiny.json"
+            }
+          },
+          {
+            "id": "perl-unix-processors",
+            "payload": {
+              "__lazy_json__": "node_attrs/perl-unix-processors.json"
             }
           },
           {
