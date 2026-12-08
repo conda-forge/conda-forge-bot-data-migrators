@@ -5684,6 +5684,10 @@
           },
           {
             "source": "r-abind",
+            "target": "r-netrep"
+          },
+          {
+            "source": "r-abind",
             "target": "r-origami"
           },
           {
@@ -8568,6 +8572,10 @@
           },
           {
             "source": "r-bh",
+            "target": "r-netrep"
+          },
+          {
+            "source": "r-bh",
             "target": "r-nlmixr2est"
           },
           {
@@ -11365,6 +11373,10 @@
           {
             "source": "r-checkmate",
             "target": "r-segregation"
+          },
+          {
+            "source": "r-checkmate",
+            "target": "r-set6"
           },
           {
             "source": "r-checkmate",
@@ -23051,6 +23063,10 @@
             "target": "r-spatialpack"
           },
           {
+            "source": "r-fastnaivebayes",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-fastqcr",
             "target": "conda-forge-pinning"
           },
@@ -24293,6 +24309,10 @@
           {
             "source": "r-foreach",
             "target": "r-multiapply"
+          },
+          {
+            "source": "r-foreach",
+            "target": "r-netrep"
           },
           {
             "source": "r-foreach",
@@ -45984,6 +46004,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-fastnaivebayes"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-fda"
           },
           {
@@ -50375,6 +50399,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-netrep",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-networkcomparisontest",
             "target": "conda-forge-pinning"
           },
@@ -51692,7 +51720,7 @@
           },
           {
             "source": "r-ooplah",
-            "target": "r-param6"
+            "target": "r-set6"
           },
           {
             "source": "r-opdisdownsampling",
@@ -59956,6 +59984,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-set6"
+          },
+          {
+            "source": "r-r6",
             "target": "r-seuratdisk"
           },
           {
@@ -61168,6 +61200,10 @@
           },
           {
             "source": "r-rcolorbrewer",
+            "target": "r-netrep"
+          },
+          {
+            "source": "r-rcolorbrewer",
             "target": "r-networktools"
           },
           {
@@ -61761,6 +61797,10 @@
           {
             "source": "r-rcpparmadillo",
             "target": "r-netrankr"
+          },
+          {
+            "source": "r-rcpparmadillo",
+            "target": "r-netrep"
           },
           {
             "source": "r-rcpparmadillo",
@@ -63888,6 +63928,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-netrep"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-nlmixr2est"
           },
           {
@@ -63985,10 +64029,6 @@
           {
             "source": "r-rcpp",
             "target": "r-paralleldist"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-param6"
           },
           {
             "source": "r-rcpp",
@@ -64629,6 +64669,10 @@
           {
             "source": "r-rcpp",
             "target": "r-seqnet"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-set6"
           },
           {
             "source": "r-rcpp",
@@ -67305,6 +67349,10 @@
           {
             "source": "r-rhpcblasctl",
             "target": "r-matrixextra"
+          },
+          {
+            "source": "r-rhpcblasctl",
+            "target": "r-netrep"
           },
           {
             "source": "r-rhpcblasctl",
@@ -74231,6 +74279,18 @@
             "target": "r-whirl"
           },
           {
+            "source": "r-set6",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-set6",
+            "target": "r-distr6"
+          },
+          {
+            "source": "r-set6",
+            "target": "r-param6"
+          },
+          {
             "source": "r-setrng",
             "target": "conda-forge-pinning"
           },
@@ -77965,6 +78025,10 @@
           {
             "source": "r-statmod",
             "target": "r-microbiomestat"
+          },
+          {
+            "source": "r-statmod",
+            "target": "r-netrep"
           },
           {
             "source": "r-statmod",
@@ -96380,6 +96444,12 @@
             }
           },
           {
+            "id": "r-fastnaivebayes",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fastnaivebayes.json"
+            }
+          },
+          {
             "id": "r-fastqcr",
             "payload": {
               "__lazy_json__": "node_attrs/r-fastqcr.json"
@@ -103298,6 +103368,12 @@
             }
           },
           {
+            "id": "r-netrep",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-netrep.json"
+            }
+          },
+          {
             "id": "r-network",
             "payload": {
               "__lazy_json__": "node_attrs/r-network.json"
@@ -109133,6 +109209,12 @@
             "id": "r-sessioninfo",
             "payload": {
               "__lazy_json__": "node_attrs/r-sessioninfo.json"
+            }
+          },
+          {
+            "id": "r-set6",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-set6.json"
             }
           },
           {
