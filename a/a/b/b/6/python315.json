@@ -700,6 +700,12 @@
             }
           },
           {
+            "id": "spillsort",
+            "payload": {
+              "__lazy_json__": "node_attrs/spillsort.json"
+            }
+          },
+          {
             "id": "tableauhyperapi",
             "payload": {
               "__lazy_json__": "node_attrs/tableauhyperapi.json"
@@ -5021,6 +5027,10 @@
           },
           {
             "source": "backports.zstd",
+            "target": "spillsort"
+          },
+          {
+            "source": "backports.zstd",
             "target": "spleeter"
           },
           {
@@ -8914,6 +8924,10 @@
           {
             "source": "brotli",
             "target": "spikeinterface"
+          },
+          {
+            "source": "brotli",
+            "target": "spillsort"
           },
           {
             "source": "brotli",
@@ -48833,6 +48847,10 @@
           },
           {
             "source": "psutil",
+            "target": "spillsort"
+          },
+          {
+            "source": "psutil",
             "target": "spotiflow"
           },
           {
@@ -59409,6 +59427,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "spillsort"
+          },
+          {
+            "source": "pyyaml",
             "target": "spotiflow"
           },
           {
@@ -68925,6 +68947,10 @@
           },
           {
             "source": "spikeinterface",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spillsort",
             "target": "conda-forge-pinning"
           },
           {
@@ -80945,6 +80971,10 @@
           },
           {
             "source": "tbb",
+            "target": "spillsort"
+          },
+          {
+            "source": "tbb",
             "target": "spinsfast"
           },
           {
@@ -85025,6 +85055,10 @@
           },
           {
             "source": "ujson",
+            "target": "spillsort"
+          },
+          {
+            "source": "ujson",
             "target": "spyder"
           },
           {
@@ -87258,6 +87292,10 @@
           {
             "source": "wcwidth",
             "target": "sphinx-nbexamples"
+          },
+          {
+            "source": "wcwidth",
+            "target": "spillsort"
           },
           {
             "source": "wcwidth",
@@ -108452,6 +108490,12 @@
             "id": "grace-runtime",
             "payload": {
               "__lazy_json__": "node_attrs/grace-runtime.json"
+            }
+          },
+          {
+            "id": "spillsort",
+            "payload": {
+              "__lazy_json__": "node_attrs/spillsort.json"
             }
           },
           {
