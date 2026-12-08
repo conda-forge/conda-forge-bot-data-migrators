@@ -161,6 +161,10 @@
           },
           {
             "source": "intel-compiler-repack",
+            "target": "openmpi"
+          },
+          {
+            "source": "intel-compiler-repack",
             "target": "openpmix"
           },
           {
@@ -236,8 +240,32 @@
             "target": "petsc"
           },
           {
+            "source": "openmpi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openmpi",
+            "target": "flux-core"
+          },
+          {
+            "source": "openmpi",
+            "target": "gromacs"
+          },
+          {
+            "source": "openmpi",
+            "target": "libplanc"
+          },
+          {
+            "source": "openmpi",
+            "target": "petsc"
+          },
+          {
             "source": "openpmix",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openpmix",
+            "target": "openmpi"
           },
           {
             "source": "openpmix",
@@ -318,6 +346,10 @@
           {
             "source": "tbb",
             "target": "mvapich"
+          },
+          {
+            "source": "tbb",
+            "target": "openmpi"
           },
           {
             "source": "tbb",
@@ -430,6 +462,12 @@
             "id": "mvapich",
             "payload": {
               "__lazy_json__": "node_attrs/mvapich.json"
+            }
+          },
+          {
+            "id": "openmpi",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmpi.json"
             }
           },
           {
