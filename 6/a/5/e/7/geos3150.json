@@ -52,9 +52,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "shapely",
+            "target": "sedonadb"
+          }
+        ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "sedonadb",
+            "payload": {
+              "__lazy_json__": "node_attrs/sedonadb.json"
+            }
+          },
           {
             "id": "shapely",
             "payload": {
