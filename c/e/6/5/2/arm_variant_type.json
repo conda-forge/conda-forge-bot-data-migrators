@@ -98,10 +98,6 @@
           },
           {
             "source": "cudnn",
-            "target": "heat"
-          },
-          {
-            "source": "cudnn",
             "target": "inplace-abn"
           },
           {
@@ -151,10 +147,6 @@
           {
             "source": "cudnn",
             "target": "sevenn"
-          },
-          {
-            "source": "cudnn",
-            "target": "sinabs-exodus"
           },
           {
             "source": "cudnn",
@@ -242,10 +234,6 @@
           },
           {
             "source": "cusparselt",
-            "target": "heat"
-          },
-          {
-            "source": "cusparselt",
             "target": "inplace-abn"
           },
           {
@@ -298,10 +286,6 @@
           },
           {
             "source": "cusparselt",
-            "target": "sinabs-exodus"
-          },
-          {
-            "source": "cusparselt",
             "target": "sphericart"
           },
           {
@@ -345,147 +329,139 @@
             "target": "xformers"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "aihwkit-gpu"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "bitsandbytes"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "carterbox-torch-radon"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "causal-conv1d"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "deepspeed"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "detectron2"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "fairscale"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "fcos"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "flash-attn"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "gsplat"
           },
           {
-            "source": "libcudss",
-            "target": "heat"
-          },
-          {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "inplace-abn"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "kaolin"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "mmcv-recipe"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "nerfacc"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "nnpops"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "nvidia-apex"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "nvidia-tao-pytorch"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "nvmolkit"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "pytorch_cluster"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "pytorch_scatter"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "pytorch_spline_conv"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "sam-2"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "sevenn"
           },
           {
-            "source": "libcudss",
-            "target": "sinabs-exodus"
-          },
-          {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "sphericart"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "theseus-ai"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "tiny-cuda-nn"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torch-harmonics"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torch_memory_saver"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torchao"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torchcodec"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torchsort"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "torchsparse"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "triton"
           },
           {
-            "source": "libcudss",
+            "source": "libhwloc",
             "target": "xformers"
           },
           {
@@ -527,10 +503,6 @@
           {
             "source": "libmagma",
             "target": "gsplat"
-          },
-          {
-            "source": "libmagma",
-            "target": "heat"
           },
           {
             "source": "libmagma",
@@ -587,10 +559,6 @@
           {
             "source": "libmagma",
             "target": "sevenn"
-          },
-          {
-            "source": "libmagma",
-            "target": "sinabs-exodus"
           },
           {
             "source": "libmagma",
@@ -670,10 +638,6 @@
           },
           {
             "source": "nccl",
-            "target": "cutensor"
-          },
-          {
-            "source": "nccl",
             "target": "deepspeed"
           },
           {
@@ -702,10 +666,6 @@
           },
           {
             "source": "nccl",
-            "target": "heat"
-          },
-          {
-            "source": "nccl",
             "target": "inplace-abn"
           },
           {
@@ -715,10 +675,6 @@
           {
             "source": "nccl",
             "target": "libcublasmp"
-          },
-          {
-            "source": "nccl",
-            "target": "libcudss"
           },
           {
             "source": "nccl",
@@ -770,19 +726,11 @@
           },
           {
             "source": "nccl",
-            "target": "sinabs-exodus"
-          },
-          {
-            "source": "nccl",
             "target": "sphericart"
           },
           {
             "source": "nccl",
             "target": "theseus-ai"
-          },
-          {
-            "source": "nccl",
-            "target": "timemory"
           },
           {
             "source": "nccl",
@@ -862,10 +810,6 @@
           },
           {
             "source": "triton",
-            "target": "heat"
-          },
-          {
-            "source": "triton",
             "target": "inplace-abn"
           },
           {
@@ -918,10 +862,6 @@
           },
           {
             "source": "triton",
-            "target": "sinabs-exodus"
-          },
-          {
-            "source": "triton",
             "target": "sphericart"
           },
           {
@@ -958,6 +898,142 @@
           },
           {
             "source": "triton",
+            "target": "xformers"
+          },
+          {
+            "source": "ucx-split",
+            "target": "aihwkit-gpu"
+          },
+          {
+            "source": "ucx-split",
+            "target": "bitsandbytes"
+          },
+          {
+            "source": "ucx-split",
+            "target": "carterbox-torch-radon"
+          },
+          {
+            "source": "ucx-split",
+            "target": "causal-conv1d"
+          },
+          {
+            "source": "ucx-split",
+            "target": "deepspeed"
+          },
+          {
+            "source": "ucx-split",
+            "target": "detectron2"
+          },
+          {
+            "source": "ucx-split",
+            "target": "fairscale"
+          },
+          {
+            "source": "ucx-split",
+            "target": "fcos"
+          },
+          {
+            "source": "ucx-split",
+            "target": "flash-attn"
+          },
+          {
+            "source": "ucx-split",
+            "target": "gsplat"
+          },
+          {
+            "source": "ucx-split",
+            "target": "inplace-abn"
+          },
+          {
+            "source": "ucx-split",
+            "target": "kaolin"
+          },
+          {
+            "source": "ucx-split",
+            "target": "mmcv-recipe"
+          },
+          {
+            "source": "ucx-split",
+            "target": "nerfacc"
+          },
+          {
+            "source": "ucx-split",
+            "target": "nnpops"
+          },
+          {
+            "source": "ucx-split",
+            "target": "nvidia-apex"
+          },
+          {
+            "source": "ucx-split",
+            "target": "nvidia-tao-pytorch"
+          },
+          {
+            "source": "ucx-split",
+            "target": "nvmolkit"
+          },
+          {
+            "source": "ucx-split",
+            "target": "pytorch_cluster"
+          },
+          {
+            "source": "ucx-split",
+            "target": "pytorch_scatter"
+          },
+          {
+            "source": "ucx-split",
+            "target": "pytorch_spline_conv"
+          },
+          {
+            "source": "ucx-split",
+            "target": "sam-2"
+          },
+          {
+            "source": "ucx-split",
+            "target": "sevenn"
+          },
+          {
+            "source": "ucx-split",
+            "target": "sphericart"
+          },
+          {
+            "source": "ucx-split",
+            "target": "theseus-ai"
+          },
+          {
+            "source": "ucx-split",
+            "target": "tiny-cuda-nn"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torch-harmonics"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torch_memory_saver"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torchao"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torchcodec"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torchsort"
+          },
+          {
+            "source": "ucx-split",
+            "target": "torchsparse"
+          },
+          {
+            "source": "ucx-split",
+            "target": "triton"
+          },
+          {
+            "source": "ucx-split",
             "target": "xformers"
           }
         ],
@@ -1072,12 +1148,6 @@
             }
           },
           {
-            "id": "cutensor",
-            "payload": {
-              "__lazy_json__": "node_attrs/cutensor.json"
-            }
-          },
-          {
             "id": "cutlass",
             "payload": {
               "__lazy_json__": "node_attrs/cutlass.json"
@@ -1162,12 +1232,6 @@
             }
           },
           {
-            "id": "heat",
-            "payload": {
-              "__lazy_json__": "node_attrs/heat.json"
-            }
-          },
-          {
             "id": "hoomd",
             "payload": {
               "__lazy_json__": "node_attrs/hoomd.json"
@@ -1192,12 +1256,6 @@
             }
           },
           {
-            "id": "isce3",
-            "payload": {
-              "__lazy_json__": "node_attrs/isce3.json"
-            }
-          },
-          {
             "id": "kaldi",
             "payload": {
               "__lazy_json__": "node_attrs/kaldi.json"
@@ -1216,21 +1274,9 @@
             }
           },
           {
-            "id": "lammps",
-            "payload": {
-              "__lazy_json__": "node_attrs/lammps.json"
-            }
-          },
-          {
             "id": "libcublasmp",
             "payload": {
               "__lazy_json__": "node_attrs/libcublasmp.json"
-            }
-          },
-          {
-            "id": "libcudss",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcudss.json"
             }
           },
           {
@@ -1297,6 +1343,12 @@
             "id": "librealsense",
             "payload": {
               "__lazy_json__": "node_attrs/librealsense.json"
+            }
+          },
+          {
+            "id": "librett",
+            "payload": {
+              "__lazy_json__": "node_attrs/librett.json"
             }
           },
           {
@@ -1384,12 +1436,6 @@
             }
           },
           {
-            "id": "pp-sketchlib",
-            "payload": {
-              "__lazy_json__": "node_attrs/pp-sketchlib.json"
-            }
-          },
-          {
             "id": "pycuda",
             "payload": {
               "__lazy_json__": "node_attrs/pycuda.json"
@@ -1444,12 +1490,6 @@
             }
           },
           {
-            "id": "sinabs-exodus",
-            "payload": {
-              "__lazy_json__": "node_attrs/sinabs-exodus.json"
-            }
-          },
-          {
             "id": "sphericart",
             "payload": {
               "__lazy_json__": "node_attrs/sphericart.json"
@@ -1465,12 +1505,6 @@
             "id": "theseus-ai",
             "payload": {
               "__lazy_json__": "node_attrs/theseus-ai.json"
-            }
-          },
-          {
-            "id": "timemory",
-            "payload": {
-              "__lazy_json__": "node_attrs/timemory.json"
             }
           },
           {
@@ -1549,12 +1583,6 @@
             "id": "xformers",
             "payload": {
               "__lazy_json__": "node_attrs/xformers.json"
-            }
-          },
-          {
-            "id": "pycuampcor",
-            "payload": {
-              "__lazy_json__": "node_attrs/pycuampcor.json"
             }
           },
           {
@@ -2190,6 +2218,10 @@
           },
           {
             "source": "libhwloc",
+            "target": "openmpi"
+          },
+          {
+            "source": "libhwloc",
             "target": "petsc"
           },
           {
@@ -2306,6 +2338,10 @@
           },
           {
             "source": "librealsense",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "librett",
             "target": "conda-forge-pinning"
           },
           {
@@ -2598,6 +2634,118 @@
           },
           {
             "source": "openmm",
+            "target": "unidock"
+          },
+          {
+            "source": "openmpi",
+            "target": "abacus"
+          },
+          {
+            "source": "openmpi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openmpi",
+            "target": "cuquantum"
+          },
+          {
+            "source": "openmpi",
+            "target": "cutensor"
+          },
+          {
+            "source": "openmpi",
+            "target": "deepmd-kit"
+          },
+          {
+            "source": "openmpi",
+            "target": "fastemriwaveforms"
+          },
+          {
+            "source": "openmpi",
+            "target": "gauxc"
+          },
+          {
+            "source": "openmpi",
+            "target": "gromacs"
+          },
+          {
+            "source": "openmpi",
+            "target": "heat"
+          },
+          {
+            "source": "openmpi",
+            "target": "horovod"
+          },
+          {
+            "source": "openmpi",
+            "target": "isce3"
+          },
+          {
+            "source": "openmpi",
+            "target": "lammps"
+          },
+          {
+            "source": "openmpi",
+            "target": "libcudss"
+          },
+          {
+            "source": "openmpi",
+            "target": "mandrake"
+          },
+          {
+            "source": "openmpi",
+            "target": "meld"
+          },
+          {
+            "source": "openmpi",
+            "target": "nvmath"
+          },
+          {
+            "source": "openmpi",
+            "target": "openmm-plumed"
+          },
+          {
+            "source": "openmpi",
+            "target": "petsc"
+          },
+          {
+            "source": "openmpi",
+            "target": "pixsfm"
+          },
+          {
+            "source": "openmpi",
+            "target": "pp-sketchlib"
+          },
+          {
+            "source": "openmpi",
+            "target": "pycuampcor"
+          },
+          {
+            "source": "openmpi",
+            "target": "sinabs-exodus"
+          },
+          {
+            "source": "openmpi",
+            "target": "slepc"
+          },
+          {
+            "source": "openmpi",
+            "target": "tensorflow"
+          },
+          {
+            "source": "openmpi",
+            "target": "timemory"
+          },
+          {
+            "source": "openmpi",
+            "target": "tomocupy"
+          },
+          {
+            "source": "openmpi",
+            "target": "torchani"
+          },
+          {
+            "source": "openmpi",
             "target": "unidock"
           },
           {
@@ -3189,6 +3337,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "ucc",
+            "target": "openmpi"
+          },
+          {
             "source": "ucx-split",
             "target": "conda-forge-pinning"
           },
@@ -3199,6 +3351,10 @@
           {
             "source": "ucx-split",
             "target": "libnvshmem"
+          },
+          {
+            "source": "ucx-split",
+            "target": "openmpi"
           },
           {
             "source": "ucx-split",
@@ -3758,6 +3914,12 @@
             }
           },
           {
+            "id": "librett",
+            "payload": {
+              "__lazy_json__": "node_attrs/librett.json"
+            }
+          },
+          {
             "id": "libtvm",
             "payload": {
               "__lazy_json__": "node_attrs/libtvm.json"
@@ -3929,6 +4091,12 @@
             "id": "openmmtorchplugin",
             "payload": {
               "__lazy_json__": "node_attrs/openmmtorchplugin.json"
+            }
+          },
+          {
+            "id": "openmpi",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmpi.json"
             }
           },
           {
