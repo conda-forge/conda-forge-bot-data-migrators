@@ -126,6 +126,22 @@
             "target": "curl"
           },
           {
+            "source": "python",
+            "target": "curl"
+          },
+          {
+            "source": "python",
+            "target": "libcups"
+          },
+          {
+            "source": "python",
+            "target": "libssh"
+          },
+          {
+            "source": "python",
+            "target": "nu_plugin_connectorx"
+          },
+          {
             "source": "sigtool",
             "target": "curl"
           },
@@ -140,6 +156,10 @@
           {
             "source": "sigtool",
             "target": "nu_plugin_connectorx"
+          },
+          {
+            "source": "sigtool",
+            "target": "python"
           }
         ],
         "multigraph": false,
@@ -742,6 +762,12 @@
             "id": "prr",
             "payload": {
               "__lazy_json__": "node_attrs/prr.json"
+            }
+          },
+          {
+            "id": "python",
+            "payload": {
+              "__lazy_json__": "node_attrs/python.json"
             }
           },
           {
@@ -4502,6 +4528,10 @@
           {
             "source": "s2n",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s2n",
+            "target": "tiledb"
           },
           {
             "source": "s3fs-fuse",
