@@ -4098,22 +4098,6 @@
             "target": "blas"
           },
           {
-            "source": "opencl-headers",
-            "target": "khronos-opencl-icd-loader"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "llama.cpp"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "ocl-icd"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "opencv",
             "target": "vllm"
           },
@@ -8665,12 +8649,6 @@
             }
           },
           {
-            "id": "khronos-opencl-icd-loader",
-            "payload": {
-              "__lazy_json__": "node_attrs/khronos-opencl-icd-loader.json"
-            }
-          },
-          {
             "id": "kiwisolver",
             "payload": {
               "__lazy_json__": "node_attrs/kiwisolver.json"
@@ -9514,12 +9492,6 @@
             "id": "openblas",
             "payload": {
               "__lazy_json__": "node_attrs/openblas.json"
-            }
-          },
-          {
-            "id": "opencl-headers",
-            "payload": {
-              "__lazy_json__": "node_attrs/opencl-headers.json"
             }
           },
           {
@@ -11118,10 +11090,10 @@
         "nlohmann_json",
         "nspr",
         "numactl",
+        "ocl-icd",
         "octomap",
         "oniguruma",
         "openblas",
-        "opencl-headers",
         "openfst",
         "openh264",
         "openssl",
