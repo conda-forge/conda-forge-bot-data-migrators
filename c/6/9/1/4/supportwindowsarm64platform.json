@@ -3684,6 +3684,10 @@
           },
           {
             "source": "cmake",
+            "target": "libsolv"
+          },
+          {
+            "source": "cmake",
             "target": "libtiff"
           },
           {
@@ -8640,31 +8644,7 @@
           },
           {
             "source": "libevent",
-            "target": "cutensor"
-          },
-          {
-            "source": "libevent",
-            "target": "fftw"
-          },
-          {
-            "source": "libevent",
-            "target": "fgt"
-          },
-          {
-            "source": "libevent",
-            "target": "hdf5"
-          },
-          {
-            "source": "libevent",
-            "target": "libcudss"
-          },
-          {
-            "source": "libevent",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "libevent",
-            "target": "libpnetcdf"
+            "target": "openmpi"
           },
           {
             "source": "libevent",
@@ -8680,39 +8660,15 @@
           },
           {
             "source": "libfabric",
-            "target": "cutensor"
-          },
-          {
-            "source": "libfabric",
-            "target": "fftw"
-          },
-          {
-            "source": "libfabric",
-            "target": "fgt"
-          },
-          {
-            "source": "libfabric",
-            "target": "hdf5"
-          },
-          {
-            "source": "libfabric",
             "target": "intel_repack"
           },
           {
             "source": "libfabric",
-            "target": "libcudss"
-          },
-          {
-            "source": "libfabric",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "libfabric",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "libfabric",
             "target": "mpich"
+          },
+          {
+            "source": "libfabric",
+            "target": "openmpi"
           },
           {
             "source": "libffi",
@@ -8856,35 +8812,7 @@
           },
           {
             "source": "libhwloc",
-            "target": "cutensor"
-          },
-          {
-            "source": "libhwloc",
-            "target": "fftw"
-          },
-          {
-            "source": "libhwloc",
-            "target": "fgt"
-          },
-          {
-            "source": "libhwloc",
-            "target": "hdf5"
-          },
-          {
-            "source": "libhwloc",
             "target": "intel-compiler-repack"
-          },
-          {
-            "source": "libhwloc",
-            "target": "libcudss"
-          },
-          {
-            "source": "libhwloc",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "libhwloc",
-            "target": "libpnetcdf"
           },
           {
             "source": "libhwloc",
@@ -8893,6 +8821,10 @@
           {
             "source": "libhwloc",
             "target": "mvapich"
+          },
+          {
+            "source": "libhwloc",
+            "target": "openmpi"
           },
           {
             "source": "libhwloc",
@@ -9212,39 +9144,15 @@
           },
           {
             "source": "libnl",
-            "target": "cutensor"
-          },
-          {
-            "source": "libnl",
-            "target": "fftw"
-          },
-          {
-            "source": "libnl",
-            "target": "fgt"
-          },
-          {
-            "source": "libnl",
-            "target": "hdf5"
-          },
-          {
-            "source": "libnl",
-            "target": "libcudss"
-          },
-          {
-            "source": "libnl",
             "target": "libfabric"
           },
           {
             "source": "libnl",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "libnl",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "libnl",
             "target": "mvapich"
+          },
+          {
+            "source": "libnl",
+            "target": "openmpi"
           },
           {
             "source": "libnl",
@@ -9481,6 +9389,14 @@
           {
             "source": "libsodium",
             "target": "zeromq"
+          },
+          {
+            "source": "libsolv",
+            "target": "mamba"
+          },
+          {
+            "source": "libsolv",
+            "target": "micromamba"
           },
           {
             "source": "libspatialite",
@@ -10672,10 +10588,6 @@
           },
           {
             "source": "make",
-            "target": "cutensor"
-          },
-          {
-            "source": "make",
             "target": "cyrus-sasl"
           },
           {
@@ -11053,6 +10965,10 @@
           {
             "source": "make",
             "target": "openldap"
+          },
+          {
+            "source": "make",
+            "target": "openmpi"
           },
           {
             "source": "make",
@@ -12784,6 +12700,10 @@
           },
           {
             "source": "ninja",
+            "target": "libsolv"
+          },
+          {
+            "source": "ninja",
             "target": "libssh2"
           },
           {
@@ -13715,6 +13635,34 @@
             "target": "hdf5"
           },
           {
+            "source": "openmpi",
+            "target": "cutensor"
+          },
+          {
+            "source": "openmpi",
+            "target": "fftw"
+          },
+          {
+            "source": "openmpi",
+            "target": "fgt"
+          },
+          {
+            "source": "openmpi",
+            "target": "hdf5"
+          },
+          {
+            "source": "openmpi",
+            "target": "libcudss"
+          },
+          {
+            "source": "openmpi",
+            "target": "libnetcdf"
+          },
+          {
+            "source": "openmpi",
+            "target": "libpnetcdf"
+          },
+          {
             "source": "openmp",
             "target": "intel-compiler-repack"
           },
@@ -13804,31 +13752,7 @@
           },
           {
             "source": "openpmix",
-            "target": "cutensor"
-          },
-          {
-            "source": "openpmix",
-            "target": "fftw"
-          },
-          {
-            "source": "openpmix",
-            "target": "fgt"
-          },
-          {
-            "source": "openpmix",
-            "target": "hdf5"
-          },
-          {
-            "source": "openpmix",
-            "target": "libcudss"
-          },
-          {
-            "source": "openpmix",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "openpmix",
-            "target": "libpnetcdf"
+            "target": "openmpi"
           },
           {
             "source": "openssh",
@@ -14292,18 +14216,6 @@
           },
           {
             "source": "patchelf",
-            "target": "fftw"
-          },
-          {
-            "source": "patchelf",
-            "target": "fgt"
-          },
-          {
-            "source": "patchelf",
-            "target": "hdf5"
-          },
-          {
-            "source": "patchelf",
             "target": "intel-compiler-repack"
           },
           {
@@ -14316,15 +14228,11 @@
           },
           {
             "source": "patchelf",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "patchelf",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "patchelf",
             "target": "mvapich"
+          },
+          {
+            "source": "patchelf",
+            "target": "openmpi"
           },
           {
             "source": "patch",
@@ -15096,23 +15004,11 @@
           },
           {
             "source": "pkgconf",
-            "target": "cutensor"
-          },
-          {
-            "source": "pkgconf",
             "target": "cyrus-sasl"
           },
           {
             "source": "pkgconf",
             "target": "fastar"
-          },
-          {
-            "source": "pkgconf",
-            "target": "fftw"
-          },
-          {
-            "source": "pkgconf",
-            "target": "fgt"
           },
           {
             "source": "pkgconf",
@@ -15152,10 +15048,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "libcudss"
-          },
-          {
-            "source": "pkgconf",
             "target": "libcups"
           },
           {
@@ -15176,19 +15068,11 @@
           },
           {
             "source": "pkgconf",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "pkgconf",
             "target": "libpdal"
           },
           {
             "source": "pkgconf",
             "target": "libplacebo"
-          },
-          {
-            "source": "pkgconf",
-            "target": "libpnetcdf"
           },
           {
             "source": "pkgconf",
@@ -15221,6 +15105,10 @@
           {
             "source": "pkgconf",
             "target": "openexr"
+          },
+          {
+            "source": "pkgconf",
+            "target": "openmpi"
           },
           {
             "source": "pkgconf",
@@ -19016,18 +18904,6 @@
           },
           {
             "source": "shellcheck",
-            "target": "cutensor"
-          },
-          {
-            "source": "shellcheck",
-            "target": "fftw"
-          },
-          {
-            "source": "shellcheck",
-            "target": "fgt"
-          },
-          {
-            "source": "shellcheck",
             "target": "hdf5"
           },
           {
@@ -19052,14 +18928,6 @@
           },
           {
             "source": "shellcheck",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "shellcheck",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "shellcheck",
             "target": "libxcb"
           },
           {
@@ -19073,6 +18941,10 @@
           {
             "source": "shellcheck",
             "target": "numba"
+          },
+          {
+            "source": "shellcheck",
+            "target": "openmpi"
           },
           {
             "source": "shellcheck",
@@ -19464,31 +19336,7 @@
           },
           {
             "source": "ucc",
-            "target": "cutensor"
-          },
-          {
-            "source": "ucc",
-            "target": "fftw"
-          },
-          {
-            "source": "ucc",
-            "target": "fgt"
-          },
-          {
-            "source": "ucc",
-            "target": "hdf5"
-          },
-          {
-            "source": "ucc",
-            "target": "libcudss"
-          },
-          {
-            "source": "ucc",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "ucc",
-            "target": "libpnetcdf"
+            "target": "openmpi"
           },
           {
             "source": "ucrt",
@@ -19588,35 +19436,11 @@
           },
           {
             "source": "ucx-split",
-            "target": "cutensor"
-          },
-          {
-            "source": "ucx-split",
-            "target": "fftw"
-          },
-          {
-            "source": "ucx-split",
-            "target": "fgt"
-          },
-          {
-            "source": "ucx-split",
-            "target": "hdf5"
-          },
-          {
-            "source": "ucx-split",
-            "target": "libcudss"
-          },
-          {
-            "source": "ucx-split",
-            "target": "libnetcdf"
-          },
-          {
-            "source": "ucx-split",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "ucx-split",
             "target": "mpich"
+          },
+          {
+            "source": "ucx-split",
+            "target": "openmpi"
           },
           {
             "source": "ucx-split",
@@ -21716,10 +21540,6 @@
           },
           {
             "source": "zlib",
-            "target": "cutensor"
-          },
-          {
-            "source": "zlib",
             "target": "dbus"
           },
           {
@@ -21729,14 +21549,6 @@
           {
             "source": "zlib",
             "target": "ffmpeg"
-          },
-          {
-            "source": "zlib",
-            "target": "fftw"
-          },
-          {
-            "source": "zlib",
-            "target": "fgt"
           },
           {
             "source": "zlib",
@@ -21880,10 +21692,6 @@
           },
           {
             "source": "zlib",
-            "target": "libpnetcdf"
-          },
-          {
-            "source": "zlib",
             "target": "libpng"
           },
           {
@@ -21893,6 +21701,10 @@
           {
             "source": "zlib",
             "target": "librsvg"
+          },
+          {
+            "source": "zlib",
+            "target": "libsolv"
           },
           {
             "source": "zlib",
@@ -21933,10 +21745,6 @@
           {
             "source": "zlib",
             "target": "lxml"
-          },
-          {
-            "source": "zlib",
-            "target": "mamba"
           },
           {
             "source": "zlib",
@@ -22001,6 +21809,10 @@
           {
             "source": "zlib",
             "target": "openjpeg"
+          },
+          {
+            "source": "zlib",
+            "target": "openmpi"
           },
           {
             "source": "zlib",
@@ -24266,6 +24078,12 @@
             }
           },
           {
+            "id": "libsolv",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsolv.json"
+            }
+          },
+          {
             "id": "libspatialite",
             "payload": {
               "__lazy_json__": "node_attrs/libspatialite.json"
@@ -24863,6 +24681,12 @@
             "id": "openmp",
             "payload": {
               "__lazy_json__": "node_attrs/openmp.json"
+            }
+          },
+          {
+            "id": "openmpi",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmpi.json"
             }
           },
           {
