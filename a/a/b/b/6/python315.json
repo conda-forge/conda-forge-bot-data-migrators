@@ -432,6 +432,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/tableauhyperapi.json"
             }
+          },
+          {
+            "id": "nv-openmm-plugin",
+            "payload": {
+              "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
+            }
           }
         ]
       }
@@ -39317,6 +39323,10 @@
           },
           {
             "source": "numpy",
+            "target": "per4m"
+          },
+          {
+            "source": "numpy",
             "target": "perpetual"
           },
           {
@@ -42408,6 +42418,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "nv-openmm-plugin",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "nvcomp",
             "target": "conda-forge-pinning"
           },
@@ -43026,6 +43040,10 @@
           {
             "source": "openmm",
             "target": "mosdef_cassandra"
+          },
+          {
+            "source": "openmm",
+            "target": "nv-openmm-plugin"
           },
           {
             "source": "openmm",
@@ -45701,6 +45719,10 @@
           },
           {
             "source": "pept",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "per4m",
             "target": "conda-forge-pinning"
           },
           {
@@ -76841,6 +76863,10 @@
           },
           {
             "source": "tbb",
+            "target": "nv-openmm-plugin"
+          },
+          {
+            "source": "tbb",
             "target": "nvcomp"
           },
           {
@@ -77486,6 +77512,10 @@
           {
             "source": "tbb",
             "target": "pept"
+          },
+          {
+            "source": "tbb",
+            "target": "per4m"
           },
           {
             "source": "tbb",
@@ -86226,6 +86256,10 @@
           {
             "source": "viztracer",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "viztracer",
+            "target": "per4m"
           },
           {
             "source": "vllm",
@@ -100223,6 +100257,12 @@
             }
           },
           {
+            "id": "per4m",
+            "payload": {
+              "__lazy_json__": "node_attrs/per4m.json"
+            }
+          },
+          {
             "id": "perfmetrics",
             "payload": {
               "__lazy_json__": "node_attrs/perfmetrics.json"
@@ -109106,6 +109146,12 @@
             "id": "pantab",
             "payload": {
               "__lazy_json__": "node_attrs/pantab.json"
+            }
+          },
+          {
+            "id": "nv-openmm-plugin",
+            "payload": {
+              "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
             }
           }
         ]
