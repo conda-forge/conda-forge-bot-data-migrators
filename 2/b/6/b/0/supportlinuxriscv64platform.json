@@ -47,12 +47,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aws-c-s3",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-s3.json"
-            }
-          },
-          {
             "id": "kaldi",
             "payload": {
               "__lazy_json__": "node_attrs/kaldi.json"
@@ -1821,6 +1815,10 @@
           {
             "source": "gobject-introspection",
             "target": "harfbuzz"
+          },
+          {
+            "source": "gobject-introspection",
+            "target": "pango"
           },
           {
             "source": "google-cloud-cpp-core",
@@ -3609,14 +3607,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9292,12 +9282,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11117,7 +11101,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
