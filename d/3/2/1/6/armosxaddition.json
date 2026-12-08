@@ -15467,10 +15467,6 @@
           },
           {
             "source": "cmake",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "cmake",
             "target": "opencv"
           },
           {
@@ -56131,10 +56127,6 @@
           },
           {
             "source": "ninja",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "ninja",
             "target": "opencv"
           },
           {
@@ -61118,6 +61110,10 @@
             "target": "skia"
           },
           {
+            "source": "nushell",
+            "target": "texlive-core"
+          },
+          {
             "source": "obake",
             "target": "audi"
           },
@@ -61404,18 +61400,6 @@
           {
             "source": "opencensus-context",
             "target": "ray-packages"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "intel-compiler-repack"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "khronos-opencl-icd-loader"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "ocl-icd"
           },
           {
             "source": "openconnect",
@@ -69239,10 +69223,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "shapely"
-          },
-          {
-            "source": "pkg-config",
             "target": "sharedlibpp"
           },
           {
@@ -70243,6 +70223,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "shapely"
+          },
+          {
+            "source": "pkgconf",
             "target": "singular"
           },
           {
@@ -70908,10 +70892,6 @@
           {
             "source": "poppler",
             "target": "r-pdftools"
-          },
-          {
-            "source": "poppler",
-            "target": "texlive-core"
           },
           {
             "source": "popt",
@@ -78700,10 +78680,6 @@
           {
             "source": "python",
             "target": "opencensus-context"
-          },
-          {
-            "source": "python",
-            "target": "opencl-headers"
           },
           {
             "source": "python",
@@ -119200,12 +119176,6 @@
             "id": "opencensus-context",
             "payload": {
               "__lazy_json__": "node_attrs/opencensus-context.json"
-            }
-          },
-          {
-            "id": "opencl-headers",
-            "payload": {
-              "__lazy_json__": "node_attrs/opencl-headers.json"
             }
           },
           {
