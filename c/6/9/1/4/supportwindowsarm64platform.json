@@ -3864,10 +3864,6 @@
           },
           {
             "source": "cmake",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "cmake",
             "target": "openexr"
           },
           {
@@ -12852,10 +12848,6 @@
           },
           {
             "source": "ninja",
-            "target": "opencl-headers"
-          },
-          {
-            "source": "ninja",
             "target": "openexr"
           },
           {
@@ -13549,18 +13541,6 @@
           {
             "source": "openblas",
             "target": "blas"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "intel-compiler-repack"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "khronos-opencl-icd-loader"
-          },
-          {
-            "source": "opencl-headers",
-            "target": "ocl-icd"
           },
           {
             "source": "openexr",
@@ -16517,10 +16497,6 @@
           {
             "source": "python",
             "target": "numpy"
-          },
-          {
-            "source": "python",
-            "target": "opencl-headers"
           },
           {
             "source": "python",
@@ -24633,12 +24609,6 @@
             "id": "openblas",
             "payload": {
               "__lazy_json__": "node_attrs/openblas.json"
-            }
-          },
-          {
-            "id": "opencl-headers",
-            "payload": {
-              "__lazy_json__": "node_attrs/opencl-headers.json"
             }
           },
           {
