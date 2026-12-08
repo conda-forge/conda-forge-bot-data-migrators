@@ -120,12 +120,24 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "openmpi",
+            "target": "adios2"
+          },
+          {
+            "source": "openmpi",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "psmpi",
             "target": "conda-forge-pinning"
           },
           {
             "source": "ucc",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ucc",
+            "target": "openmpi"
           }
         ],
         "multigraph": false,
@@ -158,6 +170,12 @@
             "id": "mpich",
             "payload": {
               "__lazy_json__": "node_attrs/mpich.json"
+            }
+          },
+          {
+            "id": "openmpi",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmpi.json"
             }
           },
           {
