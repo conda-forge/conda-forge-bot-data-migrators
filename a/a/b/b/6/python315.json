@@ -574,24 +574,6 @@
             }
           },
           {
-            "id": "radical.analytics",
-            "payload": {
-              "__lazy_json__": "node_attrs/radical.analytics.json"
-            }
-          },
-          {
-            "id": "radical.gtod",
-            "payload": {
-              "__lazy_json__": "node_attrs/radical.gtod.json"
-            }
-          },
-          {
-            "id": "saga-python",
-            "payload": {
-              "__lazy_json__": "node_attrs/saga-python.json"
-            }
-          },
-          {
             "id": "sam-2",
             "payload": {
               "__lazy_json__": "node_attrs/sam-2.json"
@@ -33602,6 +33584,46 @@
           {
             "source": "netgen",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "netifaces",
+            "target": "asapdiscovery"
+          },
+          {
+            "source": "netifaces",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "netifaces",
+            "target": "endstate_correction"
+          },
+          {
+            "source": "netifaces",
+            "target": "hklpy"
+          },
+          {
+            "source": "netifaces",
+            "target": "nomad-camels"
+          },
+          {
+            "source": "netifaces",
+            "target": "radical.analytics"
+          },
+          {
+            "source": "netifaces",
+            "target": "radical.gtod"
+          },
+          {
+            "source": "netifaces",
+            "target": "rubinenv"
+          },
+          {
+            "source": "netifaces",
+            "target": "saga-python"
+          },
+          {
+            "source": "netifaces",
+            "target": "xpra"
           },
           {
             "source": "networkit",
@@ -75969,6 +75991,10 @@
           },
           {
             "source": "tbb",
+            "target": "netifaces"
+          },
+          {
+            "source": "tbb",
             "target": "networkit"
           },
           {
@@ -98272,6 +98298,12 @@
             "id": "netgen",
             "payload": {
               "__lazy_json__": "node_attrs/netgen.json"
+            }
+          },
+          {
+            "id": "netifaces",
+            "payload": {
+              "__lazy_json__": "node_attrs/netifaces.json"
             }
           },
           {
