@@ -60,6 +60,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/pygnome.json"
             }
+          },
+          {
+            "id": "niimath",
+            "payload": {
+              "__lazy_json__": "node_attrs/niimath.json"
+            }
           }
         ]
       }
@@ -592,6 +598,10 @@
           {
             "source": "clangdev",
             "target": "ncdu"
+          },
+          {
+            "source": "clangdev",
+            "target": "niimath"
           },
           {
             "source": "clangdev",
@@ -1206,6 +1216,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "niimath",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "nix",
             "target": "conda-forge-pinning"
           },
@@ -1592,6 +1606,10 @@
           {
             "source": "python",
             "target": "ncdu"
+          },
+          {
+            "source": "python",
+            "target": "niimath"
           },
           {
             "source": "python",
@@ -3126,6 +3144,12 @@
             "id": "pysz",
             "payload": {
               "__lazy_json__": "node_attrs/pysz.json"
+            }
+          },
+          {
+            "id": "niimath",
+            "payload": {
+              "__lazy_json__": "node_attrs/niimath.json"
             }
           }
         ]
