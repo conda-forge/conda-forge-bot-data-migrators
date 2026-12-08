@@ -1862,6 +1862,12 @@
             }
           },
           {
+            "id": "r-hmeasure",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hmeasure.json"
+            }
+          },
+          {
             "id": "r-horseshoe",
             "payload": {
               "__lazy_json__": "node_attrs/r-horseshoe.json"
@@ -3386,12 +3392,6 @@
             }
           },
           {
-            "id": "r-prettyunits",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-prettyunits.json"
-            }
-          },
-          {
             "id": "r-princurve",
             "payload": {
               "__lazy_json__": "node_attrs/r-princurve.json"
@@ -3563,12 +3563,6 @@
             "id": "r-qvcalc",
             "payload": {
               "__lazy_json__": "node_attrs/r-qvcalc.json"
-            }
-          },
-          {
-            "id": "r-r.oo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-r.oo.json"
             }
           },
           {
@@ -6497,6 +6491,10 @@
           {
             "source": "r-arules",
             "target": "r-recommenderlab"
+          },
+          {
+            "source": "r-asbio",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-ascii",
@@ -15296,6 +15294,10 @@
           },
           {
             "source": "r-curl",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-curl",
             "target": "r-pak"
           },
           {
@@ -17353,6 +17355,10 @@
           {
             "source": "r-desolve",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-desolve",
+            "target": "r-asbio"
           },
           {
             "source": "r-desolve",
@@ -32372,6 +32378,10 @@
           },
           {
             "source": "r-gwidgets2",
+            "target": "r-asbio"
+          },
+          {
+            "source": "r-gwidgets2",
             "target": "r-extremevalues"
           },
           {
@@ -32381,6 +32391,10 @@
           {
             "source": "r-gwidgets2tcltk",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-gwidgets2tcltk",
+            "target": "r-asbio"
           },
           {
             "source": "r-gwidgets2tcltk",
@@ -32868,6 +32882,10 @@
           },
           {
             "source": "r-hiver",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-hmeasure",
             "target": "conda-forge-pinning"
           },
           {
@@ -34289,6 +34307,10 @@
           {
             "source": "r-httr2",
             "target": "r-openeo"
+          },
+          {
+            "source": "r-httr2",
+            "target": "r-osmdata"
           },
           {
             "source": "r-httr2",
@@ -39268,6 +39290,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-asbio"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-automap"
           },
           {
@@ -42044,6 +42070,10 @@
           },
           {
             "source": "r-lubridate",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-lubridate",
             "target": "r-padr"
           },
           {
@@ -43093,6 +43123,10 @@
           {
             "source": "r-magrittr",
             "target": "r-olinkanalyze"
+          },
+          {
+            "source": "r-magrittr",
+            "target": "r-osmdata"
           },
           {
             "source": "r-magrittr",
@@ -49056,6 +49090,10 @@
           },
           {
             "source": "r-multcompview",
+            "target": "r-asbio"
+          },
+          {
+            "source": "r-multcompview",
             "target": "r-factominer"
           },
           {
@@ -49217,6 +49255,10 @@
           {
             "source": "r-mvtnorm",
             "target": "r-abtest"
+          },
+          {
+            "source": "r-mvtnorm",
+            "target": "r-asbio"
           },
           {
             "source": "r-mvtnorm",
@@ -51759,6 +51801,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-osmdata",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-osqp",
             "target": "conda-forge-pinning"
           },
@@ -53808,6 +53854,10 @@
           },
           {
             "source": "r-pixmap",
+            "target": "r-asbio"
+          },
+          {
+            "source": "r-pixmap",
             "target": "r-rtiff"
           },
           {
@@ -54293,6 +54343,10 @@
           {
             "source": "r-plotrix",
             "target": "r-abtest"
+          },
+          {
+            "source": "r-plotrix",
+            "target": "r-asbio"
           },
           {
             "source": "r-plotrix",
@@ -63520,6 +63574,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-osqp"
           },
           {
@@ -66057,6 +66115,10 @@
           {
             "source": "r-reproj",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-reproj",
+            "target": "r-osmdata"
           },
           {
             "source": "r-repr",
@@ -72092,6 +72154,10 @@
           },
           {
             "source": "r-rvest",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-rvest",
             "target": "r-pedquant"
           },
           {
@@ -73273,6 +73339,10 @@
           {
             "source": "r-scatterplot3d",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-scatterplot3d",
+            "target": "r-asbio"
           },
           {
             "source": "r-scatterplot3d",
@@ -77073,6 +77143,10 @@
           {
             "source": "r-sp",
             "target": "r-mosaiccalc"
+          },
+          {
+            "source": "r-sp",
+            "target": "r-osmdata"
           },
           {
             "source": "r-sp",
@@ -82112,6 +82186,10 @@
           },
           {
             "source": "r-tibble",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-tibble",
             "target": "r-overviewr"
           },
           {
@@ -84713,6 +84791,10 @@
           {
             "source": "r-tkrplot",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-tkrplot",
+            "target": "r-asbio"
           },
           {
             "source": "r-tlmoments",
@@ -88764,6 +88846,10 @@
           },
           {
             "source": "r-xml2",
+            "target": "r-osmdata"
+          },
+          {
+            "source": "r-xml2",
             "target": "r-parallellogger"
           },
           {
@@ -90901,6 +90987,12 @@
             "id": "r-arules",
             "payload": {
               "__lazy_json__": "node_attrs/r-arules.json"
+            }
+          },
+          {
+            "id": "r-asbio",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-asbio.json"
             }
           },
           {
@@ -98740,6 +98832,12 @@
             }
           },
           {
+            "id": "r-hmeasure",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hmeasure.json"
+            }
+          },
+          {
             "id": "r-hmisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-hmisc.json"
@@ -103489,6 +103587,12 @@
             "id": "r-osmclass",
             "payload": {
               "__lazy_json__": "node_attrs/r-osmclass.json"
+            }
+          },
+          {
+            "id": "r-osmdata",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-osmdata.json"
             }
           },
           {
