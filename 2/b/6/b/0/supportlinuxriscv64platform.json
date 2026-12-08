@@ -2447,7 +2447,15 @@
           },
           {
             "source": "libevent",
-            "target": "openmpi"
+            "target": "fftw"
+          },
+          {
+            "source": "libevent",
+            "target": "hdf5"
+          },
+          {
+            "source": "libevent",
+            "target": "mumps"
           },
           {
             "source": "libevent",
@@ -2455,7 +2463,19 @@
           },
           {
             "source": "libevent",
+            "target": "parmetis"
+          },
+          {
+            "source": "libevent",
             "target": "qt-webengine"
+          },
+          {
+            "source": "libevent",
+            "target": "scalapack"
+          },
+          {
+            "source": "libevent",
+            "target": "scotch"
           },
           {
             "source": "libevent",
@@ -2467,6 +2487,14 @@
           },
           {
             "source": "libfabric",
+            "target": "fftw"
+          },
+          {
+            "source": "libfabric",
+            "target": "hdf5"
+          },
+          {
+            "source": "libfabric",
             "target": "llama.cpp"
           },
           {
@@ -2475,11 +2503,23 @@
           },
           {
             "source": "libfabric",
-            "target": "openmpi"
+            "target": "mumps"
+          },
+          {
+            "source": "libfabric",
+            "target": "parmetis"
           },
           {
             "source": "libfabric",
             "target": "pytorch-cpu"
+          },
+          {
+            "source": "libfabric",
+            "target": "scalapack"
+          },
+          {
+            "source": "libfabric",
+            "target": "scotch"
           },
           {
             "source": "libffi",
@@ -2611,6 +2651,14 @@
           },
           {
             "source": "libhwloc",
+            "target": "fftw"
+          },
+          {
+            "source": "libhwloc",
+            "target": "hdf5"
+          },
+          {
+            "source": "libhwloc",
             "target": "llama.cpp"
           },
           {
@@ -2619,11 +2667,11 @@
           },
           {
             "source": "libhwloc",
-            "target": "mvapich"
+            "target": "mumps"
           },
           {
             "source": "libhwloc",
-            "target": "openmpi"
+            "target": "mvapich"
           },
           {
             "source": "libhwloc",
@@ -2631,7 +2679,19 @@
           },
           {
             "source": "libhwloc",
+            "target": "parmetis"
+          },
+          {
+            "source": "libhwloc",
             "target": "pytorch-cpu"
+          },
+          {
+            "source": "libhwloc",
+            "target": "scalapack"
+          },
+          {
+            "source": "libhwloc",
+            "target": "scotch"
           },
           {
             "source": "libhwloc",
@@ -2803,7 +2863,19 @@
           },
           {
             "source": "libnl",
+            "target": "fftw"
+          },
+          {
+            "source": "libnl",
+            "target": "hdf5"
+          },
+          {
+            "source": "libnl",
             "target": "libfabric"
+          },
+          {
+            "source": "libnl",
+            "target": "mumps"
           },
           {
             "source": "libnl",
@@ -2811,11 +2883,19 @@
           },
           {
             "source": "libnl",
-            "target": "openmpi"
+            "target": "parmetis"
           },
           {
             "source": "libnl",
             "target": "rdma-core"
+          },
+          {
+            "source": "libnl",
+            "target": "scalapack"
+          },
+          {
+            "source": "libnl",
+            "target": "scotch"
           },
           {
             "source": "libnl",
@@ -3012,14 +3092,6 @@
           {
             "source": "libsodium",
             "target": "zeromq"
-          },
-          {
-            "source": "libsolv",
-            "target": "mamba"
-          },
-          {
-            "source": "libsolv",
-            "target": "micromamba"
           },
           {
             "source": "libssh2",
@@ -3602,6 +3674,14 @@
             "target": "conda-forge-ci-setup"
           },
           {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
+          },
+          {
             "source": "mimalloc",
             "target": "mold"
           },
@@ -4150,30 +4230,6 @@
             "target": "clangdev"
           },
           {
-            "source": "openmpi",
-            "target": "fftw"
-          },
-          {
-            "source": "openmpi",
-            "target": "hdf5"
-          },
-          {
-            "source": "openmpi",
-            "target": "mumps"
-          },
-          {
-            "source": "openmpi",
-            "target": "parmetis"
-          },
-          {
-            "source": "openmpi",
-            "target": "scalapack"
-          },
-          {
-            "source": "openmpi",
-            "target": "scotch"
-          },
-          {
             "source": "openmp",
             "target": "llama.cpp"
           },
@@ -4211,7 +4267,27 @@
           },
           {
             "source": "openpmix",
-            "target": "openmpi"
+            "target": "fftw"
+          },
+          {
+            "source": "openpmix",
+            "target": "hdf5"
+          },
+          {
+            "source": "openpmix",
+            "target": "mumps"
+          },
+          {
+            "source": "openpmix",
+            "target": "parmetis"
+          },
+          {
+            "source": "openpmix",
+            "target": "scalapack"
+          },
+          {
+            "source": "openpmix",
+            "target": "scotch"
           },
           {
             "source": "openssl",
@@ -6167,7 +6243,35 @@
           },
           {
             "source": "ucc",
-            "target": "openmpi"
+            "target": "fftw"
+          },
+          {
+            "source": "ucc",
+            "target": "hdf5"
+          },
+          {
+            "source": "ucc",
+            "target": "mumps"
+          },
+          {
+            "source": "ucc",
+            "target": "parmetis"
+          },
+          {
+            "source": "ucc",
+            "target": "scalapack"
+          },
+          {
+            "source": "ucc",
+            "target": "scotch"
+          },
+          {
+            "source": "ucx-split",
+            "target": "fftw"
+          },
+          {
+            "source": "ucx-split",
+            "target": "hdf5"
           },
           {
             "source": "ucx-split",
@@ -6175,7 +6279,19 @@
           },
           {
             "source": "ucx-split",
-            "target": "openmpi"
+            "target": "mumps"
+          },
+          {
+            "source": "ucx-split",
+            "target": "parmetis"
+          },
+          {
+            "source": "ucx-split",
+            "target": "scalapack"
+          },
+          {
+            "source": "ucx-split",
+            "target": "scotch"
           },
           {
             "source": "ucx-split",
@@ -7375,6 +7491,10 @@
           },
           {
             "source": "zlib",
+            "target": "fftw"
+          },
+          {
+            "source": "zlib",
             "target": "fontconfig"
           },
           {
@@ -7467,10 +7587,6 @@
           },
           {
             "source": "zlib",
-            "target": "libsolv"
-          },
-          {
-            "source": "zlib",
             "target": "libssh2"
           },
           {
@@ -7499,6 +7615,10 @@
           },
           {
             "source": "zlib",
+            "target": "mamba"
+          },
+          {
+            "source": "zlib",
             "target": "matplotlib"
           },
           {
@@ -7512,6 +7632,10 @@
           {
             "source": "zlib",
             "target": "mold"
+          },
+          {
+            "source": "zlib",
+            "target": "mumps"
           },
           {
             "source": "zlib",
@@ -7547,10 +7671,6 @@
           },
           {
             "source": "zlib",
-            "target": "openmpi"
-          },
-          {
-            "source": "zlib",
             "target": "openpmix"
           },
           {
@@ -7564,6 +7684,10 @@
           {
             "source": "zlib",
             "target": "pango"
+          },
+          {
+            "source": "zlib",
+            "target": "parmetis"
           },
           {
             "source": "zlib",
@@ -7632,6 +7756,10 @@
           {
             "source": "zlib",
             "target": "ruby"
+          },
+          {
+            "source": "zlib",
+            "target": "scalapack"
           },
           {
             "source": "zlib",
@@ -9035,12 +9163,6 @@
             }
           },
           {
-            "id": "libsolv",
-            "payload": {
-              "__lazy_json__": "node_attrs/libsolv.json"
-            }
-          },
-          {
             "id": "libssh2",
             "payload": {
               "__lazy_json__": "node_attrs/libssh2.json"
@@ -9272,6 +9394,12 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
@@ -9554,12 +9682,6 @@
             "id": "openmp",
             "payload": {
               "__lazy_json__": "node_attrs/openmp.json"
-            }
-          },
-          {
-            "id": "openmpi",
-            "payload": {
-              "__lazy_json__": "node_attrs/openmpi.json"
             }
           },
           {
@@ -11094,6 +11216,7 @@
         "lzo",
         "make",
         "mbedtls",
+        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
