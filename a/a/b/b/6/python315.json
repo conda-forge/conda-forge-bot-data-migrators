@@ -502,12 +502,6 @@
             }
           },
           {
-            "id": "occ-gordon",
-            "payload": {
-              "__lazy_json__": "node_attrs/occ-gordon.json"
-            }
-          },
-          {
             "id": "openmm-torch",
             "payload": {
               "__lazy_json__": "node_attrs/openmm-torch.json"
@@ -15196,6 +15190,10 @@
           {
             "source": "cython",
             "target": "pyearth"
+          },
+          {
+            "source": "cython",
+            "target": "pyedflib"
           },
           {
             "source": "cython",
@@ -39171,6 +39169,10 @@
           },
           {
             "source": "numpy",
+            "target": "pyedflib"
+          },
+          {
+            "source": "numpy",
             "target": "pyembree"
           },
           {
@@ -40040,6 +40042,10 @@
           {
             "source": "numpy",
             "target": "pythonfmu3"
+          },
+          {
+            "source": "numpy",
+            "target": "pythonocc-core"
           },
           {
             "source": "numpy",
@@ -51234,6 +51240,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pyedflib",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pyembree",
             "target": "conda-forge-pinning"
           },
@@ -54159,6 +54169,10 @@
           },
           {
             "source": "pyside2",
+            "target": "pyside6qtads"
+          },
+          {
+            "source": "pyside2",
             "target": "qtmolecularnetwork"
           },
           {
@@ -54196,6 +54210,10 @@
           {
             "source": "pyside2",
             "target": "yaqc-qtpy"
+          },
+          {
+            "source": "pyside6qtads",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "pysimdjson",
@@ -55636,6 +55654,14 @@
           {
             "source": "pythonfmu3",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pythonocc-core",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pythonocc-core",
+            "target": "occ-gordon"
           },
           {
             "source": "pytiff",
@@ -77735,6 +77761,10 @@
           },
           {
             "source": "tbb",
+            "target": "pyedflib"
+          },
+          {
+            "source": "tbb",
             "target": "pyembree"
           },
           {
@@ -78835,6 +78865,10 @@
           },
           {
             "source": "tbb",
+            "target": "pyside6qtads"
+          },
+          {
+            "source": "tbb",
             "target": "pysimdjson"
           },
           {
@@ -79288,6 +79322,10 @@
           {
             "source": "tbb",
             "target": "pythonfmu3"
+          },
+          {
+            "source": "tbb",
+            "target": "pythonocc-core"
           },
           {
             "source": "tbb",
@@ -85720,6 +85758,10 @@
           {
             "source": "vtk",
             "target": "python-pcl"
+          },
+          {
+            "source": "vtk",
+            "target": "pythonocc-core"
           },
           {
             "source": "vtk",
@@ -100849,6 +100891,12 @@
             }
           },
           {
+            "id": "pyedflib",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyedflib.json"
+            }
+          },
+          {
             "id": "pyembree",
             "payload": {
               "__lazy_json__": "node_attrs/pyembree.json"
@@ -102427,6 +102475,12 @@
             }
           },
           {
+            "id": "pyside6qtads",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyside6qtads.json"
+            }
+          },
+          {
             "id": "pysimdjson",
             "payload": {
               "__lazy_json__": "node_attrs/pysimdjson.json"
@@ -103090,6 +103144,12 @@
             "id": "pythonfmu3",
             "payload": {
               "__lazy_json__": "node_attrs/pythonfmu3.json"
+            }
+          },
+          {
+            "id": "pythonocc-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/pythonocc-core.json"
             }
           },
           {
