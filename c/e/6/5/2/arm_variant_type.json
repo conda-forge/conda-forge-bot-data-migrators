@@ -1460,6 +1460,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/pynvvideocodec.json"
             }
+          },
+          {
+            "id": "libcupo",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcupo.json"
+            }
           }
         ]
       }
@@ -2019,6 +2025,14 @@
             "target": "nvmath"
           },
           {
+            "source": "libcupo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcupo",
+            "target": "nv-openmm-plugin"
+          },
+          {
             "source": "libcusolvermp",
             "target": "conda-forge-pinning"
           },
@@ -2375,6 +2389,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "nv-openmm-plugin",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "nvcomp",
             "target": "conda-forge-pinning"
           },
@@ -2453,6 +2471,10 @@
           {
             "source": "openmm",
             "target": "meld"
+          },
+          {
+            "source": "openmm",
+            "target": "nv-openmm-plugin"
           },
           {
             "source": "openmm",
@@ -4337,6 +4359,18 @@
             "id": "nccl-extensions",
             "payload": {
               "__lazy_json__": "node_attrs/nccl-extensions.json"
+            }
+          },
+          {
+            "id": "libcupo",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcupo.json"
+            }
+          },
+          {
+            "id": "nv-openmm-plugin",
+            "payload": {
+              "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
             }
           }
         ]
