@@ -5052,6 +5052,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "lru-dict",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "lsstdesc.coord",
             "target": "conda-forge-pinning"
           },
@@ -12417,6 +12421,10 @@
           },
           {
             "source": "tbb",
+            "target": "lru-dict"
+          },
+          {
+            "source": "tbb",
             "target": "lsstdesc.coord"
           },
           {
@@ -16834,6 +16842,12 @@
             "id": "loro",
             "payload": {
               "__lazy_json__": "node_attrs/loro.json"
+            }
+          },
+          {
+            "id": "lru-dict",
+            "payload": {
+              "__lazy_json__": "node_attrs/lru-dict.json"
             }
           },
           {
