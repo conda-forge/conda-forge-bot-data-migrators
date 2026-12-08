@@ -52,24 +52,9 @@
             ]
           }
         },
-        "links": [
-          {
-            "source": "gdal",
-            "target": "libpdal"
-          },
-          {
-            "source": "gdal",
-            "target": "meos"
-          }
-        ],
+        "links": [],
         "multigraph": false,
         "nodes": [
-          {
-            "id": "gdal",
-            "payload": {
-              "__lazy_json__": "node_attrs/gdal.json"
-            }
-          },
           {
             "id": "libpdal",
             "payload": {
@@ -204,10 +189,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "pgrouting",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pgvector",
             "target": "conda-forge-pinning"
           },
@@ -222,10 +203,6 @@
           {
             "source": "postgis",
             "target": "meos"
-          },
-          {
-            "source": "postgis",
-            "target": "pgrouting"
           },
           {
             "source": "pspg",
@@ -376,12 +353,6 @@
             "id": "osm2pgrouting",
             "payload": {
               "__lazy_json__": "node_attrs/osm2pgrouting.json"
-            }
-          },
-          {
-            "id": "pgrouting",
-            "payload": {
-              "__lazy_json__": "node_attrs/pgrouting.json"
             }
           },
           {
@@ -576,7 +547,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 5,
     "top_level": {
       "__set__": true,
       "elements": []
