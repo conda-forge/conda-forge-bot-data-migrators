@@ -69,6 +69,182 @@
             "target": "mmcv-recipe"
           },
           {
+            "source": "openvino",
+            "target": "yarp"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "aihwkit-gpu"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "auto_gptq"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "av2"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "bregman-learning"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "carterbox-torch-radon"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "causal-conv1d"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "classy_vision"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "deepspeed"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "eon"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "fairscale"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "fcos"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "flash-attn"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "fvdb-core"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "heat"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "holoscan"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "inplace-abn"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "insightface"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "invert4geom"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "kraken-ocr"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "mmcv-recipe"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "natten"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "nerfacc"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "nnpops"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "nvidia-tao-pytorch"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "nvmolkit"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "openmm-torch"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "openvino"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pyg-lib"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pytorch3d"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pytorch_scatter"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pytorch_spline_conv"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "pyvinecopulib"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "sam-2"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "sevenn"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "sinabs-exodus"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "theseus-ai"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "tiny-cuda-nn"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "torchao"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "torchcodec"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "torchsort"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "torchvision"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "transformer-engine"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "tt-metalium"
+          },
+          {
             "source": "torchvision",
             "target": "aihwkit-gpu"
           },
@@ -116,6 +292,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "ada-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/ada-cpp.json"
+            }
+          },
+          {
             "id": "aihwkit-gpu",
             "payload": {
               "__lazy_json__": "node_attrs/aihwkit-gpu.json"
@@ -131,6 +313,12 @@
             "id": "auto_gptq",
             "payload": {
               "__lazy_json__": "node_attrs/auto_gptq.json"
+            }
+          },
+          {
+            "id": "autodiff",
+            "payload": {
+              "__lazy_json__": "node_attrs/autodiff.json"
             }
           },
           {
@@ -170,9 +358,27 @@
             }
           },
           {
+            "id": "cctbx-base",
+            "payload": {
+              "__lazy_json__": "node_attrs/cctbx-base.json"
+            }
+          },
+          {
             "id": "classy_vision",
             "payload": {
               "__lazy_json__": "node_attrs/classy_vision.json"
+            }
+          },
+          {
+            "id": "deepspeed",
+            "payload": {
+              "__lazy_json__": "node_attrs/deepspeed.json"
+            }
+          },
+          {
+            "id": "eon",
+            "payload": {
+              "__lazy_json__": "node_attrs/eon.json"
             }
           },
           {
@@ -212,6 +418,12 @@
             }
           },
           {
+            "id": "holoscan",
+            "payload": {
+              "__lazy_json__": "node_attrs/holoscan.json"
+            }
+          },
+          {
             "id": "inplace-abn",
             "payload": {
               "__lazy_json__": "node_attrs/inplace-abn.json"
@@ -242,9 +454,27 @@
             }
           },
           {
+            "id": "libignition-math4",
+            "payload": {
+              "__lazy_json__": "node_attrs/libignition-math4.json"
+            }
+          },
+          {
             "id": "mmcv-recipe",
             "payload": {
               "__lazy_json__": "node_attrs/mmcv-recipe.json"
+            }
+          },
+          {
+            "id": "multipers",
+            "payload": {
+              "__lazy_json__": "node_attrs/multipers.json"
+            }
+          },
+          {
+            "id": "muscat-split",
+            "payload": {
+              "__lazy_json__": "node_attrs/muscat-split.json"
             }
           },
           {
@@ -266,6 +496,18 @@
             }
           },
           {
+            "id": "nvmolkit",
+            "payload": {
+              "__lazy_json__": "node_attrs/nvmolkit.json"
+            }
+          },
+          {
+            "id": "occ-gordon",
+            "payload": {
+              "__lazy_json__": "node_attrs/occ-gordon.json"
+            }
+          },
+          {
             "id": "openmm-torch",
             "payload": {
               "__lazy_json__": "node_attrs/openmm-torch.json"
@@ -278,15 +520,39 @@
             }
           },
           {
+            "id": "pyb2d3",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyb2d3.json"
+            }
+          },
+          {
             "id": "pyg-lib",
             "payload": {
               "__lazy_json__": "node_attrs/pyg-lib.json"
             }
           },
           {
+            "id": "pyg4ometry",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyg4ometry.json"
+            }
+          },
+          {
             "id": "pymeep",
             "payload": {
               "__lazy_json__": "node_attrs/pymeep.json"
+            }
+          },
+          {
+            "id": "pytetwild",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytetwild.json"
+            }
+          },
+          {
+            "id": "pytorch-cpu",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytorch-cpu.json"
             }
           },
           {
@@ -305,6 +571,12 @@
             "id": "pytorch_spline_conv",
             "payload": {
               "__lazy_json__": "node_attrs/pytorch_spline_conv.json"
+            }
+          },
+          {
+            "id": "pyvinecopulib",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyvinecopulib.json"
             }
           },
           {
@@ -335,6 +607,12 @@
             "id": "tiny-cuda-nn",
             "payload": {
               "__lazy_json__": "node_attrs/tiny-cuda-nn.json"
+            }
+          },
+          {
+            "id": "topologytoolkit",
+            "payload": {
+              "__lazy_json__": "node_attrs/topologytoolkit.json"
             }
           },
           {
@@ -389,6 +667,12 @@
             "id": "tt-metalium",
             "payload": {
               "__lazy_json__": "node_attrs/tt-metalium.json"
+            }
+          },
+          {
+            "id": "yarp",
+            "payload": {
+              "__lazy_json__": "node_attrs/yarp.json"
             }
           },
           {
@@ -6412,10 +6696,6 @@
           {
             "source": "boost",
             "target": "nest-simulator"
-          },
-          {
-            "source": "boost",
-            "target": "nifty"
           },
           {
             "source": "boost",
@@ -23626,10 +23906,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "ipymarkup",
-            "target": "natasha"
-          },
-          {
             "source": "ipyopt",
             "target": "conda-forge-pinning"
           },
@@ -25836,14 +26112,6 @@
           {
             "source": "lrcalc",
             "target": "veerer"
-          },
-          {
-            "source": "lru-dict",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "lru-dict",
-            "target": "zipline-reloaded"
           },
           {
             "source": "lsds",
@@ -30586,858 +30854,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "microarch-level",
-            "target": "ada-cpp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "alamode"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ale"
-          },
-          {
-            "source": "microarch-level",
-            "target": "aligator"
-          },
-          {
-            "source": "microarch-level",
-            "target": "alm"
-          },
-          {
-            "source": "microarch-level",
-            "target": "alpenglow"
-          },
-          {
-            "source": "microarch-level",
-            "target": "am3"
-          },
-          {
-            "source": "microarch-level",
-            "target": "analisi"
-          },
-          {
-            "source": "microarch-level",
-            "target": "antspyx"
-          },
-          {
-            "source": "microarch-level",
-            "target": "autodiff"
-          },
-          {
-            "source": "microarch-level",
-            "target": "autorift"
-          },
-          {
-            "source": "microarch-level",
-            "target": "awkward-cpp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "batman"
-          },
-          {
-            "source": "microarch-level",
-            "target": "biomechanical-analysis-framework"
-          },
-          {
-            "source": "microarch-level",
-            "target": "biorbd"
-          },
-          {
-            "source": "microarch-level",
-            "target": "bipedal-locomotion-framework"
-          },
-          {
-            "source": "microarch-level",
-            "target": "boltztrap2"
-          },
-          {
-            "source": "microarch-level",
-            "target": "booz_xform"
-          },
-          {
-            "source": "microarch-level",
-            "target": "btrack"
-          },
-          {
-            "source": "microarch-level",
-            "target": "candlewick"
-          },
-          {
-            "source": "microarch-level",
-            "target": "cantera"
-          },
-          {
-            "source": "microarch-level",
-            "target": "casadi"
-          },
-          {
-            "source": "microarch-level",
-            "target": "cctbx-base"
-          },
-          {
-            "source": "microarch-level",
-            "target": "cgal"
-          },
-          {
-            "source": "microarch-level",
-            "target": "chemicalfun"
-          },
-          {
-            "source": "microarch-level",
-            "target": "cms-combine"
-          },
-          {
-            "source": "microarch-level",
-            "target": "coal"
-          },
-          {
-            "source": "microarch-level",
-            "target": "colmap"
-          },
-          {
-            "source": "microarch-level",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "microarch-level",
-            "target": "coolprop"
-          },
-          {
-            "source": "microarch-level",
-            "target": "crocoddyl"
-          },
-          {
-            "source": "microarch-level",
-            "target": "cuik-molmaker"
-          },
-          {
-            "source": "microarch-level",
-            "target": "dartsim"
-          },
-          {
-            "source": "microarch-level",
-            "target": "dcgp-python"
-          },
-          {
-            "source": "microarch-level",
-            "target": "deepspeed"
-          },
-          {
-            "source": "microarch-level",
-            "target": "dials"
-          },
-          {
-            "source": "microarch-level",
-            "target": "diffusioncma"
-          },
-          {
-            "source": "microarch-level",
-            "target": "diode"
-          },
-          {
-            "source": "microarch-level",
-            "target": "diplib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "dssp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ducc0"
-          },
-          {
-            "source": "microarch-level",
-            "target": "dynare-preprocessor-pylib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "eigency"
-          },
-          {
-            "source": "microarch-level",
-            "target": "eigenpy"
-          },
-          {
-            "source": "microarch-level",
-            "target": "eon"
-          },
-          {
-            "source": "microarch-level",
-            "target": "euklid"
-          },
-          {
-            "source": "microarch-level",
-            "target": "faiss-split"
-          },
-          {
-            "source": "microarch-level",
-            "target": "fastemriwaveforms"
-          },
-          {
-            "source": "microarch-level",
-            "target": "fastjet"
-          },
-          {
-            "source": "microarch-level",
-            "target": "fastjet-cxx"
-          },
-          {
-            "source": "microarch-level",
-            "target": "fenics"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ffbidx"
-          },
-          {
-            "source": "microarch-level",
-            "target": "finufft-split"
-          },
-          {
-            "source": "microarch-level",
-            "target": "forte"
-          },
-          {
-            "source": "microarch-level",
-            "target": "forte2"
-          },
-          {
-            "source": "microarch-level",
-            "target": "freecad"
-          },
-          {
-            "source": "microarch-level",
-            "target": "galsim"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gbs"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gems3k"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gemseo"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gofit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "goosefem"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gpi_core"
-          },
-          {
-            "source": "microarch-level",
-            "target": "graph-tool"
-          },
-          {
-            "source": "microarch-level",
-            "target": "grass"
-          },
-          {
-            "source": "microarch-level",
-            "target": "grouper"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gtsam"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gudhi"
-          },
-          {
-            "source": "microarch-level",
-            "target": "gz-math"
-          },
-          {
-            "source": "microarch-level",
-            "target": "higgstools"
-          },
-          {
-            "source": "microarch-level",
-            "target": "hole-filling-liepa"
-          },
-          {
-            "source": "microarch-level",
-            "target": "holoscan"
-          },
-          {
-            "source": "microarch-level",
-            "target": "hoomd"
-          },
-          {
-            "source": "microarch-level",
-            "target": "hoomd-dlext"
-          },
-          {
-            "source": "microarch-level",
-            "target": "horovod"
-          },
-          {
-            "source": "microarch-level",
-            "target": "horton"
-          },
-          {
-            "source": "microarch-level",
-            "target": "hpp-python"
-          },
-          {
-            "source": "microarch-level",
-            "target": "humap"
-          },
-          {
-            "source": "microarch-level",
-            "target": "idyntree"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ifcopenshell"
-          },
-          {
-            "source": "microarch-level",
-            "target": "imp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "impactx"
-          },
-          {
-            "source": "microarch-level",
-            "target": "isce3"
-          },
-          {
-            "source": "microarch-level",
-            "target": "iterative_solver"
-          },
-          {
-            "source": "microarch-level",
-            "target": "itk"
-          },
-          {
-            "source": "microarch-level",
-            "target": "kenlm"
-          },
-          {
-            "source": "microarch-level",
-            "target": "libcmaes"
-          },
-          {
-            "source": "microarch-level",
-            "target": "libignition-math4"
-          },
-          {
-            "source": "microarch-level",
-            "target": "libsemigroups_pybind11"
-          },
-          {
-            "source": "microarch-level",
-            "target": "light-curve-python"
-          },
-          {
-            "source": "microarch-level",
-            "target": "loos"
-          },
-          {
-            "source": "microarch-level",
-            "target": "manif"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mbsolve"
-          },
-          {
-            "source": "microarch-level",
-            "target": "medpython"
-          },
-          {
-            "source": "microarch-level",
-            "target": "meld"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mesher"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mim-solvers"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mir-flare"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mod3d"
-          },
-          {
-            "source": "microarch-level",
-            "target": "momentum"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mpart"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mrchem"
-          },
-          {
-            "source": "microarch-level",
-            "target": "mujoco"
-          },
-          {
-            "source": "microarch-level",
-            "target": "multipers"
-          },
-          {
-            "source": "microarch-level",
-            "target": "multispline"
-          },
-          {
-            "source": "microarch-level",
-            "target": "muq"
-          },
-          {
-            "source": "microarch-level",
-            "target": "muscat-split"
-          },
-          {
-            "source": "microarch-level",
-            "target": "n2p2"
-          },
-          {
-            "source": "microarch-level",
-            "target": "nanoeigenpy"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ndcurves"
-          },
-          {
-            "source": "microarch-level",
-            "target": "neuron"
-          },
-          {
-            "source": "microarch-level",
-            "target": "nurikit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "nvmolkit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ogs"
-          },
-          {
-            "source": "microarch-level",
-            "target": "ompl"
-          },
-          {
-            "source": "microarch-level",
-            "target": "open3d"
-          },
-          {
-            "source": "microarch-level",
-            "target": "openbabel"
-          },
-          {
-            "source": "microarch-level",
-            "target": "opencv"
-          },
-          {
-            "source": "microarch-level",
-            "target": "openmc"
-          },
-          {
-            "source": "microarch-level",
-            "target": "openmvs-split"
-          },
-          {
-            "source": "microarch-level",
-            "target": "opensees"
-          },
-          {
-            "source": "microarch-level",
-            "target": "optima"
-          },
-          {
-            "source": "microarch-level",
-            "target": "or-tools"
-          },
-          {
-            "source": "microarch-level",
-            "target": "orocos-kdl"
-          },
-          {
-            "source": "microarch-level",
-            "target": "otpmml"
-          },
-          {
-            "source": "microarch-level",
-            "target": "otsubsetinverse"
-          },
-          {
-            "source": "microarch-level",
-            "target": "panda3d"
-          },
-          {
-            "source": "microarch-level",
-            "target": "parabem"
-          },
-          {
-            "source": "microarch-level",
-            "target": "paraprobe"
-          },
-          {
-            "source": "microarch-level",
-            "target": "parsplice"
-          },
-          {
-            "source": "microarch-level",
-            "target": "patchworkpp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pcmsolver-split"
-          },
-          {
-            "source": "microarch-level",
-            "target": "piff"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pinocchio"
-          },
-          {
-            "source": "microarch-level",
-            "target": "piqp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pixsfm"
-          },
-          {
-            "source": "microarch-level",
-            "target": "placo"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pnab"
-          },
-          {
-            "source": "microarch-level",
-            "target": "poselib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "potpourri3d"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pp-sketchlib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "precice"
-          },
-          {
-            "source": "microarch-level",
-            "target": "professor"
-          },
-          {
-            "source": "microarch-level",
-            "target": "proteus"
-          },
-          {
-            "source": "microarch-level",
-            "target": "proxsuite"
-          },
-          {
-            "source": "microarch-level",
-            "target": "psi4"
-          },
-          {
-            "source": "microarch-level",
-            "target": "puma"
-          },
-          {
-            "source": "microarch-level",
-            "target": "py4dgeo"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyamrex"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyaudi"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyb2d3"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyceres"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pychrono"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pycppad"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyfes"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyg4ometry"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pygalmesh"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pygmo"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pygmo_plugins_nonfree"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pygplates"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pykep"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pymeshlab"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyroomacoustics"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyscamp-cpu"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyscamp-gpu"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pysdf"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pytetwild"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pythia8"
-          },
-          {
-            "source": "microarch-level",
-            "target": "python-pcl"
-          },
-          {
-            "source": "microarch-level",
-            "target": "python-pdal"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "microarch-level",
-            "target": "pyvinecopulib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "qgis"
-          },
-          {
-            "source": "microarch-level",
-            "target": "qtmolecularnetwork"
-          },
-          {
-            "source": "microarch-level",
-            "target": "quadrants"
-          },
-          {
-            "source": "microarch-level",
-            "target": "rdkit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "reaktoro"
-          },
-          {
-            "source": "microarch-level",
-            "target": "riskfolio-lib"
-          },
-          {
-            "source": "microarch-level",
-            "target": "riskparityportfolio"
-          },
-          {
-            "source": "microarch-level",
-            "target": "roboplan"
-          },
-          {
-            "source": "microarch-level",
-            "target": "rubinenv"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scikit-geometry"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scine-database-python"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scine-molassembler"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scine-readuct"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scine-utilities-python"
-          },
-          {
-            "source": "microarch-level",
-            "target": "scipp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "simpleitk"
-          },
-          {
-            "source": "microarch-level",
-            "target": "simsopt"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-cosserat"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-glfw"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-modelorderreduction"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-python3"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-softrobots"
-          },
-          {
-            "source": "microarch-level",
-            "target": "sofa-softrobotsinverse"
-          },
-          {
-            "source": "microarch-level",
-            "target": "spam"
-          },
-          {
-            "source": "microarch-level",
-            "target": "stir"
-          },
-          {
-            "source": "microarch-level",
-            "target": "structuralgt"
-          },
-          {
-            "source": "microarch-level",
-            "target": "svmtk"
-          },
-          {
-            "source": "microarch-level",
-            "target": "tardigrade_constitutive_tools"
-          },
-          {
-            "source": "microarch-level",
-            "target": "tensorflow"
-          },
-          {
-            "source": "microarch-level",
-            "target": "topologytoolkit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "toppra"
-          },
-          {
-            "source": "microarch-level",
-            "target": "tsid"
-          },
-          {
-            "source": "microarch-level",
-            "target": "veloxchem"
-          },
-          {
-            "source": "microarch-level",
-            "target": "visp"
-          },
-          {
-            "source": "microarch-level",
-            "target": "vmtk"
-          },
-          {
-            "source": "microarch-level",
-            "target": "votca"
-          },
-          {
-            "source": "microarch-level",
-            "target": "vowpalwabbit"
-          },
-          {
-            "source": "microarch-level",
-            "target": "vtk"
-          },
-          {
-            "source": "microarch-level",
-            "target": "warpx"
-          },
-          {
-            "source": "microarch-level",
-            "target": "xgems"
-          },
-          {
-            "source": "microarch-level",
-            "target": "yarp"
-          },
-          {
             "source": "microed-tools",
             "target": "conda-forge-pinning"
           },
@@ -33674,10 +33090,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "natasha",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "natcap.invest",
             "target": "conda-forge-pinning"
           },
@@ -33696,10 +33108,6 @@
           {
             "source": "navec",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "navec",
-            "target": "natasha"
           },
           {
             "source": "navec",
@@ -34312,10 +33720,6 @@
           {
             "source": "ngmix",
             "target": "rubinenv"
-          },
-          {
-            "source": "nifty",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "nionswift-tool",
@@ -38915,10 +38319,6 @@
           },
           {
             "source": "numpy",
-            "target": "nifty"
-          },
-          {
-            "source": "numpy",
             "target": "nionswift-tool"
           },
           {
@@ -40720,10 +40120,6 @@
           {
             "source": "numpy",
             "target": "pythonfmu3"
-          },
-          {
-            "source": "numpy",
-            "target": "pythonocc-core"
           },
           {
             "source": "numpy",
@@ -54875,10 +54271,6 @@
           },
           {
             "source": "pyside2",
-            "target": "pyside6qtads"
-          },
-          {
-            "source": "pyside2",
             "target": "qtmolecularnetwork"
           },
           {
@@ -54916,10 +54308,6 @@
           {
             "source": "pyside2",
             "target": "yaqc-qtpy"
-          },
-          {
-            "source": "pyside6qtads",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "pysimdjson",
@@ -56364,14 +55752,6 @@
           {
             "source": "pythonfmu3",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pythonocc-core",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pythonocc-core",
-            "target": "occ-gordon"
           },
           {
             "source": "pytiff",
@@ -61363,10 +60743,6 @@
           },
           {
             "source": "razdel",
-            "target": "natasha"
-          },
-          {
-            "source": "razdel",
             "target": "slovnet"
           },
           {
@@ -63792,10 +63168,6 @@
           {
             "source": "scikit-image",
             "target": "napari-tiler"
-          },
-          {
-            "source": "scikit-image",
-            "target": "nifty"
           },
           {
             "source": "scikit-image",
@@ -69040,10 +68412,6 @@
           {
             "source": "slovnet",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "slovnet",
-            "target": "natasha"
           },
           {
             "source": "slycot",
@@ -75895,10 +75263,6 @@
           },
           {
             "source": "tbb",
-            "target": "lru-dict"
-          },
-          {
-            "source": "tbb",
             "target": "lsds"
           },
           {
@@ -76240,10 +75604,6 @@
           {
             "source": "tbb",
             "target": "mi-fieldcalc"
-          },
-          {
-            "source": "tbb",
-            "target": "microarch-level"
           },
           {
             "source": "tbb",
@@ -76635,10 +75995,6 @@
           },
           {
             "source": "tbb",
-            "target": "natasha"
-          },
-          {
-            "source": "tbb",
             "target": "natcap.invest"
           },
           {
@@ -76784,10 +76140,6 @@
           {
             "source": "tbb",
             "target": "ngmix"
-          },
-          {
-            "source": "tbb",
-            "target": "nifty"
           },
           {
             "source": "tbb",
@@ -79643,10 +78995,6 @@
           },
           {
             "source": "tbb",
-            "target": "pyside6qtads"
-          },
-          {
-            "source": "tbb",
             "target": "pysimdjson"
           },
           {
@@ -80100,10 +79448,6 @@
           {
             "source": "tbb",
             "target": "pythonfmu3"
-          },
-          {
-            "source": "tbb",
-            "target": "pythonocc-core"
           },
           {
             "source": "tbb",
@@ -86266,10 +85610,6 @@
             "target": "ilastik-carving-tools"
           },
           {
-            "source": "vigra",
-            "target": "nifty"
-          },
-          {
             "source": "vim",
             "target": "conda-forge-pinning"
           },
@@ -86552,10 +85892,6 @@
           {
             "source": "vtk",
             "target": "python-pcl"
-          },
-          {
-            "source": "vtk",
-            "target": "pythonocc-core"
           },
           {
             "source": "vtk",
@@ -89419,10 +88755,6 @@
           },
           {
             "source": "xtensor-python",
-            "target": "nifty"
-          },
-          {
-            "source": "xtensor-python",
             "target": "proteus"
           },
           {
@@ -89476,10 +88808,6 @@
           {
             "source": "yargy",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "yargy",
-            "target": "natasha"
           },
           {
             "source": "yarl",
@@ -89612,10 +88940,6 @@
           {
             "source": "z5py",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "z5py",
-            "target": "nifty"
           },
           {
             "source": "z5py",
@@ -97883,12 +97207,6 @@
             }
           },
           {
-            "id": "lru-dict",
-            "payload": {
-              "__lazy_json__": "node_attrs/lru-dict.json"
-            }
-          },
-          {
             "id": "lsds",
             "payload": {
               "__lazy_json__": "node_attrs/lsds.json"
@@ -98396,12 +97714,6 @@
             "id": "mi-fieldcalc",
             "payload": {
               "__lazy_json__": "node_attrs/mi-fieldcalc.json"
-            }
-          },
-          {
-            "id": "microarch-level",
-            "payload": {
-              "__lazy_json__": "node_attrs/microarch-level.json"
             }
           },
           {
@@ -98975,12 +98287,6 @@
             }
           },
           {
-            "id": "natasha",
-            "payload": {
-              "__lazy_json__": "node_attrs/natasha.json"
-            }
-          },
-          {
             "id": "natcap.invest",
             "payload": {
               "__lazy_json__": "node_attrs/natcap.invest.json"
@@ -99188,12 +98494,6 @@
             "id": "ngmix",
             "payload": {
               "__lazy_json__": "node_attrs/ngmix.json"
-            }
-          },
-          {
-            "id": "nifty",
-            "payload": {
-              "__lazy_json__": "node_attrs/nifty.json"
             }
           },
           {
@@ -103337,12 +102637,6 @@
             }
           },
           {
-            "id": "pyside6qtads",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyside6qtads.json"
-            }
-          },
-          {
             "id": "pysimdjson",
             "payload": {
               "__lazy_json__": "node_attrs/pysimdjson.json"
@@ -104006,12 +103300,6 @@
             "id": "pythonfmu3",
             "payload": {
               "__lazy_json__": "node_attrs/pythonfmu3.json"
-            }
-          },
-          {
-            "id": "pythonocc-core",
-            "payload": {
-              "__lazy_json__": "node_attrs/pythonocc-core.json"
             }
           },
           {
