@@ -56,18 +56,6 @@
           {
             "source": "gdal",
             "target": "libpdal"
-          },
-          {
-            "source": "gdal",
-            "target": "mapserver"
-          },
-          {
-            "source": "gdal",
-            "target": "postgis"
-          },
-          {
-            "source": "gdal",
-            "target": "rubinenv"
           }
         ],
         "multigraph": false,
@@ -82,24 +70,6 @@
             "id": "libpdal",
             "payload": {
               "__lazy_json__": "node_attrs/libpdal.json"
-            }
-          },
-          {
-            "id": "mapserver",
-            "payload": {
-              "__lazy_json__": "node_attrs/mapserver.json"
-            }
-          },
-          {
-            "id": "postgis",
-            "payload": {
-              "__lazy_json__": "node_attrs/postgis.json"
-            }
-          },
-          {
-            "id": "rubinenv",
-            "payload": {
-              "__lazy_json__": "node_attrs/rubinenv.json"
             }
           }
         ]
