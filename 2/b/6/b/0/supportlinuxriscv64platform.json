@@ -47,12 +47,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aws-crt-cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-crt-cpp.json"
-            }
-          },
-          {
             "id": "check",
             "payload": {
               "__lazy_json__": "node_attrs/check.json"
@@ -3613,14 +3607,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9274,12 +9260,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11093,7 +11073,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
