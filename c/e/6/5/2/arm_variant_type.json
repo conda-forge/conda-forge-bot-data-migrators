@@ -174,19 +174,11 @@
           },
           {
             "source": "cudnn",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cudnn",
             "target": "torchsort"
           },
           {
             "source": "cudnn",
             "target": "torchsparse"
-          },
-          {
-            "source": "cudnn",
-            "target": "triton"
           },
           {
             "source": "cudnn",
@@ -310,19 +302,11 @@
           },
           {
             "source": "cusparselt",
-            "target": "torchcodec"
-          },
-          {
-            "source": "cusparselt",
             "target": "torchsort"
           },
           {
             "source": "cusparselt",
             "target": "torchsparse"
-          },
-          {
-            "source": "cusparselt",
-            "target": "triton"
           },
           {
             "source": "cusparselt",
@@ -446,10 +430,6 @@
           },
           {
             "source": "libhwloc",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libhwloc",
             "target": "torchsort"
           },
           {
@@ -458,150 +438,6 @@
           },
           {
             "source": "libhwloc",
-            "target": "triton"
-          },
-          {
-            "source": "libhwloc",
-            "target": "xformers"
-          },
-          {
-            "source": "libmagma",
-            "target": "aihwkit-gpu"
-          },
-          {
-            "source": "libmagma",
-            "target": "bitsandbytes"
-          },
-          {
-            "source": "libmagma",
-            "target": "carterbox-torch-radon"
-          },
-          {
-            "source": "libmagma",
-            "target": "causal-conv1d"
-          },
-          {
-            "source": "libmagma",
-            "target": "deepspeed"
-          },
-          {
-            "source": "libmagma",
-            "target": "detectron2"
-          },
-          {
-            "source": "libmagma",
-            "target": "fairscale"
-          },
-          {
-            "source": "libmagma",
-            "target": "fcos"
-          },
-          {
-            "source": "libmagma",
-            "target": "flash-attn"
-          },
-          {
-            "source": "libmagma",
-            "target": "gsplat"
-          },
-          {
-            "source": "libmagma",
-            "target": "inplace-abn"
-          },
-          {
-            "source": "libmagma",
-            "target": "kaldi"
-          },
-          {
-            "source": "libmagma",
-            "target": "kaolin"
-          },
-          {
-            "source": "libmagma",
-            "target": "mmcv-recipe"
-          },
-          {
-            "source": "libmagma",
-            "target": "nerfacc"
-          },
-          {
-            "source": "libmagma",
-            "target": "nnpops"
-          },
-          {
-            "source": "libmagma",
-            "target": "nvidia-apex"
-          },
-          {
-            "source": "libmagma",
-            "target": "nvidia-tao-pytorch"
-          },
-          {
-            "source": "libmagma",
-            "target": "nvmolkit"
-          },
-          {
-            "source": "libmagma",
-            "target": "pytorch_cluster"
-          },
-          {
-            "source": "libmagma",
-            "target": "pytorch_scatter"
-          },
-          {
-            "source": "libmagma",
-            "target": "pytorch_spline_conv"
-          },
-          {
-            "source": "libmagma",
-            "target": "sam-2"
-          },
-          {
-            "source": "libmagma",
-            "target": "sevenn"
-          },
-          {
-            "source": "libmagma",
-            "target": "sphericart"
-          },
-          {
-            "source": "libmagma",
-            "target": "theseus-ai"
-          },
-          {
-            "source": "libmagma",
-            "target": "tiny-cuda-nn"
-          },
-          {
-            "source": "libmagma",
-            "target": "torch-harmonics"
-          },
-          {
-            "source": "libmagma",
-            "target": "torch_memory_saver"
-          },
-          {
-            "source": "libmagma",
-            "target": "torchao"
-          },
-          {
-            "source": "libmagma",
-            "target": "torchcodec"
-          },
-          {
-            "source": "libmagma",
-            "target": "torchsort"
-          },
-          {
-            "source": "libmagma",
-            "target": "torchsparse"
-          },
-          {
-            "source": "libmagma",
-            "target": "triton"
-          },
-          {
-            "source": "libmagma",
             "target": "xformers"
           },
           {
@@ -609,298 +445,6 @@
             "target": "kaolin"
           },
           {
-            "source": "libnvcomp",
-            "target": "libnvimgcodec"
-          },
-          {
-            "source": "libnvimgcodec",
-            "target": "nvimgcodec"
-          },
-          {
-            "source": "libnvjpeg2k-split",
-            "target": "libnvimgcodec"
-          },
-          {
-            "source": "nccl",
-            "target": "aihwkit-gpu"
-          },
-          {
-            "source": "nccl",
-            "target": "bitsandbytes"
-          },
-          {
-            "source": "nccl",
-            "target": "carterbox-torch-radon"
-          },
-          {
-            "source": "nccl",
-            "target": "causal-conv1d"
-          },
-          {
-            "source": "nccl",
-            "target": "deepspeed"
-          },
-          {
-            "source": "nccl",
-            "target": "detectron2"
-          },
-          {
-            "source": "nccl",
-            "target": "fairscale"
-          },
-          {
-            "source": "nccl",
-            "target": "fcos"
-          },
-          {
-            "source": "nccl",
-            "target": "finufft-split"
-          },
-          {
-            "source": "nccl",
-            "target": "flash-attn"
-          },
-          {
-            "source": "nccl",
-            "target": "gsplat"
-          },
-          {
-            "source": "nccl",
-            "target": "inplace-abn"
-          },
-          {
-            "source": "nccl",
-            "target": "kaolin"
-          },
-          {
-            "source": "nccl",
-            "target": "libcublasmp"
-          },
-          {
-            "source": "nccl",
-            "target": "lightgbm"
-          },
-          {
-            "source": "nccl",
-            "target": "mmcv-recipe"
-          },
-          {
-            "source": "nccl",
-            "target": "nerfacc"
-          },
-          {
-            "source": "nccl",
-            "target": "nnpops"
-          },
-          {
-            "source": "nccl",
-            "target": "nvidia-apex"
-          },
-          {
-            "source": "nccl",
-            "target": "nvidia-tao-pytorch"
-          },
-          {
-            "source": "nccl",
-            "target": "nvmolkit"
-          },
-          {
-            "source": "nccl",
-            "target": "pytorch_cluster"
-          },
-          {
-            "source": "nccl",
-            "target": "pytorch_scatter"
-          },
-          {
-            "source": "nccl",
-            "target": "pytorch_spline_conv"
-          },
-          {
-            "source": "nccl",
-            "target": "sam-2"
-          },
-          {
-            "source": "nccl",
-            "target": "sevenn"
-          },
-          {
-            "source": "nccl",
-            "target": "sphericart"
-          },
-          {
-            "source": "nccl",
-            "target": "theseus-ai"
-          },
-          {
-            "source": "nccl",
-            "target": "tiny-cuda-nn"
-          },
-          {
-            "source": "nccl",
-            "target": "torch-harmonics"
-          },
-          {
-            "source": "nccl",
-            "target": "torch_memory_saver"
-          },
-          {
-            "source": "nccl",
-            "target": "torchao"
-          },
-          {
-            "source": "nccl",
-            "target": "torchcodec"
-          },
-          {
-            "source": "nccl",
-            "target": "torchsort"
-          },
-          {
-            "source": "nccl",
-            "target": "torchsparse"
-          },
-          {
-            "source": "nccl",
-            "target": "triton"
-          },
-          {
-            "source": "nccl",
-            "target": "xformers"
-          },
-          {
-            "source": "triton",
-            "target": "aihwkit-gpu"
-          },
-          {
-            "source": "triton",
-            "target": "bitsandbytes"
-          },
-          {
-            "source": "triton",
-            "target": "carterbox-torch-radon"
-          },
-          {
-            "source": "triton",
-            "target": "causal-conv1d"
-          },
-          {
-            "source": "triton",
-            "target": "deepspeed"
-          },
-          {
-            "source": "triton",
-            "target": "detectron2"
-          },
-          {
-            "source": "triton",
-            "target": "fairscale"
-          },
-          {
-            "source": "triton",
-            "target": "fcos"
-          },
-          {
-            "source": "triton",
-            "target": "flash-attn"
-          },
-          {
-            "source": "triton",
-            "target": "gsplat"
-          },
-          {
-            "source": "triton",
-            "target": "inplace-abn"
-          },
-          {
-            "source": "triton",
-            "target": "kaolin"
-          },
-          {
-            "source": "triton",
-            "target": "mmcv-recipe"
-          },
-          {
-            "source": "triton",
-            "target": "nerfacc"
-          },
-          {
-            "source": "triton",
-            "target": "nnpops"
-          },
-          {
-            "source": "triton",
-            "target": "nvidia-apex"
-          },
-          {
-            "source": "triton",
-            "target": "nvidia-tao-pytorch"
-          },
-          {
-            "source": "triton",
-            "target": "nvmolkit"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch_cluster"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch_scatter"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch_spline_conv"
-          },
-          {
-            "source": "triton",
-            "target": "sam-2"
-          },
-          {
-            "source": "triton",
-            "target": "sevenn"
-          },
-          {
-            "source": "triton",
-            "target": "sphericart"
-          },
-          {
-            "source": "triton",
-            "target": "theseus-ai"
-          },
-          {
-            "source": "triton",
-            "target": "tiny-cuda-nn"
-          },
-          {
-            "source": "triton",
-            "target": "torch-harmonics"
-          },
-          {
-            "source": "triton",
-            "target": "torch_memory_saver"
-          },
-          {
-            "source": "triton",
-            "target": "torchao"
-          },
-          {
-            "source": "triton",
-            "target": "torchcodec"
-          },
-          {
-            "source": "triton",
-            "target": "torchsort"
-          },
-          {
-            "source": "triton",
-            "target": "torchsparse"
-          },
-          {
-            "source": "triton",
-            "target": "xformers"
-          },
-          {
             "source": "ucx-split",
             "target": "aihwkit-gpu"
           },
@@ -1018,19 +562,11 @@
           },
           {
             "source": "ucx-split",
-            "target": "torchcodec"
-          },
-          {
-            "source": "ucx-split",
             "target": "torchsort"
           },
           {
             "source": "ucx-split",
             "target": "torchsparse"
-          },
-          {
-            "source": "ucx-split",
-            "target": "triton"
           },
           {
             "source": "ucx-split",
@@ -1286,21 +822,9 @@
             }
           },
           {
-            "id": "libcvcuda",
-            "payload": {
-              "__lazy_json__": "node_attrs/libcvcuda.json"
-            }
-          },
-          {
             "id": "libhwloc",
             "payload": {
               "__lazy_json__": "node_attrs/libhwloc.json"
-            }
-          },
-          {
-            "id": "libmagma",
-            "payload": {
-              "__lazy_json__": "node_attrs/libmagma.json"
             }
           },
           {
@@ -1319,18 +843,6 @@
             "id": "libnvcomp",
             "payload": {
               "__lazy_json__": "node_attrs/libnvcomp.json"
-            }
-          },
-          {
-            "id": "libnvimgcodec",
-            "payload": {
-              "__lazy_json__": "node_attrs/libnvimgcodec.json"
-            }
-          },
-          {
-            "id": "libnvjpeg2k-split",
-            "payload": {
-              "__lazy_json__": "node_attrs/libnvjpeg2k-split.json"
             }
           },
           {
@@ -1364,21 +876,9 @@
             }
           },
           {
-            "id": "llama.cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/llama.cpp.json"
-            }
-          },
-          {
             "id": "mmcv-recipe",
             "payload": {
               "__lazy_json__": "node_attrs/mmcv-recipe.json"
-            }
-          },
-          {
-            "id": "nccl",
-            "payload": {
-              "__lazy_json__": "node_attrs/nccl.json"
             }
           },
           {
@@ -1409,12 +909,6 @@
             "id": "nvidia-tao-pytorch",
             "payload": {
               "__lazy_json__": "node_attrs/nvidia-tao-pytorch.json"
-            }
-          },
-          {
-            "id": "nvimgcodec",
-            "payload": {
-              "__lazy_json__": "node_attrs/nvimgcodec.json"
             }
           },
           {
@@ -1538,12 +1032,6 @@
             }
           },
           {
-            "id": "torchcodec",
-            "payload": {
-              "__lazy_json__": "node_attrs/torchcodec.json"
-            }
-          },
-          {
             "id": "torchsort",
             "payload": {
               "__lazy_json__": "node_attrs/torchsort.json"
@@ -1553,12 +1041,6 @@
             "id": "torchsparse",
             "payload": {
               "__lazy_json__": "node_attrs/torchsparse.json"
-            }
-          },
-          {
-            "id": "triton",
-            "payload": {
-              "__lazy_json__": "node_attrs/triton.json"
             }
           },
           {
