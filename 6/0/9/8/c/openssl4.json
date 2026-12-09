@@ -54,112 +54,68 @@
         },
         "links": [
           {
-            "source": "curl",
+            "source": "python",
             "target": "azure-core-cpp"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "cpr"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "cvmfs"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "duckdb-split"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "fio"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "git"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "hurl"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "lastpass-cli"
           },
           {
-            "source": "curl",
+            "source": "python",
+            "target": "libcups"
+          },
+          {
+            "source": "python",
             "target": "libgit2"
           },
           {
-            "source": "curl",
+            "source": "python",
+            "target": "libssh"
+          },
+          {
+            "source": "python",
+            "target": "nu_plugin_connectorx"
+          },
+          {
+            "source": "python",
             "target": "s3fs-fuse"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "scitokens-cpp"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "sheldon"
           },
           {
-            "source": "curl",
+            "source": "python",
             "target": "zchunk"
-          },
-          {
-            "source": "libssh2",
-            "target": "aria2"
-          },
-          {
-            "source": "libssh2",
-            "target": "curl"
-          },
-          {
-            "source": "libssh2",
-            "target": "dioxus"
-          },
-          {
-            "source": "libssh2",
-            "target": "libgit2"
-          },
-          {
-            "source": "nghttp2",
-            "target": "curl"
-          },
-          {
-            "source": "python",
-            "target": "curl"
-          },
-          {
-            "source": "python",
-            "target": "libcups"
-          },
-          {
-            "source": "python",
-            "target": "libssh"
-          },
-          {
-            "source": "python",
-            "target": "nu_plugin_connectorx"
-          },
-          {
-            "source": "sigtool",
-            "target": "curl"
-          },
-          {
-            "source": "sigtool",
-            "target": "libcups"
-          },
-          {
-            "source": "sigtool",
-            "target": "libssh"
-          },
-          {
-            "source": "sigtool",
-            "target": "nu_plugin_connectorx"
-          },
-          {
-            "source": "sigtool",
-            "target": "python"
           }
         ],
         "multigraph": false,
@@ -294,12 +250,6 @@
             "id": "cpr",
             "payload": {
               "__lazy_json__": "node_attrs/cpr.json"
-            }
-          },
-          {
-            "id": "curl",
-            "payload": {
-              "__lazy_json__": "node_attrs/curl.json"
             }
           },
           {
@@ -525,12 +475,6 @@
             }
           },
           {
-            "id": "libssh2",
-            "payload": {
-              "__lazy_json__": "node_attrs/libssh2.json"
-            }
-          },
-          {
             "id": "libusockets",
             "payload": {
               "__lazy_json__": "node_attrs/libusockets.json"
@@ -630,12 +574,6 @@
             "id": "net-snmp",
             "payload": {
               "__lazy_json__": "node_attrs/net-snmp.json"
-            }
-          },
-          {
-            "id": "nghttp2",
-            "payload": {
-              "__lazy_json__": "node_attrs/nghttp2.json"
             }
           },
           {
@@ -864,12 +802,6 @@
             "id": "sheldon",
             "payload": {
               "__lazy_json__": "node_attrs/sheldon.json"
-            }
-          },
-          {
-            "id": "sigtool",
-            "payload": {
-              "__lazy_json__": "node_attrs/sigtool.json"
             }
           },
           {
