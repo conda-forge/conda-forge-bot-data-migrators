@@ -47,9 +47,21 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "atk",
+            "payload": {
+              "__lazy_json__": "node_attrs/atk.json"
+            }
+          },
+          {
             "id": "cusparselt",
             "payload": {
               "__lazy_json__": "node_attrs/cusparselt.json"
+            }
+          },
+          {
+            "id": "gdk-pixbuf",
+            "payload": {
+              "__lazy_json__": "node_attrs/gdk-pixbuf.json"
             }
           },
           {
@@ -1563,10 +1575,6 @@
           {
             "source": "bison",
             "target": "ctng-compilers"
-          },
-          {
-            "source": "bison",
-            "target": "gobject-introspection"
           },
           {
             "source": "bison",
@@ -6115,10 +6123,6 @@
           {
             "source": "flex",
             "target": "ctng-compilers"
-          },
-          {
-            "source": "flex",
-            "target": "gobject-introspection"
           },
           {
             "source": "flex",
@@ -20111,6 +20115,10 @@
           {
             "source": "wget",
             "target": "libnetcdf"
+          },
+          {
+            "source": "winflexbison",
+            "target": "gobject-introspection"
           },
           {
             "source": "winflexbison",
