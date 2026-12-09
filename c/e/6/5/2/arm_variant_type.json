@@ -1090,6 +1090,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/libcupo.json"
             }
+          },
+          {
+            "id": "amgx",
+            "payload": {
+              "__lazy_json__": "node_attrs/amgx.json"
+            }
           }
         ]
       }
@@ -1146,6 +1152,10 @@
           },
           {
             "source": "aihwkit-gpu",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "amgx",
             "target": "conda-forge-pinning"
           },
           {
@@ -4009,6 +4019,12 @@
             "id": "nv-openmm-plugin",
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
+            }
+          },
+          {
+            "id": "amgx",
+            "payload": {
+              "__lazy_json__": "node_attrs/amgx.json"
             }
           }
         ]
