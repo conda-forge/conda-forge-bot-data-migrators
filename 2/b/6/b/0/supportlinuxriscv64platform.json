@@ -47,9 +47,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "llama.cpp",
+            "id": "ocl-icd",
             "payload": {
-              "__lazy_json__": "node_attrs/llama.cpp.json"
+              "__lazy_json__": "node_attrs/ocl-icd.json"
             }
           }
         ]
@@ -3607,6 +3607,14 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
           },
           {
             "source": "mimalloc",
@@ -9260,6 +9268,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11073,6 +11087,7 @@
         "lzo",
         "make",
         "mbedtls",
+        "metis",
         "mimalloc",
         "minio-server",
         "mpdecimal",
