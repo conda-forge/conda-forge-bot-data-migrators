@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "hipblaslt",
+            "payload": {
+              "__lazy_json__": "node_attrs/hipblaslt.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -972,6 +979,10 @@
             "target": "pykep"
           },
           {
+            "source": "hipblaslt",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "horovod",
             "target": "conda-forge-pinning"
           },
@@ -1769,6 +1780,10 @@
           },
           {
             "source": "msgpack-cxx",
+            "target": "hipblaslt"
+          },
+          {
+            "source": "msgpack-cxx",
             "target": "open3d"
           },
           {
@@ -2342,6 +2357,10 @@
           {
             "source": "rocroller",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rocroller",
+            "target": "hipblaslt"
           },
           {
             "source": "rsgislib",
@@ -4726,6 +4745,12 @@
             "id": "triqs_modest",
             "payload": {
               "__lazy_json__": "node_attrs/triqs_modest.json"
+            }
+          },
+          {
+            "id": "hipblaslt",
+            "payload": {
+              "__lazy_json__": "node_attrs/hipblaslt.json"
             }
           }
         ]
