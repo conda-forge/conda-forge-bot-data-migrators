@@ -54,32 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "gtk3",
-            "payload": {
-              "__lazy_json__": "node_attrs/gtk3.json"
-            }
-          },
-          {
-            "id": "gtk4",
-            "payload": {
-              "__lazy_json__": "node_attrs/gtk4.json"
-            }
-          },
-          {
-            "id": "pycups",
-            "payload": {
-              "__lazy_json__": "node_attrs/pycups.json"
-            }
-          },
-          {
-            "id": "qt-main",
-            "payload": {
-              "__lazy_json__": "node_attrs/qt-main.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -333,7 +308,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 10,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
