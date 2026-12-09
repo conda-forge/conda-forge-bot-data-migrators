@@ -657,6 +657,10 @@
           },
           {
             "source": "hdf5",
+            "target": "moab"
+          },
+          {
+            "source": "hdf5",
             "target": "mpb"
           },
           {
@@ -905,15 +909,15 @@
           },
           {
             "source": "libnetcdf",
-            "target": "dagmc"
-          },
-          {
-            "source": "libnetcdf",
             "target": "esmf"
           },
           {
             "source": "libnetcdf",
             "target": "lammps"
+          },
+          {
+            "source": "libnetcdf",
+            "target": "moab"
           },
           {
             "source": "libnetcdf",
@@ -973,15 +977,15 @@
           },
           {
             "source": "libpnetcdf",
-            "target": "dagmc"
-          },
-          {
-            "source": "libpnetcdf",
             "target": "lammps"
           },
           {
             "source": "libpnetcdf",
             "target": "libnetcdf"
+          },
+          {
+            "source": "libpnetcdf",
+            "target": "moab"
           },
           {
             "source": "libpnetcdf",
@@ -1030,6 +1034,14 @@
           {
             "source": "mlip",
             "target": "lammps"
+          },
+          {
+            "source": "moab",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "moab",
+            "target": "dagmc"
           },
           {
             "source": "mpb",
@@ -1877,7 +1889,7 @@
           },
           {
             "source": "zoltan",
-            "target": "dagmc"
+            "target": "moab"
           },
           {
             "source": "zoltan",
@@ -2350,6 +2362,12 @@
             "id": "mlip",
             "payload": {
               "__lazy_json__": "node_attrs/mlip.json"
+            }
+          },
+          {
+            "id": "moab",
+            "payload": {
+              "__lazy_json__": "node_attrs/moab.json"
             }
           },
           {
