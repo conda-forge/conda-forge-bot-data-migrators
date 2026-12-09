@@ -254,6 +254,12 @@
             }
           },
           {
+            "id": "mkgraticule-planet",
+            "payload": {
+              "__lazy_json__": "node_attrs/mkgraticule-planet.json"
+            }
+          },
+          {
             "id": "mmcv-recipe",
             "payload": {
               "__lazy_json__": "node_attrs/mmcv-recipe.json"
@@ -19501,6 +19507,10 @@
           },
           {
             "source": "gdal",
+            "target": "mkgraticule-planet"
+          },
+          {
+            "source": "gdal",
             "target": "nansat"
           },
           {
@@ -31528,6 +31538,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "mkgraticule-planet",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "mkl-service",
             "target": "conda-forge-pinning"
           },
@@ -38658,6 +38672,10 @@
           {
             "source": "numpy",
             "target": "mir-flare"
+          },
+          {
+            "source": "numpy",
+            "target": "mkgraticule-planet"
           },
           {
             "source": "numpy",
@@ -76365,6 +76383,10 @@
           },
           {
             "source": "tbb",
+            "target": "mkgraticule-planet"
+          },
+          {
+            "source": "tbb",
             "target": "mkl-service"
           },
           {
@@ -98552,6 +98574,12 @@
             "id": "mitmproxy-rs",
             "payload": {
               "__lazy_json__": "node_attrs/mitmproxy-rs.json"
+            }
+          },
+          {
+            "id": "mkgraticule-planet",
+            "payload": {
+              "__lazy_json__": "node_attrs/mkgraticule-planet.json"
             }
           },
           {
