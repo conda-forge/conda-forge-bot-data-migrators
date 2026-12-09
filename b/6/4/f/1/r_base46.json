@@ -74,15 +74,15 @@
             }
           },
           {
-            "id": "r-abind",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-abind.json"
-            }
-          },
-          {
             "id": "r-acepack",
             "payload": {
               "__lazy_json__": "node_attrs/r-acepack.json"
+            }
+          },
+          {
+            "id": "r-ada",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ada.json"
             }
           },
           {
@@ -500,12 +500,6 @@
             }
           },
           {
-            "id": "r-boot",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-boot.json"
-            }
-          },
-          {
             "id": "r-bootstrap",
             "payload": {
               "__lazy_json__": "node_attrs/r-bootstrap.json"
@@ -695,12 +689,6 @@
             "id": "r-climate4r.datasets",
             "payload": {
               "__lazy_json__": "node_attrs/r-climate4r.datasets.json"
-            }
-          },
-          {
-            "id": "r-clipr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-clipr.json"
             }
           },
           {
@@ -908,6 +896,12 @@
             }
           },
           {
+            "id": "r-cpgassoc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cpgassoc.json"
+            }
+          },
+          {
             "id": "r-cpp11armadillo",
             "payload": {
               "__lazy_json__": "node_attrs/r-cpp11armadillo.json"
@@ -989,6 +983,12 @@
             "id": "r-debugme",
             "payload": {
               "__lazy_json__": "node_attrs/r-debugme.json"
+            }
+          },
+          {
+            "id": "r-debugr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-debugr.json"
             }
           },
           {
@@ -1091,6 +1091,12 @@
             "id": "r-dgof",
             "payload": {
               "__lazy_json__": "node_attrs/r-dgof.json"
+            }
+          },
+          {
+            "id": "r-diagram",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-diagram.json"
             }
           },
           {
@@ -1793,6 +1799,12 @@
             "id": "r-getopt",
             "payload": {
               "__lazy_json__": "node_attrs/r-getopt.json"
+            }
+          },
+          {
+            "id": "r-getpass",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-getpass.json"
             }
           },
           {
@@ -2828,12 +2840,6 @@
             }
           },
           {
-            "id": "r-matrixstats",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-matrixstats.json"
-            }
-          },
-          {
             "id": "r-maybe",
             "payload": {
               "__lazy_json__": "node_attrs/r-maybe.json"
@@ -2933,12 +2939,6 @@
             "id": "r-metrics",
             "payload": {
               "__lazy_json__": "node_attrs/r-metrics.json"
-            }
-          },
-          {
-            "id": "r-mgcv",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mgcv.json"
             }
           },
           {
@@ -3143,12 +3143,6 @@
             "id": "r-mvnormtest",
             "payload": {
               "__lazy_json__": "node_attrs/r-mvnormtest.json"
-            }
-          },
-          {
-            "id": "r-mvtnorm",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mvtnorm.json"
             }
           },
           {
@@ -3527,6 +3521,12 @@
             "id": "r-parsetools",
             "payload": {
               "__lazy_json__": "node_attrs/r-parsetools.json"
+            }
+          },
+          {
+            "id": "r-pathdiagram",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pathdiagram.json"
             }
           },
           {
@@ -3941,12 +3941,6 @@
             "id": "r-proftools",
             "payload": {
               "__lazy_json__": "node_attrs/r-proftools.json"
-            }
-          },
-          {
-            "id": "r-progressr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-progressr.json"
             }
           },
           {
@@ -4664,6 +4658,12 @@
             }
           },
           {
+            "id": "r-rpart.plot",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rpart.plot.json"
+            }
+          },
+          {
             "id": "r-rpmg",
             "payload": {
               "__lazy_json__": "node_attrs/r-rpmg.json"
@@ -4715,12 +4715,6 @@
             "id": "r-rstackdeque",
             "payload": {
               "__lazy_json__": "node_attrs/r-rstackdeque.json"
-            }
-          },
-          {
-            "id": "r-rstudioapi",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rstudioapi.json"
             }
           },
           {
@@ -4961,12 +4955,6 @@
             "id": "r-shades",
             "payload": {
               "__lazy_json__": "node_attrs/r-shades.json"
-            }
-          },
-          {
-            "id": "r-shape",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-shape.json"
             }
           },
           {
@@ -15290,6 +15278,10 @@
           },
           {
             "source": "r-coxrobust",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-cpgassoc",
             "target": "conda-forge-pinning"
           },
           {
@@ -51387,6 +51379,10 @@
           {
             "source": "r-nlme",
             "target": "r-coxme"
+          },
+          {
+            "source": "r-nlme",
+            "target": "r-cpgassoc"
           },
           {
             "source": "r-nlme",
@@ -95101,6 +95097,12 @@
             "id": "r-coxrobust",
             "payload": {
               "__lazy_json__": "node_attrs/r-coxrobust.json"
+            }
+          },
+          {
+            "id": "r-cpgassoc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cpgassoc.json"
             }
           },
           {
