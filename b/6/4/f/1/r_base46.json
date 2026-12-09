@@ -512,6 +512,12 @@
             }
           },
           {
+            "id": "r-bwstest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bwstest.json"
+            }
+          },
+          {
             "id": "r-ca",
             "payload": {
               "__lazy_json__": "node_attrs/r-ca.json"
@@ -821,6 +827,12 @@
             "id": "r-conf.design",
             "payload": {
               "__lazy_json__": "node_attrs/r-conf.design.json"
+            }
+          },
+          {
+            "id": "r-conflicted",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-conflicted.json"
             }
           },
           {
@@ -2828,12 +2840,6 @@
             }
           },
           {
-            "id": "r-memoise",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-memoise.json"
-            }
-          },
-          {
             "id": "r-memuse",
             "payload": {
               "__lazy_json__": "node_attrs/r-memuse.json"
@@ -4202,12 +4208,6 @@
             }
           },
           {
-            "id": "r-rcpparmadillo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rcpparmadillo.json"
-            }
-          },
-          {
             "id": "r-rcppcctz",
             "payload": {
               "__lazy_json__": "node_attrs/r-rcppcctz.json"
@@ -5219,12 +5219,6 @@
             "id": "r-suppdists",
             "payload": {
               "__lazy_json__": "node_attrs/r-suppdists.json"
-            }
-          },
-          {
-            "id": "r-survival",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-survival.json"
             }
           },
           {
@@ -8685,6 +8679,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-bcrocsurface",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-bde",
             "target": "conda-forge-pinning"
           },
@@ -9871,6 +9869,10 @@
           {
             "source": "r-boot",
             "target": "r-bat"
+          },
+          {
+            "source": "r-boot",
+            "target": "r-bcrocsurface"
           },
           {
             "source": "r-boot",
@@ -51606,6 +51608,10 @@
           },
           {
             "source": "r-nnet",
+            "target": "r-bcrocsurface"
+          },
+          {
+            "source": "r-nnet",
             "target": "r-brglm2"
           },
           {
@@ -62102,6 +62108,10 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-bcrocsurface"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-bdrc"
           },
           {
@@ -63499,6 +63509,10 @@
           {
             "source": "r-rcpp",
             "target": "r-bayesrel"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-bcrocsurface"
           },
           {
             "source": "r-rcpp",
@@ -67855,6 +67869,10 @@
           {
             "source": "r-rgl",
             "target": "r-adiv"
+          },
+          {
+            "source": "r-rgl",
+            "target": "r-bcrocsurface"
           },
           {
             "source": "r-rgl",
@@ -92733,6 +92751,12 @@
             "id": "r-bc3net",
             "payload": {
               "__lazy_json__": "node_attrs/r-bc3net.json"
+            }
+          },
+          {
+            "id": "r-bcrocsurface",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bcrocsurface.json"
             }
           },
           {
