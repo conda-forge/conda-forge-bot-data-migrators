@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pycairo",
+            "payload": {
+              "__lazy_json__": "node_attrs/pycairo.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -9815,10 +9822,6 @@
           },
           {
             "source": "libxcb",
-            "target": "cairo"
-          },
-          {
-            "source": "libxcb",
             "target": "ffmpeg"
           },
           {
@@ -10508,10 +10511,6 @@
           {
             "source": "make",
             "target": "bwidget"
-          },
-          {
-            "source": "make",
-            "target": "cairo"
           },
           {
             "source": "make",
@@ -14403,10 +14402,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "cairo"
-          },
-          {
-            "source": "pkg-config",
             "target": "cargo-c"
           },
           {
@@ -14892,6 +14887,10 @@
           {
             "source": "pkgconf",
             "target": "atk"
+          },
+          {
+            "source": "pkgconf",
+            "target": "cairo"
           },
           {
             "source": "pkgconf",
@@ -20391,10 +20390,6 @@
           },
           {
             "source": "xorg-libice",
-            "target": "cairo"
-          },
-          {
-            "source": "xorg-libice",
             "target": "pulseaudio"
           },
           {
@@ -20412,10 +20407,6 @@
           {
             "source": "xorg-libice",
             "target": "xorg-libxt"
-          },
-          {
-            "source": "xorg-libsm",
-            "target": "cairo"
           },
           {
             "source": "xorg-libsm",
@@ -20440,10 +20431,6 @@
           {
             "source": "xorg-libx11",
             "target": "bwidget"
-          },
-          {
-            "source": "xorg-libx11",
-            "target": "cairo"
           },
           {
             "source": "xorg-libx11",
@@ -20627,10 +20614,6 @@
           },
           {
             "source": "xorg-libxext",
-            "target": "cairo"
-          },
-          {
-            "source": "xorg-libxext",
             "target": "epoxy"
           },
           {
@@ -20763,10 +20746,6 @@
           },
           {
             "source": "xorg-libxrender",
-            "target": "cairo"
-          },
-          {
-            "source": "xorg-libxrender",
             "target": "gtk3"
           },
           {
@@ -20828,10 +20807,6 @@
           {
             "source": "xorg-util-macros",
             "target": "bwidget"
-          },
-          {
-            "source": "xorg-util-macros",
-            "target": "cairo"
           },
           {
             "source": "xorg-util-macros",
