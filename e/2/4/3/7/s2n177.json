@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "tiledb",
+            "payload": {
+              "__lazy_json__": "node_attrs/tiledb.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -108,7 +115,15 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "aws-c-io",
+            "target": "tiledb"
+          },
+          {
             "source": "awscrt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tiledb",
             "target": "conda-forge-pinning"
           }
         ],
@@ -130,6 +145,12 @@
             "id": "conda-forge-pinning",
             "payload": {
               "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
+          {
+            "id": "tiledb",
+            "payload": {
+              "__lazy_json__": "node_attrs/tiledb.json"
             }
           }
         ]
@@ -232,7 +253,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
