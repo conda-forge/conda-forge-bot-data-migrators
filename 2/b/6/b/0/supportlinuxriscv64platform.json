@@ -3671,10 +3671,6 @@
             "target": "conda-forge-ci-setup"
           },
           {
-            "source": "mimalloc",
-            "target": "mold"
-          },
-          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4353,10 +4349,6 @@
           {
             "source": "openssl",
             "target": "minizip"
-          },
-          {
-            "source": "openssl",
-            "target": "mold"
           },
           {
             "source": "openssl",
@@ -6125,10 +6117,6 @@
           {
             "source": "tbb",
             "target": "llama.cpp"
-          },
-          {
-            "source": "tbb",
-            "target": "mold"
           },
           {
             "source": "tbb",
@@ -9356,12 +9344,6 @@
             }
           },
           {
-            "id": "mimalloc",
-            "payload": {
-              "__lazy_json__": "node_attrs/mimalloc.json"
-            }
-          },
-          {
             "id": "minio-server",
             "payload": {
               "__lazy_json__": "node_attrs/minio-server.json"
@@ -11176,7 +11158,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "mimalloc",
         "minio-server",
         "mpdecimal",
         "mpg123",
