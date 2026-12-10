@@ -99,6 +99,10 @@
           },
           {
             "source": "python",
+            "target": "mariadb-connector-c"
+          },
+          {
+            "source": "python",
             "target": "nu_plugin_connectorx"
           },
           {
@@ -508,6 +512,12 @@
             "id": "libzip",
             "payload": {
               "__lazy_json__": "node_attrs/libzip.json"
+            }
+          },
+          {
+            "id": "mariadb-connector-c",
+            "payload": {
+              "__lazy_json__": "node_attrs/mariadb-connector-c.json"
             }
           },
           {
@@ -3499,10 +3509,6 @@
           },
           {
             "source": "python",
-            "target": "mariadb-connector-c"
-          },
-          {
-            "source": "python",
             "target": "maturin"
           },
           {
@@ -4203,10 +4209,6 @@
           },
           {
             "source": "rsync",
-            "target": "mariadb-connector-c"
-          },
-          {
-            "source": "rsync",
             "target": "maturin"
           },
           {
@@ -4720,10 +4722,6 @@
           {
             "source": "sigtool",
             "target": "mapserver"
-          },
-          {
-            "source": "sigtool",
-            "target": "mariadb-connector-c"
           },
           {
             "source": "sigtool",
