@@ -51,6 +51,30 @@
             "payload": {
               "__lazy_json__": "node_attrs/aws-sdk-cpp.json"
             }
+          },
+          {
+            "id": "fftw",
+            "payload": {
+              "__lazy_json__": "node_attrs/fftw.json"
+            }
+          },
+          {
+            "id": "hdf5",
+            "payload": {
+              "__lazy_json__": "node_attrs/hdf5.json"
+            }
+          },
+          {
+            "id": "parmetis",
+            "payload": {
+              "__lazy_json__": "node_attrs/parmetis.json"
+            }
+          },
+          {
+            "id": "scotch",
+            "payload": {
+              "__lazy_json__": "node_attrs/scotch.json"
+            }
           }
         ]
       }
@@ -786,6 +810,14 @@
           },
           {
             "source": "cairo",
+            "target": "pycairo"
+          },
+          {
+            "source": "cairo",
+            "target": "pygobject"
+          },
+          {
+            "source": "cairo",
             "target": "r-base"
           },
           {
@@ -1330,6 +1362,14 @@
           },
           {
             "source": "expat",
+            "target": "pycairo"
+          },
+          {
+            "source": "expat",
+            "target": "pygobject"
+          },
+          {
+            "source": "expat",
             "target": "python"
           },
           {
@@ -1554,6 +1594,14 @@
           },
           {
             "source": "freetype",
+            "target": "pycairo"
+          },
+          {
+            "source": "freetype",
+            "target": "pygobject"
+          },
+          {
+            "source": "freetype",
             "target": "qt-main"
           },
           {
@@ -1706,6 +1754,14 @@
           },
           {
             "source": "glib",
+            "target": "pycairo"
+          },
+          {
+            "source": "glib",
+            "target": "pygobject"
+          },
+          {
+            "source": "glib",
             "target": "qt-main"
           },
           {
@@ -1819,6 +1875,10 @@
           {
             "source": "gobject-introspection",
             "target": "pango"
+          },
+          {
+            "source": "gobject-introspection",
+            "target": "pygobject"
           },
           {
             "source": "google-cloud-cpp-core",
@@ -2506,6 +2566,10 @@
           },
           {
             "source": "libffi",
+            "target": "pygobject"
+          },
+          {
+            "source": "libffi",
             "target": "python"
           },
           {
@@ -2719,6 +2783,10 @@
           {
             "source": "libiconv",
             "target": "pulseaudio"
+          },
+          {
+            "source": "libiconv",
+            "target": "pygobject"
           },
           {
             "source": "libiconv",
@@ -4693,6 +4761,10 @@
             "target": "vllm"
           },
           {
+            "source": "pycairo",
+            "target": "pygobject"
+          },
+          {
             "source": "pycosat",
             "target": "conda"
           },
@@ -5038,11 +5110,19 @@
           },
           {
             "source": "python",
+            "target": "pycairo"
+          },
+          {
+            "source": "python",
             "target": "pycosat"
           },
           {
             "source": "python",
             "target": "pydantic-core"
+          },
+          {
+            "source": "python",
+            "target": "pygobject"
           },
           {
             "source": "python",
@@ -6998,6 +7078,14 @@
           },
           {
             "source": "xorg-util-macros",
+            "target": "pycairo"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "pygobject"
+          },
+          {
+            "source": "xorg-util-macros",
             "target": "python"
           },
           {
@@ -7591,6 +7679,14 @@
           {
             "source": "zlib",
             "target": "pyarrow"
+          },
+          {
+            "source": "zlib",
+            "target": "pycairo"
+          },
+          {
+            "source": "zlib",
+            "target": "pygobject"
           },
           {
             "source": "zlib",
@@ -9784,6 +9880,12 @@
             }
           },
           {
+            "id": "pycairo",
+            "payload": {
+              "__lazy_json__": "node_attrs/pycairo.json"
+            }
+          },
+          {
             "id": "pycosat",
             "payload": {
               "__lazy_json__": "node_attrs/pycosat.json"
@@ -9793,6 +9895,12 @@
             "id": "pydantic-core",
             "payload": {
               "__lazy_json__": "node_attrs/pydantic-core.json"
+            }
+          },
+          {
+            "id": "pygobject",
+            "payload": {
+              "__lazy_json__": "node_attrs/pygobject.json"
             }
           },
           {
@@ -10992,6 +11100,7 @@
         "patch",
         "pip",
         "pixi",
+        "pygobject",
         "python",
         "rattler-build",
         "roboplan",
