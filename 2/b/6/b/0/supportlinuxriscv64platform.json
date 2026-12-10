@@ -69,6 +69,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/scotch.json"
             }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
+            }
           }
         ]
       }
@@ -3952,6 +3958,10 @@
           },
           {
             "source": "ninja",
+            "target": "turbohtml"
+          },
+          {
+            "source": "ninja",
             "target": "vllm"
           },
           {
@@ -5228,6 +5238,10 @@
           },
           {
             "source": "python",
+            "target": "turbohtml"
+          },
+          {
+            "source": "python",
             "target": "ujson"
           },
           {
@@ -6221,6 +6235,10 @@
           {
             "source": "triton",
             "target": "xgrammar"
+          },
+          {
+            "source": "turbohtml",
+            "target": "vllm"
           },
           {
             "source": "tzcode",
@@ -10969,6 +10987,12 @@
             "id": "zstd",
             "payload": {
               "__lazy_json__": "node_attrs/zstd.json"
+            }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
