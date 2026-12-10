@@ -353,6 +353,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/kernels-data.json"
             }
+          },
+          {
+            "id": "chonkie-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/chonkie-core.json"
+            }
+          },
+          {
+            "id": "tokie",
+            "payload": {
+              "__lazy_json__": "node_attrs/tokie.json"
+            }
           }
         ]
       }
@@ -10982,6 +10994,10 @@
           },
           {
             "source": "chi2comb-py",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "chonkie-core",
             "target": "conda-forge-pinning"
           },
           {
@@ -71850,6 +71866,10 @@
           },
           {
             "source": "tbb",
+            "target": "chonkie-core"
+          },
+          {
+            "source": "tbb",
             "target": "chroma-hnswlib"
           },
           {
@@ -83911,6 +83931,10 @@
           {
             "source": "tokenizers",
             "target": "xgrammar"
+          },
+          {
+            "source": "tokie",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "tomocupy",
@@ -109593,6 +109617,18 @@
             "id": "turbohtml",
             "payload": {
               "__lazy_json__": "node_attrs/turbohtml.json"
+            }
+          },
+          {
+            "id": "chonkie-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/chonkie-core.json"
+            }
+          },
+          {
+            "id": "tokie",
+            "payload": {
+              "__lazy_json__": "node_attrs/tokie.json"
             }
           }
         ]
