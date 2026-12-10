@@ -45,26 +45,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "parmetis",
-            "payload": {
-              "__lazy_json__": "node_attrs/parmetis.json"
-            }
-          },
-          {
-            "id": "qt-quick3d",
-            "payload": {
-              "__lazy_json__": "node_attrs/qt-quick3d.json"
-            }
-          },
-          {
-            "id": "turbohtml",
-            "payload": {
-              "__lazy_json__": "node_attrs/turbohtml.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "graph": {
@@ -3663,14 +3644,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "minio-server",
@@ -9352,12 +9325,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11184,7 +11151,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "minio-server",
         "mpdecimal",
         "mpg123",
