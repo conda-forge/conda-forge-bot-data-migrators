@@ -347,6 +347,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/kernels-data.json"
             }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
+            }
           }
         ]
       }
@@ -82524,6 +82530,10 @@
           },
           {
             "source": "tbb",
+            "target": "turbohtml"
+          },
+          {
+            "source": "tbb",
             "target": "tvb-data"
           },
           {
@@ -85200,6 +85210,10 @@
           },
           {
             "source": "turbodbc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "turbohtml",
             "target": "conda-forge-pinning"
           },
           {
@@ -109267,6 +109281,12 @@
             "id": "kernels-data",
             "payload": {
               "__lazy_json__": "node_attrs/kernels-data.json"
+            }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
