@@ -57,6 +57,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
             }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
+            }
           }
         ]
       }
@@ -13084,6 +13090,10 @@
           },
           {
             "source": "ninja",
+            "target": "turbohtml"
+          },
+          {
+            "source": "ninja",
             "target": "ucx-split"
           },
           {
@@ -14207,6 +14217,10 @@
             "target": "openmpi"
           },
           {
+            "source": "patchelf",
+            "target": "turbohtml"
+          },
+          {
             "source": "patch",
             "target": "gobject-introspection"
           },
@@ -15153,6 +15167,10 @@
           {
             "source": "pkgconf",
             "target": "tiledb"
+          },
+          {
+            "source": "pkgconf",
+            "target": "turbohtml"
           },
           {
             "source": "pkgconf",
@@ -16797,6 +16815,10 @@
           {
             "source": "python",
             "target": "triton"
+          },
+          {
+            "source": "python",
+            "target": "turbohtml"
           },
           {
             "source": "python",
@@ -19313,6 +19335,78 @@
           {
             "source": "triton",
             "target": "pytorch-cpu"
+          },
+          {
+            "source": "turbohtml",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda-standalone"
+          },
+          {
+            "source": "turbohtml",
+            "target": "hypothesis"
+          },
+          {
+            "source": "turbohtml",
+            "target": "kealib"
+          },
+          {
+            "source": "turbohtml",
+            "target": "libcst"
+          },
+          {
+            "source": "turbohtml",
+            "target": "multidict"
+          },
+          {
+            "source": "turbohtml",
+            "target": "nh3"
+          },
+          {
+            "source": "turbohtml",
+            "target": "numba"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pillow"
+          },
+          {
+            "source": "turbohtml",
+            "target": "py-rattler"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pyarrow"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pynacl"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pyzmq"
+          },
+          {
+            "source": "turbohtml",
+            "target": "watchfiles"
+          },
+          {
+            "source": "turbohtml",
+            "target": "wcwidth"
+          },
+          {
+            "source": "turbohtml",
+            "target": "websockets"
           },
           {
             "source": "tzcode",
@@ -26185,6 +26279,12 @@
             "id": "zstd",
             "payload": {
               "__lazy_json__": "node_attrs/zstd.json"
+            }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
