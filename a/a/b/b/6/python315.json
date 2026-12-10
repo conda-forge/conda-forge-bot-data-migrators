@@ -358,6 +358,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
             }
+          },
+          {
+            "id": "fastatomstruct",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastatomstruct.json"
+            }
+          },
+          {
+            "id": "torch-sim-atomistic",
+            "payload": {
+              "__lazy_json__": "node_attrs/torch-sim-atomistic.json"
+            }
           }
         ]
       }
@@ -18526,6 +18538,10 @@
             "target": "vllm"
           },
           {
+            "source": "fastatomstruct",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "fastavro",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
@@ -22324,6 +22340,10 @@
           {
             "source": "h5py",
             "target": "tomviz"
+          },
+          {
+            "source": "h5py",
+            "target": "torch-sim-atomistic"
           },
           {
             "source": "h5py",
@@ -36995,6 +37015,10 @@
           },
           {
             "source": "numpy",
+            "target": "fastatomstruct"
+          },
+          {
+            "source": "numpy",
             "target": "fastbdt"
           },
           {
@@ -41864,6 +41888,10 @@
           {
             "source": "numpy",
             "target": "torch-harmonics"
+          },
+          {
+            "source": "numpy",
+            "target": "torch-sim-atomistic"
           },
           {
             "source": "numpy",
@@ -55151,6 +55179,10 @@
           },
           {
             "source": "pytables",
+            "target": "torch-sim-atomistic"
+          },
+          {
+            "source": "pytables",
             "target": "vitables"
           },
           {
@@ -57084,6 +57116,10 @@
           {
             "source": "pytorch-cpu",
             "target": "torch-harmonics"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "torch-sim-atomistic"
           },
           {
             "source": "pytorch-cpu",
@@ -73583,6 +73619,10 @@
           },
           {
             "source": "tbb",
+            "target": "fastatomstruct"
+          },
+          {
+            "source": "tbb",
             "target": "fastavro"
           },
           {
@@ -82251,6 +82291,10 @@
           },
           {
             "source": "tbb",
+            "target": "torch-sim-atomistic"
+          },
+          {
+            "source": "tbb",
             "target": "torch_memory_saver"
           },
           {
@@ -83911,6 +83955,10 @@
           },
           {
             "source": "torch-harmonics",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "torch-sim-atomistic",
             "target": "conda-forge-pinning"
           },
           {
@@ -86644,6 +86692,10 @@
           {
             "source": "warp-lang",
             "target": "mujoco"
+          },
+          {
+            "source": "warp-lang",
+            "target": "torch-sim-atomistic"
           },
           {
             "source": "warpx",
@@ -109246,6 +109298,18 @@
             "id": "softioc",
             "payload": {
               "__lazy_json__": "node_attrs/softioc.json"
+            }
+          },
+          {
+            "id": "fastatomstruct",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastatomstruct.json"
+            }
+          },
+          {
+            "id": "torch-sim-atomistic",
+            "payload": {
+              "__lazy_json__": "node_attrs/torch-sim-atomistic.json"
             }
           }
         ]
