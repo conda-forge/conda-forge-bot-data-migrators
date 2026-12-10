@@ -51,24 +51,7 @@
             ]
           }
         },
-        "links": [
-          {
-            "source": "openvino",
-            "target": "av2"
-          },
-          {
-            "source": "openvino",
-            "target": "fcos"
-          },
-          {
-            "source": "openvino",
-            "target": "insightface"
-          },
-          {
-            "source": "openvino",
-            "target": "mmcv-recipe"
-          }
-        ],
+        "links": [],
         "multigraph": false,
         "nodes": [
           {
@@ -234,12 +217,6 @@
             }
           },
           {
-            "id": "openvino",
-            "payload": {
-              "__lazy_json__": "node_attrs/openvino.json"
-            }
-          },
-          {
             "id": "pyg-lib",
             "payload": {
               "__lazy_json__": "node_attrs/pyg-lib.json"
@@ -249,12 +226,6 @@
             "id": "pymeep",
             "payload": {
               "__lazy_json__": "node_attrs/pymeep.json"
-            }
-          },
-          {
-            "id": "pymsbuild",
-            "payload": {
-              "__lazy_json__": "node_attrs/pymsbuild.json"
             }
           },
           {
@@ -273,12 +244,6 @@
             "id": "pytorch_spline_conv",
             "payload": {
               "__lazy_json__": "node_attrs/pytorch_spline_conv.json"
-            }
-          },
-          {
-            "id": "runai-model-streamer",
-            "payload": {
-              "__lazy_json__": "node_attrs/runai-model-streamer.json"
             }
           },
           {
