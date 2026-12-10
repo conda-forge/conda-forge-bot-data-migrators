@@ -57,7 +57,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -13830,6 +13837,10 @@
           },
           {
             "source": "tbb",
+            "target": "turbohtml"
+          },
+          {
+            "source": "tbb",
             "target": "twisted-iocpsupport"
           },
           {
@@ -14415,6 +14426,26 @@
           {
             "source": "trustregion",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "turbohtml",
+            "target": "catboost"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "turbohtml",
+            "target": "mne-lsl"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pyshtools"
+          },
+          {
+            "source": "turbohtml",
+            "target": "wisdem"
           },
           {
             "source": "twisted-iocpsupport",
@@ -19283,6 +19314,12 @@
             "id": "dpnp",
             "payload": {
               "__lazy_json__": "node_attrs/dpnp.json"
+            }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
