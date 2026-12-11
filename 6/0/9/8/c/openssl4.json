@@ -2477,6 +2477,10 @@
           },
           {
             "source": "libgit2",
+            "target": "lux-cli"
+          },
+          {
+            "source": "libgit2",
             "target": "nix"
           },
           {
@@ -2661,6 +2665,10 @@
           },
           {
             "source": "linux-perf",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lux-cli",
             "target": "conda-forge-pinning"
           },
           {
@@ -6288,6 +6296,12 @@
             "id": "linux-perf",
             "payload": {
               "__lazy_json__": "node_attrs/linux-perf.json"
+            }
+          },
+          {
+            "id": "lux-cli",
+            "payload": {
+              "__lazy_json__": "node_attrs/lux-cli.json"
             }
           },
           {
