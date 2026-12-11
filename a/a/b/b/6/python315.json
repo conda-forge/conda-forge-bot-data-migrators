@@ -313,12 +313,6 @@
             }
           },
           {
-            "id": "pysz",
-            "payload": {
-              "__lazy_json__": "node_attrs/pysz.json"
-            }
-          },
-          {
             "id": "tableauhyperapi",
             "payload": {
               "__lazy_json__": "node_attrs/tableauhyperapi.json"
@@ -6287,6 +6281,10 @@
           {
             "source": "boost",
             "target": "medpython"
+          },
+          {
+            "source": "boost",
+            "target": "mesher"
           },
           {
             "source": "boost",
@@ -19310,6 +19308,10 @@
           },
           {
             "source": "gdal",
+            "target": "mesher"
+          },
+          {
+            "source": "gdal",
             "target": "mget3"
           },
           {
@@ -25641,6 +25643,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "logzero",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "loos",
             "target": "conda-forge-pinning"
           },
@@ -28866,6 +28872,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "mesher"
+          },
+          {
+            "source": "matplotlib",
             "target": "metaknowledge"
           },
           {
@@ -30333,6 +30343,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "mesher",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "meshpy",
             "target": "anuga"
           },
@@ -30791,6 +30805,10 @@
           {
             "source": "microarch-level",
             "target": "meld"
+          },
+          {
+            "source": "microarch-level",
+            "target": "mesher"
           },
           {
             "source": "microarch-level",
@@ -31747,6 +31765,10 @@
           {
             "source": "mpi4py",
             "target": "meld"
+          },
+          {
+            "source": "mpi4py",
+            "target": "mesher"
           },
           {
             "source": "mpi4py",
@@ -33470,10 +33492,6 @@
           },
           {
             "source": "nanoeigenpy",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "nanogemm",
             "target": "conda-forge-pinning"
           },
           {
@@ -38346,6 +38364,10 @@
           },
           {
             "source": "numpy",
+            "target": "mesher"
+          },
+          {
+            "source": "numpy",
             "target": "meshpy"
           },
           {
@@ -38611,10 +38633,6 @@
           {
             "source": "numpy",
             "target": "nanoeigenpy"
-          },
-          {
-            "source": "numpy",
-            "target": "nanogemm"
           },
           {
             "source": "numpy",
@@ -66038,6 +66056,10 @@
           },
           {
             "source": "scipy",
+            "target": "mesher"
+          },
+          {
+            "source": "scipy",
             "target": "metaknowledge"
           },
           {
@@ -75638,6 +75660,10 @@
           },
           {
             "source": "tbb",
+            "target": "logzero"
+          },
+          {
+            "source": "tbb",
             "target": "loos"
           },
           {
@@ -75947,6 +75973,10 @@
           {
             "source": "tbb",
             "target": "mergechannels"
+          },
+          {
+            "source": "tbb",
+            "target": "mesher"
           },
           {
             "source": "tbb",
@@ -76375,10 +76405,6 @@
           {
             "source": "tbb",
             "target": "nanoeigenpy"
-          },
-          {
-            "source": "tbb",
-            "target": "nanogemm"
           },
           {
             "source": "tbb",
@@ -86551,6 +86577,10 @@
           {
             "source": "vtk",
             "target": "lfric_reader"
+          },
+          {
+            "source": "vtk",
+            "target": "mesher"
           },
           {
             "source": "vtk",
@@ -97882,6 +97912,12 @@
             }
           },
           {
+            "id": "logzero",
+            "payload": {
+              "__lazy_json__": "node_attrs/logzero.json"
+            }
+          },
+          {
             "id": "loos",
             "payload": {
               "__lazy_json__": "node_attrs/loos.json"
@@ -98341,6 +98377,12 @@
             "id": "mergechannels",
             "payload": {
               "__lazy_json__": "node_attrs/mergechannels.json"
+            }
+          },
+          {
+            "id": "mesher",
+            "payload": {
+              "__lazy_json__": "node_attrs/mesher.json"
             }
           },
           {
@@ -108865,12 +108907,6 @@
             "id": "nanovector",
             "payload": {
               "__lazy_json__": "node_attrs/nanovector.json"
-            }
-          },
-          {
-            "id": "nanogemm",
-            "payload": {
-              "__lazy_json__": "node_attrs/nanogemm.json"
             }
           },
           {
