@@ -7855,10 +7855,6 @@
           },
           {
             "source": "bash",
-            "target": "pixi"
-          },
-          {
-            "source": "bash",
             "target": "pixi-inject"
           },
           {
@@ -14803,10 +14799,6 @@
           },
           {
             "source": "cargo-auditable",
-            "target": "pixi"
-          },
-          {
-            "source": "cargo-auditable",
             "target": "pixi-inject"
           },
           {
@@ -15388,10 +15380,6 @@
           {
             "source": "cargo-bundle-licenses",
             "target": "pillow"
-          },
-          {
-            "source": "cargo-bundle-licenses",
-            "target": "pixi"
           },
           {
             "source": "cargo-bundle-licenses",
@@ -17099,6 +17087,10 @@
           },
           {
             "source": "clang-compiler-activation",
+            "target": "pysimdjson"
+          },
+          {
+            "source": "clang-compiler-activation",
             "target": "python-lzf"
           },
           {
@@ -17608,6 +17600,10 @@
           {
             "source": "clangdev",
             "target": "pyside2"
+          },
+          {
+            "source": "clangdev",
+            "target": "pysimdjson"
           },
           {
             "source": "clangdev",
@@ -20140,10 +20136,6 @@
           {
             "source": "cmake",
             "target": "pivy"
-          },
-          {
-            "source": "cmake",
-            "target": "pixi"
           },
           {
             "source": "cmake",
@@ -23835,6 +23827,10 @@
           },
           {
             "source": "ctng-compilers",
+            "target": "pysimdjson"
+          },
+          {
+            "source": "ctng-compilers",
             "target": "pytensor-suite"
           },
           {
@@ -26060,6 +26056,10 @@
           {
             "source": "cython",
             "target": "pyshtools"
+          },
+          {
+            "source": "cython",
+            "target": "pysimdjson"
           },
           {
             "source": "cython",
@@ -46719,10 +46719,6 @@
           },
           {
             "source": "libtool",
-            "target": "pixi"
-          },
-          {
-            "source": "libtool",
             "target": "pixi-inject"
           },
           {
@@ -61199,10 +61195,6 @@
           },
           {
             "source": "nushell",
-            "target": "pixi"
-          },
-          {
-            "source": "nushell",
             "target": "skia"
           },
           {
@@ -62612,10 +62604,6 @@
           {
             "source": "openssl",
             "target": "pillow"
-          },
-          {
-            "source": "openssl",
-            "target": "pixi"
           },
           {
             "source": "openssl",
@@ -66220,10 +66208,6 @@
           {
             "source": "pkg-config",
             "target": "pinocchio"
-          },
-          {
-            "source": "pkg-config",
-            "target": "pixi"
           },
           {
             "source": "pkg-config",
@@ -74043,10 +74027,6 @@
           },
           {
             "source": "python",
-            "target": "pixi"
-          },
-          {
-            "source": "python",
             "target": "pixman"
           },
           {
@@ -74496,6 +74476,10 @@
           {
             "source": "python",
             "target": "pyside2"
+          },
+          {
+            "source": "python",
+            "target": "pysimdjson"
           },
           {
             "source": "python",
@@ -88711,6 +88695,10 @@
           },
           {
             "source": "rsync",
+            "target": "pysimdjson"
+          },
+          {
+            "source": "rsync",
             "target": "pythia8"
           },
           {
@@ -90836,6 +90824,10 @@
           {
             "source": "sed",
             "target": "pyshtools"
+          },
+          {
+            "source": "sed",
+            "target": "pysimdjson"
           },
           {
             "source": "sed",
@@ -112473,12 +112465,6 @@
             }
           },
           {
-            "id": "pixi",
-            "payload": {
-              "__lazy_json__": "node_attrs/pixi.json"
-            }
-          },
-          {
             "id": "pixi-inject",
             "payload": {
               "__lazy_json__": "node_attrs/pixi-inject.json"
@@ -113298,6 +113284,12 @@
             "id": "pyside2",
             "payload": {
               "__lazy_json__": "node_attrs/pyside2.json"
+            }
+          },
+          {
+            "id": "pysimdjson",
+            "payload": {
+              "__lazy_json__": "node_attrs/pysimdjson.json"
             }
           },
           {
