@@ -54,7 +54,32 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "code-aster",
+            "payload": {
+              "__lazy_json__": "node_attrs/code-aster.json"
+            }
+          },
+          {
+            "id": "fenics",
+            "payload": {
+              "__lazy_json__": "node_attrs/fenics.json"
+            }
+          },
+          {
+            "id": "fenics-dolfinx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fenics-dolfinx.json"
+            }
+          },
+          {
+            "id": "openfoam",
+            "payload": {
+              "__lazy_json__": "node_attrs/openfoam.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
