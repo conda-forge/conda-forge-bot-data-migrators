@@ -1891,6 +1891,10 @@
           },
           {
             "source": "autoconf",
+            "target": "libqrencode"
+          },
+          {
+            "source": "autoconf",
             "target": "libsemigroups"
           },
           {
@@ -1992,10 +1996,6 @@
           {
             "source": "autoconf",
             "target": "ogre"
-          },
-          {
-            "source": "autoconf",
-            "target": "oidc-agent"
           },
           {
             "source": "autoconf",
@@ -3131,6 +3131,10 @@
           },
           {
             "source": "automake",
+            "target": "libqrencode"
+          },
+          {
+            "source": "automake",
             "target": "libraw"
           },
           {
@@ -3252,10 +3256,6 @@
           {
             "source": "automake",
             "target": "octave"
-          },
-          {
-            "source": "automake",
-            "target": "oidc-agent"
           },
           {
             "source": "automake",
@@ -6756,6 +6756,10 @@
           {
             "source": "bash",
             "target": "libqdldl"
+          },
+          {
+            "source": "bash",
+            "target": "libqrencode"
           },
           {
             "source": "bash",
@@ -42759,6 +42763,10 @@
           },
           {
             "source": "libpng",
+            "target": "libqrencode"
+          },
+          {
+            "source": "libpng",
             "target": "librsvg"
           },
           {
@@ -42788,10 +42796,6 @@
           {
             "source": "libpng",
             "target": "octave"
-          },
-          {
-            "source": "libpng",
-            "target": "oidc-agent"
           },
           {
             "source": "libpng",
@@ -43140,6 +43144,10 @@
           {
             "source": "libqdldl",
             "target": "qdldl-python"
+          },
+          {
+            "source": "libqrencode",
+            "target": "oidc-agent"
           },
           {
             "source": "libraqm",
@@ -45608,6 +45616,10 @@
           {
             "source": "libtool",
             "target": "libqdldl"
+          },
+          {
+            "source": "libtool",
+            "target": "libqrencode"
           },
           {
             "source": "libtool",
@@ -67499,6 +67511,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "libqrencode"
+          },
+          {
+            "source": "pkgconf",
             "target": "libraqm"
           },
           {
@@ -67604,10 +67620,6 @@
           {
             "source": "pkgconf",
             "target": "odrpack"
-          },
-          {
-            "source": "pkgconf",
-            "target": "oidc-agent"
           },
           {
             "source": "pkgconf",
@@ -102435,6 +102447,10 @@
           },
           {
             "source": "zlib",
+            "target": "libqrencode"
+          },
+          {
+            "source": "zlib",
             "target": "libraw"
           },
           {
@@ -102772,10 +102788,6 @@
           {
             "source": "zlib",
             "target": "ogre-next"
-          },
-          {
-            "source": "zlib",
-            "target": "oidc-agent"
           },
           {
             "source": "zlib",
@@ -109854,6 +109866,12 @@
             "id": "libqdldl",
             "payload": {
               "__lazy_json__": "node_attrs/libqdldl.json"
+            }
+          },
+          {
+            "id": "libqrencode",
+            "payload": {
+              "__lazy_json__": "node_attrs/libqrencode.json"
             }
           },
           {
