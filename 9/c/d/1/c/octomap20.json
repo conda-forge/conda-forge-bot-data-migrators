@@ -133,6 +133,10 @@
           },
           {
             "source": "coal",
+            "target": "pinocchio"
+          },
+          {
+            "source": "coal",
             "target": "roboplan"
           },
           {
@@ -296,6 +300,26 @@
             "target": "hpp-gepetto-viewer"
           },
           {
+            "source": "pinocchio",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pinocchio",
+            "target": "hpp-manipulation-corba"
+          },
+          {
+            "source": "pinocchio",
+            "target": "hpp-pinocchio"
+          },
+          {
+            "source": "pinocchio",
+            "target": "hpp-python"
+          },
+          {
+            "source": "pinocchio",
+            "target": "roboplan"
+          },
+          {
             "source": "pyoctomap",
             "target": "conda-forge-pinning"
           },
@@ -382,6 +406,12 @@
             "id": "hpp-python",
             "payload": {
               "__lazy_json__": "node_attrs/hpp-python.json"
+            }
+          },
+          {
+            "id": "pinocchio",
+            "payload": {
+              "__lazy_json__": "node_attrs/pinocchio.json"
             }
           },
           {
