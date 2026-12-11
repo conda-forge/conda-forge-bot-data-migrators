@@ -47,18 +47,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aws-c-event-stream",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-event-stream.json"
-            }
-          },
-          {
-            "id": "aws-c-http",
-            "payload": {
-              "__lazy_json__": "node_attrs/aws-c-http.json"
-            }
-          },
-          {
             "id": "cusparselt",
             "payload": {
               "__lazy_json__": "node_attrs/cusparselt.json"
@@ -68,18 +56,6 @@
             "id": "metis",
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
-            "id": "xcb-util-cursor",
-            "payload": {
-              "__lazy_json__": "node_attrs/xcb-util-cursor.json"
-            }
-          },
-          {
-            "id": "xcb-util-wm",
-            "payload": {
-              "__lazy_json__": "node_attrs/xcb-util-wm.json"
             }
           }
         ]
@@ -14440,10 +14416,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "at-spi2-core"
-          },
-          {
-            "source": "pkg-config",
             "target": "aws-c-cal"
           },
           {
@@ -14933,6 +14905,10 @@
           {
             "source": "pkg-config",
             "target": "zstd"
+          },
+          {
+            "source": "pkgconf",
+            "target": "at-spi2-core"
           },
           {
             "source": "pkgconf",
