@@ -241,6 +241,12 @@
             }
           },
           {
+            "id": "spacy-pkuseg",
+            "payload": {
+              "__lazy_json__": "node_attrs/spacy-pkuseg.json"
+            }
+          },
+          {
             "id": "theseus-ai",
             "payload": {
               "__lazy_json__": "node_attrs/theseus-ai.json"
@@ -304,12 +310,6 @@
             "id": "nv-openmm-plugin",
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
-            }
-          },
-          {
-            "id": "fastquadtree",
-            "payload": {
-              "__lazy_json__": "node_attrs/fastquadtree.json"
             }
           }
         ]
@@ -9272,27 +9272,7 @@
           },
           {
             "source": "catalogue",
-            "target": "allennlp"
-          },
-          {
-            "source": "catalogue",
-            "target": "allennlp-models"
-          },
-          {
-            "source": "catalogue",
-            "target": "allennlp-semparse"
-          },
-          {
-            "source": "catalogue",
-            "target": "allennlp-server"
-          },
-          {
-            "source": "catalogue",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "catalogue",
-            "target": "neuralcoref"
           },
           {
             "source": "catalogue",
@@ -9304,19 +9284,7 @@
           },
           {
             "source": "catalogue",
-            "target": "spacy-pkuseg"
-          },
-          {
-            "source": "catalogue",
-            "target": "spacy-transformers"
-          },
-          {
-            "source": "catalogue",
             "target": "thinc"
-          },
-          {
-            "source": "catalogue",
-            "target": "torchtext"
           },
           {
             "source": "catboost",
