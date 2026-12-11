@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "sofa-python3",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-python3.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -624,6 +631,10 @@
             "target": "scine-readuct"
           },
           {
+            "source": "sofa-python3",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "tensorstore",
             "target": "conda-forge-pinning"
           },
@@ -1122,6 +1133,12 @@
             "id": "scine-utilities-python",
             "payload": {
               "__lazy_json__": "node_attrs/scine-utilities-python.json"
+            }
+          },
+          {
+            "id": "sofa-python3",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-python3.json"
             }
           },
           {
