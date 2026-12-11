@@ -1090,12 +1090,6 @@
             "payload": {
               "__lazy_json__": "node_attrs/libcupo.json"
             }
-          },
-          {
-            "id": "amgx",
-            "payload": {
-              "__lazy_json__": "node_attrs/amgx.json"
-            }
           }
         ]
       }
@@ -2153,6 +2147,10 @@
           {
             "source": "openmpi",
             "target": "abacus"
+          },
+          {
+            "source": "openmpi",
+            "target": "amgx"
           },
           {
             "source": "openmpi",
