@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "amgx",
+            "payload": {
+              "__lazy_json__": "node_attrs/amgx.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -129,6 +136,10 @@
           },
           {
             "source": "adios",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "amgx",
             "target": "conda-forge-pinning"
           },
           {
@@ -2806,6 +2817,12 @@
             "id": "triqs_modest",
             "payload": {
               "__lazy_json__": "node_attrs/triqs_modest.json"
+            }
+          },
+          {
+            "id": "amgx",
+            "payload": {
+              "__lazy_json__": "node_attrs/amgx.json"
             }
           }
         ]
