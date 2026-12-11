@@ -3214,11 +3214,11 @@
           },
           {
             "source": "cytoolz",
-            "target": "cchecksum"
+            "target": "conda-forge-pinning"
           },
           {
             "source": "cytoolz",
-            "target": "conda-forge-pinning"
+            "target": "eth-utils"
           },
           {
             "source": "cytoolz",
@@ -3243,10 +3243,6 @@
           {
             "source": "cytoolz",
             "target": "unidist-packages"
-          },
-          {
-            "source": "cytoolz",
-            "target": "web3"
           },
           {
             "source": "danish",
@@ -3446,6 +3442,22 @@
           },
           {
             "source": "eth-hash",
+            "target": "eth-utils"
+          },
+          {
+            "source": "eth-hash",
+            "target": "web3"
+          },
+          {
+            "source": "eth-utils",
+            "target": "cchecksum"
+          },
+          {
+            "source": "eth-utils",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "eth-utils",
             "target": "web3"
           },
           {
@@ -8854,10 +8866,6 @@
           },
           {
             "source": "pydantic-core",
-            "target": "cchecksum"
-          },
-          {
-            "source": "pydantic-core",
             "target": "conda-forge-pinning"
           },
           {
@@ -8871,6 +8879,10 @@
           {
             "source": "pydantic-core",
             "target": "dipy"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "eth-utils"
           },
           {
             "source": "pydantic-core",
@@ -11915,6 +11927,10 @@
           {
             "source": "tbb",
             "target": "eth-hash"
+          },
+          {
+            "source": "tbb",
+            "target": "eth-utils"
           },
           {
             "source": "tbb",
@@ -16115,6 +16131,12 @@
             "id": "eth-hash",
             "payload": {
               "__lazy_json__": "node_attrs/eth-hash.json"
+            }
+          },
+          {
+            "id": "eth-utils",
+            "payload": {
+              "__lazy_json__": "node_attrs/eth-utils.json"
             }
           },
           {
