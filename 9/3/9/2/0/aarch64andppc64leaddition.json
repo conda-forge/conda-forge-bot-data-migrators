@@ -1711,10 +1711,6 @@
           },
           {
             "source": "autoconf",
-            "target": "freecad"
-          },
-          {
-            "source": "autoconf",
             "target": "fuse-overlayfs"
           },
           {
@@ -1900,6 +1896,10 @@
           {
             "source": "autoconf",
             "target": "libspatialite"
+          },
+          {
+            "source": "autoconf",
+            "target": "libspnav"
           },
           {
             "source": "autoconf",
@@ -2795,10 +2795,6 @@
           },
           {
             "source": "automake",
-            "target": "freecad"
-          },
-          {
-            "source": "automake",
             "target": "freetds"
           },
           {
@@ -3144,6 +3140,10 @@
           {
             "source": "automake",
             "target": "libspatialite"
+          },
+          {
+            "source": "automake",
+            "target": "libspnav"
           },
           {
             "source": "automake",
@@ -5619,10 +5619,6 @@
           },
           {
             "source": "bash",
-            "target": "freecad"
-          },
-          {
-            "source": "bash",
             "target": "freeglut"
           },
           {
@@ -6796,6 +6792,10 @@
           {
             "source": "bash",
             "target": "libspatialite"
+          },
+          {
+            "source": "bash",
+            "target": "libspnav"
           },
           {
             "source": "bash",
@@ -43382,6 +43382,10 @@
             "target": "qgis"
           },
           {
+            "source": "libspnav",
+            "target": "freecad"
+          },
+          {
             "source": "libssh2",
             "target": "aria2"
           },
@@ -44476,10 +44480,6 @@
           {
             "source": "libtool",
             "target": "framel"
-          },
-          {
-            "source": "libtool",
-            "target": "freecad"
           },
           {
             "source": "libtool",
@@ -45656,6 +45656,10 @@
           {
             "source": "libtool",
             "target": "libspatialite"
+          },
+          {
+            "source": "libtool",
+            "target": "libspnav"
           },
           {
             "source": "libtool",
@@ -53091,10 +53095,6 @@
           },
           {
             "source": "m4",
-            "target": "freecad"
-          },
-          {
-            "source": "m4",
             "target": "gf2x"
           },
           {
@@ -53144,6 +53144,10 @@
           {
             "source": "m4",
             "target": "libpnetcdf"
+          },
+          {
+            "source": "m4",
+            "target": "libspnav"
           },
           {
             "source": "m4",
@@ -73324,6 +73328,10 @@
           {
             "source": "python",
             "target": "llvmlite"
+          },
+          {
+            "source": "python",
+            "target": "logzero"
           },
           {
             "source": "python",
@@ -98723,10 +98731,6 @@
           },
           {
             "source": "xorg-libx11",
-            "target": "freecad"
-          },
-          {
-            "source": "xorg-libx11",
             "target": "freeglut"
           },
           {
@@ -98804,6 +98808,10 @@
           {
             "source": "xorg-libx11",
             "target": "libglvnd"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "libspnav"
           },
           {
             "source": "xorg-libx11",
@@ -110001,6 +110009,12 @@
             }
           },
           {
+            "id": "libspnav",
+            "payload": {
+              "__lazy_json__": "node_attrs/libspnav.json"
+            }
+          },
+          {
             "id": "libssh",
             "payload": {
               "__lazy_json__": "node_attrs/libssh.json"
@@ -110376,6 +110390,12 @@
             "id": "log4cxx",
             "payload": {
               "__lazy_json__": "node_attrs/log4cxx.json"
+            }
+          },
+          {
+            "id": "logzero",
+            "payload": {
+              "__lazy_json__": "node_attrs/logzero.json"
             }
           },
           {
