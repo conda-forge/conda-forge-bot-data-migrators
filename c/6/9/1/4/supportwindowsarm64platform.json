@@ -57,6 +57,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/aws-c-http.json"
             }
+          },
+          {
+            "id": "xcb-util-cursor",
+            "payload": {
+              "__lazy_json__": "node_attrs/xcb-util-cursor.json"
+            }
+          },
+          {
+            "id": "xcb-util-wm",
+            "payload": {
+              "__lazy_json__": "node_attrs/xcb-util-wm.json"
+            }
           }
         ]
       }
@@ -2660,10 +2672,6 @@
           },
           {
             "source": "clang-compiler-activation",
-            "target": "libraqm"
-          },
-          {
-            "source": "clang-compiler-activation",
             "target": "libxcb"
           },
           {
@@ -2925,10 +2933,6 @@
           {
             "source": "clangdev",
             "target": "libmagma"
-          },
-          {
-            "source": "clangdev",
-            "target": "libraqm"
           },
           {
             "source": "clangdev",
@@ -4805,10 +4809,6 @@
           {
             "source": "ctng-compilers",
             "target": "libmagma"
-          },
-          {
-            "source": "ctng-compilers",
-            "target": "libraqm"
           },
           {
             "source": "ctng-compilers",
@@ -18180,10 +18180,6 @@
           },
           {
             "source": "rsync",
-            "target": "libraqm"
-          },
-          {
-            "source": "rsync",
             "target": "llvmlite"
           },
           {
@@ -18557,10 +18553,6 @@
           {
             "source": "sed",
             "target": "libglvnd"
-          },
-          {
-            "source": "sed",
-            "target": "libraqm"
           },
           {
             "source": "sed",
