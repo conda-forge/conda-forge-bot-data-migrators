@@ -305,6 +305,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
             }
+          },
+          {
+            "id": "fastquadtree",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastquadtree.json"
+            }
           }
         ]
       }
@@ -18650,6 +18656,10 @@
           },
           {
             "source": "fastpdb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fastquadtree",
             "target": "conda-forge-pinning"
           },
           {
@@ -109559,6 +109569,12 @@
             "id": "tokie",
             "payload": {
               "__lazy_json__": "node_attrs/tokie.json"
+            }
+          },
+          {
+            "id": "fastquadtree",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastquadtree.json"
             }
           }
         ]
