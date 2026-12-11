@@ -2599,6 +2599,10 @@
           },
           {
             "source": "autoconf",
+            "target": "libqrencode"
+          },
+          {
+            "source": "autoconf",
             "target": "libsemigroups"
           },
           {
@@ -2688,10 +2692,6 @@
           {
             "source": "autoconf",
             "target": "ogre"
-          },
-          {
-            "source": "autoconf",
-            "target": "oidc-agent"
           },
           {
             "source": "autoconf",
@@ -3595,6 +3595,10 @@
           },
           {
             "source": "automake",
+            "target": "libqrencode"
+          },
+          {
+            "source": "automake",
             "target": "libraw"
           },
           {
@@ -3692,10 +3696,6 @@
           {
             "source": "automake",
             "target": "octave"
-          },
-          {
-            "source": "automake",
-            "target": "oidc-agent"
           },
           {
             "source": "automake",
@@ -40127,6 +40127,10 @@
           },
           {
             "source": "libpng",
+            "target": "libqrencode"
+          },
+          {
+            "source": "libpng",
             "target": "libvips"
           },
           {
@@ -40160,10 +40164,6 @@
           {
             "source": "libpng",
             "target": "octave"
-          },
-          {
-            "source": "libpng",
-            "target": "oidc-agent"
           },
           {
             "source": "libpng",
@@ -40584,6 +40584,10 @@
           {
             "source": "libqdldl",
             "target": "qdldl-python"
+          },
+          {
+            "source": "libqrencode",
+            "target": "oidc-agent"
           },
           {
             "source": "libraqm",
@@ -41511,6 +41515,10 @@
           },
           {
             "source": "libtool",
+            "target": "libqrencode"
+          },
+          {
+            "source": "libtool",
             "target": "libraw"
           },
           {
@@ -41656,10 +41664,6 @@
           {
             "source": "libtool",
             "target": "ocl_icd_wrapper_apple"
-          },
-          {
-            "source": "libtool",
-            "target": "oidc-agent"
           },
           {
             "source": "libtool",
@@ -45956,6 +45960,10 @@
           {
             "source": "make",
             "target": "libqglviewer"
+          },
+          {
+            "source": "make",
+            "target": "libqrencode"
           },
           {
             "source": "make",
@@ -69971,6 +69979,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "libqrencode"
+          },
+          {
+            "source": "pkgconf",
             "target": "libraqm"
           },
           {
@@ -70068,10 +70080,6 @@
           {
             "source": "pkgconf",
             "target": "odrpack"
-          },
-          {
-            "source": "pkgconf",
-            "target": "oidc-agent"
           },
           {
             "source": "pkgconf",
@@ -109327,6 +109335,10 @@
           },
           {
             "source": "zlib",
+            "target": "libqrencode"
+          },
+          {
+            "source": "zlib",
             "target": "libraw"
           },
           {
@@ -109608,10 +109620,6 @@
           {
             "source": "zlib",
             "target": "ogre-next"
-          },
-          {
-            "source": "zlib",
-            "target": "oidc-agent"
           },
           {
             "source": "zlib",
@@ -117878,6 +117886,12 @@
             "id": "libqglviewer",
             "payload": {
               "__lazy_json__": "node_attrs/libqglviewer.json"
+            }
+          },
+          {
+            "id": "libqrencode",
+            "payload": {
+              "__lazy_json__": "node_attrs/libqrencode.json"
             }
           },
           {
