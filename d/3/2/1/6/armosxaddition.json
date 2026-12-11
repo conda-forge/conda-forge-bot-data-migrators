@@ -17755,6 +17755,10 @@
           },
           {
             "source": "coverage",
+            "target": "eth-utils"
+          },
+          {
+            "source": "coverage",
             "target": "euphonic"
           },
           {
@@ -22683,6 +22687,10 @@
           },
           {
             "source": "cytoolz",
+            "target": "eth-utils"
+          },
+          {
+            "source": "cytoolz",
             "target": "fluidfft"
           },
           {
@@ -22752,10 +22760,6 @@
           {
             "source": "cytoolz",
             "target": "unidist-packages"
-          },
-          {
-            "source": "cytoolz",
-            "target": "web3"
           },
           {
             "source": "dagmc",
@@ -24975,6 +24979,14 @@
           },
           {
             "source": "eth-hash",
+            "target": "eth-utils"
+          },
+          {
+            "source": "eth-hash",
+            "target": "web3"
+          },
+          {
+            "source": "eth-utils",
             "target": "web3"
           },
           {
@@ -72971,6 +72983,10 @@
           },
           {
             "source": "pydantic-core",
+            "target": "eth-utils"
+          },
+          {
+            "source": "pydantic-core",
             "target": "fabio"
           },
           {
@@ -76888,6 +76904,10 @@
           {
             "source": "python",
             "target": "eth-hash"
+          },
+          {
+            "source": "python",
+            "target": "eth-utils"
           },
           {
             "source": "python",
@@ -114270,6 +114290,12 @@
             "id": "eth-hash",
             "payload": {
               "__lazy_json__": "node_attrs/eth-hash.json"
+            }
+          },
+          {
+            "id": "eth-utils",
+            "payload": {
+              "__lazy_json__": "node_attrs/eth-utils.json"
             }
           },
           {
