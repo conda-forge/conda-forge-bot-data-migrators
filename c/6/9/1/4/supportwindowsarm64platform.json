@@ -279,6 +279,10 @@
             "target": "libheif"
           },
           {
+            "source": "apache-tvm-ffi",
+            "target": "nvidia-cutlass-dsl"
+          },
+          {
             "source": "argon2-cffi-bindings",
             "target": "ast-serialize"
           },
@@ -2588,6 +2592,10 @@
           },
           {
             "source": "clang-compiler-activation",
+            "target": "apache-tvm-ffi"
+          },
+          {
+            "source": "clang-compiler-activation",
             "target": "backports.zstd"
           },
           {
@@ -2805,6 +2813,10 @@
           {
             "source": "clangdev",
             "target": "aiohttp"
+          },
+          {
+            "source": "clangdev",
+            "target": "apache-tvm-ffi"
           },
           {
             "source": "clangdev",
@@ -3157,6 +3169,10 @@
           {
             "source": "cmake",
             "target": "aom"
+          },
+          {
+            "source": "cmake",
+            "target": "apache-tvm-ffi"
           },
           {
             "source": "cmake",
@@ -4712,6 +4728,10 @@
           },
           {
             "source": "ctng-compilers",
+            "target": "apache-tvm-ffi"
+          },
+          {
+            "source": "ctng-compilers",
             "target": "ast-serialize"
           },
           {
@@ -5231,6 +5251,10 @@
             "target": "pytorch-cpu"
           },
           {
+            "source": "cuda-python",
+            "target": "nvidia-cutlass-dsl"
+          },
+          {
             "source": "cuda-sanitizer-api",
             "target": "cuda-command-line-tools"
           },
@@ -5365,6 +5389,10 @@
           {
             "source": "cython",
             "target": "aiohttp"
+          },
+          {
+            "source": "cython",
+            "target": "apache-tvm-ffi"
           },
           {
             "source": "cython",
@@ -10504,6 +10532,10 @@
           },
           {
             "source": "make",
+            "target": "apache-tvm-ffi"
+          },
+          {
+            "source": "make",
             "target": "arrow-cpp"
           },
           {
@@ -12173,6 +12205,10 @@
           {
             "source": "ninja",
             "target": "abseil-cpp"
+          },
+          {
+            "source": "ninja",
+            "target": "apache-tvm-ffi"
           },
           {
             "source": "ninja",
@@ -14212,6 +14248,10 @@
           },
           {
             "source": "patchelf",
+            "target": "nvidia-cutlass-dsl"
+          },
+          {
+            "source": "patchelf",
             "target": "openmpi"
           },
           {
@@ -15008,6 +15048,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "libglvnd"
+          },
+          {
+            "source": "pkgconf",
             "target": "libgpg-error"
           },
           {
@@ -15409,6 +15453,10 @@
           {
             "source": "protobuf",
             "target": "numba"
+          },
+          {
+            "source": "protobuf",
+            "target": "nvidia-cutlass-dsl"
           },
           {
             "source": "protobuf",
@@ -15980,6 +16028,10 @@
           },
           {
             "source": "python",
+            "target": "apache-tvm-ffi"
+          },
+          {
+            "source": "python",
             "target": "argon2-cffi-bindings"
           },
           {
@@ -16513,6 +16565,10 @@
           {
             "source": "python",
             "target": "numpy"
+          },
+          {
+            "source": "python",
+            "target": "nvidia-cutlass-dsl"
           },
           {
             "source": "python",
@@ -18180,6 +18236,10 @@
           },
           {
             "source": "rsync",
+            "target": "apache-tvm-ffi"
+          },
+          {
+            "source": "rsync",
             "target": "backports.zstd"
           },
           {
@@ -18513,6 +18573,10 @@
           {
             "source": "sed",
             "target": "aiohttp"
+          },
+          {
+            "source": "sed",
+            "target": "apache-tvm-ffi"
           },
           {
             "source": "sed",
@@ -22310,6 +22374,12 @@
             }
           },
           {
+            "id": "apache-tvm-ffi",
+            "payload": {
+              "__lazy_json__": "node_attrs/apache-tvm-ffi.json"
+            }
+          },
+          {
             "id": "argon2-cffi-bindings",
             "payload": {
               "__lazy_json__": "node_attrs/argon2-cffi-bindings.json"
@@ -24632,6 +24702,12 @@
             }
           },
           {
+            "id": "nvidia-cutlass-dsl",
+            "payload": {
+              "__lazy_json__": "node_attrs/nvidia-cutlass-dsl.json"
+            }
+          },
+          {
             "id": "nvtx-c",
             "payload": {
               "__lazy_json__": "node_attrs/nvtx-c.json"
@@ -26337,6 +26413,7 @@
         "7zip",
         "addlicense",
         "age",
+        "apache-tvm-ffi",
         "aws-vault",
         "awscli",
         "backports.zstd",
@@ -26393,6 +26470,7 @@
         "nomad",
         "nsis",
         "ntfy",
+        "nvidia-cutlass-dsl",
         "nvmath-python",
         "octo-sts",
         "pixi",
