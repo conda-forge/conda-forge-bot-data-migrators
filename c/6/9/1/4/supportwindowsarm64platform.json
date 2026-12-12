@@ -45,20 +45,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "graph": {
@@ -2347,6 +2334,10 @@
             "target": "pytorch-cpu"
           },
           {
+            "source": "cccl",
+            "target": "cuda-cccl"
+          },
+          {
             "source": "cctools-and-ld64",
             "target": "binutils"
           },
@@ -3296,6 +3287,10 @@
           },
           {
             "source": "cmake",
+            "target": "cccl"
+          },
+          {
+            "source": "cmake",
             "target": "ceres-solver"
           },
           {
@@ -3353,10 +3348,6 @@
           {
             "source": "cmake",
             "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "cmake",
-            "target": "cusparselt"
           },
           {
             "source": "cmake",
@@ -3761,10 +3752,6 @@
           {
             "source": "cmake",
             "target": "mbedtls"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -5016,10 +5003,6 @@
           },
           {
             "source": "cuda-cudart",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cuda-cudart",
             "target": "cutensor"
           },
           {
@@ -5165,10 +5148,6 @@
           {
             "source": "cuda-nvrtc",
             "target": "cupy"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "cusparselt"
           },
           {
             "source": "cuda-nvrtc",
@@ -5341,10 +5320,6 @@
           {
             "source": "curl",
             "target": "tiledb"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -6752,10 +6727,6 @@
           },
           {
             "source": "git",
-            "target": "cusparselt"
-          },
-          {
-            "source": "git",
             "target": "cutensor"
           },
           {
@@ -6813,6 +6784,10 @@
           {
             "source": "git",
             "target": "pynacl"
+          },
+          {
+            "source": "git",
+            "target": "pytorch-cpu"
           },
           {
             "source": "git",
@@ -8396,6 +8371,10 @@
           },
           {
             "source": "libcurand",
+            "target": "cccl"
+          },
+          {
+            "source": "libcurand",
             "target": "cuda-libraries"
           },
           {
@@ -8445,10 +8424,6 @@
           {
             "source": "libcusparse",
             "target": "cupy"
-          },
-          {
-            "source": "libcusparse",
-            "target": "cusparselt"
           },
           {
             "source": "libcusparse",
@@ -10876,10 +10851,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "mpc"
           },
           {
@@ -11635,10 +11606,6 @@
             "target": "conda-standalone"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
             "source": "micromamba",
             "target": "glib"
           },
@@ -12288,6 +12255,10 @@
           },
           {
             "source": "ninja",
+            "target": "cccl"
+          },
+          {
+            "source": "ninja",
             "target": "ceres-solver"
           },
           {
@@ -12357,10 +12328,6 @@
           {
             "source": "ninja",
             "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "ninja",
-            "target": "cusparselt"
           },
           {
             "source": "ninja",
@@ -14172,10 +14139,6 @@
           },
           {
             "source": "patchelf",
-            "target": "cusparselt"
-          },
-          {
-            "source": "patchelf",
             "target": "cutensor"
           },
           {
@@ -14197,6 +14160,10 @@
           {
             "source": "patchelf",
             "target": "openmpi"
+          },
+          {
+            "source": "patchelf",
+            "target": "pytorch-cpu"
           },
           {
             "source": "patch",
@@ -16093,10 +16060,6 @@
           {
             "source": "python",
             "target": "cupy"
-          },
-          {
-            "source": "python",
-            "target": "cusparselt"
           },
           {
             "source": "python",
@@ -22662,6 +22625,12 @@
             }
           },
           {
+            "id": "cccl",
+            "payload": {
+              "__lazy_json__": "node_attrs/cccl.json"
+            }
+          },
+          {
             "id": "cctools-and-ld64",
             "payload": {
               "__lazy_json__": "node_attrs/cctools-and-ld64.json"
@@ -22959,12 +22928,6 @@
             "id": "curl",
             "payload": {
               "__lazy_json__": "node_attrs/curl.json"
-            }
-          },
-          {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
             }
           },
           {
@@ -24345,12 +24308,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
