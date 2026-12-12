@@ -628,6 +628,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "sofa-python3",
+            "target": "sofa-stlib"
+          },
+          {
+            "source": "sofa-stlib",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "tensorstore",
             "target": "conda-forge-pinning"
           },
@@ -1132,6 +1140,12 @@
             "id": "sofa-python3",
             "payload": {
               "__lazy_json__": "node_attrs/sofa-python3.json"
+            }
+          },
+          {
+            "id": "sofa-stlib",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-stlib.json"
             }
           },
           {
