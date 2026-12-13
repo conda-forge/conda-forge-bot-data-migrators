@@ -145,12 +145,6 @@
             }
           },
           {
-            "id": "nerfacc",
-            "payload": {
-              "__lazy_json__": "node_attrs/nerfacc.json"
-            }
-          },
-          {
             "id": "nnpops",
             "payload": {
               "__lazy_json__": "node_attrs/nnpops.json"
@@ -220,6 +214,12 @@
             "id": "nv-openmm-plugin",
             "payload": {
               "__lazy_json__": "node_attrs/nv-openmm-plugin.json"
+            }
+          },
+          {
+            "id": "sparsediffpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/sparsediffpy.json"
             }
           }
         ]
@@ -41338,6 +41338,10 @@
           },
           {
             "source": "numpy",
+            "target": "sparsediffpy"
+          },
+          {
+            "source": "numpy",
             "target": "spatialgeometry"
           },
           {
@@ -67458,6 +67462,10 @@
           },
           {
             "source": "scipy",
+            "target": "sparsediffpy"
+          },
+          {
+            "source": "scipy",
             "target": "spatialgeometry"
           },
           {
@@ -69275,6 +69283,10 @@
           {
             "source": "sparsearray",
             "target": "evodag"
+          },
+          {
+            "source": "sparsediffpy",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "spatialgeometry",
@@ -81463,6 +81475,10 @@
           {
             "source": "tbb",
             "target": "sparsearray"
+          },
+          {
+            "source": "tbb",
+            "target": "sparsediffpy"
           },
           {
             "source": "tbb",
@@ -109503,6 +109519,12 @@
             "id": "fastquadtree",
             "payload": {
               "__lazy_json__": "node_attrs/fastquadtree.json"
+            }
+          },
+          {
+            "id": "sparsediffpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/sparsediffpy.json"
             }
           }
         ]
