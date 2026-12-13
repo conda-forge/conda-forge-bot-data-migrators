@@ -624,8 +624,16 @@
             "target": "scine-readuct"
           },
           {
+            "source": "sofa-modelorderreduction",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "sofa-python3",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sofa-python3",
+            "target": "sofa-modelorderreduction"
           },
           {
             "source": "sofa-python3",
@@ -1134,6 +1142,12 @@
             "id": "scine-utilities-python",
             "payload": {
               "__lazy_json__": "node_attrs/scine-utilities-python.json"
+            }
+          },
+          {
+            "id": "sofa-modelorderreduction",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-modelorderreduction.json"
             }
           },
           {
