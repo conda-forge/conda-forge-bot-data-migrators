@@ -57,6 +57,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
             }
+          },
+          {
+            "id": "openpyxl",
+            "payload": {
+              "__lazy_json__": "node_attrs/openpyxl.json"
+            }
           }
         ]
       }
@@ -5493,6 +5499,10 @@
           {
             "source": "cython",
             "target": "numpy"
+          },
+          {
+            "source": "cython",
+            "target": "openpyxl"
           },
           {
             "source": "cython",
@@ -16584,6 +16594,10 @@
           },
           {
             "source": "python",
+            "target": "openpyxl"
+          },
+          {
+            "source": "python",
             "target": "openvino"
           },
           {
@@ -24804,6 +24818,12 @@
             }
           },
           {
+            "id": "openpyxl",
+            "payload": {
+              "__lazy_json__": "node_attrs/openpyxl.json"
+            }
+          },
+          {
             "id": "openssh",
             "payload": {
               "__lazy_json__": "node_attrs/openssh.json"
@@ -26473,6 +26493,7 @@
         "nvidia-cutlass-dsl",
         "nvmath-python",
         "octo-sts",
+        "openpyxl",
         "pixi",
         "pixi-diff",
         "pixi-inject",
