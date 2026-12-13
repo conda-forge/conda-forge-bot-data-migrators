@@ -57,7 +57,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "heyoka.py",
+            "payload": {
+              "__lazy_json__": "node_attrs/heyoka.py.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -963,6 +970,10 @@
           {
             "source": "boost",
             "target": "gdal"
+          },
+          {
+            "source": "boost",
+            "target": "heyoka.py"
           },
           {
             "source": "boost",
@@ -3946,6 +3957,10 @@
           },
           {
             "source": "gmpy2",
+            "target": "heyoka.py"
+          },
+          {
+            "source": "gmpy2",
             "target": "pplpy"
           },
           {
@@ -4223,6 +4238,10 @@
           {
             "source": "healpy",
             "target": "lalinference"
+          },
+          {
+            "source": "heyoka.py",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "hf-xet",
@@ -6699,6 +6718,10 @@
           {
             "source": "numpy",
             "target": "healpy"
+          },
+          {
+            "source": "numpy",
+            "target": "heyoka.py"
           },
           {
             "source": "numpy",
@@ -12166,6 +12189,10 @@
           },
           {
             "source": "tbb",
+            "target": "heyoka.py"
+          },
+          {
+            "source": "tbb",
             "target": "hf-xet"
           },
           {
@@ -16485,6 +16512,12 @@
             "id": "healpy",
             "payload": {
               "__lazy_json__": "node_attrs/healpy.json"
+            }
+          },
+          {
+            "id": "heyoka.py",
+            "payload": {
+              "__lazy_json__": "node_attrs/heyoka.py.json"
             }
           },
           {
