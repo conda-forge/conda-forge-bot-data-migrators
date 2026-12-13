@@ -55,9 +55,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "boost",
+            "target": "heyoka.py"
+          }
+        ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "boost",
+            "payload": {
+              "__lazy_json__": "node_attrs/boost.json"
+            }
+          },
           {
             "id": "heyoka.py",
             "payload": {
