@@ -254,12 +254,6 @@
             }
           },
           {
-            "id": "r-b64",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-b64.json"
-            }
-          },
-          {
             "id": "r-babelgene",
             "payload": {
               "__lazy_json__": "node_attrs/r-babelgene.json"
@@ -479,12 +473,6 @@
             "id": "r-captioner",
             "payload": {
               "__lazy_json__": "node_attrs/r-captioner.json"
-            }
-          },
-          {
-            "id": "r-capushe",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-capushe.json"
             }
           },
           {
@@ -1130,12 +1118,6 @@
             }
           },
           {
-            "id": "r-ecp",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ecp.json"
-            }
-          },
-          {
             "id": "r-eddington",
             "payload": {
               "__lazy_json__": "node_attrs/r-eddington.json"
@@ -1280,12 +1262,6 @@
             }
           },
           {
-            "id": "r-exposition",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-exposition.json"
-            }
-          },
-          {
             "id": "r-extdist",
             "payload": {
               "__lazy_json__": "node_attrs/r-extdist.json"
@@ -1295,12 +1271,6 @@
             "id": "r-extremevalues",
             "payload": {
               "__lazy_json__": "node_attrs/r-extremevalues.json"
-            }
-          },
-          {
-            "id": "r-fabricatr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-fabricatr.json"
             }
           },
           {
@@ -1421,12 +1391,6 @@
             "id": "r-fractional",
             "payload": {
               "__lazy_json__": "node_attrs/r-fractional.json"
-            }
-          },
-          {
-            "id": "r-fscache",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-fscache.json"
             }
           },
           {
@@ -1682,12 +1646,6 @@
             }
           },
           {
-            "id": "r-gridsvg",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-gridsvg.json"
-            }
-          },
-          {
             "id": "r-grimport",
             "payload": {
               "__lazy_json__": "node_attrs/r-grimport.json"
@@ -1784,9 +1742,9 @@
             }
           },
           {
-            "id": "r-hiclimr",
+            "id": "r-hgnchelper",
             "payload": {
-              "__lazy_json__": "node_attrs/r-hiclimr.json"
+              "__lazy_json__": "node_attrs/r-hgnchelper.json"
             }
           },
           {
@@ -2165,12 +2123,6 @@
             "id": "r-leadercluster",
             "payload": {
               "__lazy_json__": "node_attrs/r-leadercluster.json"
-            }
-          },
-          {
-            "id": "r-learnbayes",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-learnbayes.json"
             }
           },
           {
@@ -2666,18 +2618,6 @@
             }
           },
           {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
-            "id": "r-naepirtparams",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-naepirtparams.json"
-            }
-          },
-          {
             "id": "r-naepprimer",
             "payload": {
               "__lazy_json__": "node_attrs/r-naepprimer.json"
@@ -3077,12 +3017,6 @@
             "id": "r-pharmaverseadam",
             "payload": {
               "__lazy_json__": "node_attrs/r-pharmaverseadam.json"
-            }
-          },
-          {
-            "id": "r-philentropy",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-philentropy.json"
             }
           },
           {
@@ -4010,12 +3944,6 @@
             }
           },
           {
-            "id": "r-scclust",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-scclust.json"
-            }
-          },
-          {
             "id": "r-schoolmath",
             "payload": {
               "__lazy_json__": "node_attrs/r-schoolmath.json"
@@ -4154,12 +4082,6 @@
             }
           },
           {
-            "id": "r-smoothie",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-smoothie.json"
-            }
-          },
-          {
             "id": "r-smoothmest",
             "payload": {
               "__lazy_json__": "node_attrs/r-smoothmest.json"
@@ -4235,12 +4157,6 @@
             "id": "r-spikeslab",
             "payload": {
               "__lazy_json__": "node_attrs/r-spikeslab.json"
-            }
-          },
-          {
-            "id": "r-splitstackshape",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-splitstackshape.json"
             }
           },
           {
@@ -39384,6 +39300,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -39513,10 +39433,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -49705,14 +49621,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -103065,12 +102973,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
