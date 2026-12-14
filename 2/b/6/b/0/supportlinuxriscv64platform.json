@@ -59,12 +59,6 @@
             }
           },
           {
-            "id": "coverage",
-            "payload": {
-              "__lazy_json__": "node_attrs/coverage.json"
-            }
-          },
-          {
             "id": "dlpack",
             "payload": {
               "__lazy_json__": "node_attrs/dlpack.json"
@@ -125,6 +119,12 @@
             }
           },
           {
+            "id": "lancedb",
+            "payload": {
+              "__lazy_json__": "node_attrs/lancedb.json"
+            }
+          },
+          {
             "id": "libglu",
             "payload": {
               "__lazy_json__": "node_attrs/libglu.json"
@@ -146,12 +146,6 @@
             "id": "lodepng",
             "payload": {
               "__lazy_json__": "node_attrs/lodepng.json"
-            }
-          },
-          {
-            "id": "lz4",
-            "payload": {
-              "__lazy_json__": "node_attrs/lz4.json"
             }
           },
           {
@@ -227,21 +221,9 @@
             }
           },
           {
-            "id": "simplejson",
-            "payload": {
-              "__lazy_json__": "node_attrs/simplejson.json"
-            }
-          },
-          {
             "id": "statsmodels",
             "payload": {
               "__lazy_json__": "node_attrs/statsmodels.json"
-            }
-          },
-          {
-            "id": "swig",
-            "payload": {
-              "__lazy_json__": "node_attrs/swig.json"
             }
           },
           {
@@ -4331,6 +4313,14 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
           },
           {
             "source": "minio-server",
@@ -10956,6 +10946,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12945,6 +12941,7 @@
         "lzo",
         "make",
         "mbedtls",
+        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
