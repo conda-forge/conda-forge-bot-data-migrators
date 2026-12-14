@@ -986,21 +986,9 @@
             }
           },
           {
-            "id": "r-dtw",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-dtw.json"
-            }
-          },
-          {
             "id": "r-dummies",
             "payload": {
               "__lazy_json__": "node_attrs/r-dummies.json"
-            }
-          },
-          {
-            "id": "r-e1071",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-e1071.json"
             }
           },
           {
@@ -2267,12 +2255,6 @@
             "id": "r-mustat",
             "payload": {
               "__lazy_json__": "node_attrs/r-mustat.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
@@ -38610,6 +38592,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -38739,10 +38725,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -48931,14 +48913,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -102291,12 +102265,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
