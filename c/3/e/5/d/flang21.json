@@ -60,6 +60,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/libxc.json"
             }
+          },
+          {
+            "id": "rgpot",
+            "payload": {
+              "__lazy_json__": "node_attrs/rgpot.json"
+            }
           }
         ]
       }
@@ -733,6 +739,10 @@
           {
             "source": "eigen",
             "target": "pcmsolver-split"
+          },
+          {
+            "source": "eigen",
+            "target": "rgpot"
           },
           {
             "source": "ellc",
@@ -1564,6 +1574,10 @@
           },
           {
             "source": "raster3d",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rgpot",
             "target": "conda-forge-pinning"
           },
           {
@@ -2761,6 +2775,12 @@
             "id": "fformat",
             "payload": {
               "__lazy_json__": "node_attrs/fformat.json"
+            }
+          },
+          {
+            "id": "rgpot",
+            "payload": {
+              "__lazy_json__": "node_attrs/rgpot.json"
             }
           }
         ]
