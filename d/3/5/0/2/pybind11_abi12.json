@@ -624,6 +624,10 @@
             "target": "scine-readuct"
           },
           {
+            "source": "sofa-cosserat",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "sofa-glfw",
             "target": "conda-forge-pinning"
           },
@@ -649,6 +653,10 @@
           },
           {
             "source": "sofa-python3",
+            "target": "sofa-softrobotsinverse"
+          },
+          {
+            "source": "sofa-python3",
             "target": "sofa-stlib"
           },
           {
@@ -656,12 +664,32 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "sofa-softrobotsinverse",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sofa-softrobots",
+            "target": "sofa-cosserat"
+          },
+          {
+            "source": "sofa-softrobots",
+            "target": "sofa-softrobotsinverse"
+          },
+          {
             "source": "sofa-stlib",
             "target": "conda-forge-pinning"
           },
           {
             "source": "sofa-stlib",
+            "target": "sofa-cosserat"
+          },
+          {
+            "source": "sofa-stlib",
             "target": "sofa-softrobots"
+          },
+          {
+            "source": "sofa-stlib",
+            "target": "sofa-softrobotsinverse"
           },
           {
             "source": "tensorstore",
@@ -1165,6 +1193,12 @@
             }
           },
           {
+            "id": "sofa-cosserat",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-cosserat.json"
+            }
+          },
+          {
             "id": "sofa-glfw",
             "payload": {
               "__lazy_json__": "node_attrs/sofa-glfw.json"
@@ -1186,6 +1220,12 @@
             "id": "sofa-softrobots",
             "payload": {
               "__lazy_json__": "node_attrs/sofa-softrobots.json"
+            }
+          },
+          {
+            "id": "sofa-softrobotsinverse",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-softrobotsinverse.json"
             }
           },
           {
