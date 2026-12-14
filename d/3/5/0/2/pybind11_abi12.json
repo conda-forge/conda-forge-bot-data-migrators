@@ -624,6 +624,10 @@
             "target": "scine-readuct"
           },
           {
+            "source": "sofa-glfw",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "sofa-modelorderreduction",
             "target": "conda-forge-pinning"
           },
@@ -633,15 +637,31 @@
           },
           {
             "source": "sofa-python3",
+            "target": "sofa-glfw"
+          },
+          {
+            "source": "sofa-python3",
             "target": "sofa-modelorderreduction"
+          },
+          {
+            "source": "sofa-python3",
+            "target": "sofa-softrobots"
           },
           {
             "source": "sofa-python3",
             "target": "sofa-stlib"
           },
           {
+            "source": "sofa-softrobots",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "sofa-stlib",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sofa-stlib",
+            "target": "sofa-softrobots"
           },
           {
             "source": "tensorstore",
@@ -1145,6 +1165,12 @@
             }
           },
           {
+            "id": "sofa-glfw",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-glfw.json"
+            }
+          },
+          {
             "id": "sofa-modelorderreduction",
             "payload": {
               "__lazy_json__": "node_attrs/sofa-modelorderreduction.json"
@@ -1154,6 +1180,12 @@
             "id": "sofa-python3",
             "payload": {
               "__lazy_json__": "node_attrs/sofa-python3.json"
+            }
+          },
+          {
+            "id": "sofa-softrobots",
+            "payload": {
+              "__lazy_json__": "node_attrs/sofa-softrobots.json"
             }
           },
           {
@@ -1310,7 +1342,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 5,
+    "pr_limit": 6,
     "top_level": {
       "__set__": true,
       "elements": []
