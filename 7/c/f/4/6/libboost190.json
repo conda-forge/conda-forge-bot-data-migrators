@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "rocblas",
+            "payload": {
+              "__lazy_json__": "node_attrs/rocblas.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -976,6 +983,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "hipblaslt",
+            "target": "rocblas"
+          },
+          {
             "source": "horovod",
             "target": "conda-forge-pinning"
           },
@@ -1781,6 +1792,10 @@
           },
           {
             "source": "msgpack-cxx",
+            "target": "rocblas"
+          },
+          {
+            "source": "msgpack-cxx",
             "target": "rocroller"
           },
           {
@@ -2346,6 +2361,10 @@
           {
             "source": "robotraconteur",
             "target": "robotraconteur_companion"
+          },
+          {
+            "source": "rocblas",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "rocroller",
@@ -4744,6 +4763,12 @@
             "id": "hipblaslt",
             "payload": {
               "__lazy_json__": "node_attrs/hipblaslt.json"
+            }
+          },
+          {
+            "id": "rocblas",
+            "payload": {
+              "__lazy_json__": "node_attrs/rocblas.json"
             }
           }
         ]
