@@ -47,27 +47,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "dlpack",
-            "payload": {
-              "__lazy_json__": "node_attrs/dlpack.json"
-            }
-          },
-          {
-            "id": "dmlc",
-            "payload": {
-              "__lazy_json__": "node_attrs/dmlc.json"
-            }
-          },
-          {
             "id": "eiquadprog",
             "payload": {
               "__lazy_json__": "node_attrs/eiquadprog.json"
-            }
-          },
-          {
-            "id": "evdev",
-            "payload": {
-              "__lazy_json__": "node_attrs/evdev.json"
             }
           },
           {
@@ -83,12 +65,6 @@
             }
           },
           {
-            "id": "lancedb",
-            "payload": {
-              "__lazy_json__": "node_attrs/lancedb.json"
-            }
-          },
-          {
             "id": "libplacebo",
             "payload": {
               "__lazy_json__": "node_attrs/libplacebo.json"
@@ -98,12 +74,6 @@
             "id": "llama.cpp",
             "payload": {
               "__lazy_json__": "node_attrs/llama.cpp.json"
-            }
-          },
-          {
-            "id": "pybind11_json",
-            "payload": {
-              "__lazy_json__": "node_attrs/pybind11_json.json"
             }
           },
           {
@@ -4199,14 +4169,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "minio-server",
@@ -10832,12 +10794,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12827,7 +12783,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
