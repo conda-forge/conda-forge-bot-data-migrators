@@ -69,6 +69,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/torchcodec.json"
             }
+          },
+          {
+            "id": "kernels",
+            "payload": {
+              "__lazy_json__": "node_attrs/kernels.json"
+            }
           }
         ]
       }
@@ -580,6 +586,10 @@
           {
             "source": "backports.zstd",
             "target": "jsonschema-rs"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "kernels"
           },
           {
             "source": "backports.zstd",
@@ -1172,6 +1182,10 @@
           {
             "source": "brotli",
             "target": "jsonschema-rs"
+          },
+          {
+            "source": "brotli",
+            "target": "kernels"
           },
           {
             "source": "brotli",
@@ -4259,6 +4273,10 @@
           },
           {
             "source": "hf-xet",
+            "target": "kernels"
+          },
+          {
+            "source": "hf-xet",
             "target": "shap"
           },
           {
@@ -4564,6 +4582,26 @@
           {
             "source": "kealib",
             "target": "gdal"
+          },
+          {
+            "source": "kernels",
+            "target": "apache-beam"
+          },
+          {
+            "source": "kernels",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "kernels",
+            "target": "shap"
+          },
+          {
+            "source": "kernels",
+            "target": "torchaudio"
+          },
+          {
+            "source": "kernels",
+            "target": "xgrammar"
           },
           {
             "source": "keygen-py",
@@ -5440,6 +5478,10 @@
           {
             "source": "maturin",
             "target": "jsonschema-rs"
+          },
+          {
+            "source": "maturin",
+            "target": "kernels"
           },
           {
             "source": "maturin",
@@ -8479,6 +8521,10 @@
           },
           {
             "source": "psutil",
+            "target": "kernels"
+          },
+          {
+            "source": "psutil",
             "target": "light-curve-python"
           },
           {
@@ -10060,6 +10106,10 @@
           {
             "source": "pyyaml",
             "target": "jsonschema-rs"
+          },
+          {
+            "source": "pyyaml",
+            "target": "kernels"
           },
           {
             "source": "pyyaml",
@@ -12319,6 +12369,10 @@
           },
           {
             "source": "tbb",
+            "target": "kernels"
+          },
+          {
+            "source": "tbb",
             "target": "keygen-py"
           },
           {
@@ -14539,6 +14593,10 @@
           },
           {
             "source": "ujson",
+            "target": "kernels"
+          },
+          {
+            "source": "ujson",
             "target": "light-curve-python"
           },
           {
@@ -14880,6 +14938,10 @@
           {
             "source": "wcwidth",
             "target": "jsonschema-rs"
+          },
+          {
+            "source": "wcwidth",
+            "target": "kernels"
           },
           {
             "source": "wcwidth",
@@ -19314,6 +19376,12 @@
             "id": "dpnp",
             "payload": {
               "__lazy_json__": "node_attrs/dpnp.json"
+            }
+          },
+          {
+            "id": "kernels",
+            "payload": {
+              "__lazy_json__": "node_attrs/kernels.json"
             }
           },
           {
