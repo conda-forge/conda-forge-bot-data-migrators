@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "tigl",
+            "payload": {
+              "__lazy_json__": "node_attrs/tigl.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -2528,6 +2535,10 @@
             "target": "gnuradio"
           },
           {
+            "source": "tigl",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "topologytoolkit",
             "target": "conda-forge-pinning"
           },
@@ -2762,6 +2773,10 @@
           {
             "source": "vtk",
             "target": "smesh"
+          },
+          {
+            "source": "vtk",
+            "target": "tigl"
           },
           {
             "source": "vtk",
@@ -4780,6 +4795,12 @@
             "id": "prepair",
             "payload": {
               "__lazy_json__": "node_attrs/prepair.json"
+            }
+          },
+          {
+            "id": "tigl",
+            "payload": {
+              "__lazy_json__": "node_attrs/tigl.json"
             }
           }
         ]
