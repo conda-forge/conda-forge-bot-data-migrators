@@ -66,6 +66,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/gaudi.json"
             }
+          },
+          {
+            "id": "wireshark",
+            "payload": {
+              "__lazy_json__": "node_attrs/wireshark.json"
+            }
           }
         ]
       }
@@ -734,6 +740,10 @@
           {
             "source": "clangdev",
             "target": "wasmer"
+          },
+          {
+            "source": "clangdev",
+            "target": "wireshark"
           },
           {
             "source": "clangdev",
@@ -1761,6 +1771,10 @@
           },
           {
             "source": "python",
+            "target": "wireshark"
+          },
+          {
+            "source": "python",
             "target": "z5py"
           },
           {
@@ -1802,6 +1816,10 @@
           {
             "source": "qt-main",
             "target": "vrs"
+          },
+          {
+            "source": "qt-main",
+            "target": "wireshark"
           },
           {
             "source": "quadrants",
@@ -2105,6 +2123,10 @@
           },
           {
             "source": "rsync",
+            "target": "wireshark"
+          },
+          {
+            "source": "rsync",
             "target": "z5py"
           },
           {
@@ -2233,6 +2255,10 @@
           },
           {
             "source": "wasmer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "wireshark",
             "target": "conda-forge-pinning"
           },
           {
@@ -3138,6 +3164,12 @@
             "id": "niimath",
             "payload": {
               "__lazy_json__": "node_attrs/niimath.json"
+            }
+          },
+          {
+            "id": "wireshark",
+            "payload": {
+              "__lazy_json__": "node_attrs/wireshark.json"
             }
           }
         ]
