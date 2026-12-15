@@ -101,6 +101,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/tableauhyperapi.json"
             }
+          },
+          {
+            "id": "fastsafetensors",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastsafetensors.json"
+            }
+          },
+          {
+            "id": "instanttensor",
+            "payload": {
+              "__lazy_json__": "node_attrs/instanttensor.json"
+            }
           }
         ]
       }
@@ -18449,6 +18461,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "fastsafetensors",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "fastscapelib-f2py",
             "target": "conda-forge-pinning"
           },
@@ -23266,6 +23282,10 @@
           },
           {
             "source": "inputs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "instanttensor",
             "target": "conda-forge-pinning"
           },
           {
@@ -48198,6 +48218,10 @@
           },
           {
             "source": "psutil",
+            "target": "fastsafetensors"
+          },
+          {
+            "source": "psutil",
             "target": "fasttreeshap"
           },
           {
@@ -51083,6 +51107,10 @@
           {
             "source": "pydantic-core",
             "target": "fastemriwaveforms"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "fastsafetensors"
           },
           {
             "source": "pydantic-core",
@@ -56675,6 +56703,10 @@
           {
             "source": "pytorch-cpu",
             "target": "inplace-abn"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "instanttensor"
           },
           {
             "source": "pytorch-cpu",
@@ -73518,6 +73550,10 @@
           },
           {
             "source": "tbb",
+            "target": "fastsafetensors"
+          },
+          {
+            "source": "tbb",
             "target": "fastscapelib"
           },
           {
@@ -74847,6 +74883,10 @@
           {
             "source": "tbb",
             "target": "inputs"
+          },
+          {
+            "source": "tbb",
+            "target": "instanttensor"
           },
           {
             "source": "tbb",
@@ -87339,6 +87379,10 @@
           {
             "source": "wcwidth",
             "target": "fastemriwaveforms"
+          },
+          {
+            "source": "wcwidth",
+            "target": "fastsafetensors"
           },
           {
             "source": "wcwidth",
@@ -109491,6 +109535,18 @@
             "id": "tigl",
             "payload": {
               "__lazy_json__": "node_attrs/tigl.json"
+            }
+          },
+          {
+            "id": "fastsafetensors",
+            "payload": {
+              "__lazy_json__": "node_attrs/fastsafetensors.json"
+            }
+          },
+          {
+            "id": "instanttensor",
+            "payload": {
+              "__lazy_json__": "node_attrs/instanttensor.json"
             }
           }
         ]
