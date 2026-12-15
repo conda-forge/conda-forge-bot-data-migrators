@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "prepair",
+            "payload": {
+              "__lazy_json__": "node_attrs/prepair.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -314,6 +321,10 @@
           {
             "source": "cgal-cpp",
             "target": "pixsfm"
+          },
+          {
+            "source": "cgal-cpp",
+            "target": "prepair"
           },
           {
             "source": "cgal-cpp",
@@ -1609,6 +1620,10 @@
           },
           {
             "source": "libkml",
+            "target": "prepair"
+          },
+          {
+            "source": "libkml",
             "target": "pygplates"
           },
           {
@@ -2101,6 +2116,10 @@
           },
           {
             "source": "precice",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "prepair",
             "target": "conda-forge-pinning"
           },
           {
@@ -4762,6 +4781,12 @@
             "id": "rocblas",
             "payload": {
               "__lazy_json__": "node_attrs/rocblas.json"
+            }
+          },
+          {
+            "id": "prepair",
+            "payload": {
+              "__lazy_json__": "node_attrs/prepair.json"
             }
           }
         ]
