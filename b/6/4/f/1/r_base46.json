@@ -3338,12 +3338,6 @@
             }
           },
           {
-            "id": "r-neonutilities",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-neonutilities.json"
-            }
-          },
-          {
             "id": "r-neuralnet",
             "payload": {
               "__lazy_json__": "node_attrs/r-neuralnet.json"
@@ -16335,10 +16329,6 @@
           {
             "source": "r-curl",
             "target": "r-neonos"
-          },
-          {
-            "source": "r-curl",
-            "target": "r-neonutilities"
           },
           {
             "source": "r-curl",
@@ -33831,6 +33821,10 @@
           {
             "source": "r-hdf5r",
             "target": "r-icellr"
+          },
+          {
+            "source": "r-hdf5r",
+            "target": "r-neonutilities"
           },
           {
             "source": "r-hdf5r",
