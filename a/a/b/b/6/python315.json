@@ -97,12 +97,6 @@
             }
           },
           {
-            "id": "opencosmo",
-            "payload": {
-              "__lazy_json__": "node_attrs/opencosmo.json"
-            }
-          },
-          {
             "id": "spacy-pkuseg",
             "payload": {
               "__lazy_json__": "node_attrs/spacy-pkuseg.json"
@@ -34524,6 +34518,10 @@
           },
           {
             "source": "numba",
+            "target": "polymer"
+          },
+          {
+            "source": "numba",
             "target": "porespy"
           },
           {
@@ -55297,6 +55295,10 @@
           {
             "source": "python-eccodes",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "python-eccodes",
+            "target": "polymer"
           },
           {
             "source": "python-eccodes",
