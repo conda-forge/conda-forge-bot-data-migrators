@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "geopolars",
+            "payload": {
+              "__lazy_json__": "node_attrs/geopolars.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -146,6 +153,10 @@
           {
             "source": "gdal",
             "target": "sedonadb"
+          },
+          {
+            "source": "geopolars",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "gmt",
@@ -260,6 +271,12 @@
             "id": "gdal",
             "payload": {
               "__lazy_json__": "node_attrs/gdal.json"
+            }
+          },
+          {
+            "id": "geopolars",
+            "payload": {
+              "__lazy_json__": "node_attrs/geopolars.json"
             }
           },
           {
