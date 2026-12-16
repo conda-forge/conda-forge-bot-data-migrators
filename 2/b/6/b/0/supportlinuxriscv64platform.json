@@ -65,6 +65,12 @@
             }
           },
           {
+            "id": "onnxruntime",
+            "payload": {
+              "__lazy_json__": "node_attrs/onnxruntime.json"
+            }
+          },
+          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
@@ -165,6 +171,10 @@
           {
             "source": "abseil-cpp",
             "target": "nodejs"
+          },
+          {
+            "source": "abseil-cpp",
+            "target": "onnxruntime"
           },
           {
             "source": "abseil-cpp",
@@ -2216,6 +2226,10 @@
           },
           {
             "source": "gtest",
+            "target": "onnxruntime"
+          },
+          {
+            "source": "gtest",
             "target": "re2"
           },
           {
@@ -2773,6 +2787,10 @@
           {
             "source": "libcxx",
             "target": "vllm"
+          },
+          {
+            "source": "libdate",
+            "target": "onnxruntime"
           },
           {
             "source": "libde265",
@@ -3429,6 +3447,10 @@
           {
             "source": "libprotobuf",
             "target": "onnx"
+          },
+          {
+            "source": "libprotobuf",
+            "target": "onnxruntime"
           },
           {
             "source": "libprotobuf",
@@ -4688,6 +4710,10 @@
           },
           {
             "source": "numpy",
+            "target": "onnxruntime"
+          },
+          {
+            "source": "numpy",
             "target": "opencv"
           },
           {
@@ -5123,6 +5149,10 @@
             "target": "opencv"
           },
           {
+            "source": "optional-lite",
+            "target": "onnxruntime"
+          },
+          {
             "source": "optree",
             "target": "pytorch-cpu"
           },
@@ -5377,6 +5407,10 @@
           {
             "source": "protobuf",
             "target": "onnx"
+          },
+          {
+            "source": "protobuf",
+            "target": "onnxruntime"
           },
           {
             "source": "protobuf",
@@ -5901,6 +5935,10 @@
           {
             "source": "python",
             "target": "onnx"
+          },
+          {
+            "source": "python",
+            "target": "onnxruntime"
           },
           {
             "source": "python",
@@ -6812,6 +6850,10 @@
           },
           {
             "source": "re2",
+            "target": "onnxruntime"
+          },
+          {
+            "source": "re2",
             "target": "qt-webengine"
           },
           {
@@ -6921,6 +6963,10 @@
           {
             "source": "s2n",
             "target": "aws-c-io"
+          },
+          {
+            "source": "safeint",
+            "target": "onnxruntime"
           },
           {
             "source": "safetensors",
@@ -8861,6 +8907,10 @@
           {
             "source": "zlib",
             "target": "nss"
+          },
+          {
+            "source": "zlib",
+            "target": "onnxruntime"
           },
           {
             "source": "zlib",
@@ -11021,6 +11071,12 @@
             "id": "onnx",
             "payload": {
               "__lazy_json__": "node_attrs/onnx.json"
+            }
+          },
+          {
+            "id": "onnxruntime",
+            "payload": {
+              "__lazy_json__": "node_attrs/onnxruntime.json"
             }
           },
           {
