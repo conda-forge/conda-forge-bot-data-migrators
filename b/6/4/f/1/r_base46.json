@@ -1412,6 +1412,12 @@
             }
           },
           {
+            "id": "r-eva",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-eva.json"
+            }
+          },
+          {
             "id": "r-evalhyd",
             "payload": {
               "__lazy_json__": "node_attrs/r-evalhyd.json"
@@ -1523,12 +1529,6 @@
             "id": "r-filematrix",
             "payload": {
               "__lazy_json__": "node_attrs/r-filematrix.json"
-            }
-          },
-          {
-            "id": "r-firedanger",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-firedanger.json"
             }
           },
           {
@@ -2036,9 +2036,9 @@
             }
           },
           {
-            "id": "r-googleauthr",
+            "id": "r-googlecloudstorager",
             "payload": {
-              "__lazy_json__": "node_attrs/r-googleauthr.json"
+              "__lazy_json__": "node_attrs/r-googlecloudstorager.json"
             }
           },
           {
@@ -2096,6 +2096,12 @@
             }
           },
           {
+            "id": "r-greta",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-greta.json"
+            }
+          },
+          {
             "id": "r-gribr",
             "payload": {
               "__lazy_json__": "node_attrs/r-gribr.json"
@@ -2141,6 +2147,12 @@
             "id": "r-gson",
             "payload": {
               "__lazy_json__": "node_attrs/r-gson.json"
+            }
+          },
+          {
+            "id": "r-gutenbergr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-gutenbergr.json"
             }
           },
           {
@@ -3347,6 +3359,12 @@
             "id": "r-optimr",
             "payload": {
               "__lazy_json__": "node_attrs/r-optimr.json"
+            }
+          },
+          {
+            "id": "r-optm",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-optm.json"
             }
           },
           {
@@ -41385,6 +41403,10 @@
           {
             "source": "r-lifecycle",
             "target": "r-googledrive"
+          },
+          {
+            "source": "r-lifecycle",
+            "target": "r-greta"
           },
           {
             "source": "r-lifecycle",
