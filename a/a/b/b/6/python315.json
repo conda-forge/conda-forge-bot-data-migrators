@@ -55,12 +55,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "easyocr",
-            "payload": {
-              "__lazy_json__": "node_attrs/easyocr.json"
-            }
-          },
-          {
             "id": "lalapps",
             "payload": {
               "__lazy_json__": "node_attrs/lalapps.json"
@@ -70,12 +64,6 @@
             "id": "lalpulsar",
             "payload": {
               "__lazy_json__": "node_attrs/lalpulsar.json"
-            }
-          },
-          {
-            "id": "pycld2",
-            "payload": {
-              "__lazy_json__": "node_attrs/pycld2.json"
             }
           }
         ]
@@ -11503,10 +11491,6 @@
           {
             "source": "coremltools",
             "target": "kraken-ocr"
-          },
-          {
-            "source": "coremltools",
-            "target": "onnxruntime"
           },
           {
             "source": "cornac",
@@ -27122,10 +27106,6 @@
           },
           {
             "source": "markupsafe",
-            "target": "onnxruntime"
-          },
-          {
-            "source": "markupsafe",
             "target": "open3d"
           },
           {
@@ -38822,10 +38802,6 @@
           },
           {
             "source": "numpy",
-            "target": "onnxruntime"
-          },
-          {
-            "source": "numpy",
             "target": "open3d"
           },
           {
@@ -42463,38 +42439,6 @@
           {
             "source": "onnxoptimizer",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "bipedal-locomotion-framework"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "chromadb"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "colmap"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "fastframes"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "insightface"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "pyserini"
-          },
-          {
-            "source": "onnxruntime",
-            "target": "tinygrad"
           },
           {
             "source": "onnx",
@@ -47390,6 +47334,10 @@
           },
           {
             "source": "protobuf",
+            "target": "bipedal-locomotion-framework"
+          },
+          {
+            "source": "protobuf",
             "target": "bt"
           },
           {
@@ -47403,6 +47351,10 @@
           {
             "source": "protobuf",
             "target": "chromadb"
+          },
+          {
+            "source": "protobuf",
+            "target": "colmap"
           },
           {
             "source": "protobuf",
@@ -47451,6 +47403,10 @@
           {
             "source": "protobuf",
             "target": "fastapi-azure-auth"
+          },
+          {
+            "source": "protobuf",
+            "target": "fastframes"
           },
           {
             "source": "protobuf",
@@ -47507,6 +47463,10 @@
           {
             "source": "protobuf",
             "target": "imp"
+          },
+          {
+            "source": "protobuf",
+            "target": "insightface"
           },
           {
             "source": "protobuf",
@@ -47567,10 +47527,6 @@
           {
             "source": "protobuf",
             "target": "onnx"
-          },
-          {
-            "source": "protobuf",
-            "target": "onnxruntime"
           },
           {
             "source": "protobuf",
@@ -47703,6 +47659,10 @@
           {
             "source": "protobuf",
             "target": "thinc"
+          },
+          {
+            "source": "protobuf",
+            "target": "tinygrad"
           },
           {
             "source": "protobuf",
@@ -76970,10 +76930,6 @@
           },
           {
             "source": "tbb",
-            "target": "onnxruntime"
-          },
-          {
-            "source": "tbb",
             "target": "open3d"
           },
           {
@@ -99887,12 +99843,6 @@
             "id": "onnxoptimizer",
             "payload": {
               "__lazy_json__": "node_attrs/onnxoptimizer.json"
-            }
-          },
-          {
-            "id": "onnxruntime",
-            "payload": {
-              "__lazy_json__": "node_attrs/onnxruntime.json"
             }
           },
           {
