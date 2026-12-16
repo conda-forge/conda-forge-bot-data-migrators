@@ -65,6 +65,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/lalpulsar.json"
             }
+          },
+          {
+            "id": "lingua-language-detector",
+            "payload": {
+              "__lazy_json__": "node_attrs/lingua-language-detector.json"
+            }
           }
         ]
       }
@@ -25306,6 +25312,10 @@
           },
           {
             "source": "linearmodels",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "lingua-language-detector",
             "target": "conda-forge-pinning"
           },
           {
@@ -75654,6 +75664,10 @@
           },
           {
             "source": "tbb",
+            "target": "lingua-language-detector"
+          },
+          {
+            "source": "tbb",
             "target": "lintegrate"
           },
           {
@@ -97965,6 +97979,12 @@
             "id": "linearmodels",
             "payload": {
               "__lazy_json__": "node_attrs/linearmodels.json"
+            }
+          },
+          {
+            "id": "lingua-language-detector",
+            "payload": {
+              "__lazy_json__": "node_attrs/lingua-language-detector.json"
             }
           },
           {
