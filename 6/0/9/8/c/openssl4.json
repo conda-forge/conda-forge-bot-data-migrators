@@ -1453,6 +1453,10 @@
           },
           {
             "source": "curl",
+            "target": "llama.cpp"
+          },
+          {
+            "source": "curl",
             "target": "mamba"
           },
           {
@@ -2660,6 +2664,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "llama.cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "lux-cli",
             "target": "conda-forge-pinning"
           },
@@ -3478,6 +3486,10 @@
           {
             "source": "python",
             "target": "linux-perf"
+          },
+          {
+            "source": "python",
+            "target": "llama.cpp"
           },
           {
             "source": "python",
@@ -4694,6 +4706,10 @@
           {
             "source": "sigtool",
             "target": "linux-perf"
+          },
+          {
+            "source": "sigtool",
+            "target": "llama.cpp"
           },
           {
             "source": "sigtool",
@@ -6288,6 +6304,12 @@
             "id": "linux-perf",
             "payload": {
               "__lazy_json__": "node_attrs/linux-perf.json"
+            }
+          },
+          {
+            "id": "llama.cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/llama.cpp.json"
             }
           },
           {
