@@ -732,6 +732,10 @@
           },
           {
             "source": "cccl",
+            "target": "onnxruntime"
+          },
+          {
+            "source": "cccl",
             "target": "openmm-nonbonded-slicing"
           },
           {
@@ -985,6 +989,10 @@
           {
             "source": "cudnn",
             "target": "libtvm"
+          },
+          {
+            "source": "cudnn",
+            "target": "onnxruntime"
           },
           {
             "source": "cudnn",
@@ -1783,6 +1791,22 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "onnxruntime",
+            "target": "colmap"
+          },
+          {
+            "source": "onnxruntime",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "onnxruntime",
+            "target": "libholoscan"
+          },
+          {
+            "source": "onnxruntime",
+            "target": "tinygrad"
+          },
+          {
             "source": "openmm-dlext",
             "target": "conda-forge-pinning"
           },
@@ -2373,6 +2397,10 @@
           {
             "source": "tensorrt",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tensorrt",
+            "target": "onnxruntime"
           },
           {
             "source": "theseus-ai",
@@ -3265,6 +3293,12 @@
             "id": "ollama",
             "payload": {
               "__lazy_json__": "node_attrs/ollama.json"
+            }
+          },
+          {
+            "id": "onnxruntime",
+            "payload": {
+              "__lazy_json__": "node_attrs/onnxruntime.json"
             }
           },
           {
