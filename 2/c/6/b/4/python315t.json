@@ -59,15 +59,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "pyobjc-framework-quartz",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyobjc-framework-quartz.json"
-            }
-          },
-          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
+            }
+          },
+          {
+            "id": "tokenizers",
+            "payload": {
+              "__lazy_json__": "node_attrs/tokenizers.json"
             }
           }
         ]
@@ -200,10 +200,6 @@
           {
             "source": "aiohttp",
             "target": "ray-packages"
-          },
-          {
-            "source": "aiohttp",
-            "target": "tokenizers"
           },
           {
             "source": "aiohttp",
@@ -1020,10 +1016,6 @@
           {
             "source": "backports.zstd",
             "target": "tiktoken"
-          },
-          {
-            "source": "backports.zstd",
-            "target": "tokenizers"
           },
           {
             "source": "backports.zstd",
@@ -5642,14 +5634,6 @@
             "target": "yarl"
           },
           {
-            "source": "multiprocess",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "multiprocess",
-            "target": "tokenizers"
-          },
-          {
             "source": "mupdf",
             "target": "conda-forge-pinning"
           },
@@ -7479,10 +7463,6 @@
           },
           {
             "source": "pandas",
-            "target": "tokenizers"
-          },
-          {
-            "source": "pandas",
             "target": "trollimage"
           },
           {
@@ -8280,10 +8260,6 @@
           {
             "source": "pyarrow",
             "target": "ray-packages"
-          },
-          {
-            "source": "pyarrow",
-            "target": "tokenizers"
           },
           {
             "source": "pyarrow",
@@ -9500,10 +9476,6 @@
           {
             "source": "python-xxhash",
             "target": "tblite-python"
-          },
-          {
-            "source": "python-xxhash",
-            "target": "tokenizers"
           },
           {
             "source": "python-xxhash",
@@ -11984,10 +11956,6 @@
           {
             "source": "tbb",
             "target": "multidict"
-          },
-          {
-            "source": "tbb",
-            "target": "multiprocess"
           },
           {
             "source": "tbb",
@@ -16312,12 +16280,6 @@
             "id": "multidict",
             "payload": {
               "__lazy_json__": "node_attrs/multidict.json"
-            }
-          },
-          {
-            "id": "multiprocess",
-            "payload": {
-              "__lazy_json__": "node_attrs/multiprocess.json"
             }
           },
           {
