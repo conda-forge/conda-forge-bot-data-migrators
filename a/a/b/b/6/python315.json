@@ -83,6 +83,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/tableauhyperapi.json"
             }
+          },
+          {
+            "id": "greybox",
+            "payload": {
+              "__lazy_json__": "node_attrs/greybox.json"
+            }
           }
         ]
       }
@@ -20711,6 +20717,10 @@
             "target": "xraylarch"
           },
           {
+            "source": "greybox",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "grib2io-interp",
             "target": "conda-forge-pinning"
           },
@@ -28484,6 +28494,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "greybox"
+          },
+          {
+            "source": "matplotlib",
             "target": "gridmarthe"
           },
           {
@@ -34124,6 +34138,10 @@
           },
           {
             "source": "nlopt",
+            "target": "greybox"
+          },
+          {
+            "source": "nlopt",
             "target": "gyptis"
           },
           {
@@ -37345,6 +37363,10 @@
           {
             "source": "numpy",
             "target": "gravelamps"
+          },
+          {
+            "source": "numpy",
+            "target": "greybox"
           },
           {
             "source": "numpy",
@@ -44125,6 +44147,10 @@
           {
             "source": "pandas",
             "target": "gravelamps"
+          },
+          {
+            "source": "pandas",
+            "target": "greybox"
           },
           {
             "source": "pandas",
@@ -65704,6 +65730,10 @@
           },
           {
             "source": "scipy",
+            "target": "greybox"
+          },
+          {
+            "source": "scipy",
             "target": "gridmarthe"
           },
           {
@@ -74361,6 +74391,10 @@
           {
             "source": "tbb",
             "target": "greenlet"
+          },
+          {
+            "source": "tbb",
+            "target": "greybox"
           },
           {
             "source": "tbb",
@@ -109627,6 +109661,12 @@
             "id": "instanttensor",
             "payload": {
               "__lazy_json__": "node_attrs/instanttensor.json"
+            }
+          },
+          {
+            "id": "greybox",
+            "payload": {
+              "__lazy_json__": "node_attrs/greybox.json"
             }
           }
         ]
