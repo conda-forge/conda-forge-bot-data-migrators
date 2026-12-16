@@ -15987,10 +15987,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -16096,6 +16092,10 @@
           {
             "source": "cmake",
             "target": "multinest"
+          },
+          {
+            "source": "cmake",
+            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -20315,7 +20315,7 @@
           },
           {
             "source": "coverage",
-            "target": "vale"
+            "target": "vale-ls"
           },
           {
             "source": "coverage",
@@ -32507,7 +32507,7 @@
           },
           {
             "source": "go-licenses",
-            "target": "vale"
+            "target": "vale-ls"
           },
           {
             "source": "go-licenses",
@@ -48167,10 +48167,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "metplus"
           },
           {
@@ -48196,6 +48192,10 @@
           {
             "source": "make",
             "target": "minuit2"
+          },
+          {
+            "source": "make",
+            "target": "moab"
           },
           {
             "source": "make",
@@ -54088,86 +54088,6 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
-          },
-          {
-            "source": "metis",
-            "target": "cadet"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cppad-mixed"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "finesse"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "moab"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "photospline"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-sparse"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-umfpack"
-          },
-          {
-            "source": "metis",
-            "target": "scilab"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -84419,7 +84339,7 @@
           },
           {
             "source": "python",
-            "target": "vale"
+            "target": "vale-ls"
           },
           {
             "source": "python",
@@ -107826,10 +107746,6 @@
             "target": "msitools"
           },
           {
-            "source": "vale",
-            "target": "vale-ls"
-          },
-          {
             "source": "vc",
             "target": "intel-compiler-repack"
           },
@@ -124261,12 +124177,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -132838,12 +132748,6 @@
             "id": "vala",
             "payload": {
               "__lazy_json__": "node_attrs/vala.json"
-            }
-          },
-          {
-            "id": "vale",
-            "payload": {
-              "__lazy_json__": "node_attrs/vale.json"
             }
           },
           {
