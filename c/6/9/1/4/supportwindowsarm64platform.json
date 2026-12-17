@@ -53,6 +53,36 @@
             }
           },
           {
+            "id": "libcublasmp",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcublasmp.json"
+            }
+          },
+          {
+            "id": "libnvpl-blas",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-blas.json"
+            }
+          },
+          {
+            "id": "libnvpl-fft",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-fft.json"
+            }
+          },
+          {
+            "id": "libnvpl-rand",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-rand.json"
+            }
+          },
+          {
+            "id": "libnvpl-sparse",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-sparse.json"
+            }
+          },
+          {
             "id": "metis",
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
@@ -1504,7 +1534,15 @@
           },
           {
             "source": "binutils",
+            "target": "libcudss"
+          },
+          {
+            "source": "binutils",
             "target": "libhwloc"
+          },
+          {
+            "source": "binutils",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "binutils",
@@ -1616,11 +1654,19 @@
           },
           {
             "source": "bison",
+            "target": "libcudss"
+          },
+          {
+            "source": "bison",
             "target": "libhwloc"
           },
           {
             "source": "bison",
             "target": "libnl"
+          },
+          {
+            "source": "bison",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "bison",
@@ -2428,11 +2474,19 @@
           },
           {
             "source": "cctools-and-ld64",
+            "target": "libcudss"
+          },
+          {
+            "source": "cctools-and-ld64",
             "target": "libcxx"
           },
           {
             "source": "cctools-and-ld64",
             "target": "libhwloc"
+          },
+          {
+            "source": "cctools-and-ld64",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "cctools-and-ld64",
@@ -2557,6 +2611,10 @@
           {
             "source": "cffi",
             "target": "numba"
+          },
+          {
+            "source": "cffi",
+            "target": "nvmath"
           },
           {
             "source": "cffi",
@@ -2796,7 +2854,15 @@
           },
           {
             "source": "clang-compiler-activation",
+            "target": "libcudss"
+          },
+          {
+            "source": "clang-compiler-activation",
             "target": "libhwloc"
+          },
+          {
+            "source": "clang-compiler-activation",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "clang-compiler-activation",
@@ -3044,6 +3110,10 @@
           },
           {
             "source": "clangdev",
+            "target": "libcudss"
+          },
+          {
+            "source": "clangdev",
             "target": "libcxx"
           },
           {
@@ -3053,6 +3123,10 @@
           {
             "source": "clangdev",
             "target": "libjxl-split"
+          },
+          {
+            "source": "clangdev",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "clangdev",
@@ -3484,6 +3558,10 @@
           },
           {
             "source": "cmake",
+            "target": "dlpack"
+          },
+          {
+            "source": "cmake",
             "target": "double-conversion"
           },
           {
@@ -3680,6 +3758,10 @@
           },
           {
             "source": "cmake",
+            "target": "libcudss"
+          },
+          {
+            "source": "cmake",
             "target": "libcxx"
           },
           {
@@ -3752,7 +3834,43 @@
           },
           {
             "source": "cmake",
+            "target": "libmathdx"
+          },
+          {
+            "source": "cmake",
             "target": "libnetcdf"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-blas"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-fft"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-lapack"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-rand"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-sparse"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvpl-tensor"
+          },
+          {
+            "source": "cmake",
+            "target": "libnvshmem"
           },
           {
             "source": "cmake",
@@ -3945,6 +4063,10 @@
           {
             "source": "cmake",
             "target": "numba"
+          },
+          {
+            "source": "cmake",
+            "target": "numba-cuda-mlir"
           },
           {
             "source": "cmake",
@@ -4360,7 +4482,15 @@
           },
           {
             "source": "coreutils",
+            "target": "libcudss"
+          },
+          {
+            "source": "coreutils",
             "target": "libhwloc"
+          },
+          {
+            "source": "coreutils",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "coreutils",
@@ -4612,6 +4742,10 @@
           },
           {
             "source": "coverage",
+            "target": "cuda-core"
+          },
+          {
+            "source": "coverage",
             "target": "cuda-python"
           },
           {
@@ -4676,6 +4810,10 @@
           },
           {
             "source": "coverage",
+            "target": "nccl4py"
+          },
+          {
+            "source": "coverage",
             "target": "nh3"
           },
           {
@@ -4685,6 +4823,10 @@
           {
             "source": "coverage",
             "target": "numpy"
+          },
+          {
+            "source": "coverage",
+            "target": "nvmath"
           },
           {
             "source": "coverage",
@@ -4912,7 +5054,15 @@
           },
           {
             "source": "ctng-compilers",
+            "target": "libcudss"
+          },
+          {
+            "source": "ctng-compilers",
             "target": "libhwloc"
+          },
+          {
+            "source": "ctng-compilers",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "ctng-compilers",
@@ -5087,12 +5237,44 @@
             "target": "cuda-libraries-dev"
           },
           {
+            "source": "cuda-cccl",
+            "target": "nvmath"
+          },
+          {
             "source": "cuda-command-line-tools",
             "target": "cuda-tools"
           },
           {
+            "source": "cuda-core",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-core",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cuda-core",
+            "target": "nccl4py"
+          },
+          {
+            "source": "cuda-core",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "cuda-core",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "cuda-core",
+            "target": "nvmath"
+          },
+          {
             "source": "cuda-cudart",
             "target": "ceres-solver"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "cuda-core"
           },
           {
             "source": "cuda-cudart",
@@ -5132,11 +5314,39 @@
           },
           {
             "source": "cuda-cudart",
+            "target": "libcudss"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "cuda-cudart",
             "target": "libnvjpeg"
           },
           {
             "source": "cuda-cudart",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cuda-cudart",
             "target": "llama.cpp"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "nccl4py"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "cuda-cudart",
+            "target": "nvmath"
           },
           {
             "source": "cuda-cudart",
@@ -5168,6 +5378,10 @@
           },
           {
             "source": "cuda-nvcc-impl",
+            "target": "cuda-core"
+          },
+          {
+            "source": "cuda-nvcc-impl",
             "target": "cuda-nvcc"
           },
           {
@@ -5185,6 +5399,14 @@
           {
             "source": "cuda-nvcc-impl",
             "target": "llama.cpp"
+          },
+          {
+            "source": "cuda-nvcc-impl",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "cuda-nvcc-impl",
+            "target": "numba-cuda-mlir"
           },
           {
             "source": "cuda-nvcc",
@@ -5216,6 +5438,10 @@
           },
           {
             "source": "cuda-nvrtc",
+            "target": "cuda-core"
+          },
+          {
+            "source": "cuda-nvrtc",
             "target": "cuda-libraries"
           },
           {
@@ -5239,6 +5465,22 @@
             "target": "libcublas"
           },
           {
+            "source": "cuda-nvrtc",
+            "target": "libcudss"
+          },
+          {
+            "source": "cuda-nvrtc",
+            "target": "libmathdx"
+          },
+          {
+            "source": "cuda-nvrtc",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "cuda-nvrtc",
+            "target": "nvmath"
+          },
+          {
             "source": "cuda-nvtx",
             "target": "cupy"
           },
@@ -5249,6 +5491,10 @@
           {
             "source": "cuda-opencl",
             "target": "cuda-libraries-dev"
+          },
+          {
+            "source": "cuda-profiler-api",
+            "target": "cuda-core"
           },
           {
             "source": "cuda-profiler-api",
@@ -5268,7 +5514,35 @@
           },
           {
             "source": "cuda-python",
+            "target": "cuda-core"
+          },
+          {
+            "source": "cuda-python",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-python",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cuda-python",
+            "target": "nccl4py"
+          },
+          {
+            "source": "cuda-python",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "cuda-python",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "cuda-python",
             "target": "nvidia-cutlass-dsl"
+          },
+          {
+            "source": "cuda-python",
+            "target": "nvmath"
           },
           {
             "source": "cuda-sanitizer-api",
@@ -5277,6 +5551,10 @@
           {
             "source": "cuda-visual-tools",
             "target": "cuda-tools"
+          },
+          {
+            "source": "cupy",
+            "target": "nvmath"
           },
           {
             "source": "curl",
@@ -5391,6 +5669,10 @@
             "target": "cupy"
           },
           {
+            "source": "cutensor",
+            "target": "nvmath"
+          },
+          {
             "source": "cyrus-sasl",
             "target": "openldap"
           },
@@ -5433,6 +5715,10 @@
           {
             "source": "cython",
             "target": "conda-standalone"
+          },
+          {
+            "source": "cython",
+            "target": "cuda-core"
           },
           {
             "source": "cython",
@@ -5480,6 +5766,10 @@
           },
           {
             "source": "cython",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cython",
             "target": "lxml"
           },
           {
@@ -5496,6 +5786,10 @@
           },
           {
             "source": "cython",
+            "target": "nccl4py"
+          },
+          {
+            "source": "cython",
             "target": "nh3"
           },
           {
@@ -5505,6 +5799,10 @@
           {
             "source": "cython",
             "target": "numpy"
+          },
+          {
+            "source": "cython",
+            "target": "nvmath"
           },
           {
             "source": "cython",
@@ -5729,6 +6027,10 @@
           {
             "source": "debugpy",
             "target": "websockets"
+          },
+          {
+            "source": "dlpack",
+            "target": "numba-cuda-mlir"
           },
           {
             "source": "double-conversion",
@@ -6204,11 +6506,19 @@
           },
           {
             "source": "flex",
+            "target": "libcudss"
+          },
+          {
+            "source": "flex",
             "target": "libhwloc"
           },
           {
             "source": "flex",
             "target": "libnl"
+          },
+          {
+            "source": "flex",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "flex",
@@ -6536,7 +6846,15 @@
           },
           {
             "source": "gendef",
+            "target": "libcudss"
+          },
+          {
+            "source": "gendef",
             "target": "libhwloc"
+          },
+          {
+            "source": "gendef",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "gendef",
@@ -7068,7 +7386,15 @@
           },
           {
             "source": "gmp",
+            "target": "libcudss"
+          },
+          {
+            "source": "gmp",
             "target": "libhwloc"
+          },
+          {
+            "source": "gmp",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "gmp",
@@ -7955,6 +8281,10 @@
             "target": "llama.cpp"
           },
           {
+            "source": "intel_repack",
+            "target": "nvmath"
+          },
+          {
             "source": "isa-l",
             "target": "python-isal"
           },
@@ -7984,7 +8314,15 @@
           },
           {
             "source": "isl",
+            "target": "libcudss"
+          },
+          {
+            "source": "isl",
             "target": "libhwloc"
+          },
+          {
+            "source": "isl",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "isl",
@@ -8416,11 +8754,35 @@
           },
           {
             "source": "libcublas",
+            "target": "libcublasmp"
+          },
+          {
+            "source": "libcublas",
+            "target": "libcudss"
+          },
+          {
+            "source": "libcublas",
             "target": "libcusolver"
           },
           {
             "source": "libcublas",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "libcublas",
             "target": "llama.cpp"
+          },
+          {
+            "source": "libcublasmp",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "libcublasmp",
+            "target": "nvmath"
+          },
+          {
+            "source": "libcublas",
+            "target": "nvmath"
           },
           {
             "source": "libcudla",
@@ -8429,6 +8791,10 @@
           {
             "source": "libcudla",
             "target": "cuda-libraries-dev"
+          },
+          {
+            "source": "libcudss",
+            "target": "nvmath"
           },
           {
             "source": "libcufft",
@@ -8441,6 +8807,14 @@
           {
             "source": "libcufft",
             "target": "cupy"
+          },
+          {
+            "source": "libcufftmp",
+            "target": "nvmath"
+          },
+          {
+            "source": "libcufft",
+            "target": "nvmath"
           },
           {
             "source": "libcups",
@@ -8471,6 +8845,10 @@
             "target": "cupy"
           },
           {
+            "source": "libcurand",
+            "target": "nvmath"
+          },
+          {
             "source": "libcusolver",
             "target": "ceres-solver"
           },
@@ -8485,6 +8863,18 @@
           {
             "source": "libcusolver",
             "target": "cupy"
+          },
+          {
+            "source": "libcusolver",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "libcusolvermp",
+            "target": "nvmath"
+          },
+          {
+            "source": "libcusolver",
+            "target": "nvmath"
           },
           {
             "source": "libcusparse",
@@ -8505,6 +8895,10 @@
           {
             "source": "libcusparse",
             "target": "libcusolver"
+          },
+          {
+            "source": "libcusparse",
+            "target": "nvmath"
           },
           {
             "source": "libcxx",
@@ -8536,7 +8930,15 @@
           },
           {
             "source": "libcxx",
+            "target": "libcudss"
+          },
+          {
+            "source": "libcxx",
             "target": "libhwloc"
+          },
+          {
+            "source": "libcxx",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "libcxx",
@@ -8836,6 +9238,10 @@
           },
           {
             "source": "libhwloc",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "libhwloc",
             "target": "mpich"
           },
           {
@@ -8940,6 +9346,10 @@
           },
           {
             "source": "libiconv",
+            "target": "libcudss"
+          },
+          {
+            "source": "libiconv",
             "target": "libflac"
           },
           {
@@ -8953,6 +9363,10 @@
           {
             "source": "libiconv",
             "target": "libhwloc"
+          },
+          {
+            "source": "libiconv",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "libiconv",
@@ -9147,6 +9561,10 @@
             "target": "gdal"
           },
           {
+            "source": "libmathdx",
+            "target": "nvmath"
+          },
+          {
             "source": "libnetcdf",
             "target": "gdal"
           },
@@ -9219,12 +9637,48 @@
             "target": "libcusparse"
           },
           {
+            "source": "libnvjitlink",
+            "target": "numba-cuda-mlir"
+          },
+          {
             "source": "libnvjpeg",
             "target": "cuda-libraries"
           },
           {
             "source": "libnvjpeg",
             "target": "cuda-libraries-dev"
+          },
+          {
+            "source": "libnvpl-blas",
+            "target": "libnvpl-lapack"
+          },
+          {
+            "source": "libnvpl-blas",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "libnvpl-blas",
+            "target": "libnvpl-tensor"
+          },
+          {
+            "source": "libnvpl-blas",
+            "target": "nvmath"
+          },
+          {
+            "source": "libnvpl-fft",
+            "target": "nvmath"
+          },
+          {
+            "source": "libnvpl-lapack",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "libnvshmem",
+            "target": "libcufftmp"
+          },
+          {
+            "source": "libnvshmem",
+            "target": "nvmath"
           },
           {
             "source": "libogg",
@@ -9257,6 +9711,10 @@
           {
             "source": "libpciaccess",
             "target": "libdrm"
+          },
+          {
+            "source": "libpciaccess",
+            "target": "libnvshmem"
           },
           {
             "source": "libplacebo",
@@ -10020,11 +10478,19 @@
           },
           {
             "source": "libxml2",
+            "target": "libcudss"
+          },
+          {
+            "source": "libxml2",
             "target": "libhwloc"
           },
           {
             "source": "libxml2",
             "target": "libnetcdf"
+          },
+          {
+            "source": "libxml2",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "libxml2",
@@ -10244,6 +10710,10 @@
           },
           {
             "source": "llvmdev",
+            "target": "libcudss"
+          },
+          {
+            "source": "llvmdev",
             "target": "libcxx"
           },
           {
@@ -10253,6 +10723,10 @@
           {
             "source": "llvmdev",
             "target": "libhwloc"
+          },
+          {
+            "source": "llvmdev",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "llvmdev",
@@ -10361,6 +10835,10 @@
           {
             "source": "llvmlite",
             "target": "numba"
+          },
+          {
+            "source": "llvmlite",
+            "target": "nvmath"
           },
           {
             "source": "lm-sensors",
@@ -10732,6 +11210,10 @@
           },
           {
             "source": "make",
+            "target": "libcudss"
+          },
+          {
+            "source": "make",
             "target": "libcups"
           },
           {
@@ -10801,6 +11283,14 @@
           {
             "source": "make",
             "target": "libntlm"
+          },
+          {
+            "source": "make",
+            "target": "libnvpl-tensor"
+          },
+          {
+            "source": "make",
+            "target": "libnvshmem"
           },
           {
             "source": "make",
@@ -11844,7 +12334,15 @@
           },
           {
             "source": "mpc",
+            "target": "libcudss"
+          },
+          {
+            "source": "mpc",
             "target": "libhwloc"
+          },
+          {
+            "source": "mpc",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "mpc",
@@ -11940,7 +12438,15 @@
           },
           {
             "source": "mpfr",
+            "target": "libcudss"
+          },
+          {
+            "source": "mpfr",
             "target": "libhwloc"
+          },
+          {
+            "source": "mpfr",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "mpfr",
@@ -12227,12 +12733,40 @@
             "target": "x265"
           },
           {
+            "source": "nccl4py",
+            "target": "nvmath"
+          },
+          {
             "source": "nccl",
             "target": "cupy"
           },
           {
             "source": "nccl",
             "target": "cutensor"
+          },
+          {
+            "source": "nccl",
+            "target": "libcublasmp"
+          },
+          {
+            "source": "nccl",
+            "target": "libcudss"
+          },
+          {
+            "source": "nccl",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "nccl",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "nccl",
+            "target": "nccl4py"
+          },
+          {
+            "source": "nccl",
+            "target": "nvmath"
           },
           {
             "source": "nccl",
@@ -12496,6 +13030,10 @@
           },
           {
             "source": "ninja",
+            "target": "dlpack"
+          },
+          {
+            "source": "ninja",
             "target": "draco"
           },
           {
@@ -12676,6 +13214,10 @@
           },
           {
             "source": "ninja",
+            "target": "libcudss"
+          },
+          {
+            "source": "ninja",
             "target": "libcxx"
           },
           {
@@ -12733,6 +13275,38 @@
           {
             "source": "ninja",
             "target": "libiconv"
+          },
+          {
+            "source": "ninja",
+            "target": "libmathdx"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-blas"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-fft"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-lapack"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-rand"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-sparse"
+          },
+          {
+            "source": "ninja",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "ninja",
@@ -12921,6 +13495,10 @@
           {
             "source": "ninja",
             "target": "numba"
+          },
+          {
+            "source": "ninja",
+            "target": "numba-cuda-mlir"
           },
           {
             "source": "ninja",
@@ -13427,6 +14005,22 @@
             "target": "shs-libcxi"
           },
           {
+            "source": "numba-cuda-mlir",
+            "target": "nvmath"
+          },
+          {
+            "source": "numba-cuda",
+            "target": "nvmath"
+          },
+          {
+            "source": "numba",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "numba",
+            "target": "nvmath"
+          },
+          {
             "source": "numba",
             "target": "pyarrow"
           },
@@ -13464,6 +14058,10 @@
           },
           {
             "source": "numpy",
+            "target": "cuda-core"
+          },
+          {
+            "source": "numpy",
             "target": "cuda-python"
           },
           {
@@ -13496,6 +14094,10 @@
           },
           {
             "source": "numpy",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "numpy",
             "target": "matplotlib"
           },
           {
@@ -13504,11 +14106,27 @@
           },
           {
             "source": "numpy",
+            "target": "nccl4py"
+          },
+          {
+            "source": "numpy",
             "target": "nh3"
           },
           {
             "source": "numpy",
             "target": "numba"
+          },
+          {
+            "source": "numpy",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "numpy",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "numpy",
+            "target": "nvmath"
           },
           {
             "source": "numpy",
@@ -13605,6 +14223,14 @@
           {
             "source": "nushell",
             "target": "pixi"
+          },
+          {
+            "source": "nvidia-cutlass-dsl",
+            "target": "nccl4py"
+          },
+          {
+            "source": "nvmath",
+            "target": "cupy"
           },
           {
             "source": "ocl-icd",
@@ -13732,6 +14358,10 @@
           },
           {
             "source": "openmpi",
+            "target": "libcudss"
+          },
+          {
+            "source": "openmpi",
             "target": "libnetcdf"
           },
           {
@@ -13747,8 +14377,20 @@
             "target": "intel_repack"
           },
           {
+            "source": "openmpi",
+            "target": "nvmath"
+          },
+          {
+            "source": "openmp",
+            "target": "libcudss"
+          },
+          {
             "source": "openmp",
             "target": "libhwloc"
+          },
+          {
+            "source": "openmp",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "openmp",
@@ -14313,6 +14955,54 @@
           {
             "source": "patchelf",
             "target": "intel-compiler-repack"
+          },
+          {
+            "source": "patchelf",
+            "target": "libcublasmp"
+          },
+          {
+            "source": "patchelf",
+            "target": "libcudss"
+          },
+          {
+            "source": "patchelf",
+            "target": "libcufftmp"
+          },
+          {
+            "source": "patchelf",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-blas"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-fft"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-lapack"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-rand"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-sparse"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvpl-tensor"
+          },
+          {
+            "source": "patchelf",
+            "target": "libnvshmem"
           },
           {
             "source": "patchelf",
@@ -15628,6 +16318,10 @@
           },
           {
             "source": "psutil",
+            "target": "nvmath"
+          },
+          {
+            "source": "psutil",
             "target": "pillow"
           },
           {
@@ -16288,6 +16982,10 @@
           },
           {
             "source": "python",
+            "target": "cuda-core"
+          },
+          {
+            "source": "python",
             "target": "cuda-python"
           },
           {
@@ -16504,6 +17202,22 @@
           },
           {
             "source": "python",
+            "target": "libcublasmp"
+          },
+          {
+            "source": "python",
+            "target": "libcudss"
+          },
+          {
+            "source": "python",
+            "target": "libcufftmp"
+          },
+          {
+            "source": "python",
+            "target": "libcusolvermp"
+          },
+          {
+            "source": "python",
             "target": "libcxx"
           },
           {
@@ -16533,6 +17247,38 @@
           {
             "source": "python",
             "target": "libhwloc"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-blas"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-fft"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-lapack"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-rand"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-scalapack"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-sparse"
+          },
+          {
+            "source": "python",
+            "target": "libnvpl-tensor"
+          },
+          {
+            "source": "python",
+            "target": "libnvshmem"
           },
           {
             "source": "python",
@@ -16676,6 +17422,10 @@
           },
           {
             "source": "python",
+            "target": "nccl4py"
+          },
+          {
+            "source": "python",
             "target": "ncurses"
           },
           {
@@ -16688,11 +17438,23 @@
           },
           {
             "source": "python",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "python",
+            "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "python",
             "target": "numpy"
           },
           {
             "source": "python",
             "target": "nvidia-cutlass-dsl"
+          },
+          {
+            "source": "python",
+            "target": "nvmath"
           },
           {
             "source": "python",
@@ -17241,6 +18003,10 @@
           {
             "source": "pytokens",
             "target": "websockets"
+          },
+          {
+            "source": "pytorch-cpu",
+            "target": "nvmath"
           },
           {
             "source": "pytorch-cpu",
@@ -18744,6 +19510,10 @@
           },
           {
             "source": "scipy",
+            "target": "nvmath"
+          },
+          {
+            "source": "scipy",
             "target": "pyarrow"
           },
           {
@@ -19152,11 +19922,19 @@
           },
           {
             "source": "shellcheck",
+            "target": "libcudss"
+          },
+          {
+            "source": "shellcheck",
             "target": "libfabric"
           },
           {
             "source": "shellcheck",
             "target": "libhwloc"
+          },
+          {
+            "source": "shellcheck",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "shellcheck",
@@ -19680,7 +20458,15 @@
           },
           {
             "source": "ucrt",
+            "target": "libcudss"
+          },
+          {
+            "source": "ucrt",
             "target": "libhwloc"
+          },
+          {
+            "source": "ucrt",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "ucrt",
@@ -19737,6 +20523,10 @@
           {
             "source": "ucrt",
             "target": "xorg-xf86vidmodeproto"
+          },
+          {
+            "source": "ucx-split",
+            "target": "libnvshmem"
           },
           {
             "source": "ucx-split",
@@ -20141,6 +20931,10 @@
           {
             "source": "vc",
             "target": "intel-compiler-repack"
+          },
+          {
+            "source": "vc",
+            "target": "libcudss"
           },
           {
             "source": "vc",
@@ -20612,7 +21406,15 @@
           },
           {
             "source": "winpthreads",
+            "target": "libcudss"
+          },
+          {
+            "source": "winpthreads",
             "target": "libhwloc"
+          },
+          {
+            "source": "winpthreads",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "winpthreads",
@@ -22072,6 +22874,10 @@
           },
           {
             "source": "zlib",
+            "target": "libcudss"
+          },
+          {
+            "source": "zlib",
             "target": "libcups"
           },
           {
@@ -22101,6 +22907,10 @@
           {
             "source": "zlib",
             "target": "libnetcdf"
+          },
+          {
+            "source": "zlib",
+            "target": "libnvpl-tensor"
           },
           {
             "source": "zlib",
@@ -23262,6 +24072,12 @@
             }
           },
           {
+            "id": "cuda-core",
+            "payload": {
+              "__lazy_json__": "node_attrs/cuda-core.json"
+            }
+          },
+          {
             "id": "cuda-cudart",
             "payload": {
               "__lazy_json__": "node_attrs/cuda-cudart.json"
@@ -23451,6 +24267,12 @@
             "id": "diffnav",
             "payload": {
               "__lazy_json__": "node_attrs/diffnav.json"
+            }
+          },
+          {
+            "id": "dlpack",
+            "payload": {
+              "__lazy_json__": "node_attrs/dlpack.json"
             }
           },
           {
@@ -24156,15 +24978,33 @@
             }
           },
           {
+            "id": "libcublasmp",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcublasmp.json"
+            }
+          },
+          {
             "id": "libcudla",
             "payload": {
               "__lazy_json__": "node_attrs/libcudla.json"
             }
           },
           {
+            "id": "libcudss",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcudss.json"
+            }
+          },
+          {
             "id": "libcufft",
             "payload": {
               "__lazy_json__": "node_attrs/libcufft.json"
+            }
+          },
+          {
+            "id": "libcufftmp",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcufftmp.json"
             }
           },
           {
@@ -24183,6 +25023,12 @@
             "id": "libcusolver",
             "payload": {
               "__lazy_json__": "node_attrs/libcusolver.json"
+            }
+          },
+          {
+            "id": "libcusolvermp",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcusolvermp.json"
             }
           },
           {
@@ -24360,6 +25206,12 @@
             }
           },
           {
+            "id": "libmathdx",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmathdx.json"
+            }
+          },
+          {
             "id": "libnetcdf",
             "payload": {
               "__lazy_json__": "node_attrs/libnetcdf.json"
@@ -24399,6 +25251,54 @@
             "id": "libnvjpeg",
             "payload": {
               "__lazy_json__": "node_attrs/libnvjpeg.json"
+            }
+          },
+          {
+            "id": "libnvpl-blas",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-blas.json"
+            }
+          },
+          {
+            "id": "libnvpl-fft",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-fft.json"
+            }
+          },
+          {
+            "id": "libnvpl-lapack",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-lapack.json"
+            }
+          },
+          {
+            "id": "libnvpl-rand",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-rand.json"
+            }
+          },
+          {
+            "id": "libnvpl-scalapack",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-scalapack.json"
+            }
+          },
+          {
+            "id": "libnvpl-sparse",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-sparse.json"
+            }
+          },
+          {
+            "id": "libnvpl-tensor",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvpl-tensor.json"
+            }
+          },
+          {
+            "id": "libnvshmem",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvshmem.json"
             }
           },
           {
@@ -24912,6 +25812,12 @@
             }
           },
           {
+            "id": "nccl4py",
+            "payload": {
+              "__lazy_json__": "node_attrs/nccl4py.json"
+            }
+          },
+          {
             "id": "ncurses",
             "payload": {
               "__lazy_json__": "node_attrs/ncurses.json"
@@ -25008,6 +25914,18 @@
             }
           },
           {
+            "id": "numba-cuda",
+            "payload": {
+              "__lazy_json__": "node_attrs/numba-cuda.json"
+            }
+          },
+          {
+            "id": "numba-cuda-mlir",
+            "payload": {
+              "__lazy_json__": "node_attrs/numba-cuda-mlir.json"
+            }
+          },
+          {
             "id": "numpy",
             "payload": {
               "__lazy_json__": "node_attrs/numpy.json"
@@ -25023,6 +25941,12 @@
             "id": "nvidia-cutlass-dsl",
             "payload": {
               "__lazy_json__": "node_attrs/nvidia-cutlass-dsl.json"
+            }
+          },
+          {
+            "id": "nvmath",
+            "payload": {
+              "__lazy_json__": "node_attrs/nvmath.json"
             }
           },
           {
