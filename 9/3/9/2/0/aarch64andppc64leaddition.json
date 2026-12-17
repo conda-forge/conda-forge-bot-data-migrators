@@ -26087,6 +26087,10 @@
           },
           {
             "source": "cuda-core",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-core",
             "target": "libnvshmem"
           },
           {
@@ -26688,6 +26692,10 @@
           {
             "source": "cuda-python",
             "target": "cuda-core"
+          },
+          {
+            "source": "cuda-python",
+            "target": "cupy"
           },
           {
             "source": "cuda-python",
@@ -65640,6 +65648,10 @@
           {
             "source": "nvidia-cutlass-dsl",
             "target": "nccl4py"
+          },
+          {
+            "source": "nvmath",
+            "target": "cupy"
           },
           {
             "source": "nvmath",
