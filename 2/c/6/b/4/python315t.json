@@ -59,6 +59,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "pytorch-cpu",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytorch-cpu.json"
+            }
+          },
+          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
@@ -13602,10 +13608,6 @@
           {
             "source": "triton",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch-cpu"
           },
           {
             "source": "triton",
