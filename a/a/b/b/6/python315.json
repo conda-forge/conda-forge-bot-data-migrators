@@ -53,7 +53,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "ultrafast-pycocotools",
+            "payload": {
+              "__lazy_json__": "node_attrs/ultrafast-pycocotools.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -41849,6 +41856,10 @@
           },
           {
             "source": "numpy",
+            "target": "ultrafast-pycocotools"
+          },
+          {
+            "source": "numpy",
             "target": "ultranest"
           },
           {
@@ -82529,6 +82540,10 @@
           },
           {
             "source": "tbb",
+            "target": "ultrafast-pycocotools"
+          },
+          {
+            "source": "tbb",
             "target": "ultranest"
           },
           {
@@ -86061,6 +86076,10 @@
           },
           {
             "source": "uldaq",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ultrafast-pycocotools",
             "target": "conda-forge-pinning"
           },
           {
@@ -109558,6 +109577,12 @@
             "id": "greybox",
             "payload": {
               "__lazy_json__": "node_attrs/greybox.json"
+            }
+          },
+          {
+            "id": "ultrafast-pycocotools",
+            "payload": {
+              "__lazy_json__": "node_attrs/ultrafast-pycocotools.json"
             }
           }
         ]
