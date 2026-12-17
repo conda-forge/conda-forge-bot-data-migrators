@@ -4073,6 +4073,14 @@
             "target": "conda-forge-ci-setup"
           },
           {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
+          },
+          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -10676,6 +10684,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12665,6 +12679,7 @@
         "lzo",
         "make",
         "mbedtls",
+        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
