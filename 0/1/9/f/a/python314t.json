@@ -58,7 +58,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "libnvshmem",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvshmem.json"
+            }
+          },
+          {
+            "id": "numba-cuda",
+            "payload": {
+              "__lazy_json__": "node_attrs/numba-cuda.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -1567,6 +1580,10 @@
           },
           {
             "source": "cffi",
+            "target": "nvmath"
+          },
+          {
+            "source": "cffi",
             "target": "opening-hours-py"
           },
           {
@@ -2175,11 +2192,27 @@
           },
           {
             "source": "cuda-core",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-core",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cuda-core",
             "target": "nccl4py"
           },
           {
             "source": "cuda-core",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "cuda-core",
             "target": "numba-cuda-mlir"
+          },
+          {
+            "source": "cuda-core",
+            "target": "nvmath"
           },
           {
             "source": "cuda-python",
@@ -2191,7 +2224,19 @@
           },
           {
             "source": "cuda-python",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-python",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cuda-python",
             "target": "nccl4py"
+          },
+          {
+            "source": "cuda-python",
+            "target": "numba-cuda"
           },
           {
             "source": "cuda-python",
@@ -2202,8 +2247,16 @@
             "target": "nvidia-cutlass-dsl"
           },
           {
+            "source": "cuda-python",
+            "target": "nvmath"
+          },
+          {
             "source": "cupy",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cupy",
+            "target": "nvmath"
           },
           {
             "source": "cupy",
@@ -2643,6 +2696,10 @@
           },
           {
             "source": "cython",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "cython",
             "target": "libode"
           },
           {
@@ -2728,6 +2785,10 @@
           {
             "source": "cython",
             "target": "numpy"
+          },
+          {
+            "source": "cython",
+            "target": "nvmath"
           },
           {
             "source": "cython",
@@ -5022,6 +5083,14 @@
             "target": "createrepo_c"
           },
           {
+            "source": "libnvshmem",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libnvshmem",
+            "target": "nvmath"
+          },
+          {
             "source": "libode",
             "target": "conda-forge-pinning"
           },
@@ -5056,6 +5125,10 @@
           {
             "source": "llvmlite",
             "target": "numba"
+          },
+          {
+            "source": "llvmlite",
+            "target": "nvmath"
           },
           {
             "source": "logbook",
@@ -6122,6 +6195,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "nccl4py",
+            "target": "nvmath"
+          },
+          {
             "source": "ndindex",
             "target": "conda-forge-pinning"
           },
@@ -6202,6 +6279,18 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "numba-cuda-mlir",
+            "target": "nvmath"
+          },
+          {
+            "source": "numba-cuda",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "numba-cuda",
+            "target": "nvmath"
+          },
+          {
             "source": "numba",
             "target": "conda-forge-pinning"
           },
@@ -6220,6 +6309,14 @@
           {
             "source": "numba",
             "target": "mne-lsl"
+          },
+          {
+            "source": "numba",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "numba",
+            "target": "nvmath"
           },
           {
             "source": "numba",
@@ -6823,6 +6920,10 @@
           },
           {
             "source": "numpy",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "numpy",
             "target": "light-curve-python"
           },
           {
@@ -6915,6 +7016,10 @@
           },
           {
             "source": "numpy",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "numpy",
             "target": "numba-cuda-mlir"
           },
           {
@@ -6932,6 +7037,10 @@
           {
             "source": "numpy",
             "target": "nvidia-dali-python"
+          },
+          {
+            "source": "numpy",
+            "target": "nvmath"
           },
           {
             "source": "numpy",
@@ -7480,6 +7589,14 @@
           {
             "source": "nvidia-dali-python",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nvmath",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nvmath",
+            "target": "cupy"
           },
           {
             "source": "nvtx",
@@ -8520,6 +8637,10 @@
           {
             "source": "psutil",
             "target": "nvidia-dali-python"
+          },
+          {
+            "source": "psutil",
+            "target": "nvmath"
           },
           {
             "source": "psutil",
@@ -9795,6 +9916,10 @@
           },
           {
             "source": "pytorch-cpu",
+            "target": "nvmath"
+          },
+          {
+            "source": "pytorch-cpu",
             "target": "openvino"
           },
           {
@@ -10960,6 +11085,10 @@
           {
             "source": "scipy",
             "target": "numba"
+          },
+          {
+            "source": "scipy",
+            "target": "nvmath"
           },
           {
             "source": "scipy",
@@ -12391,6 +12520,10 @@
           },
           {
             "source": "tbb",
+            "target": "libnvshmem"
+          },
+          {
+            "source": "tbb",
             "target": "libode"
           },
           {
@@ -12639,6 +12772,10 @@
           },
           {
             "source": "tbb",
+            "target": "numba-cuda"
+          },
+          {
+            "source": "tbb",
             "target": "numba-cuda-mlir"
           },
           {
@@ -12668,6 +12805,10 @@
           {
             "source": "tbb",
             "target": "nvidia-dali-python"
+          },
+          {
+            "source": "tbb",
+            "target": "nvmath"
           },
           {
             "source": "tbb",
@@ -16817,6 +16958,12 @@
             }
           },
           {
+            "id": "libnvshmem",
+            "payload": {
+              "__lazy_json__": "node_attrs/libnvshmem.json"
+            }
+          },
+          {
             "id": "libode",
             "payload": {
               "__lazy_json__": "node_attrs/libode.json"
@@ -17189,6 +17336,12 @@
             }
           },
           {
+            "id": "numba-cuda",
+            "payload": {
+              "__lazy_json__": "node_attrs/numba-cuda.json"
+            }
+          },
+          {
             "id": "numba-cuda-mlir",
             "payload": {
               "__lazy_json__": "node_attrs/numba-cuda-mlir.json"
@@ -17234,6 +17387,12 @@
             "id": "nvidia-dali-python",
             "payload": {
               "__lazy_json__": "node_attrs/nvidia-dali-python.json"
+            }
+          },
+          {
+            "id": "nvmath",
+            "payload": {
+              "__lazy_json__": "node_attrs/nvmath.json"
             }
           },
           {
