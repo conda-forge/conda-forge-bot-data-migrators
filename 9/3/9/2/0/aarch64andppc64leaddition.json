@@ -34883,11 +34883,11 @@
           },
           {
             "source": "ghc-bootstrap",
-            "target": "cabal"
+            "target": "ghc"
           },
           {
-            "source": "ghc-bootstrap",
-            "target": "ghc"
+            "source": "ghc",
+            "target": "cabal"
           },
           {
             "source": "ghostscript",
@@ -44540,6 +44540,10 @@
           {
             "source": "libiconv",
             "target": "ale-py"
+          },
+          {
+            "source": "libiconv",
+            "target": "cabal"
           },
           {
             "source": "libiconv",
