@@ -51,18 +51,6 @@
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
             }
-          },
-          {
-            "id": "torchvision",
-            "payload": {
-              "__lazy_json__": "node_attrs/torchvision.json"
-            }
-          },
-          {
-            "id": "xgrammar",
-            "payload": {
-              "__lazy_json__": "node_attrs/xgrammar.json"
-            }
           }
         ]
       }
@@ -4083,14 +4071,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "minio-server",
@@ -10696,12 +10676,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12691,7 +12665,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
