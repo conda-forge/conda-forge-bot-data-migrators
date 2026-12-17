@@ -51,6 +51,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
             }
+          },
+          {
+            "id": "torchvision",
+            "payload": {
+              "__lazy_json__": "node_attrs/torchvision.json"
+            }
+          },
+          {
+            "id": "xgrammar",
+            "payload": {
+              "__lazy_json__": "node_attrs/xgrammar.json"
+            }
           }
         ]
       }
@@ -590,10 +602,6 @@
           },
           {
             "source": "binutils",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "binutils",
             "target": "r-base"
           },
           {
@@ -914,10 +922,6 @@
           },
           {
             "source": "cctools-and-ld64",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "cctools-and-ld64",
             "target": "r-base"
           },
           {
@@ -977,10 +981,6 @@
             "target": "llama.cpp"
           },
           {
-            "source": "clang-compiler-activation",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "clangdev",
             "target": "arrow-cpp"
           },
@@ -1015,10 +1015,6 @@
           {
             "source": "clangdev",
             "target": "pyside2"
-          },
-          {
-            "source": "clangdev",
-            "target": "pytorch-cpu"
           },
           {
             "source": "clangdev",
@@ -1869,10 +1865,6 @@
             "target": "llama.cpp"
           },
           {
-            "source": "gendef",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "geos",
             "target": "shapely"
           },
@@ -2055,10 +2047,6 @@
           {
             "source": "gmp",
             "target": "placo"
-          },
-          {
-            "source": "gmp",
-            "target": "pytorch-cpu"
           },
           {
             "source": "gmp",
@@ -2402,10 +2390,6 @@
           },
           {
             "source": "isl",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "isl",
             "target": "r-base"
           },
           {
@@ -2605,10 +2589,6 @@
             "target": "openvino"
           },
           {
-            "source": "level-zero",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "libacl",
             "target": "hdf5"
           },
@@ -2722,10 +2702,6 @@
           },
           {
             "source": "libcxx",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libcxx",
             "target": "r-base"
           },
           {
@@ -2835,10 +2811,6 @@
           {
             "source": "libfabric",
             "target": "openmpi"
-          },
-          {
-            "source": "libfabric",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libffi",
@@ -3014,10 +2986,6 @@
           },
           {
             "source": "libhwloc",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libhwloc",
             "target": "spral"
           },
           {
@@ -3115,10 +3083,6 @@
           {
             "source": "libiconv",
             "target": "pygobject"
-          },
-          {
-            "source": "libiconv",
-            "target": "pytorch-cpu"
           },
           {
             "source": "libiconv",
@@ -3910,10 +3874,6 @@
           },
           {
             "source": "libxml2",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "libxml2",
             "target": "qt-main"
           },
           {
@@ -3991,10 +3951,6 @@
           {
             "source": "llvmdev",
             "target": "pyside2"
-          },
-          {
-            "source": "llvmdev",
-            "target": "pytorch-cpu"
           },
           {
             "source": "llvmlite",
@@ -4129,14 +4085,6 @@
             "target": "conda-forge-ci-setup"
           },
           {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4198,10 +4146,6 @@
           },
           {
             "source": "mpc",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "mpc",
             "target": "r-base"
           },
           {
@@ -4255,10 +4199,6 @@
           {
             "source": "mpfr",
             "target": "placo"
-          },
-          {
-            "source": "mpfr",
-            "target": "pytorch-cpu"
           },
           {
             "source": "mpfr",
@@ -4743,10 +4683,6 @@
           {
             "source": "ocl-icd",
             "target": "openvino"
-          },
-          {
-            "source": "ocl-icd",
-            "target": "pytorch-cpu"
           },
           {
             "source": "octomap",
@@ -7177,10 +7113,6 @@
             "target": "openvino"
           },
           {
-            "source": "tbb",
-            "target": "pytorch-cpu"
-          },
-          {
             "source": "tensorstore",
             "target": "gymnasium"
           },
@@ -7271,10 +7203,6 @@
           {
             "source": "tornado",
             "target": "vllm"
-          },
-          {
-            "source": "triton",
-            "target": "pytorch-cpu"
           },
           {
             "source": "triton",
@@ -7515,10 +7443,6 @@
           {
             "source": "winpthreads",
             "target": "placo"
-          },
-          {
-            "source": "winpthreads",
-            "target": "pytorch-cpu"
           },
           {
             "source": "winpthreads",
@@ -10764,12 +10688,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12759,7 +12677,6 @@
         "lzo",
         "make",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
