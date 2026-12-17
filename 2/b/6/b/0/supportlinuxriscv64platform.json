@@ -47,9 +47,45 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "charset-normalizer",
+            "payload": {
+              "__lazy_json__": "node_attrs/charset-normalizer.json"
+            }
+          },
+          {
+            "id": "hf-xet",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-xet.json"
+            }
+          },
+          {
+            "id": "libpython",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpython.json"
+            }
+          },
+          {
+            "id": "llguidance",
+            "payload": {
+              "__lazy_json__": "node_attrs/llguidance.json"
+            }
+          },
+          {
+            "id": "openai-harmony",
+            "payload": {
+              "__lazy_json__": "node_attrs/openai-harmony.json"
+            }
+          },
+          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
+            }
+          },
+          {
+            "id": "zenoh",
+            "payload": {
+              "__lazy_json__": "node_attrs/zenoh.json"
             }
           }
         ]
@@ -530,6 +566,10 @@
           },
           {
             "source": "backports.zstd",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "backports.zstd",
             "target": "scipy"
           },
           {
@@ -567,6 +607,10 @@
           {
             "source": "binutils",
             "target": "fluidsynth"
+          },
+          {
+            "source": "binutils",
+            "target": "libpython"
           },
           {
             "source": "binutils",
@@ -746,6 +790,10 @@
           },
           {
             "source": "brotli",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "brotli",
             "target": "scipy"
           },
           {
@@ -894,6 +942,10 @@
           },
           {
             "source": "cctools-and-ld64",
+            "target": "libpython"
+          },
+          {
+            "source": "cctools-and-ld64",
             "target": "llama.cpp"
           },
           {
@@ -946,6 +998,10 @@
           },
           {
             "source": "cffi",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "cffi",
             "target": "statsmodels"
           },
           {
@@ -961,8 +1017,56 @@
             "target": "conda-forge-ci-setup"
           },
           {
+            "source": "charset-normalizer",
+            "target": "conda"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "gymnasium"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "llama-cpp-python"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "scipy"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "statsmodels"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "tiktoken"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "torchvision"
+          },
+          {
+            "source": "charset-normalizer",
+            "target": "vllm"
+          },
+          {
             "source": "check",
             "target": "pulseaudio"
+          },
+          {
+            "source": "clang-compiler-activation",
+            "target": "libpython"
           },
           {
             "source": "clang-compiler-activation",
@@ -979,6 +1083,10 @@
           {
             "source": "clangdev",
             "target": "fluidsynth"
+          },
+          {
+            "source": "clangdev",
+            "target": "libpython"
           },
           {
             "source": "clangdev",
@@ -1174,6 +1282,10 @@
           },
           {
             "source": "cython",
+            "target": "charset-normalizer"
+          },
+          {
+            "source": "cython",
             "target": "fonttools"
           },
           {
@@ -1315,6 +1427,10 @@
           {
             "source": "dbus",
             "target": "qt-webengine"
+          },
+          {
+            "source": "dbus",
+            "target": "rerun-sdk"
           },
           {
             "source": "dbus",
@@ -1850,6 +1966,10 @@
           },
           {
             "source": "gendef",
+            "target": "libpython"
+          },
+          {
+            "source": "gendef",
             "target": "llama.cpp"
           },
           {
@@ -2014,6 +2134,10 @@
           },
           {
             "source": "gmp",
+            "target": "libpython"
+          },
+          {
+            "source": "gmp",
             "target": "llama.cpp"
           },
           {
@@ -2107,6 +2231,10 @@
           {
             "source": "greenlet",
             "target": "gymnasium"
+          },
+          {
+            "source": "greenlet",
+            "target": "rerun-sdk"
           },
           {
             "source": "greenlet",
@@ -2269,6 +2397,14 @@
             "target": "opencv"
           },
           {
+            "source": "hf-xet",
+            "target": "kernels"
+          },
+          {
+            "source": "hf-xet",
+            "target": "tokenizers"
+          },
+          {
             "source": "hicolor-icon-theme",
             "target": "gtk3"
           },
@@ -2362,6 +2498,10 @@
           },
           {
             "source": "isl",
+            "target": "libpython"
+          },
+          {
+            "source": "isl",
             "target": "llama.cpp"
           },
           {
@@ -2435,6 +2575,14 @@
           {
             "source": "kaldi",
             "target": "torchaudio"
+          },
+          {
+            "source": "kernels",
+            "target": "vllm"
+          },
+          {
+            "source": "kernels",
+            "target": "xgrammar"
           },
           {
             "source": "keyutils",
@@ -2547,6 +2695,10 @@
           {
             "source": "lazy-object-proxy",
             "target": "gymnasium"
+          },
+          {
+            "source": "lazy-object-proxy",
+            "target": "rerun-sdk"
           },
           {
             "source": "lazy-object-proxy",
@@ -2671,6 +2823,10 @@
           {
             "source": "libcxx",
             "target": "fluidsynth"
+          },
+          {
+            "source": "libcxx",
+            "target": "libpython"
           },
           {
             "source": "libcxx",
@@ -3023,6 +3179,10 @@
           {
             "source": "libiconv",
             "target": "libfuse"
+          },
+          {
+            "source": "libiconv",
+            "target": "libpython"
           },
           {
             "source": "libiconv",
@@ -3383,6 +3543,14 @@
           {
             "source": "libpsl",
             "target": "micromamba"
+          },
+          {
+            "source": "libpython",
+            "target": "postgresql"
+          },
+          {
+            "source": "libpython",
+            "target": "pybind11_json"
           },
           {
             "source": "libqdldl",
@@ -3830,6 +3998,10 @@
           },
           {
             "source": "libxml2",
+            "target": "libpython"
+          },
+          {
+            "source": "libxml2",
             "target": "librsvg"
           },
           {
@@ -3901,6 +4073,10 @@
             "target": "llama-cpp-python"
           },
           {
+            "source": "llguidance",
+            "target": "vllm"
+          },
+          {
             "source": "llvmdev",
             "target": "arrow-cpp"
           },
@@ -3915,6 +4091,10 @@
           {
             "source": "llvmdev",
             "target": "clangdev"
+          },
+          {
+            "source": "llvmdev",
+            "target": "libpython"
           },
           {
             "source": "llvmdev",
@@ -4046,6 +4226,10 @@
           },
           {
             "source": "markupsafe",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "markupsafe",
             "target": "statsmodels"
           },
           {
@@ -4059,6 +4243,106 @@
           {
             "source": "matplotlib",
             "target": "mujoco"
+          },
+          {
+            "source": "maturin",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "maturin",
+            "target": "blake3"
+          },
+          {
+            "source": "maturin",
+            "target": "fastar"
+          },
+          {
+            "source": "maturin",
+            "target": "hf-xet"
+          },
+          {
+            "source": "maturin",
+            "target": "hypothesis"
+          },
+          {
+            "source": "maturin",
+            "target": "jiter"
+          },
+          {
+            "source": "maturin",
+            "target": "kernels"
+          },
+          {
+            "source": "maturin",
+            "target": "lancedb"
+          },
+          {
+            "source": "maturin",
+            "target": "llguidance"
+          },
+          {
+            "source": "maturin",
+            "target": "nh3"
+          },
+          {
+            "source": "maturin",
+            "target": "openai-harmony"
+          },
+          {
+            "source": "maturin",
+            "target": "orjson"
+          },
+          {
+            "source": "maturin",
+            "target": "outlines-core"
+          },
+          {
+            "source": "maturin",
+            "target": "polars"
+          },
+          {
+            "source": "maturin",
+            "target": "py-rattler"
+          },
+          {
+            "source": "maturin",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "maturin",
+            "target": "pydantic-core"
+          },
+          {
+            "source": "maturin",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "maturin",
+            "target": "rpds-py"
+          },
+          {
+            "source": "maturin",
+            "target": "rustypot"
+          },
+          {
+            "source": "maturin",
+            "target": "safetensors"
+          },
+          {
+            "source": "maturin",
+            "target": "tokenizers"
+          },
+          {
+            "source": "maturin",
+            "target": "uv-build"
+          },
+          {
+            "source": "maturin",
+            "target": "watchfiles"
+          },
+          {
+            "source": "maturin",
+            "target": "zenoh-python"
           },
           {
             "source": "mbedtls",
@@ -4126,6 +4410,10 @@
           },
           {
             "source": "mpc",
+            "target": "libpython"
+          },
+          {
+            "source": "mpc",
             "target": "llama.cpp"
           },
           {
@@ -4175,6 +4463,10 @@
           {
             "source": "mpfr",
             "target": "gmpy2"
+          },
+          {
+            "source": "mpfr",
+            "target": "libpython"
           },
           {
             "source": "mpfr",
@@ -4490,6 +4782,10 @@
           },
           {
             "source": "nodejs",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "nodejs",
             "target": "vllm"
           },
           {
@@ -4630,6 +4926,10 @@
           },
           {
             "source": "numpy",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "numpy",
             "target": "roboplan"
           },
           {
@@ -4703,6 +5003,10 @@
           {
             "source": "oniguruma",
             "target": "jq"
+          },
+          {
+            "source": "openai-harmony",
+            "target": "vllm"
           },
           {
             "source": "openblas",
@@ -4790,6 +5094,10 @@
           },
           {
             "source": "openmp",
+            "target": "libpython"
+          },
+          {
+            "source": "openmp",
             "target": "llama.cpp"
           },
           {
@@ -4858,10 +5166,6 @@
           },
           {
             "source": "openssl",
-            "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "openssl",
             "target": "curl"
           },
           {
@@ -4887,6 +5191,10 @@
           {
             "source": "openssl",
             "target": "hdf5"
+          },
+          {
+            "source": "openssl",
+            "target": "hf-xet"
           },
           {
             "source": "openssl",
@@ -4923,6 +5231,10 @@
           {
             "source": "openssl",
             "target": "mamba"
+          },
+          {
+            "source": "openssl",
+            "target": "maturin"
           },
           {
             "source": "openssl",
@@ -4967,6 +5279,10 @@
           {
             "source": "openssl",
             "target": "py-rattler"
+          },
+          {
+            "source": "openssl",
+            "target": "py-rattler-build"
           },
           {
             "source": "openssl",
@@ -5055,6 +5371,10 @@
           {
             "source": "pandoc",
             "target": "gymnasium"
+          },
+          {
+            "source": "pandoc",
+            "target": "rerun-sdk"
           },
           {
             "source": "pandoc",
@@ -5158,6 +5478,10 @@
           },
           {
             "source": "pillow",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "pillow",
             "target": "scikit-image"
           },
           {
@@ -5194,6 +5518,10 @@
           },
           {
             "source": "pkg-config",
+            "target": "maturin"
+          },
+          {
+            "source": "pkg-config",
             "target": "pytorch-cpu"
           },
           {
@@ -5215,6 +5543,10 @@
           {
             "source": "playwright",
             "target": "gymnasium"
+          },
+          {
+            "source": "playwright",
+            "target": "rerun-sdk"
           },
           {
             "source": "playwright",
@@ -5311,6 +5643,10 @@
           {
             "source": "psutil",
             "target": "mypy"
+          },
+          {
+            "source": "psutil",
+            "target": "rerun-sdk"
           },
           {
             "source": "psutil",
@@ -5421,6 +5757,10 @@
             "target": "sdl2_ttf"
           },
           {
+            "source": "py-rattler-build",
+            "target": "conda-forge-ci-setup"
+          },
+          {
             "source": "py-rattler",
             "target": "conda"
           },
@@ -5431,6 +5771,10 @@
           {
             "source": "pyarrow",
             "target": "lancedb"
+          },
+          {
+            "source": "pyarrow",
+            "target": "rerun-sdk"
           },
           {
             "source": "pybase64",
@@ -5471,6 +5815,14 @@
           {
             "source": "pydantic-core",
             "target": "llama-cpp-python"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "openai-harmony"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "rerun-sdk"
           },
           {
             "source": "pydantic-core",
@@ -5566,6 +5918,10 @@
           },
           {
             "source": "python",
+            "target": "charset-normalizer"
+          },
+          {
+            "source": "python",
             "target": "clangdev"
           },
           {
@@ -5658,6 +6014,10 @@
           },
           {
             "source": "python",
+            "target": "hf-xet"
+          },
+          {
+            "source": "python",
             "target": "hidapi"
           },
           {
@@ -5675,6 +6035,10 @@
           {
             "source": "python",
             "target": "jiter"
+          },
+          {
+            "source": "python",
+            "target": "kernels"
           },
           {
             "source": "python",
@@ -5699,6 +6063,10 @@
           {
             "source": "python",
             "target": "libmad"
+          },
+          {
+            "source": "python",
+            "target": "libpython"
           },
           {
             "source": "python",
@@ -5730,6 +6098,10 @@
           },
           {
             "source": "python",
+            "target": "llguidance"
+          },
+          {
+            "source": "python",
             "target": "llvmdev"
           },
           {
@@ -5755,6 +6127,10 @@
           {
             "source": "python",
             "target": "matplotlib"
+          },
+          {
+            "source": "python",
+            "target": "maturin"
           },
           {
             "source": "python",
@@ -5810,6 +6186,10 @@
           },
           {
             "source": "python",
+            "target": "openai-harmony"
+          },
+          {
+            "source": "python",
             "target": "opencv"
           },
           {
@@ -5846,6 +6226,10 @@
           },
           {
             "source": "python",
+            "target": "polars"
+          },
+          {
+            "source": "python",
             "target": "postgresql"
           },
           {
@@ -5867,6 +6251,10 @@
           {
             "source": "python",
             "target": "py-rattler"
+          },
+          {
+            "source": "python",
+            "target": "py-rattler-build"
           },
           {
             "source": "python",
@@ -5959,6 +6347,10 @@
           {
             "source": "python",
             "target": "regex"
+          },
+          {
+            "source": "python",
+            "target": "rerun-sdk"
           },
           {
             "source": "python",
@@ -6086,6 +6478,10 @@
           },
           {
             "source": "python",
+            "target": "uv-build"
+          },
+          {
+            "source": "python",
             "target": "uvloop"
           },
           {
@@ -6115,6 +6511,10 @@
           {
             "source": "python",
             "target": "yarl"
+          },
+          {
+            "source": "python",
+            "target": "zenoh-python"
           },
           {
             "source": "python",
@@ -6158,6 +6558,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "kernels"
+          },
+          {
+            "source": "pyyaml",
             "target": "libcst"
           },
           {
@@ -6186,6 +6590,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "pyyaml",
             "target": "tokenizers"
           },
           {
@@ -6203,6 +6611,10 @@
           {
             "source": "pyzmq",
             "target": "placo"
+          },
+          {
+            "source": "pyzmq",
+            "target": "rerun-sdk"
           },
           {
             "source": "pyzmq",
@@ -6790,6 +7202,10 @@
           },
           {
             "source": "rpds-py",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "rpds-py",
             "target": "vllm"
           },
           {
@@ -6810,11 +7226,19 @@
           },
           {
             "source": "ruamel.yaml.clib",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "ruamel.yaml.clib",
             "target": "vllm"
           },
           {
             "source": "ruamel",
             "target": "gymnasium"
+          },
+          {
+            "source": "ruamel",
+            "target": "rerun-sdk"
           },
           {
             "source": "ruamel",
@@ -7082,6 +7506,10 @@
           },
           {
             "source": "systemd",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "systemd",
             "target": "sdl"
           },
           {
@@ -7198,6 +7626,10 @@
           },
           {
             "source": "tornado",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "tornado",
             "target": "vllm"
           },
           {
@@ -7207,6 +7639,10 @@
           {
             "source": "turbohtml",
             "target": "gymnasium"
+          },
+          {
+            "source": "turbohtml",
+            "target": "rerun-sdk"
           },
           {
             "source": "turbohtml",
@@ -7261,6 +7697,26 @@
             "target": "systemd"
           },
           {
+            "source": "uv-build",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "uv-build",
+            "target": "gymnasium"
+          },
+          {
+            "source": "uv-build",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "uv-build",
+            "target": "statsmodels"
+          },
+          {
+            "source": "uv-build",
+            "target": "vllm"
+          },
+          {
             "source": "uv",
             "target": "llama-cpp-python"
           },
@@ -7271,6 +7727,10 @@
           {
             "source": "uvloop",
             "target": "vllm"
+          },
+          {
+            "source": "uv",
+            "target": "rerun-sdk"
           },
           {
             "source": "uv",
@@ -7409,6 +7869,10 @@
             "target": "sdl"
           },
           {
+            "source": "wcwidth",
+            "target": "rerun-sdk"
+          },
+          {
             "source": "websockets",
             "target": "mujoco"
           },
@@ -7423,6 +7887,10 @@
           {
             "source": "winpthreads",
             "target": "fluidsynth"
+          },
+          {
+            "source": "winpthreads",
+            "target": "libpython"
           },
           {
             "source": "winpthreads",
@@ -7467,6 +7935,10 @@
           {
             "source": "wrapt",
             "target": "llama-cpp-python"
+          },
+          {
+            "source": "wrapt",
+            "target": "rerun-sdk"
           },
           {
             "source": "wrapt",
@@ -8501,6 +8973,10 @@
             "target": "aiohttp"
           },
           {
+            "source": "zenoh",
+            "target": "zenoh-python"
+          },
+          {
             "source": "zeromq",
             "target": "pyzmq"
           },
@@ -8683,6 +9159,10 @@
           {
             "source": "zlib",
             "target": "libprotobuf"
+          },
+          {
+            "source": "zlib",
+            "target": "libpython"
           },
           {
             "source": "zlib",
@@ -9436,6 +9916,12 @@
             }
           },
           {
+            "id": "charset-normalizer",
+            "payload": {
+              "__lazy_json__": "node_attrs/charset-normalizer.json"
+            }
+          },
+          {
             "id": "check",
             "payload": {
               "__lazy_json__": "node_attrs/check.json"
@@ -9916,6 +10402,12 @@
             }
           },
           {
+            "id": "hf-xet",
+            "payload": {
+              "__lazy_json__": "node_attrs/hf-xet.json"
+            }
+          },
+          {
             "id": "hicolor-icon-theme",
             "payload": {
               "__lazy_json__": "node_attrs/hicolor-icon-theme.json"
@@ -10390,6 +10882,12 @@
             }
           },
           {
+            "id": "libpython",
+            "payload": {
+              "__lazy_json__": "node_attrs/libpython.json"
+            }
+          },
+          {
             "id": "libqdldl",
             "payload": {
               "__lazy_json__": "node_attrs/libqdldl.json"
@@ -10600,6 +11098,12 @@
             }
           },
           {
+            "id": "llguidance",
+            "payload": {
+              "__lazy_json__": "node_attrs/llguidance.json"
+            }
+          },
+          {
             "id": "llvmdev",
             "payload": {
               "__lazy_json__": "node_attrs/llvmdev.json"
@@ -10669,6 +11173,12 @@
             "id": "matplotlib",
             "payload": {
               "__lazy_json__": "node_attrs/matplotlib.json"
+            }
+          },
+          {
+            "id": "maturin",
+            "payload": {
+              "__lazy_json__": "node_attrs/maturin.json"
             }
           },
           {
@@ -10918,6 +11428,12 @@
             }
           },
           {
+            "id": "openai-harmony",
+            "payload": {
+              "__lazy_json__": "node_attrs/openai-harmony.json"
+            }
+          },
+          {
             "id": "openblas",
             "payload": {
               "__lazy_json__": "node_attrs/openblas.json"
@@ -11146,6 +11662,12 @@
             }
           },
           {
+            "id": "polars",
+            "payload": {
+              "__lazy_json__": "node_attrs/polars.json"
+            }
+          },
+          {
             "id": "popt",
             "payload": {
               "__lazy_json__": "node_attrs/popt.json"
@@ -11221,6 +11743,12 @@
             "id": "py-rattler",
             "payload": {
               "__lazy_json__": "node_attrs/py-rattler.json"
+            }
+          },
+          {
+            "id": "py-rattler-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/py-rattler-build.json"
             }
           },
           {
@@ -11668,6 +12196,12 @@
             }
           },
           {
+            "id": "rerun-sdk",
+            "payload": {
+              "__lazy_json__": "node_attrs/rerun-sdk.json"
+            }
+          },
+          {
             "id": "rhash",
             "payload": {
               "__lazy_json__": "node_attrs/rhash.json"
@@ -12112,6 +12646,12 @@
             }
           },
           {
+            "id": "uv-build",
+            "payload": {
+              "__lazy_json__": "node_attrs/uv-build.json"
+            }
+          },
+          {
             "id": "uvloop",
             "payload": {
               "__lazy_json__": "node_attrs/uvloop.json"
@@ -12436,6 +12976,12 @@
             }
           },
           {
+            "id": "zenoh",
+            "payload": {
+              "__lazy_json__": "node_attrs/zenoh.json"
+            }
+          },
+          {
             "id": "zeromq",
             "payload": {
               "__lazy_json__": "node_attrs/zeromq.json"
@@ -12463,6 +13009,18 @@
             "id": "zstd",
             "payload": {
               "__lazy_json__": "node_attrs/zstd.json"
+            }
+          },
+          {
+            "id": "zenoh-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/zenoh-python.json"
+            }
+          },
+          {
+            "id": "kernels",
+            "payload": {
+              "__lazy_json__": "node_attrs/kernels.json"
             }
           },
           {
@@ -12735,6 +13293,7 @@
         "xz",
         "yaml",
         "yaml-cpp",
+        "zenoh",
         "zlib"
       ]
     },
