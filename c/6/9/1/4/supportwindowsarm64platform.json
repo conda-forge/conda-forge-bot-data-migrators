@@ -47,6 +47,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "deptry",
+            "payload": {
+              "__lazy_json__": "node_attrs/deptry.json"
+            }
+          },
+          {
             "id": "metis",
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
@@ -2818,10 +2824,6 @@
           },
           {
             "source": "clang-compiler-activation",
-            "target": "mypy"
-          },
-          {
-            "source": "clang-compiler-activation",
             "target": "ncurses"
           },
           {
@@ -3075,10 +3077,6 @@
           {
             "source": "clangdev",
             "target": "mvapich"
-          },
-          {
-            "source": "clangdev",
-            "target": "mypy"
           },
           {
             "source": "clangdev",
@@ -4943,10 +4941,6 @@
           {
             "source": "ctng-compilers",
             "target": "mvapich"
-          },
-          {
-            "source": "ctng-compilers",
-            "target": "mypy"
           },
           {
             "source": "ctng-compilers",
@@ -18486,10 +18480,6 @@
           },
           {
             "source": "rsync",
-            "target": "mypy"
-          },
-          {
-            "source": "rsync",
             "target": "nh3"
           },
           {
@@ -18879,10 +18869,6 @@
           {
             "source": "sed",
             "target": "multidict"
-          },
-          {
-            "source": "sed",
-            "target": "mypy"
           },
           {
             "source": "sed",
