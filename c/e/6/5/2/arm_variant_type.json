@@ -182,6 +182,12 @@
             }
           },
           {
+            "id": "openimagedenoise",
+            "payload": {
+              "__lazy_json__": "node_attrs/openimagedenoise.json"
+            }
+          },
+          {
             "id": "pbcuda",
             "payload": {
               "__lazy_json__": "node_attrs/pbcuda.json"
@@ -1715,6 +1721,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "openimagedenoise",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "openmm-dlext",
             "target": "conda-forge-pinning"
           },
@@ -2949,6 +2959,12 @@
             "id": "ollama",
             "payload": {
               "__lazy_json__": "node_attrs/ollama.json"
+            }
+          },
+          {
+            "id": "openimagedenoise",
+            "payload": {
+              "__lazy_json__": "node_attrs/openimagedenoise.json"
             }
           },
           {
