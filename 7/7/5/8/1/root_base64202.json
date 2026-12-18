@@ -55,6 +55,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "acts",
+            "payload": {
+              "__lazy_json__": "node_attrs/acts.json"
+            }
+          },
+          {
             "id": "bayesian-analysis-toolkit",
             "payload": {
               "__lazy_json__": "node_attrs/bayesian-analysis-toolkit.json"
@@ -250,6 +256,10 @@
         },
         "links": [
           {
+            "source": "acts",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "bayesian-analysis-toolkit",
             "target": "conda-forge-pinning"
           },
@@ -416,6 +426,12 @@
         ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "acts",
+            "payload": {
+              "__lazy_json__": "node_attrs/acts.json"
+            }
+          },
           {
             "id": "bayesian-analysis-toolkit",
             "payload": {
