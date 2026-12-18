@@ -5370,6 +5370,10 @@
           },
           {
             "source": "cuda-nvcc-impl",
+            "target": "cupy"
+          },
+          {
+            "source": "cuda-nvcc-impl",
             "target": "libcublas"
           },
           {
@@ -5639,10 +5643,6 @@
           {
             "source": "curl",
             "target": "tiledb"
-          },
-          {
-            "source": "cutensor",
-            "target": "cupy"
           },
           {
             "source": "cutensor",
@@ -12707,10 +12707,6 @@
           {
             "source": "nccl4py",
             "target": "nvmath"
-          },
-          {
-            "source": "nccl",
-            "target": "cupy"
           },
           {
             "source": "nccl",
