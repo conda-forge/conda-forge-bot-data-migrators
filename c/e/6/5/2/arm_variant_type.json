@@ -182,12 +182,6 @@
             }
           },
           {
-            "id": "openimagedenoise",
-            "payload": {
-              "__lazy_json__": "node_attrs/openimagedenoise.json"
-            }
-          },
-          {
             "id": "pbcuda",
             "payload": {
               "__lazy_json__": "node_attrs/pbcuda.json"
@@ -687,6 +681,10 @@
           {
             "source": "cccl",
             "target": "ollama"
+          },
+          {
+            "source": "cccl",
+            "target": "openimagedenoise"
           },
           {
             "source": "cccl",
