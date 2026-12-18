@@ -111,10 +111,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "evtgen",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "mg5amcnlo-pythia8-interface",
             "target": "conda-forge-pinning"
           },
@@ -139,12 +135,6 @@
             "id": "delphes",
             "payload": {
               "__lazy_json__": "node_attrs/delphes.json"
-            }
-          },
-          {
-            "id": "evtgen",
-            "payload": {
-              "__lazy_json__": "node_attrs/evtgen.json"
             }
           },
           {
@@ -259,7 +249,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
