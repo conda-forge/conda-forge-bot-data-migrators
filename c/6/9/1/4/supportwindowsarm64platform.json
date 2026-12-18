@@ -47,6 +47,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "libcusolvermp",
+            "payload": {
+              "__lazy_json__": "node_attrs/libcusolvermp.json"
+            }
+          },
+          {
             "id": "metis",
             "payload": {
               "__lazy_json__": "node_attrs/metis.json"
@@ -1815,6 +1821,10 @@
           {
             "source": "brotli",
             "target": "fonttools"
+          },
+          {
+            "source": "brotli",
+            "target": "freetype"
           },
           {
             "source": "brotli",
