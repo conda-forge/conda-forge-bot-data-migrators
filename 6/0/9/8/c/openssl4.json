@@ -2273,6 +2273,10 @@
           },
           {
             "source": "krb5",
+            "target": "openconnect"
+          },
+          {
+            "source": "krb5",
             "target": "openldap"
           },
           {
@@ -2378,6 +2382,10 @@
           {
             "source": "libcups",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libcups",
+            "target": "openconnect"
           },
           {
             "source": "libcups",
@@ -2984,6 +2992,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "openconnect",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "openinterpreter",
             "target": "conda-forge-pinning"
           },
@@ -3574,6 +3586,10 @@
           {
             "source": "python",
             "target": "open62541"
+          },
+          {
+            "source": "python",
+            "target": "openconnect"
           },
           {
             "source": "python",
@@ -4245,6 +4261,10 @@
           },
           {
             "source": "rsync",
+            "target": "openconnect"
+          },
+          {
+            "source": "rsync",
             "target": "openvscode-server"
           },
           {
@@ -4782,6 +4802,10 @@
           {
             "source": "sigtool",
             "target": "open62541"
+          },
+          {
+            "source": "sigtool",
+            "target": "openconnect"
           },
           {
             "source": "sigtool",
@@ -6550,6 +6574,12 @@
             "id": "open62541",
             "payload": {
               "__lazy_json__": "node_attrs/open62541.json"
+            }
+          },
+          {
+            "id": "openconnect",
+            "payload": {
+              "__lazy_json__": "node_attrs/openconnect.json"
             }
           },
           {
