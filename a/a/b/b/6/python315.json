@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "polars-readstat",
+            "payload": {
+              "__lazy_json__": "node_attrs/polars-readstat.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -46915,6 +46922,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "polars-readstat",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "polars-st",
             "target": "conda-forge-pinning"
           },
@@ -77709,6 +77720,10 @@
           {
             "source": "tbb",
             "target": "polars-pairing"
+          },
+          {
+            "source": "tbb",
+            "target": "polars-readstat"
           },
           {
             "source": "tbb",
@@ -109633,6 +109648,12 @@
             "id": "ultrafast-pycocotools",
             "payload": {
               "__lazy_json__": "node_attrs/ultrafast-pycocotools.json"
+            }
+          },
+          {
+            "id": "polars-readstat",
+            "payload": {
+              "__lazy_json__": "node_attrs/polars-readstat.json"
             }
           }
         ]
