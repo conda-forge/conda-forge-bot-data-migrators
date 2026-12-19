@@ -58,6 +58,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "pylsqpack",
+            "payload": {
+              "__lazy_json__": "node_attrs/pylsqpack.json"
+            }
+          },
+          {
             "id": "polars-readstat",
             "payload": {
               "__lazy_json__": "node_attrs/polars-readstat.json"
@@ -3999,6 +4005,10 @@
           },
           {
             "source": "backports.zstd",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "backports.zstd",
             "target": "pymatgen"
           },
           {
@@ -7919,6 +7929,10 @@
           },
           {
             "source": "brotli",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "brotli",
             "target": "pymatgen"
           },
           {
@@ -11724,6 +11738,10 @@
           {
             "source": "coverage",
             "target": "pylink-square"
+          },
+          {
+            "source": "coverage",
+            "target": "pylsqpack"
           },
           {
             "source": "coverage",
@@ -33179,6 +33197,10 @@
           },
           {
             "source": "mypy",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "mypy",
             "target": "pyodesys"
           },
           {
@@ -48983,6 +49005,10 @@
           },
           {
             "source": "psutil",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "psutil",
             "target": "pymatnest"
           },
           {
@@ -52556,6 +52582,22 @@
           {
             "source": "pylink-square",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pylsqpack",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pylsqpack",
+            "target": "csxtools"
+          },
+          {
+            "source": "pylsqpack",
+            "target": "hklpy"
+          },
+          {
+            "source": "pylsqpack",
+            "target": "nomad-camels"
           },
           {
             "source": "pylyzer",
@@ -59548,6 +59590,10 @@
           {
             "source": "pyyaml",
             "target": "pylandstats"
+          },
+          {
+            "source": "pyyaml",
+            "target": "pylsqpack"
           },
           {
             "source": "pyyaml",
@@ -78939,6 +78985,10 @@
           },
           {
             "source": "tbb",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "tbb",
             "target": "pylyzer"
           },
           {
@@ -85903,6 +85953,10 @@
           },
           {
             "source": "ujson",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "ujson",
             "target": "pyodesys"
           },
           {
@@ -88044,6 +88098,10 @@
           {
             "source": "wcwidth",
             "target": "pykrige"
+          },
+          {
+            "source": "wcwidth",
+            "target": "pylsqpack"
           },
           {
             "source": "wcwidth",
@@ -102746,6 +102804,12 @@
             "id": "pylink-square",
             "payload": {
               "__lazy_json__": "node_attrs/pylink-square.json"
+            }
+          },
+          {
+            "id": "pylsqpack",
+            "payload": {
+              "__lazy_json__": "node_attrs/pylsqpack.json"
             }
           },
           {
