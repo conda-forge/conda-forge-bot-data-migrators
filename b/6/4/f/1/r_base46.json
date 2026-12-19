@@ -272,6 +272,18 @@
             }
           },
           {
+            "id": "r-bigalgebra",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bigalgebra.json"
+            }
+          },
+          {
+            "id": "r-biganalytics",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-biganalytics.json"
+            }
+          },
+          {
             "id": "r-bigparallelr",
             "payload": {
               "__lazy_json__": "node_attrs/r-bigparallelr.json"
@@ -281,6 +293,12 @@
             "id": "r-bigrquery",
             "payload": {
               "__lazy_json__": "node_attrs/r-bigrquery.json"
+            }
+          },
+          {
+            "id": "r-bigstep",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bigstep.json"
             }
           },
           {
@@ -605,12 +623,6 @@
             "id": "r-cpprouting",
             "payload": {
               "__lazy_json__": "node_attrs/r-cpprouting.json"
-            }
-          },
-          {
-            "id": "r-crew.cluster",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-crew.cluster.json"
             }
           },
           {
@@ -1118,6 +1130,12 @@
             }
           },
           {
+            "id": "r-fastglm",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fastglm.json"
+            }
+          },
+          {
             "id": "r-fastqcr",
             "payload": {
               "__lazy_json__": "node_attrs/r-fastqcr.json"
@@ -1400,12 +1418,6 @@
             }
           },
           {
-            "id": "r-gglogo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-gglogo.json"
-            }
-          },
-          {
             "id": "r-ggm",
             "payload": {
               "__lazy_json__": "node_attrs/r-ggm.json"
@@ -1607,12 +1619,6 @@
             "id": "r-grimport",
             "payload": {
               "__lazy_json__": "node_attrs/r-grimport.json"
-            }
-          },
-          {
-            "id": "r-grobblr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-grobblr.json"
             }
           },
           {
@@ -2051,6 +2057,12 @@
             "id": "r-matchingr",
             "payload": {
               "__lazy_json__": "node_attrs/r-matchingr.json"
+            }
+          },
+          {
+            "id": "r-mbest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mbest.json"
             }
           },
           {
@@ -2540,12 +2552,6 @@
             }
           },
           {
-            "id": "r-penalized",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-penalized.json"
-            }
-          },
-          {
             "id": "r-pgenlibr",
             "payload": {
               "__lazy_json__": "node_attrs/r-pgenlibr.json"
@@ -3020,6 +3026,12 @@
             }
           },
           {
+            "id": "r-rmvp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmvp.json"
+            }
+          },
+          {
             "id": "r-rnaturalearth",
             "payload": {
               "__lazy_json__": "node_attrs/r-rnaturalearth.json"
@@ -3143,6 +3155,12 @@
             "id": "r-rtriangle",
             "payload": {
               "__lazy_json__": "node_attrs/r-rtriangle.json"
+            }
+          },
+          {
+            "id": "r-s2dv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-s2dv.json"
             }
           },
           {
@@ -3335,6 +3353,12 @@
             "id": "r-slickr",
             "payload": {
               "__lazy_json__": "node_attrs/r-slickr.json"
+            }
+          },
+          {
+            "id": "r-slope",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-slope.json"
             }
           },
           {
@@ -3629,6 +3653,12 @@
             "id": "r-trackdown",
             "payload": {
               "__lazy_json__": "node_attrs/r-trackdown.json"
+            }
+          },
+          {
+            "id": "r-treeman",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-treeman.json"
             }
           },
           {
@@ -15470,6 +15500,10 @@
           },
           {
             "source": "r-dbi",
+            "target": "r-dataretrieval"
+          },
+          {
+            "source": "r-dbi",
             "target": "r-dbitest"
           },
           {
@@ -18074,6 +18108,10 @@
           },
           {
             "source": "r-dplyr",
+            "target": "r-dataretrieval"
+          },
+          {
+            "source": "r-dplyr",
             "target": "r-dbplot"
           },
           {
@@ -19947,6 +19985,10 @@
           {
             "source": "r-duckdbfs",
             "target": "r-neonutilities"
+          },
+          {
+            "source": "r-duckdb",
+            "target": "r-dataretrieval"
           },
           {
             "source": "r-duckdb",
@@ -66779,6 +66821,10 @@
           {
             "source": "r-rlang",
             "target": "r-datamods"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-dataretrieval"
           },
           {
             "source": "r-rlang",
