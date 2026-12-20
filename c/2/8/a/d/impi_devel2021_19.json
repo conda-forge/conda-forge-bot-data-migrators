@@ -141,6 +141,10 @@
           },
           {
             "source": "hdf5",
+            "target": "petsc"
+          },
+          {
+            "source": "hdf5",
             "target": "smspp-project"
           },
           {
@@ -180,6 +184,18 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "petsc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "petsc",
+            "target": "fenics-dolfinx"
+          },
+          {
+            "source": "petsc",
+            "target": "scifem"
+          },
+          {
             "source": "pti-gpu-unitrace",
             "target": "conda-forge-pinning"
           },
@@ -198,6 +214,10 @@
           {
             "source": "scotch",
             "target": "fenics-dolfinx"
+          },
+          {
+            "source": "scotch",
+            "target": "petsc"
           },
           {
             "source": "smspp-project",
@@ -260,6 +280,12 @@
             "id": "ospray",
             "payload": {
               "__lazy_json__": "node_attrs/ospray.json"
+            }
+          },
+          {
+            "id": "petsc",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc.json"
             }
           },
           {
