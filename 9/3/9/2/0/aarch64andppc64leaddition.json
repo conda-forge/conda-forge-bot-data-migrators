@@ -22898,10 +22898,6 @@
             "target": "buildah"
           },
           {
-            "source": "cni",
-            "target": "cni-plugins"
-          },
-          {
             "source": "coal",
             "target": "pinocchio"
           },
@@ -40328,10 +40324,6 @@
           {
             "source": "jonquil",
             "target": "mctc-lib"
-          },
-          {
-            "source": "jq",
-            "target": "cni"
           },
           {
             "source": "jq",
@@ -70043,10 +70035,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "htop"
-          },
-          {
-            "source": "pkg-config",
             "target": "human-dynamics-estimation"
           },
           {
@@ -70280,10 +70268,6 @@
           {
             "source": "pkg-config",
             "target": "libevent"
-          },
-          {
-            "source": "pkg-config",
-            "target": "libfido2"
           },
           {
             "source": "pkg-config",
@@ -71927,6 +71911,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "htop"
+          },
+          {
+            "source": "pkgconf",
             "target": "imagecodecs"
           },
           {
@@ -71972,6 +71960,10 @@
           {
             "source": "pkgconf",
             "target": "libfabric"
+          },
+          {
+            "source": "pkgconf",
+            "target": "libfido2"
           },
           {
             "source": "pkgconf",
@@ -107575,10 +107567,6 @@
           },
           {
             "source": "xorg-libxfixes",
-            "target": "gl2ps"
-          },
-          {
-            "source": "xorg-libxfixes",
             "target": "gmsh"
           },
           {
@@ -113640,12 +113628,6 @@
             "id": "cms-combine",
             "payload": {
               "__lazy_json__": "node_attrs/cms-combine.json"
-            }
-          },
-          {
-            "id": "cni",
-            "payload": {
-              "__lazy_json__": "node_attrs/cni.json"
             }
           },
           {
