@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "cni-plugins",
+            "payload": {
+              "__lazy_json__": "node_attrs/cni-plugins.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -129,6 +136,10 @@
           },
           {
             "source": "cistern",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cni-plugins",
             "target": "conda-forge-pinning"
           },
           {
@@ -700,6 +711,12 @@
             "id": "cistern",
             "payload": {
               "__lazy_json__": "node_attrs/cistern.json"
+            }
+          },
+          {
+            "id": "cni-plugins",
+            "payload": {
+              "__lazy_json__": "node_attrs/cni-plugins.json"
             }
           },
           {
