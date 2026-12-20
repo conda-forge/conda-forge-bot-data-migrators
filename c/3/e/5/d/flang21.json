@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "petsc",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -481,6 +488,10 @@
           },
           {
             "source": "blas",
+            "target": "petsc"
+          },
+          {
+            "source": "blas",
             "target": "pfapack"
           },
           {
@@ -761,6 +772,10 @@
           },
           {
             "source": "fftw",
+            "target": "petsc"
+          },
+          {
+            "source": "fftw",
             "target": "pyshtools"
           },
           {
@@ -874,6 +889,10 @@
           {
             "source": "hdf5",
             "target": "perseo_perturbations"
+          },
+          {
+            "source": "hdf5",
+            "target": "petsc"
           },
           {
             "source": "hdf5",
@@ -1086,6 +1105,10 @@
           {
             "source": "mumps",
             "target": "opensees"
+          },
+          {
+            "source": "mumps",
+            "target": "petsc"
           },
           {
             "source": "mumps",
@@ -1464,6 +1487,18 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "petsc",
+            "target": "code-aster"
+          },
+          {
+            "source": "petsc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "petsc",
+            "target": "damask"
+          },
+          {
             "source": "pfapack",
             "target": "conda-forge-pinning"
           },
@@ -1722,6 +1757,10 @@
           {
             "source": "scotch",
             "target": "opensees"
+          },
+          {
+            "source": "scotch",
+            "target": "petsc"
           },
           {
             "source": "simple-dftd3",
@@ -2434,6 +2473,12 @@
             "id": "pdfo",
             "payload": {
               "__lazy_json__": "node_attrs/pdfo.json"
+            }
+          },
+          {
+            "id": "petsc",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc.json"
             }
           },
           {
