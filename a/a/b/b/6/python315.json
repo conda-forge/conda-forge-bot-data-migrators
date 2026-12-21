@@ -58,6 +58,24 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "pycaw",
+            "payload": {
+              "__lazy_json__": "node_attrs/pycaw.json"
+            }
+          },
+          {
+            "id": "pyeviews",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyeviews.json"
+            }
+          },
+          {
+            "id": "pywinauto",
+            "payload": {
+              "__lazy_json__": "node_attrs/pywinauto.json"
+            }
+          },
+          {
             "id": "tree-sitter-python",
             "payload": {
               "__lazy_json__": "node_attrs/tree-sitter-python.json"
@@ -11036,26 +11054,6 @@
           {
             "source": "compyle",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "comtypes",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "comtypes",
-            "target": "dragonfly2"
-          },
-          {
-            "source": "comtypes",
-            "target": "pycaw"
-          },
-          {
-            "source": "comtypes",
-            "target": "pyeviews"
-          },
-          {
-            "source": "comtypes",
-            "target": "pywinauto"
           },
           {
             "source": "concurrentloghandler",
@@ -72007,10 +72005,6 @@
           },
           {
             "source": "tbb",
-            "target": "comtypes"
-          },
-          {
-            "source": "tbb",
             "target": "concurrentloghandler"
           },
           {
@@ -92626,12 +92620,6 @@
             "id": "compyle",
             "payload": {
               "__lazy_json__": "node_attrs/compyle.json"
-            }
-          },
-          {
-            "id": "comtypes",
-            "payload": {
-              "__lazy_json__": "node_attrs/comtypes.json"
             }
           },
           {
