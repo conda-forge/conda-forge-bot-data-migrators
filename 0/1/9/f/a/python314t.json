@@ -64,6 +64,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/createrepo_c.json"
             }
+          },
+          {
+            "id": "pybox2d",
+            "payload": {
+              "__lazy_json__": "node_attrs/pybox2d.json"
+            }
           }
         ]
       }
@@ -4038,6 +4044,10 @@
           },
           {
             "source": "gobject-introspection",
+            "target": "libmodulemd"
+          },
+          {
+            "source": "gobject-introspection",
             "target": "pygobject"
           },
           {
@@ -5063,6 +5073,14 @@
           {
             "source": "libcst",
             "target": "pyarrow"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "createrepo_c"
           },
           {
             "source": "libnvshmem",
@@ -9138,7 +9156,7 @@
           },
           {
             "source": "pygobject",
-            "target": "createrepo_c"
+            "target": "libmodulemd"
           },
           {
             "source": "pygobject",
@@ -10663,6 +10681,10 @@
           {
             "source": "rpm-tools",
             "target": "createrepo_c"
+          },
+          {
+            "source": "rpm-tools",
+            "target": "libmodulemd"
           },
           {
             "source": "rpy2",
@@ -12495,6 +12517,10 @@
           {
             "source": "tbb",
             "target": "libcst"
+          },
+          {
+            "source": "tbb",
+            "target": "libmodulemd"
           },
           {
             "source": "tbb",
@@ -16927,6 +16953,12 @@
             "id": "libcst",
             "payload": {
               "__lazy_json__": "node_attrs/libcst.json"
+            }
+          },
+          {
+            "id": "libmodulemd",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmodulemd.json"
             }
           },
           {
