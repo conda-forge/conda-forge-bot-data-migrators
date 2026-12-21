@@ -58,7 +58,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "createrepo_c",
+            "payload": {
+              "__lazy_json__": "node_attrs/createrepo_c.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -7036,6 +7043,10 @@
           {
             "source": "numpy",
             "target": "ojph"
+          },
+          {
+            "source": "numpy",
+            "target": "onnx"
           },
           {
             "source": "numpy",
