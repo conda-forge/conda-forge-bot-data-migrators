@@ -47,15 +47,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "knem-headers",
+            "id": "hclfmt",
             "payload": {
-              "__lazy_json__": "node_attrs/knem-headers.json"
+              "__lazy_json__": "node_attrs/hclfmt.json"
             }
           },
           {
-            "id": "metis",
+            "id": "knem-headers",
             "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
+              "__lazy_json__": "node_attrs/knem-headers.json"
             }
           },
           {
@@ -3974,10 +3974,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "micromamba"
           },
           {
@@ -7511,6 +7507,10 @@
           {
             "source": "go-licenses",
             "target": "granted"
+          },
+          {
+            "source": "go-licenses",
+            "target": "hclfmt"
           },
           {
             "source": "go-licenses",
@@ -11342,10 +11342,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "mpc"
           },
           {
@@ -12223,10 +12219,6 @@
           {
             "source": "menuinst",
             "target": "conda-standalone"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
           },
           {
             "source": "micromamba",
@@ -24656,6 +24648,12 @@
             }
           },
           {
+            "id": "hclfmt",
+            "payload": {
+              "__lazy_json__": "node_attrs/hclfmt.json"
+            }
+          },
+          {
             "id": "hdf4",
             "payload": {
               "__lazy_json__": "node_attrs/hdf4.json"
@@ -25613,12 +25611,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
