@@ -7635,10 +7635,6 @@
           },
           {
             "source": "bash",
-            "target": "mysql-connector-c"
-          },
-          {
-            "source": "bash",
             "target": "mysql-connector-cpp"
           },
           {
@@ -21492,10 +21488,6 @@
           {
             "source": "cmake",
             "target": "mysql"
-          },
-          {
-            "source": "cmake",
-            "target": "mysql-connector-c"
           },
           {
             "source": "cmake",
@@ -49243,10 +49235,6 @@
           },
           {
             "source": "libtool",
-            "target": "mysql-connector-c"
-          },
-          {
-            "source": "libtool",
             "target": "mysql-connector-cpp"
           },
           {
@@ -59982,14 +59970,6 @@
             "target": "z5py"
           },
           {
-            "source": "mysql-connector-c",
-            "target": "r-rmariadb"
-          },
-          {
-            "source": "mysql-connector-c",
-            "target": "r-rmysql"
-          },
-          {
             "source": "mysqlclient",
             "target": "allennlp"
           },
@@ -60008,6 +59988,14 @@
           {
             "source": "mysql",
             "target": "mysqlclient"
+          },
+          {
+            "source": "mysql",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "mysql",
+            "target": "r-rmysql"
           },
           {
             "source": "mysql",
@@ -66991,10 +66979,6 @@
           },
           {
             "source": "openssl",
-            "target": "mysql-connector-c"
-          },
-          {
-            "source": "openssl",
             "target": "mysql-connector-cpp"
           },
           {
@@ -71123,19 +71107,11 @@
           },
           {
             "source": "pkg-config",
-            "target": "r-rmariadb"
-          },
-          {
-            "source": "pkg-config",
             "target": "r-rmixmod"
           },
           {
             "source": "pkg-config",
             "target": "r-rmpfr"
-          },
-          {
-            "source": "pkg-config",
-            "target": "r-rmysql"
           },
           {
             "source": "pkg-config",
@@ -72272,6 +72248,14 @@
           {
             "source": "pkgconf",
             "target": "r-base"
+          },
+          {
+            "source": "pkgconf",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "pkgconf",
+            "target": "r-rmysql"
           },
           {
             "source": "pkgconf",
@@ -111183,6 +111167,14 @@
           },
           {
             "source": "zlib",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "zlib",
+            "target": "r-rmysql"
+          },
+          {
+            "source": "zlib",
             "target": "r-robusthd"
           },
           {
@@ -112280,6 +112272,14 @@
           {
             "source": "zstd",
             "target": "r-qs"
+          },
+          {
+            "source": "zstd",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "zstd",
+            "target": "r-rmysql"
           },
           {
             "source": "zstd",
@@ -119128,12 +119128,6 @@
             "id": "mysql",
             "payload": {
               "__lazy_json__": "node_attrs/mysql.json"
-            }
-          },
-          {
-            "id": "mysql-connector-c",
-            "payload": {
-              "__lazy_json__": "node_attrs/mysql-connector-c.json"
             }
           },
           {
