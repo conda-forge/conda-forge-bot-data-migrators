@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "petsc4py",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc4py.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -1297,6 +1304,10 @@
           },
           {
             "source": "numpy",
+            "target": "petsc4py"
+          },
+          {
+            "source": "numpy",
             "target": "pfapack"
           },
           {
@@ -1484,6 +1495,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "petsc4py",
+            "target": "code-aster"
+          },
+          {
+            "source": "petsc4py",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "petsc",
             "target": "code-aster"
           },
@@ -1494,6 +1513,10 @@
           {
             "source": "petsc",
             "target": "damask"
+          },
+          {
+            "source": "petsc",
+            "target": "petsc4py"
           },
           {
             "source": "pfapack",
@@ -2476,6 +2499,12 @@
             "id": "petsc",
             "payload": {
               "__lazy_json__": "node_attrs/petsc.json"
+            }
+          },
+          {
+            "id": "petsc4py",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc4py.json"
             }
           },
           {
