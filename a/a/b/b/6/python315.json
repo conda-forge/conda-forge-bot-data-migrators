@@ -9681,6 +9681,10 @@
           },
           {
             "source": "cffi",
+            "target": "httpx2-negotiate-sspi"
+          },
+          {
+            "source": "cffi",
             "target": "impactx"
           },
           {
@@ -22834,6 +22838,10 @@
           {
             "source": "httptools",
             "target": "vllm"
+          },
+          {
+            "source": "httpx2-negotiate-sspi",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "huira",
@@ -52473,6 +52481,10 @@
           },
           {
             "source": "pykrb5",
+            "target": "httpx2-negotiate-sspi"
+          },
+          {
+            "source": "pykrb5",
             "target": "rubinenv"
           },
           {
@@ -54873,6 +54885,10 @@
           },
           {
             "source": "pyspnego",
+            "target": "httpx2-negotiate-sspi"
+          },
+          {
+            "source": "pyspnego",
             "target": "px-proxy"
           },
           {
@@ -55458,6 +55474,10 @@
           {
             "source": "python-gssapi",
             "target": "gwtc_analysis"
+          },
+          {
+            "source": "python-gssapi",
+            "target": "httpx2-negotiate-sspi"
           },
           {
             "source": "python-gssapi",
@@ -69853,6 +69873,10 @@
           },
           {
             "source": "sspilib",
+            "target": "httpx2-negotiate-sspi"
+          },
+          {
+            "source": "sspilib",
             "target": "pyspnego"
           },
           {
@@ -74770,6 +74794,10 @@
           {
             "source": "tbb",
             "target": "httptools"
+          },
+          {
+            "source": "tbb",
+            "target": "httpx2-negotiate-sspi"
           },
           {
             "source": "tbb",
@@ -109700,6 +109728,12 @@
             "id": "polars-readstat",
             "payload": {
               "__lazy_json__": "node_attrs/polars-readstat.json"
+            }
+          },
+          {
+            "id": "httpx2-negotiate-sspi",
+            "payload": {
+              "__lazy_json__": "node_attrs/httpx2-negotiate-sspi.json"
             }
           }
         ]
