@@ -60,15 +60,21 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "audioop-lts",
+            "payload": {
+              "__lazy_json__": "node_attrs/audioop-lts.json"
+            }
+          },
+          {
             "id": "complexipy",
             "payload": {
               "__lazy_json__": "node_attrs/complexipy.json"
             }
           },
           {
-            "id": "createrepo_c",
+            "id": "libmodulemd",
             "payload": {
-              "__lazy_json__": "node_attrs/createrepo_c.json"
+              "__lazy_json__": "node_attrs/libmodulemd.json"
             }
           },
           {
@@ -4140,6 +4146,10 @@
           },
           {
             "source": "gobject-introspection",
+            "target": "libmodulemd"
+          },
+          {
+            "source": "gobject-introspection",
             "target": "pygobject"
           },
           {
@@ -4877,6 +4887,14 @@
           {
             "source": "libcst",
             "target": "pyarrow"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "createrepo_c"
           },
           {
             "source": "libnvshmem",
@@ -8604,7 +8622,7 @@
           },
           {
             "source": "pygobject",
-            "target": "createrepo_c"
+            "target": "libmodulemd"
           },
           {
             "source": "pygobject",
@@ -10415,6 +10433,10 @@
             "target": "createrepo_c"
           },
           {
+            "source": "rpm-tools",
+            "target": "libmodulemd"
+          },
+          {
             "source": "rpy2",
             "target": "conda-forge-pinning"
           },
@@ -11869,6 +11891,10 @@
           {
             "source": "tbb",
             "target": "libcst"
+          },
+          {
+            "source": "tbb",
+            "target": "libmodulemd"
           },
           {
             "source": "tbb",
@@ -16101,6 +16127,12 @@
             "id": "libcst",
             "payload": {
               "__lazy_json__": "node_attrs/libcst.json"
+            }
+          },
+          {
+            "id": "libmodulemd",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmodulemd.json"
             }
           },
           {
