@@ -54,7 +54,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-rmariadb",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmariadb.json"
+            }
+          },
+          {
+            "id": "r-rmysql",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmysql.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -193,6 +206,10 @@
           {
             "source": "backports.zstd",
             "target": "rpm-tools"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "smspp-project"
           },
           {
             "source": "backports.zstd",
@@ -681,6 +698,14 @@
           {
             "source": "clangdev",
             "target": "r-qs2"
+          },
+          {
+            "source": "clangdev",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "clangdev",
+            "target": "r-rmysql"
           },
           {
             "source": "clangdev",
@@ -1185,6 +1210,14 @@
           {
             "source": "mysql",
             "target": "mysql-connector-cpp"
+          },
+          {
+            "source": "mysql",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "mysql",
+            "target": "r-rmysql"
           },
           {
             "source": "mysql",
@@ -1696,6 +1729,14 @@
           },
           {
             "source": "python",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "python",
+            "target": "r-rmysql"
+          },
+          {
+            "source": "python",
             "target": "r-seqminer"
           },
           {
@@ -1820,6 +1861,14 @@
           },
           {
             "source": "r-qs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rmariadb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rmysql",
             "target": "conda-forge-pinning"
           },
           {
@@ -2088,6 +2137,14 @@
           },
           {
             "source": "rsync",
+            "target": "r-rmariadb"
+          },
+          {
+            "source": "rsync",
+            "target": "r-rmysql"
+          },
+          {
+            "source": "rsync",
             "target": "r-seqminer"
           },
           {
@@ -2097,6 +2154,10 @@
           {
             "source": "rsync",
             "target": "rpm-tools"
+          },
+          {
+            "source": "rsync",
+            "target": "smspp-project"
           },
           {
             "source": "rsync",
@@ -2915,6 +2976,18 @@
             "id": "r-qs2",
             "payload": {
               "__lazy_json__": "node_attrs/r-qs2.json"
+            }
+          },
+          {
+            "id": "r-rmariadb",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmariadb.json"
+            }
+          },
+          {
+            "id": "r-rmysql",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmysql.json"
             }
           },
           {
