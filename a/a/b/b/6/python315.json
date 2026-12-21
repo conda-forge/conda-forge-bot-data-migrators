@@ -58,6 +58,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "cython-blis",
+            "payload": {
+              "__lazy_json__": "node_attrs/cython-blis.json"
+            }
+          },
+          {
             "id": "gfnff",
             "payload": {
               "__lazy_json__": "node_attrs/gfnff.json"
@@ -67,6 +73,18 @@
             "id": "ocp",
             "payload": {
               "__lazy_json__": "node_attrs/ocp.json"
+            }
+          },
+          {
+            "id": "statsforecast",
+            "payload": {
+              "__lazy_json__": "node_attrs/statsforecast.json"
+            }
+          },
+          {
+            "id": "taospy",
+            "payload": {
+              "__lazy_json__": "node_attrs/taospy.json"
             }
           }
         ]
@@ -19989,6 +20007,10 @@
           },
           {
             "source": "gobject-introspection",
+            "target": "libmodulemd"
+          },
+          {
+            "source": "gobject-introspection",
             "target": "libpeas"
           },
           {
@@ -25046,6 +25068,14 @@
           {
             "source": "libmobility",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libmodulemd",
+            "target": "createrepo_c"
           },
           {
             "source": "libnvshmem",
@@ -52113,10 +52143,6 @@
           },
           {
             "source": "pygobject",
-            "target": "createrepo_c"
-          },
-          {
-            "source": "pygobject",
             "target": "gnuradio"
           },
           {
@@ -52138,6 +52164,10 @@
           {
             "source": "pygobject",
             "target": "hklpy"
+          },
+          {
+            "source": "pygobject",
+            "target": "libmodulemd"
           },
           {
             "source": "pygobject",
@@ -75565,6 +75595,10 @@
           },
           {
             "source": "tbb",
+            "target": "libmodulemd"
+          },
+          {
+            "source": "tbb",
             "target": "libnvshmem"
           },
           {
@@ -97834,6 +97868,12 @@
             "id": "libmobility",
             "payload": {
               "__lazy_json__": "node_attrs/libmobility.json"
+            }
+          },
+          {
+            "id": "libmodulemd",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmodulemd.json"
             }
           },
           {
