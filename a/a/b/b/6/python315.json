@@ -110,6 +110,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/subsurfix.json"
             }
+          },
+          {
+            "id": "jsondiffr",
+            "payload": {
+              "__lazy_json__": "node_attrs/jsondiffr.json"
+            }
           }
         ]
       }
@@ -23663,6 +23669,10 @@
           },
           {
             "source": "json-stream-rs-tokenizer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "jsondiffr",
             "target": "conda-forge-pinning"
           },
           {
@@ -75219,6 +75229,10 @@
           },
           {
             "source": "tbb",
+            "target": "jsondiffr"
+          },
+          {
+            "source": "tbb",
             "target": "jsonnet"
           },
           {
@@ -109722,6 +109736,12 @@
             "id": "sparsediffpy",
             "payload": {
               "__lazy_json__": "node_attrs/sparsediffpy.json"
+            }
+          },
+          {
+            "id": "jsondiffr",
+            "payload": {
+              "__lazy_json__": "node_attrs/jsondiffr.json"
             }
           },
           {
