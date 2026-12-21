@@ -184,12 +184,28 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "petsc4py",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "petsc4py",
+            "target": "fenics-dolfinx"
+          },
+          {
+            "source": "petsc4py",
+            "target": "scifem"
+          },
+          {
             "source": "petsc",
             "target": "conda-forge-pinning"
           },
           {
             "source": "petsc",
             "target": "fenics-dolfinx"
+          },
+          {
+            "source": "petsc",
+            "target": "petsc4py"
           },
           {
             "source": "petsc",
@@ -286,6 +302,12 @@
             "id": "petsc",
             "payload": {
               "__lazy_json__": "node_attrs/petsc.json"
+            }
+          },
+          {
+            "id": "petsc4py",
+            "payload": {
+              "__lazy_json__": "node_attrs/petsc4py.json"
             }
           },
           {
