@@ -350,12 +350,6 @@
             }
           },
           {
-            "id": "r-micsr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-micsr.json"
-            }
-          },
-          {
             "id": "r-midasim",
             "payload": {
               "__lazy_json__": "node_attrs/r-midasim.json"
@@ -365,6 +359,12 @@
             "id": "r-mirt",
             "payload": {
               "__lazy_json__": "node_attrs/r-mirt.json"
+            }
+          },
+          {
+            "id": "r-mlogit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mlogit.json"
             }
           },
           {
@@ -8727,6 +8727,10 @@
           {
             "source": "r-coda",
             "target": "r-metabma"
+          },
+          {
+            "source": "r-coda",
+            "target": "r-nimble"
           },
           {
             "source": "r-coda",
@@ -31134,6 +31138,10 @@
           },
           {
             "source": "r-igraph",
+            "target": "r-nimble"
+          },
+          {
+            "source": "r-igraph",
             "target": "r-pagoda2"
           },
           {
@@ -45945,6 +45953,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-nimble",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-nipals",
             "target": "conda-forge-pinning"
           },
@@ -46847,6 +46859,10 @@
           {
             "source": "r-numderiv",
             "target": "r-mvord"
+          },
+          {
+            "source": "r-numderiv",
+            "target": "r-nimble"
           },
           {
             "source": "r-numderiv",
@@ -51430,6 +51446,10 @@
           },
           {
             "source": "r-pracma",
+            "target": "r-nimble"
+          },
+          {
+            "source": "r-pracma",
             "target": "r-opdisdownsampling"
           },
           {
@@ -55219,6 +55239,10 @@
           {
             "source": "r-r6",
             "target": "r-neo4r"
+          },
+          {
+            "source": "r-r6",
+            "target": "r-nimble"
           },
           {
             "source": "r-r6",
@@ -99007,6 +99031,12 @@
             "id": "r-nhpoisson",
             "payload": {
               "__lazy_json__": "node_attrs/r-nhpoisson.json"
+            }
+          },
+          {
+            "id": "r-nimble",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-nimble.json"
             }
           },
           {
