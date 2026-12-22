@@ -64,6 +64,12 @@
             }
           },
           {
+            "id": "harfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/harfile.json"
+            }
+          },
+          {
             "id": "polycap",
             "payload": {
               "__lazy_json__": "node_attrs/polycap.json"
@@ -22159,6 +22165,10 @@
           },
           {
             "source": "hangar",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "harfile",
             "target": "conda-forge-pinning"
           },
           {
@@ -74567,6 +74577,10 @@
           },
           {
             "source": "tbb",
+            "target": "harfile"
+          },
+          {
+            "source": "tbb",
             "target": "harp"
           },
           {
@@ -96374,6 +96388,12 @@
             "id": "hangar",
             "payload": {
               "__lazy_json__": "node_attrs/hangar.json"
+            }
+          },
+          {
+            "id": "harfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/harfile.json"
             }
           },
           {
