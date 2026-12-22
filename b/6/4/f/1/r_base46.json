@@ -56,6 +56,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "r",
+            "payload": {
+              "__lazy_json__": "node_attrs/r.json"
+            }
+          },
+          {
             "id": "r-adaptgauss",
             "payload": {
               "__lazy_json__": "node_attrs/r-adaptgauss.json"
@@ -176,6 +182,12 @@
             }
           },
           {
+            "id": "r-datamods",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-datamods.json"
+            }
+          },
+          {
             "id": "r-dataretrieval",
             "payload": {
               "__lazy_json__": "node_attrs/r-dataretrieval.json"
@@ -218,6 +230,12 @@
             }
           },
           {
+            "id": "r-editdata",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-editdata.json"
+            }
+          },
+          {
             "id": "r-effectsize",
             "payload": {
               "__lazy_json__": "node_attrs/r-effectsize.json"
@@ -248,6 +266,12 @@
             }
           },
           {
+            "id": "r-framecleaner",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-framecleaner.json"
+            }
+          },
+          {
             "id": "r-gamsel",
             "payload": {
               "__lazy_json__": "node_attrs/r-gamsel.json"
@@ -263,12 +287,6 @@
             "id": "r-geneset",
             "payload": {
               "__lazy_json__": "node_attrs/r-geneset.json"
-            }
-          },
-          {
-            "id": "r-ggblanket",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggblanket.json"
             }
           },
           {
@@ -578,6 +596,12 @@
             }
           },
           {
+            "id": "r-rockchalk",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rockchalk.json"
+            }
+          },
+          {
             "id": "r-rstac",
             "payload": {
               "__lazy_json__": "node_attrs/r-rstac.json"
@@ -846,6 +870,10 @@
           },
           {
             "source": "r-abind",
+            "target": "r-climate4r"
+          },
+          {
+            "source": "r-abind",
             "target": "r-climate4r.indices"
           },
           {
@@ -931,10 +959,6 @@
           {
             "source": "r-abind",
             "target": "r-loader"
-          },
-          {
-            "source": "r-abind",
-            "target": "r-loader.ecoms"
           },
           {
             "source": "r-abind",
@@ -8842,10 +8866,6 @@
           },
           {
             "source": "r-coda",
-            "target": "r-nimble"
-          },
-          {
-            "source": "r-coda",
             "target": "r-phytools"
           },
           {
@@ -9403,10 +9423,6 @@
           {
             "source": "r-combinat",
             "target": "r-label.switching"
-          },
-          {
-            "source": "r-combinat",
-            "target": "r-mcmcprecision"
           },
           {
             "source": "r-combinat",
@@ -20258,10 +20274,6 @@
           },
           {
             "source": "r-formula",
-            "target": "r-onesamplemr"
-          },
-          {
-            "source": "r-formula",
             "target": "r-partykit"
           },
           {
@@ -26782,10 +26794,6 @@
           },
           {
             "source": "r-gmm",
-            "target": "r-onesamplemr"
-          },
-          {
-            "source": "r-gmm",
             "target": "r-tmvtnorm"
           },
           {
@@ -31254,10 +31262,6 @@
           },
           {
             "source": "r-igraph",
-            "target": "r-nimble"
-          },
-          {
-            "source": "r-igraph",
             "target": "r-pagoda2"
           },
           {
@@ -32211,10 +32215,6 @@
           {
             "source": "r-ivreg",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-ivreg",
-            "target": "r-onesamplemr"
           },
           {
             "source": "r-ivs",
@@ -37181,18 +37181,6 @@
             "target": "r-skpr"
           },
           {
-            "source": "r-lmesplines",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-lmesplines",
-            "target": "r-lmms"
-          },
-          {
-            "source": "r-lmesplines",
-            "target": "r-predictmeans"
-          },
-          {
             "source": "r-lmms",
             "target": "conda-forge-pinning"
           },
@@ -37286,10 +37274,6 @@
           },
           {
             "source": "r-lmtest",
-            "target": "r-onesamplemr"
-          },
-          {
-            "source": "r-lmtest",
             "target": "r-orcutt"
           },
           {
@@ -37337,14 +37321,6 @@
             "target": "r-climate4r"
           },
           {
-            "source": "r-loader.ecoms",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-loader.ecoms",
-            "target": "r-climate4r"
-          },
-          {
             "source": "r-loader.java",
             "target": "conda-forge-pinning"
           },
@@ -37361,10 +37337,6 @@
             "target": "r-loader"
           },
           {
-            "source": "r-loader.java",
-            "target": "r-loader.ecoms"
-          },
-          {
             "source": "r-loader",
             "target": "conda-forge-pinning"
           },
@@ -37375,10 +37347,6 @@
           {
             "source": "r-loader",
             "target": "r-climate4r.hub"
-          },
-          {
-            "source": "r-loader",
-            "target": "r-loader.ecoms"
           },
           {
             "source": "r-loader",
@@ -41786,10 +41754,6 @@
           },
           {
             "source": "r-matrix",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-matrix",
             "target": "r-medflex"
           },
           {
@@ -42819,10 +42783,6 @@
           {
             "source": "r-mcmcpack",
             "target": "r-qgg"
-          },
-          {
-            "source": "r-mcmcprecision",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "r-mcmc",
@@ -44857,10 +44817,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-msm",
-            "target": "r-onesamplemr"
-          },
-          {
             "source": "r-msos",
             "target": "conda-forge-pinning"
           },
@@ -45027,14 +44983,6 @@
           {
             "source": "r-multiclasspairs",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-multicool",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-multicool",
-            "target": "r-ks"
           },
           {
             "source": "r-multidplyr",
@@ -46085,10 +46033,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-nimble",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "r-nipals",
             "target": "conda-forge-pinning"
           },
@@ -46247,10 +46191,6 @@
           {
             "source": "r-nlme",
             "target": "r-lmeinfo"
-          },
-          {
-            "source": "r-nlme",
-            "target": "r-lmesplines"
           },
           {
             "source": "r-nlme",
@@ -46994,10 +46934,6 @@
           },
           {
             "source": "r-numderiv",
-            "target": "r-nimble"
-          },
-          {
-            "source": "r-numderiv",
             "target": "r-optextras"
           },
           {
@@ -47211,10 +47147,6 @@
           {
             "source": "r-oner",
             "target": "r-tidybins"
-          },
-          {
-            "source": "r-onesamplemr",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "r-onewaytests",
@@ -51578,10 +51510,6 @@
           },
           {
             "source": "r-pracma",
-            "target": "r-nimble"
-          },
-          {
-            "source": "r-pracma",
             "target": "r-opdisdownsampling"
           },
           {
@@ -55374,10 +55302,6 @@
           },
           {
             "source": "r-r6",
-            "target": "r-nimble"
-          },
-          {
-            "source": "r-r6",
             "target": "r-nmslibr"
           },
           {
@@ -57314,10 +57238,6 @@
           },
           {
             "source": "r-rcpparmadillo",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-rcpparmadillo",
             "target": "r-mendelianrandomization"
           },
           {
@@ -57894,10 +57814,6 @@
           },
           {
             "source": "r-rcppeigen",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-rcppeigen",
             "target": "r-metabma"
           },
           {
@@ -58267,10 +58183,6 @@
           {
             "source": "r-rcppprogress",
             "target": "r-matchit"
-          },
-          {
-            "source": "r-rcppprogress",
-            "target": "r-mcmcprecision"
           },
           {
             "source": "r-rcppprogress",
@@ -59226,6 +59138,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-ks"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-kvh"
           },
           {
@@ -59354,10 +59270,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-mendelianrandomization"
           },
           {
@@ -59467,10 +59379,6 @@
           {
             "source": "r-rcpp",
             "target": "r-multiblock"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-multicool"
           },
           {
             "source": "r-rcpp",
@@ -60750,6 +60658,10 @@
           },
           {
             "source": "r-rcurl",
+            "target": "r-climate4r"
+          },
+          {
+            "source": "r-rcurl",
             "target": "r-climate4r.udg"
           },
           {
@@ -60787,10 +60699,6 @@
           {
             "source": "r-rcurl",
             "target": "r-loader"
-          },
-          {
-            "source": "r-rcurl",
-            "target": "r-loader.ecoms"
           },
           {
             "source": "r-rcurl",
@@ -63094,6 +63002,10 @@
           },
           {
             "source": "r-rjava",
+            "target": "r-climate4r"
+          },
+          {
+            "source": "r-rjava",
             "target": "r-destinie"
           },
           {
@@ -63103,10 +63015,6 @@
           {
             "source": "r-rjava",
             "target": "r-loader"
-          },
-          {
-            "source": "r-rjava",
-            "target": "r-loader.ecoms"
           },
           {
             "source": "r-rjava",
@@ -96830,12 +96738,6 @@
             }
           },
           {
-            "id": "r-lmesplines",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-lmesplines.json"
-            }
-          },
-          {
             "id": "r-lmms",
             "payload": {
               "__lazy_json__": "node_attrs/r-lmms.json"
@@ -96899,12 +96801,6 @@
             "id": "r-loader.2nc",
             "payload": {
               "__lazy_json__": "node_attrs/r-loader.2nc.json"
-            }
-          },
-          {
-            "id": "r-loader.ecoms",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-loader.ecoms.json"
             }
           },
           {
@@ -97583,12 +97479,6 @@
             "id": "r-mcmcpack",
             "payload": {
               "__lazy_json__": "node_attrs/r-mcmcpack.json"
-            }
-          },
-          {
-            "id": "r-mcmcprecision",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mcmcprecision.json"
             }
           },
           {
@@ -98726,12 +98616,6 @@
             }
           },
           {
-            "id": "r-multicool",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-multicool.json"
-            }
-          },
-          {
             "id": "r-multidplyr",
             "payload": {
               "__lazy_json__": "node_attrs/r-multidplyr.json"
@@ -99182,12 +99066,6 @@
             }
           },
           {
-            "id": "r-nimble",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-nimble.json"
-            }
-          },
-          {
             "id": "r-nipals",
             "payload": {
               "__lazy_json__": "node_attrs/r-nipals.json"
@@ -99551,12 +99429,6 @@
             "id": "r-oner",
             "payload": {
               "__lazy_json__": "node_attrs/r-oner.json"
-            }
-          },
-          {
-            "id": "r-onesamplemr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-onesamplemr.json"
             }
           },
           {
