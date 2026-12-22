@@ -11171,6 +11171,14 @@
             "target": "wisdem"
           },
           {
+            "source": "scons",
+            "target": "cantera"
+          },
+          {
+            "source": "scons",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "scrypt",
             "target": "conda-forge-pinning"
           },
@@ -13645,6 +13653,10 @@
           {
             "source": "tbb",
             "target": "scipy"
+          },
+          {
+            "source": "tbb",
+            "target": "scons"
           },
           {
             "source": "tbb",
@@ -18669,6 +18681,12 @@
             "id": "scipy",
             "payload": {
               "__lazy_json__": "node_attrs/scipy.json"
+            }
+          },
+          {
+            "id": "scons",
+            "payload": {
+              "__lazy_json__": "node_attrs/scons.json"
             }
           },
           {
