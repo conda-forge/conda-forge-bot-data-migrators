@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "shapely",
+            "payload": {
+              "__lazy_json__": "node_attrs/shapely.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -1283,6 +1290,10 @@
           },
           {
             "source": "cython",
+            "target": "shapely"
+          },
+          {
+            "source": "cython",
             "target": "statsmodels"
           },
           {
@@ -1844,6 +1855,10 @@
           {
             "source": "gendef",
             "target": "llama.cpp"
+          },
+          {
+            "source": "geos",
+            "target": "shapely"
           },
           {
             "source": "gflags",
@@ -4399,6 +4414,10 @@
           },
           {
             "source": "ninja",
+            "target": "shapely"
+          },
+          {
+            "source": "ninja",
             "target": "statsmodels"
           },
           {
@@ -4632,6 +4651,10 @@
           {
             "source": "numpy",
             "target": "scipy"
+          },
+          {
+            "source": "numpy",
+            "target": "shapely"
           },
           {
             "source": "numpy",
@@ -5196,6 +5219,10 @@
           {
             "source": "pkgconf",
             "target": "scipy"
+          },
+          {
+            "source": "pkgconf",
+            "target": "shapely"
           },
           {
             "source": "playwright",
@@ -6052,6 +6079,10 @@
           {
             "source": "python",
             "target": "setproctitle"
+          },
+          {
+            "source": "python",
+            "target": "shapely"
           },
           {
             "source": "python",
@@ -11278,6 +11309,12 @@
             "id": "shaderc",
             "payload": {
               "__lazy_json__": "node_attrs/shaderc.json"
+            }
+          },
+          {
+            "id": "shapely",
+            "payload": {
+              "__lazy_json__": "node_attrs/shapely.json"
             }
           },
           {
