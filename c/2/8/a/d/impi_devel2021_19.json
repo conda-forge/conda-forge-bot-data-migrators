@@ -141,6 +141,10 @@
           },
           {
             "source": "hdf5",
+            "target": "libmed"
+          },
+          {
+            "source": "hdf5",
             "target": "petsc"
           },
           {
@@ -158,6 +162,10 @@
           {
             "source": "libboost-mpi",
             "target": "stopt"
+          },
+          {
+            "source": "libmed",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "mpi4py",
@@ -284,6 +292,12 @@
             "id": "libboost-mpi",
             "payload": {
               "__lazy_json__": "node_attrs/libboost-mpi.json"
+            }
+          },
+          {
+            "id": "libmed",
+            "payload": {
+              "__lazy_json__": "node_attrs/libmed.json"
             }
           },
           {
