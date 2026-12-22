@@ -1042,6 +1042,10 @@
           },
           {
             "source": "clangdev",
+            "target": "scikit-image"
+          },
+          {
+            "source": "clangdev",
             "target": "scipy"
           },
           {
@@ -1271,6 +1275,10 @@
           {
             "source": "cython",
             "target": "ruamel.yaml.clib"
+          },
+          {
+            "source": "cython",
+            "target": "scikit-image"
           },
           {
             "source": "cython",
@@ -4081,14 +4089,6 @@
             "target": "conda-forge-ci-setup"
           },
           {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4398,6 +4398,10 @@
           },
           {
             "source": "ninja",
+            "target": "scikit-image"
+          },
+          {
+            "source": "ninja",
             "target": "scipy"
           },
           {
@@ -4631,6 +4635,10 @@
           {
             "source": "numpy",
             "target": "roboplan"
+          },
+          {
+            "source": "numpy",
+            "target": "scikit-image"
           },
           {
             "source": "numpy",
@@ -5147,6 +5155,10 @@
           {
             "source": "pillow",
             "target": "rerun-sdk"
+          },
+          {
+            "source": "pillow",
+            "target": "scikit-image"
           },
           {
             "source": "pillow",
@@ -6042,6 +6054,10 @@
           },
           {
             "source": "python",
+            "target": "scikit-image"
+          },
+          {
+            "source": "python",
             "target": "scipy"
           },
           {
@@ -6583,6 +6599,10 @@
           {
             "source": "scipy",
             "target": "proxsuite"
+          },
+          {
+            "source": "scipy",
+            "target": "scikit-image"
           },
           {
             "source": "scipy",
@@ -10288,12 +10308,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11218,6 +11232,12 @@
             }
           },
           {
+            "id": "scikit-image",
+            "payload": {
+              "__lazy_json__": "node_attrs/scikit-image.json"
+            }
+          },
+          {
             "id": "scipy",
             "payload": {
               "__lazy_json__": "node_attrs/scipy.json"
@@ -12112,7 +12132,6 @@
         "lz4-c",
         "lzo",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
