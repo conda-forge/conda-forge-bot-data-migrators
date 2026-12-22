@@ -47,9 +47,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aws-crt-cpp",
+            "id": "aws-c-s3",
             "payload": {
-              "__lazy_json__": "node_attrs/aws-crt-cpp.json"
+              "__lazy_json__": "node_attrs/aws-c-s3.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           }
         ]
@@ -4051,6 +4057,10 @@
           {
             "source": "cmake",
             "target": "mbedtls"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -11622,6 +11632,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "mpc"
           },
           {
@@ -12559,6 +12573,10 @@
           {
             "source": "menuinst",
             "target": "conda-standalone"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
           },
           {
             "source": "micromamba",
@@ -26467,6 +26485,12 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
