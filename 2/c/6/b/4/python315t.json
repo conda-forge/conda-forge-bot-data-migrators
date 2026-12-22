@@ -60,27 +60,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "catsmoothing",
-            "payload": {
-              "__lazy_json__": "node_attrs/catsmoothing.json"
-            }
-          },
-          {
-            "id": "libmodulemd",
-            "payload": {
-              "__lazy_json__": "node_attrs/libmodulemd.json"
-            }
-          },
-          {
             "id": "mlx",
             "payload": {
               "__lazy_json__": "node_attrs/mlx.json"
             }
           },
           {
-            "id": "pyproj",
+            "id": "shapely",
             "payload": {
-              "__lazy_json__": "node_attrs/pyproj.json"
+              "__lazy_json__": "node_attrs/shapely.json"
             }
           }
         ]
@@ -3421,6 +3409,10 @@
           {
             "source": "cython",
             "target": "selectolax"
+          },
+          {
+            "source": "cython",
+            "target": "shapely"
           },
           {
             "source": "cython",
@@ -7013,6 +7005,10 @@
           {
             "source": "numpy",
             "target": "shap"
+          },
+          {
+            "source": "numpy",
+            "target": "shapely"
           },
           {
             "source": "numpy",
@@ -10679,6 +10675,42 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "shapely",
+            "target": "apache-beam"
+          },
+          {
+            "source": "shapely",
+            "target": "apache-sedona"
+          },
+          {
+            "source": "shapely",
+            "target": "cartopy"
+          },
+          {
+            "source": "shapely",
+            "target": "catsmoothing"
+          },
+          {
+            "source": "shapely",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "gridmarthe"
+          },
+          {
+            "source": "shapely",
+            "target": "pyproj"
+          },
+          {
+            "source": "shapely",
+            "target": "pyresample"
+          },
+          {
+            "source": "shapely",
+            "target": "rasterio"
+          },
+          {
             "source": "sharplib",
             "target": "conda-forge-pinning"
           },
@@ -13089,6 +13121,10 @@
           {
             "source": "tbb",
             "target": "shap"
+          },
+          {
+            "source": "tbb",
+            "target": "shapely"
           },
           {
             "source": "tbb",
@@ -17941,6 +17977,12 @@
             "id": "shap",
             "payload": {
               "__lazy_json__": "node_attrs/shap.json"
+            }
+          },
+          {
+            "id": "shapely",
+            "payload": {
+              "__lazy_json__": "node_attrs/shapely.json"
             }
           },
           {
