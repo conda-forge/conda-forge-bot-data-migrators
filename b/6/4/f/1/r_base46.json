@@ -738,10 +738,6 @@
           },
           {
             "source": "r-abind",
-            "target": "r-climate4r"
-          },
-          {
-            "source": "r-abind",
             "target": "r-climate4r.indices"
           },
           {
@@ -827,6 +823,10 @@
           {
             "source": "r-abind",
             "target": "r-loader"
+          },
+          {
+            "source": "r-abind",
+            "target": "r-loader.ecoms"
           },
           {
             "source": "r-abind",
@@ -37221,6 +37221,14 @@
             "target": "r-climate4r"
           },
           {
+            "source": "r-loader.ecoms",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-loader.ecoms",
+            "target": "r-climate4r"
+          },
+          {
             "source": "r-loader.java",
             "target": "conda-forge-pinning"
           },
@@ -37237,6 +37245,10 @@
             "target": "r-loader"
           },
           {
+            "source": "r-loader.java",
+            "target": "r-loader.ecoms"
+          },
+          {
             "source": "r-loader",
             "target": "conda-forge-pinning"
           },
@@ -37247,6 +37259,10 @@
           {
             "source": "r-loader",
             "target": "r-climate4r.hub"
+          },
+          {
+            "source": "r-loader",
+            "target": "r-loader.ecoms"
           },
           {
             "source": "r-loader",
@@ -60618,10 +60634,6 @@
           },
           {
             "source": "r-rcurl",
-            "target": "r-climate4r"
-          },
-          {
-            "source": "r-rcurl",
             "target": "r-climate4r.udg"
           },
           {
@@ -60659,6 +60671,10 @@
           {
             "source": "r-rcurl",
             "target": "r-loader"
+          },
+          {
+            "source": "r-rcurl",
+            "target": "r-loader.ecoms"
           },
           {
             "source": "r-rcurl",
@@ -62962,10 +62978,6 @@
           },
           {
             "source": "r-rjava",
-            "target": "r-climate4r"
-          },
-          {
-            "source": "r-rjava",
             "target": "r-destinie"
           },
           {
@@ -62975,6 +62987,10 @@
           {
             "source": "r-rjava",
             "target": "r-loader"
+          },
+          {
+            "source": "r-rjava",
+            "target": "r-loader.ecoms"
           },
           {
             "source": "r-rjava",
@@ -96757,6 +96773,12 @@
             "id": "r-loader.2nc",
             "payload": {
               "__lazy_json__": "node_attrs/r-loader.2nc.json"
+            }
+          },
+          {
+            "id": "r-loader.ecoms",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-loader.ecoms.json"
             }
           },
           {
