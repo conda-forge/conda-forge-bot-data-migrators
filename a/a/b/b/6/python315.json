@@ -64,9 +64,27 @@
             }
           },
           {
+            "id": "plottr",
+            "payload": {
+              "__lazy_json__": "node_attrs/plottr.json"
+            }
+          },
+          {
             "id": "polycap",
             "payload": {
               "__lazy_json__": "node_attrs/polycap.json"
+            }
+          },
+          {
+            "id": "stellarmesh",
+            "payload": {
+              "__lazy_json__": "node_attrs/stellarmesh.json"
+            }
+          },
+          {
+            "id": "fast-text-splitter",
+            "payload": {
+              "__lazy_json__": "node_attrs/fast-text-splitter.json"
             }
           }
         ]
@@ -18105,6 +18123,10 @@
           },
           {
             "source": "fast-sugiyama",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fast-text-splitter",
             "target": "conda-forge-pinning"
           },
           {
@@ -54293,10 +54315,6 @@
           },
           {
             "source": "pyqt",
-            "target": "plottr"
-          },
-          {
-            "source": "pyqt",
             "target": "psyplot-gui"
           },
           {
@@ -54734,6 +54752,10 @@
           {
             "source": "pyside2",
             "target": "plotpy"
+          },
+          {
+            "source": "pyside2",
+            "target": "plottr"
           },
           {
             "source": "pyside2",
@@ -60562,6 +60584,10 @@
           {
             "source": "pyzmq",
             "target": "placo"
+          },
+          {
+            "source": "pyzmq",
+            "target": "plottr"
           },
           {
             "source": "pyzmq",
@@ -73534,6 +73560,10 @@
           {
             "source": "tbb",
             "target": "fast-sugiyama"
+          },
+          {
+            "source": "tbb",
+            "target": "fast-text-splitter"
           },
           {
             "source": "tbb",
@@ -87050,6 +87080,10 @@
           {
             "source": "watchdog",
             "target": "e3sm-unified"
+          },
+          {
+            "source": "watchdog",
+            "target": "plottr"
           },
           {
             "source": "watchdog",
@@ -109758,6 +109792,12 @@
             "id": "httpx2-negotiate-sspi",
             "payload": {
               "__lazy_json__": "node_attrs/httpx2-negotiate-sspi.json"
+            }
+          },
+          {
+            "id": "fast-text-splitter",
+            "payload": {
+              "__lazy_json__": "node_attrs/fast-text-splitter.json"
             }
           }
         ]
