@@ -230,6 +230,18 @@
           {
             "source": "sedonadb",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "geopolars"
+          },
+          {
+            "source": "shapely",
+            "target": "sedonadb"
           }
         ],
         "multigraph": false,
@@ -340,6 +352,12 @@
             "id": "sedonadb",
             "payload": {
               "__lazy_json__": "node_attrs/sedonadb.json"
+            }
+          },
+          {
+            "id": "shapely",
+            "payload": {
+              "__lazy_json__": "node_attrs/shapely.json"
             }
           }
         ]
