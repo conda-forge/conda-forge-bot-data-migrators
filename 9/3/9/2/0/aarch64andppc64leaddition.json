@@ -79071,10 +79071,6 @@
           },
           {
             "source": "python",
-            "target": "libobjcryst"
-          },
-          {
-            "source": "python",
             "target": "libode"
           },
           {
@@ -79632,10 +79628,6 @@
           {
             "source": "python",
             "target": "nsight-compute"
-          },
-          {
-            "source": "python",
-            "target": "nsis"
           },
           {
             "source": "python",
@@ -80944,6 +80936,10 @@
           {
             "source": "python",
             "target": "scitokens-cpp"
+          },
+          {
+            "source": "python",
+            "target": "scons"
           },
           {
             "source": "python",
@@ -97292,6 +97288,26 @@
           {
             "source": "scitokens-cpp",
             "target": "xrootd"
+          },
+          {
+            "source": "scons",
+            "target": "cantera"
+          },
+          {
+            "source": "scons",
+            "target": "cctbx-base"
+          },
+          {
+            "source": "scons",
+            "target": "libobjcryst"
+          },
+          {
+            "source": "scons",
+            "target": "nsis"
+          },
+          {
+            "source": "scons",
+            "target": "openvino"
           },
           {
             "source": "scotch",
@@ -126348,6 +126364,12 @@
             "id": "scitokens-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/scitokens-cpp.json"
+            }
+          },
+          {
+            "id": "scons",
+            "payload": {
+              "__lazy_json__": "node_attrs/scons.json"
             }
           },
           {
