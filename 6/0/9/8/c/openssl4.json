@@ -2413,6 +2413,10 @@
           },
           {
             "source": "libevent",
+            "target": "mumble-voip"
+          },
+          {
+            "source": "libevent",
             "target": "sstp-client"
           },
           {
@@ -2824,6 +2828,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "mumble-voip",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "munge",
             "target": "conda-forge-pinning"
           },
@@ -2950,6 +2958,10 @@
           {
             "source": "nushell",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "nushell",
+            "target": "mumble-voip"
           },
           {
             "source": "octave",
@@ -3150,6 +3162,10 @@
           {
             "source": "poco",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "poco",
+            "target": "mumble-voip"
           },
           {
             "source": "podofo",
@@ -3522,6 +3538,10 @@
           {
             "source": "python",
             "target": "mosh"
+          },
+          {
+            "source": "python",
+            "target": "mumble-voip"
           },
           {
             "source": "python",
@@ -3937,6 +3957,10 @@
           },
           {
             "source": "qt-main",
+            "target": "mumble-voip"
+          },
+          {
+            "source": "qt-main",
             "target": "nrel.routee.compass"
           },
           {
@@ -4226,6 +4250,10 @@
           {
             "source": "rsync",
             "target": "mongodb"
+          },
+          {
+            "source": "rsync",
+            "target": "mumble-voip"
           },
           {
             "source": "rsync",
@@ -4770,6 +4798,10 @@
           {
             "source": "sigtool",
             "target": "mosh"
+          },
+          {
+            "source": "sigtool",
+            "target": "mumble-voip"
           },
           {
             "source": "sigtool",
@@ -7538,6 +7570,12 @@
             "id": "libvncserver",
             "payload": {
               "__lazy_json__": "node_attrs/libvncserver.json"
+            }
+          },
+          {
+            "id": "mumble-voip",
+            "payload": {
+              "__lazy_json__": "node_attrs/mumble-voip.json"
             }
           }
         ]
