@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "mumble-voip",
+            "payload": {
+              "__lazy_json__": "node_attrs/mumble-voip.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1805,6 +1812,10 @@
           },
           {
             "source": "multipers",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mumble-voip",
             "target": "conda-forge-pinning"
           },
           {
@@ -4794,6 +4805,12 @@
             "id": "tigl",
             "payload": {
               "__lazy_json__": "node_attrs/tigl.json"
+            }
+          },
+          {
+            "id": "mumble-voip",
+            "payload": {
+              "__lazy_json__": "node_attrs/mumble-voip.json"
             }
           }
         ]
