@@ -56,12 +56,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r",
-            "payload": {
-              "__lazy_json__": "node_attrs/r.json"
-            }
-          },
-          {
             "id": "r-amelia",
             "payload": {
               "__lazy_json__": "node_attrs/r-amelia.json"
@@ -146,12 +140,6 @@
             }
           },
           {
-            "id": "r-datamods",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-datamods.json"
-            }
-          },
-          {
             "id": "r-dataretrieval",
             "payload": {
               "__lazy_json__": "node_attrs/r-dataretrieval.json"
@@ -188,15 +176,15 @@
             }
           },
           {
-            "id": "r-editdata",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-editdata.json"
-            }
-          },
-          {
             "id": "r-effectsize",
             "payload": {
               "__lazy_json__": "node_attrs/r-effectsize.json"
+            }
+          },
+          {
+            "id": "r-esquisse",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-esquisse.json"
             }
           },
           {
@@ -209,12 +197,6 @@
             "id": "r-fpp2",
             "payload": {
               "__lazy_json__": "node_attrs/r-fpp2.json"
-            }
-          },
-          {
-            "id": "r-framecleaner",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-framecleaner.json"
             }
           },
           {
@@ -518,12 +500,6 @@
             }
           },
           {
-            "id": "r-rockchalk",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rockchalk.json"
-            }
-          },
-          {
             "id": "r-rstac",
             "payload": {
               "__lazy_json__": "node_attrs/r-rstac.json"
@@ -629,6 +605,12 @@
             "id": "r-uwot",
             "payload": {
               "__lazy_json__": "node_attrs/r-uwot.json"
+            }
+          },
+          {
+            "id": "r-validata",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-validata.json"
             }
           },
           {
@@ -20178,6 +20160,10 @@
           },
           {
             "source": "r-formula",
+            "target": "r-onesamplemr"
+          },
+          {
+            "source": "r-formula",
             "target": "r-partykit"
           },
           {
@@ -26694,6 +26680,10 @@
           },
           {
             "source": "r-gmm",
+            "target": "r-onesamplemr"
+          },
+          {
+            "source": "r-gmm",
             "target": "r-tmvtnorm"
           },
           {
@@ -32117,6 +32107,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-ivreg",
+            "target": "r-onesamplemr"
+          },
+          {
             "source": "r-ivs",
             "target": "conda-forge-pinning"
           },
@@ -37183,6 +37177,10 @@
           {
             "source": "r-lmtest",
             "target": "r-mlogit"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-onesamplemr"
           },
           {
             "source": "r-lmtest",
@@ -44737,6 +44735,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-msm",
+            "target": "r-onesamplemr"
+          },
+          {
             "source": "r-msos",
             "target": "conda-forge-pinning"
           },
@@ -47079,6 +47081,10 @@
           {
             "source": "r-oner",
             "target": "r-tidybins"
+          },
+          {
+            "source": "r-onesamplemr",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-onewaytests",
@@ -99385,6 +99391,12 @@
             "id": "r-oner",
             "payload": {
               "__lazy_json__": "node_attrs/r-oner.json"
+            }
+          },
+          {
+            "id": "r-onesamplemr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-onesamplemr.json"
             }
           },
           {
