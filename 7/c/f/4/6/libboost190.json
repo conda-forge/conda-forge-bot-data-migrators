@@ -2400,6 +2400,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "scine-core",
+            "target": "scine-utilsos"
+          },
+          {
+            "source": "scine-utilsos",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "scipoptsuite",
             "target": "conda-forge-pinning"
           },
@@ -4402,6 +4410,12 @@
             "id": "scine-core",
             "payload": {
               "__lazy_json__": "node_attrs/scine-core.json"
+            }
+          },
+          {
+            "id": "scine-utilsos",
+            "payload": {
+              "__lazy_json__": "node_attrs/scine-utilsos.json"
             }
           },
           {
