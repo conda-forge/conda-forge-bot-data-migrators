@@ -7511,6 +7511,10 @@
           },
           {
             "source": "bash",
+            "target": "metis"
+          },
+          {
+            "source": "bash",
             "target": "metplus"
           },
           {
@@ -9523,10 +9527,6 @@
           },
           {
             "source": "bash",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "bash",
             "target": "r-memuse"
           },
           {
@@ -9596,10 +9596,6 @@
           {
             "source": "bash",
             "target": "r-modelmetrics"
-          },
-          {
-            "source": "bash",
-            "target": "r-multicool"
           },
           {
             "source": "bash",
@@ -13460,10 +13456,6 @@
           {
             "source": "blas",
             "target": "r-mclust"
-          },
-          {
-            "source": "blas",
-            "target": "r-mcmcprecision"
           },
           {
             "source": "blas",
@@ -21404,6 +21396,10 @@
           {
             "source": "cmake",
             "target": "memray"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -41307,10 +41303,6 @@
           },
           {
             "source": "lapack",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "lapack",
             "target": "r-mess"
           },
           {
@@ -49111,6 +49103,10 @@
           },
           {
             "source": "libtool",
+            "target": "metis"
+          },
+          {
+            "source": "libtool",
             "target": "metplus"
           },
           {
@@ -51119,10 +51115,6 @@
           },
           {
             "source": "libtool",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "libtool",
             "target": "r-memuse"
           },
           {
@@ -51192,10 +51184,6 @@
           {
             "source": "libtool",
             "target": "r-modelmetrics"
-          },
-          {
-            "source": "libtool",
-            "target": "r-multicool"
           },
           {
             "source": "libtool",
@@ -58652,6 +58640,62 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
+          },
+          {
+            "source": "metis",
+            "target": "cvxopt"
+          },
+          {
+            "source": "metis",
+            "target": "dgl"
+          },
+          {
+            "source": "metis",
+            "target": "gmsh"
+          },
+          {
+            "source": "metis",
+            "target": "julia"
+          },
+          {
+            "source": "metis",
+            "target": "kahip"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "octave"
+          },
+          {
+            "source": "metis",
+            "target": "opensees"
+          },
+          {
+            "source": "metis",
+            "target": "petsc"
+          },
+          {
+            "source": "metis",
+            "target": "pybammsolvers"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
+          },
+          {
+            "source": "metis",
+            "target": "sundials"
+          },
+          {
+            "source": "metis",
+            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -84987,10 +85031,6 @@
           },
           {
             "source": "r-base",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-base",
             "target": "r-memuse"
           },
           {
@@ -85060,10 +85100,6 @@
           {
             "source": "r-base",
             "target": "r-modelmetrics"
-          },
-          {
-            "source": "r-base",
-            "target": "r-multicool"
           },
           {
             "source": "r-base",
@@ -89483,10 +89519,6 @@
           },
           {
             "source": "r-matrix",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-matrix",
             "target": "r-mess"
           },
           {
@@ -89804,10 +89836,6 @@
           {
             "source": "r-modelmetrics",
             "target": "r-caret"
-          },
-          {
-            "source": "r-multicool",
-            "target": "r-ks"
           },
           {
             "source": "r-mvtnorm",
@@ -90387,10 +90415,6 @@
           },
           {
             "source": "r-rcpparmadillo",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-rcpparmadillo",
             "target": "r-mess"
           },
           {
@@ -90472,10 +90496,6 @@
           {
             "source": "r-rcppeigen",
             "target": "r-marginaleffects"
-          },
-          {
-            "source": "r-rcppeigen",
-            "target": "r-mcmcprecision"
           },
           {
             "source": "r-rcppeigen",
@@ -90771,6 +90791,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-ks"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-later"
           },
           {
@@ -90799,10 +90823,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-mcmcprecision"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-mess"
           },
           {
@@ -90820,10 +90840,6 @@
           {
             "source": "r-rcpp",
             "target": "r-modelmetrics"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-multicool"
           },
           {
             "source": "r-rcpp",
@@ -118763,6 +118779,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -123245,12 +123267,6 @@
             }
           },
           {
-            "id": "r-mcmcprecision",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mcmcprecision.json"
-            }
-          },
-          {
             "id": "r-memuse",
             "payload": {
               "__lazy_json__": "node_attrs/r-memuse.json"
@@ -123356,12 +123372,6 @@
             "id": "r-modelmetrics",
             "payload": {
               "__lazy_json__": "node_attrs/r-modelmetrics.json"
-            }
-          },
-          {
-            "id": "r-multicool",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-multicool.json"
             }
           },
           {
