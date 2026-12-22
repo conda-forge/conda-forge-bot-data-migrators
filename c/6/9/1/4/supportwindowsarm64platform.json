@@ -17392,10 +17392,6 @@
           },
           {
             "source": "python",
-            "target": "nsis"
-          },
-          {
-            "source": "python",
             "target": "numba"
           },
           {
@@ -17661,6 +17657,10 @@
           {
             "source": "python",
             "target": "scipy"
+          },
+          {
+            "source": "python",
+            "target": "scons"
           },
           {
             "source": "python",
@@ -19473,6 +19473,14 @@
           {
             "source": "scipy",
             "target": "pyarrow"
+          },
+          {
+            "source": "scons",
+            "target": "nsis"
+          },
+          {
+            "source": "scons",
+            "target": "openvino"
           },
           {
             "source": "seccomp-split",
@@ -26815,6 +26823,12 @@
             "id": "scipy",
             "payload": {
               "__lazy_json__": "node_attrs/scipy.json"
+            }
+          },
+          {
+            "id": "scons",
+            "payload": {
+              "__lazy_json__": "node_attrs/scons.json"
             }
           },
           {
