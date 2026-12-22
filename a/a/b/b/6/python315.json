@@ -86,6 +86,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/tracy.json"
             }
+          },
+          {
+            "id": "ilastik-carving-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/ilastik-carving-tools.json"
+            }
           }
         ]
       }
@@ -15396,6 +15402,10 @@
           {
             "source": "cython",
             "target": "sha256"
+          },
+          {
+            "source": "cython",
+            "target": "shapely"
           },
           {
             "source": "cython",
@@ -36951,10 +36961,6 @@
           },
           {
             "source": "numpy",
-            "target": "fiona"
-          },
-          {
-            "source": "numpy",
             "target": "fisher"
           },
           {
@@ -39995,10 +40001,6 @@
           },
           {
             "source": "numpy",
-            "target": "pymeos-cffi"
-          },
-          {
-            "source": "numpy",
             "target": "pymeshfix"
           },
           {
@@ -41119,7 +41121,7 @@
           },
           {
             "source": "numpy",
-            "target": "shapelysmooth"
+            "target": "shapely"
           },
           {
             "source": "numpy",
@@ -68254,8 +68256,340 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "shapely",
+            "target": "agg-regrid"
+          },
+          {
+            "source": "shapely",
+            "target": "apache-airflow-backport-providers-cncf-kubernetes"
+          },
+          {
+            "source": "shapely",
+            "target": "apache-beam"
+          },
+          {
+            "source": "shapely",
+            "target": "apache-sedona"
+          },
+          {
+            "source": "shapely",
+            "target": "aria-tools"
+          },
+          {
+            "source": "shapely",
+            "target": "arosics"
+          },
+          {
+            "source": "shapely",
+            "target": "autorift"
+          },
+          {
+            "source": "shapely",
+            "target": "bayesbay"
+          },
+          {
+            "source": "shapely",
+            "target": "bayeswave"
+          },
+          {
+            "source": "shapely",
+            "target": "buildpy"
+          },
+          {
+            "source": "shapely",
+            "target": "cartopy"
+          },
+          {
+            "source": "shapely",
+            "target": "catsmoothing"
+          },
+          {
+            "source": "shapely",
+            "target": "cis"
+          },
+          {
+            "source": "shapely",
+            "target": "compas_fab"
+          },
+          {
+            "source": "shapely",
+            "target": "compas_libigl"
+          },
+          {
+            "source": "shapely",
+            "target": "compas_view2"
+          },
+          {
+            "source": "shapely",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "csxtools"
+          },
+          {
+            "source": "shapely",
+            "target": "cw-eval"
+          },
+          {
+            "source": "shapely",
+            "target": "e3sm-unified"
+          },
+          {
+            "source": "shapely",
+            "target": "easyocr"
+          },
+          {
+            "source": "shapely",
+            "target": "eo-learn-geometry"
+          },
+          {
+            "source": "shapely",
+            "target": "eo-learn-mask"
+          },
+          {
+            "source": "shapely",
+            "target": "eodie"
+          },
+          {
+            "source": "shapely",
+            "target": "fiona"
+          },
+          {
+            "source": "shapely",
+            "target": "geoarray"
+          },
+          {
+            "source": "shapely",
+            "target": "geohexviz"
+          },
+          {
+            "source": "shapely",
+            "target": "geoschem-gcpy"
+          },
+          {
+            "source": "shapely",
+            "target": "geowombat"
+          },
+          {
+            "source": "shapely",
+            "target": "glue-qt"
+          },
+          {
+            "source": "shapely",
+            "target": "glueviz"
+          },
+          {
+            "source": "shapely",
+            "target": "gridmarthe"
+          },
+          {
+            "source": "shapely",
+            "target": "gwtc_analysis"
+          },
+          {
+            "source": "shapely",
+            "target": "hazelbean"
+          },
+          {
+            "source": "shapely",
+            "target": "hklpy"
+          },
+          {
+            "source": "shapely",
+            "target": "ifcopenshell"
+          },
+          {
+            "source": "shapely",
+            "target": "input4mips-validation"
+          },
+          {
+            "source": "shapely",
+            "target": "invert4geom"
+          },
+          {
+            "source": "shapely",
+            "target": "isce3"
+          },
+          {
+            "source": "shapely",
+            "target": "kraken-ocr"
+          },
+          {
+            "source": "shapely",
+            "target": "ligo-raven"
+          },
+          {
+            "source": "shapely",
+            "target": "locan"
+          },
+          {
+            "source": "shapely",
+            "target": "metoffice-afterburner"
+          },
+          {
+            "source": "shapely",
+            "target": "mget3"
+          },
+          {
+            "source": "shapely",
+            "target": "mikeio"
+          },
+          {
+            "source": "shapely",
+            "target": "mpas_tools"
+          },
+          {
+            "source": "shapely",
+            "target": "nannos"
+          },
+          {
+            "source": "shapely",
+            "target": "natcap.invest"
+          },
+          {
+            "source": "shapely",
+            "target": "nomad-camels"
+          },
+          {
+            "source": "shapely",
+            "target": "nrel.routee.compass"
+          },
+          {
+            "source": "shapely",
+            "target": "oq-engine"
+          },
+          {
+            "source": "shapely",
+            "target": "pandarm"
+          },
+          {
+            "source": "shapely",
+            "target": "pandas-plink"
+          },
+          {
+            "source": "shapely",
+            "target": "photutils"
+          },
+          {
+            "source": "shapely",
+            "target": "py-tools-ds"
+          },
+          {
+            "source": "shapely",
+            "target": "pycontour"
+          },
+          {
+            "source": "shapely",
+            "target": "pycontrails"
+          },
+          {
+            "source": "shapely",
+            "target": "pygeomapper"
+          },
+          {
+            "source": "shapely",
+            "target": "pygeoprocessing"
+          },
+          {
+            "source": "shapely",
+            "target": "pygnome"
+          },
+          {
+            "source": "shapely",
+            "target": "pylandstats"
+          },
+          {
+            "source": "shapely",
+            "target": "pymeos-cffi"
+          },
+          {
+            "source": "shapely",
+            "target": "pymt"
+          },
+          {
+            "source": "shapely",
+            "target": "pyproj"
+          },
+          {
+            "source": "shapely",
+            "target": "pyresample"
+          },
+          {
+            "source": "shapely",
+            "target": "pyribs"
+          },
+          {
+            "source": "shapely",
+            "target": "pyrosm"
+          },
+          {
+            "source": "shapely",
+            "target": "python-mint"
+          },
+          {
+            "source": "shapely",
+            "target": "raider"
+          },
+          {
+            "source": "shapely",
+            "target": "rapid-pe"
+          },
+          {
+            "source": "shapely",
+            "target": "rasterio"
+          },
+          {
+            "source": "shapely",
+            "target": "reproject"
+          },
+          {
+            "source": "shapely",
+            "target": "rift"
+          },
+          {
+            "source": "shapely",
+            "target": "rubinenv"
+          },
+          {
+            "source": "shapely",
+            "target": "sealsmodel"
+          },
+          {
+            "source": "shapely",
+            "target": "shapelysmooth"
+          },
+          {
             "source": "shapelysmooth",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "subsurfix"
+          },
+          {
+            "source": "shapely",
+            "target": "tiatoolbox"
+          },
+          {
+            "source": "shapely",
+            "target": "tiledbsoma"
+          },
+          {
+            "source": "shapely",
+            "target": "toasty"
+          },
+          {
+            "source": "shapely",
+            "target": "uwsift"
+          },
+          {
+            "source": "shapely",
+            "target": "wntr"
+          },
+          {
+            "source": "shapely",
+            "target": "word-image"
           },
           {
             "source": "shapiq",
@@ -80896,6 +81230,10 @@
           {
             "source": "tbb",
             "target": "shadow3"
+          },
+          {
+            "source": "tbb",
+            "target": "shapely"
           },
           {
             "source": "tbb",
@@ -105750,6 +106088,12 @@
             "id": "shadow3",
             "payload": {
               "__lazy_json__": "node_attrs/shadow3.json"
+            }
+          },
+          {
+            "id": "shapely",
+            "payload": {
+              "__lazy_json__": "node_attrs/shapely.json"
             }
           },
           {
