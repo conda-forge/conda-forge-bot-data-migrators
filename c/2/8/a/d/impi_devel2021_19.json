@@ -145,6 +145,10 @@
           },
           {
             "source": "hdf5",
+            "target": "medcoupling"
+          },
+          {
+            "source": "hdf5",
             "target": "petsc"
           },
           {
@@ -165,6 +169,14 @@
           },
           {
             "source": "libmed",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libmed",
+            "target": "medcoupling"
+          },
+          {
+            "source": "medcoupling",
             "target": "conda-forge-pinning"
           },
           {
@@ -210,6 +222,10 @@
           {
             "source": "petsc",
             "target": "fenics-dolfinx"
+          },
+          {
+            "source": "petsc",
+            "target": "medcoupling"
           },
           {
             "source": "petsc",
@@ -298,6 +314,12 @@
             "id": "libmed",
             "payload": {
               "__lazy_json__": "node_attrs/libmed.json"
+            }
+          },
+          {
+            "id": "medcoupling",
+            "payload": {
+              "__lazy_json__": "node_attrs/medcoupling.json"
             }
           },
           {
