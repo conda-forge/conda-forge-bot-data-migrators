@@ -58,12 +58,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aim",
-            "payload": {
-              "__lazy_json__": "node_attrs/aim.json"
-            }
-          },
-          {
             "id": "ocp",
             "payload": {
               "__lazy_json__": "node_attrs/ocp.json"
@@ -79,6 +73,12 @@
             "id": "statsforecast",
             "payload": {
               "__lazy_json__": "node_attrs/statsforecast.json"
+            }
+          },
+          {
+            "id": "stylegan2-pytorch",
+            "payload": {
+              "__lazy_json__": "node_attrs/stylegan2-pytorch.json"
             }
           },
           {
@@ -284,19 +284,11 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "aim",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "aimrocks",
-            "target": "aim"
-          },
-          {
             "source": "aimrocks",
             "target": "conda-forge-pinning"
           },
           {
-            "source": "aim",
+            "source": "aimrocks",
             "target": "stylegan2-pytorch"
           },
           {
@@ -2749,10 +2741,6 @@
           },
           {
             "source": "backports.zstd",
-            "target": "aim"
-          },
-          {
-            "source": "backports.zstd",
             "target": "ale"
           },
           {
@@ -4454,6 +4442,10 @@
           {
             "source": "backports.zstd",
             "target": "stim-split"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "backports.zstd",
@@ -6653,10 +6645,6 @@
           },
           {
             "source": "brotli",
-            "target": "aim"
-          },
-          {
-            "source": "brotli",
             "target": "aiohttp"
           },
           {
@@ -8385,6 +8373,10 @@
           },
           {
             "source": "brotli",
+            "target": "stylegan2-pytorch"
+          },
+          {
+            "source": "brotli",
             "target": "subsurfix"
           },
           {
@@ -9250,10 +9242,6 @@
           {
             "source": "cffi",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "cffi",
-            "target": "aim"
           },
           {
             "source": "cffi",
@@ -10282,6 +10270,10 @@
           {
             "source": "cffi",
             "target": "stim-split"
+          },
+          {
+            "source": "cffi",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "cffi",
@@ -12642,10 +12634,6 @@
           {
             "source": "cython",
             "target": "agox"
-          },
-          {
-            "source": "cython",
-            "target": "aim"
           },
           {
             "source": "cython",
@@ -18145,10 +18133,6 @@
           },
           {
             "source": "fastar",
-            "target": "aim"
-          },
-          {
-            "source": "fastar",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
           {
@@ -18238,6 +18222,10 @@
           {
             "source": "fastar",
             "target": "ray-packages"
+          },
+          {
+            "source": "fastar",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "fastar",
@@ -20745,10 +20733,6 @@
           },
           {
             "source": "grpc-cpp",
-            "target": "aim"
-          },
-          {
-            "source": "grpc-cpp",
             "target": "allennlp"
           },
           {
@@ -20966,6 +20950,10 @@
           {
             "source": "grpc-cpp",
             "target": "stim-split"
+          },
+          {
+            "source": "grpc-cpp",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "grpc-cpp",
@@ -22733,10 +22721,6 @@
           },
           {
             "source": "httptools",
-            "target": "aim"
-          },
-          {
-            "source": "httptools",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
           {
@@ -22846,6 +22830,10 @@
           {
             "source": "httptools",
             "target": "sanic"
+          },
+          {
+            "source": "httptools",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "httptools",
@@ -26393,10 +26381,6 @@
           },
           {
             "source": "markupsafe",
-            "target": "aim"
-          },
-          {
-            "source": "markupsafe",
             "target": "allennlp"
           },
           {
@@ -27622,6 +27606,10 @@
           {
             "source": "markupsafe",
             "target": "steem"
+          },
+          {
+            "source": "markupsafe",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "markupsafe",
@@ -35194,10 +35182,6 @@
           {
             "source": "numpy",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "numpy",
-            "target": "aim"
           },
           {
             "source": "numpy",
@@ -45773,10 +45757,6 @@
           },
           {
             "source": "pillow",
-            "target": "aim"
-          },
-          {
-            "source": "pillow",
             "target": "alphacsc"
           },
           {
@@ -47337,10 +47317,6 @@
           },
           {
             "source": "protobuf",
-            "target": "aim"
-          },
-          {
-            "source": "protobuf",
             "target": "allennlp"
           },
           {
@@ -47701,6 +47677,10 @@
           },
           {
             "source": "protobuf",
+            "target": "stylegan2-pytorch"
+          },
+          {
+            "source": "protobuf",
             "target": "tango"
           },
           {
@@ -47870,10 +47850,6 @@
           {
             "source": "psutil",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "psutil",
-            "target": "aim"
           },
           {
             "source": "psutil",
@@ -49358,6 +49334,10 @@
           {
             "source": "psutil",
             "target": "structuralgt"
+          },
+          {
+            "source": "psutil",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "psutil",
@@ -50961,10 +50941,6 @@
           },
           {
             "source": "pydantic-core",
-            "target": "aim"
-          },
-          {
-            "source": "pydantic-core",
             "target": "allennlp"
           },
           {
@@ -51630,6 +51606,10 @@
           {
             "source": "pydantic-core",
             "target": "ssm-simulators"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "pydantic-core",
@@ -58457,10 +58437,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "aim"
-          },
-          {
-            "source": "pyyaml",
             "target": "ale"
           },
           {
@@ -60038,6 +60014,10 @@
           {
             "source": "pyyaml",
             "target": "stginga"
+          },
+          {
+            "source": "pyyaml",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "pyyaml",
@@ -69625,10 +69605,6 @@
           },
           {
             "source": "sqlalchemy",
-            "target": "aim"
-          },
-          {
-            "source": "sqlalchemy",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
           {
@@ -69794,6 +69770,10 @@
           {
             "source": "sqlalchemy",
             "target": "sregistry"
+          },
+          {
+            "source": "sqlalchemy",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "sqlalchemy",
@@ -70658,10 +70638,6 @@
           {
             "source": "tbb",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "tbb",
-            "target": "aim"
           },
           {
             "source": "tbb",
@@ -86385,10 +86361,6 @@
           },
           {
             "source": "uvloop",
-            "target": "aim"
-          },
-          {
-            "source": "uvloop",
             "target": "aiohttp"
           },
           {
@@ -86518,6 +86490,10 @@
           {
             "source": "uvloop",
             "target": "sanic"
+          },
+          {
+            "source": "uvloop",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "uvloop",
@@ -87041,10 +87017,6 @@
           },
           {
             "source": "watchdog",
-            "target": "aim"
-          },
-          {
-            "source": "watchdog",
             "target": "bpython"
           },
           {
@@ -87072,8 +87044,8 @@
             "target": "spyder"
           },
           {
-            "source": "watchfiles",
-            "target": "aim"
+            "source": "watchdog",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "watchfiles",
@@ -87193,6 +87165,10 @@
           },
           {
             "source": "watchfiles",
+            "target": "stylegan2-pytorch"
+          },
+          {
+            "source": "watchfiles",
             "target": "vllm"
           },
           {
@@ -87202,10 +87178,6 @@
           {
             "source": "wcwidth",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "wcwidth",
-            "target": "aim"
           },
           {
             "source": "wcwidth",
@@ -88401,6 +88373,10 @@
           },
           {
             "source": "wcwidth",
+            "target": "stylegan2-pytorch"
+          },
+          {
+            "source": "wcwidth",
             "target": "subsurfix"
           },
           {
@@ -88570,10 +88546,6 @@
           {
             "source": "webrtcvad",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "websockets",
-            "target": "aim"
           },
           {
             "source": "websockets",
@@ -88749,6 +88721,10 @@
           },
           {
             "source": "websockets",
+            "target": "stylegan2-pytorch"
+          },
+          {
+            "source": "websockets",
             "target": "surrealdb-python"
           },
           {
@@ -88886,10 +88862,6 @@
           {
             "source": "wrapt",
             "target": "aiida-crystal17"
-          },
-          {
-            "source": "wrapt",
-            "target": "aim"
           },
           {
             "source": "wrapt",
@@ -89302,6 +89274,10 @@
           {
             "source": "wrapt",
             "target": "statsmodels"
+          },
+          {
+            "source": "wrapt",
+            "target": "stylegan2-pytorch"
           },
           {
             "source": "wrapt",
@@ -90608,12 +90584,6 @@
             "id": "aiida-crystal17",
             "payload": {
               "__lazy_json__": "node_attrs/aiida-crystal17.json"
-            }
-          },
-          {
-            "id": "aim",
-            "payload": {
-              "__lazy_json__": "node_attrs/aim.json"
             }
           },
           {
