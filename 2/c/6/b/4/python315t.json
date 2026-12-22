@@ -10565,6 +10565,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "scons",
+            "target": "cantera"
+          },
+          {
+            "source": "scons",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "scrypt",
             "target": "conda-forge-pinning"
           },
@@ -13023,6 +13031,10 @@
           {
             "source": "tbb",
             "target": "scipp"
+          },
+          {
+            "source": "tbb",
+            "target": "scons"
           },
           {
             "source": "tbb",
@@ -17843,6 +17855,12 @@
             "id": "scipp",
             "payload": {
               "__lazy_json__": "node_attrs/scipp.json"
+            }
+          },
+          {
+            "id": "scons",
+            "payload": {
+              "__lazy_json__": "node_attrs/scons.json"
             }
           },
           {
