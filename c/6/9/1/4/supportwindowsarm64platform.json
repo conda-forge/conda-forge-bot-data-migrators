@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -4044,6 +4051,10 @@
           {
             "source": "cmake",
             "target": "mbedtls"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -9350,14 +9361,6 @@
             "target": "libsndfile"
           },
           {
-            "source": "libfuse",
-            "target": "mvapich"
-          },
-          {
-            "source": "libfuse",
-            "target": "shs-libcxi"
-          },
-          {
             "source": "libgbm",
             "target": "qt-webengine"
           },
@@ -9567,10 +9570,6 @@
           },
           {
             "source": "libiconv",
-            "target": "libfuse"
-          },
-          {
-            "source": "libiconv",
             "target": "libgd"
           },
           {
@@ -9660,6 +9659,10 @@
           {
             "source": "libiconv",
             "target": "rsync"
+          },
+          {
+            "source": "libiconv",
+            "target": "shs-libcxi"
           },
           {
             "source": "libiconv",
@@ -11615,6 +11618,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "mpc"
           },
           {
@@ -12552,6 +12559,10 @@
           {
             "source": "menuinst",
             "target": "conda-standalone"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
           },
           {
             "source": "micromamba",
@@ -13623,10 +13634,6 @@
           },
           {
             "source": "ninja",
-            "target": "libfuse"
-          },
-          {
-            "source": "ninja",
             "target": "libgbm"
           },
           {
@@ -14120,6 +14127,10 @@
           {
             "source": "ninja",
             "target": "scipy"
+          },
+          {
+            "source": "ninja",
+            "target": "shs-libcxi"
           },
           {
             "source": "ninja",
@@ -15815,10 +15826,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "libfuse"
-          },
-          {
-            "source": "pkg-config",
             "target": "libgd"
           },
           {
@@ -15892,6 +15899,10 @@
           {
             "source": "pkg-config",
             "target": "matplotlib"
+          },
+          {
+            "source": "pkg-config",
+            "target": "mvapich"
           },
           {
             "source": "pkg-config",
@@ -16016,6 +16027,10 @@
           {
             "source": "pkg-config",
             "target": "rocm-smi"
+          },
+          {
+            "source": "pkg-config",
+            "target": "shs-libcxi"
           },
           {
             "source": "pkg-config",
@@ -17735,10 +17750,6 @@
           },
           {
             "source": "python",
-            "target": "libfuse"
-          },
-          {
-            "source": "python",
             "target": "libgbm"
           },
           {
@@ -18216,6 +18227,10 @@
           {
             "source": "python",
             "target": "shaderc"
+          },
+          {
+            "source": "python",
+            "target": "shs-libcxi"
           },
           {
             "source": "python",
@@ -25917,12 +25932,6 @@
             }
           },
           {
-            "id": "libfuse",
-            "payload": {
-              "__lazy_json__": "node_attrs/libfuse.json"
-            }
-          },
-          {
             "id": "libgbm",
             "payload": {
               "__lazy_json__": "node_attrs/libgbm.json"
@@ -26460,6 +26469,12 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
