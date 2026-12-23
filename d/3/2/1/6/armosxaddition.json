@@ -58111,10 +58111,6 @@
           },
           {
             "source": "make",
-            "target": "r-modelmetrics"
-          },
-          {
-            "source": "make",
             "target": "r-msm"
           },
           {
@@ -58244,10 +58240,6 @@
           {
             "source": "make",
             "target": "r-poolfstat"
-          },
-          {
-            "source": "make",
-            "target": "r-proc"
           },
           {
             "source": "make",
@@ -76684,10 +76676,6 @@
           {
             "source": "openmp",
             "target": "r-mirt"
-          },
-          {
-            "source": "openmp",
-            "target": "r-modelmetrics"
           },
           {
             "source": "openmp",
@@ -105843,10 +105831,6 @@
           },
           {
             "source": "r-base",
-            "target": "r-modelmetrics"
-          },
-          {
-            "source": "r-base",
             "target": "r-msm"
           },
           {
@@ -105976,10 +105960,6 @@
           {
             "source": "r-base",
             "target": "r-poolfstat"
-          },
-          {
-            "source": "r-base",
-            "target": "r-proc"
           },
           {
             "source": "r-base",
@@ -107360,10 +107340,6 @@
           {
             "source": "r-data.table",
             "target": "r-mlr"
-          },
-          {
-            "source": "r-data.table",
-            "target": "r-modelmetrics"
           },
           {
             "source": "r-data.table",
@@ -109486,10 +109462,6 @@
             "target": "r-lme4"
           },
           {
-            "source": "r-modelmetrics",
-            "target": "r-caret"
-          },
-          {
             "source": "r-multicool",
             "target": "r-ks"
           },
@@ -109715,10 +109687,6 @@
           },
           {
             "source": "r-plyr",
-            "target": "r-proc"
-          },
-          {
-            "source": "r-plyr",
             "target": "r-qgam"
           },
           {
@@ -109784,10 +109752,6 @@
           {
             "source": "r-processx",
             "target": "r-testthat"
-          },
-          {
-            "source": "r-proc",
-            "target": "r-caret"
           },
           {
             "source": "r-prodlim",
@@ -110331,10 +110295,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-modelmetrics"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-multicool"
           },
           {
@@ -110372,10 +110332,6 @@
           {
             "source": "r-rcpp",
             "target": "r-poolfstat"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-proc"
           },
           {
             "source": "r-rcpp",
@@ -110612,10 +110568,6 @@
           {
             "source": "r-readr",
             "target": "r-desctools"
-          },
-          {
-            "source": "r-readr",
-            "target": "r-haven"
           },
           {
             "source": "r-readr",
@@ -111104,6 +111056,10 @@
           {
             "source": "r-s7",
             "target": "r-harmony"
+          },
+          {
+            "source": "r-s7",
+            "target": "r-haven"
           },
           {
             "source": "r-s7",
@@ -112388,6 +112344,10 @@
           {
             "source": "r-yaml",
             "target": "xgboost"
+          },
+          {
+            "source": "r-yardstick",
+            "target": "r-caret"
           },
           {
             "source": "r-zigg",
@@ -151485,12 +151445,6 @@
             }
           },
           {
-            "id": "r-modelmetrics",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-modelmetrics.json"
-            }
-          },
-          {
             "id": "r-msm",
             "payload": {
               "__lazy_json__": "node_attrs/r-msm.json"
@@ -151686,12 +151640,6 @@
             "id": "r-poolfstat",
             "payload": {
               "__lazy_json__": "node_attrs/r-poolfstat.json"
-            }
-          },
-          {
-            "id": "r-proc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-proc.json"
             }
           },
           {
