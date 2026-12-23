@@ -284,6 +284,12 @@
             }
           },
           {
+            "id": "r-ibd",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ibd.json"
+            }
+          },
+          {
             "id": "r-iccbeta",
             "payload": {
               "__lazy_json__": "node_attrs/r-iccbeta.json"
@@ -344,6 +350,12 @@
             }
           },
           {
+            "id": "r-medflex",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-medflex.json"
+            }
+          },
+          {
             "id": "r-medicalrisk",
             "payload": {
               "__lazy_json__": "node_attrs/r-medicalrisk.json"
@@ -386,9 +398,15 @@
             }
           },
           {
-            "id": "r-multcomp",
+            "id": "r-mratios",
             "payload": {
-              "__lazy_json__": "node_attrs/r-multcomp.json"
+              "__lazy_json__": "node_attrs/r-mratios.json"
+            }
+          },
+          {
+            "id": "r-multica",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-multica.json"
             }
           },
           {
@@ -401,6 +419,12 @@
             "id": "r-nasaaccess",
             "payload": {
               "__lazy_json__": "node_attrs/r-nasaaccess.json"
+            }
+          },
+          {
+            "id": "r-nparcomp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-nparcomp.json"
             }
           },
           {
@@ -443,6 +467,12 @@
             "id": "r-psychtools",
             "payload": {
               "__lazy_json__": "node_attrs/r-psychtools.json"
+            }
+          },
+          {
+            "id": "r-publish",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-publish.json"
             }
           },
           {
@@ -2915,30 +2945,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-badger",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-badger",
-            "target": "r-presenter"
-          },
-          {
-            "source": "r-badger",
-            "target": "r-rworkflows"
-          },
-          {
-            "source": "r-badger",
-            "target": "r-tidybins"
-          },
-          {
-            "source": "r-badger",
-            "target": "r-tidyconsultant"
-          },
-          {
-            "source": "r-badger",
-            "target": "r-validata"
-          },
-          {
             "source": "r-baguette",
             "target": "conda-forge-pinning"
           },
@@ -2960,10 +2966,6 @@
           },
           {
             "source": "r-bammtools",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-barcoder",
             "target": "conda-forge-pinning"
           },
           {
@@ -12788,10 +12790,6 @@
           },
           {
             "source": "r-desc",
-            "target": "r-badger"
-          },
-          {
-            "source": "r-desc",
             "target": "r-cffr"
           },
           {
@@ -12872,6 +12870,10 @@
           },
           {
             "source": "r-desc",
+            "target": "r-presenter"
+          },
+          {
+            "source": "r-desc",
             "target": "r-rcmdcheck"
           },
           {
@@ -12908,11 +12910,23 @@
           },
           {
             "source": "r-desc",
+            "target": "r-tidybins"
+          },
+          {
+            "source": "r-desc",
+            "target": "r-tidyconsultant"
+          },
+          {
+            "source": "r-desc",
             "target": "r-torch"
           },
           {
             "source": "r-desc",
             "target": "r-usethis"
+          },
+          {
+            "source": "r-desc",
+            "target": "r-validata"
           },
           {
             "source": "r-desctools",
@@ -14084,7 +14098,23 @@
           },
           {
             "source": "r-dlstats",
-            "target": "r-badger"
+            "target": "r-presenter"
+          },
+          {
+            "source": "r-dlstats",
+            "target": "r-rworkflows"
+          },
+          {
+            "source": "r-dlstats",
+            "target": "r-tidybins"
+          },
+          {
+            "source": "r-dlstats",
+            "target": "r-tidyconsultant"
+          },
+          {
+            "source": "r-dlstats",
+            "target": "r-validata"
           },
           {
             "source": "r-dmfiller",
@@ -16621,10 +16651,6 @@
           {
             "source": "r-dtplyr",
             "target": "r-tidyverse"
-          },
-          {
-            "source": "r-dt",
-            "target": "r-barcoder"
           },
           {
             "source": "r-dt",
@@ -43532,10 +43558,6 @@
           },
           {
             "source": "r-miniui",
-            "target": "r-barcoder"
-          },
-          {
-            "source": "r-miniui",
             "target": "r-chatgpt"
           },
           {
@@ -54033,10 +54055,6 @@
           {
             "source": "r-qrcode",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-qrcode",
-            "target": "r-barcoder"
           },
           {
             "source": "r-qrcode",
@@ -67524,10 +67542,6 @@
           },
           {
             "source": "r-rstudioapi",
-            "target": "r-barcoder"
-          },
-          {
-            "source": "r-rstudioapi",
             "target": "r-causact"
           },
           {
@@ -68000,7 +68014,23 @@
           },
           {
             "source": "r-rvcheck",
-            "target": "r-badger"
+            "target": "r-presenter"
+          },
+          {
+            "source": "r-rvcheck",
+            "target": "r-rworkflows"
+          },
+          {
+            "source": "r-rvcheck",
+            "target": "r-tidybins"
+          },
+          {
+            "source": "r-rvcheck",
+            "target": "r-tidyconsultant"
+          },
+          {
+            "source": "r-rvcheck",
+            "target": "r-validata"
           },
           {
             "source": "r-rvenn",
@@ -70681,10 +70711,6 @@
           {
             "source": "r-shiny",
             "target": "r-autoshiny"
-          },
-          {
-            "source": "r-shiny",
-            "target": "r-barcoder"
           },
           {
             "source": "r-shiny",
@@ -81844,10 +81870,6 @@
           },
           {
             "source": "r-usethis",
-            "target": "r-badger"
-          },
-          {
-            "source": "r-usethis",
             "target": "r-butcher"
           },
           {
@@ -81880,7 +81902,15 @@
           },
           {
             "source": "r-usethis",
+            "target": "r-presenter"
+          },
+          {
+            "source": "r-usethis",
             "target": "r-rcompendium"
+          },
+          {
+            "source": "r-usethis",
+            "target": "r-rworkflows"
           },
           {
             "source": "r-usethis",
@@ -81889,6 +81919,18 @@
           {
             "source": "r-usethis",
             "target": "r-stopwords"
+          },
+          {
+            "source": "r-usethis",
+            "target": "r-tidybins"
+          },
+          {
+            "source": "r-usethis",
+            "target": "r-tidyconsultant"
+          },
+          {
+            "source": "r-usethis",
+            "target": "r-validata"
           },
           {
             "source": "r-usethis",
@@ -87288,12 +87330,6 @@
             }
           },
           {
-            "id": "r-badger",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-badger.json"
-            }
-          },
-          {
             "id": "r-baguette",
             "payload": {
               "__lazy_json__": "node_attrs/r-baguette.json"
@@ -87321,12 +87357,6 @@
             "id": "r-bammtools",
             "payload": {
               "__lazy_json__": "node_attrs/r-bammtools.json"
-            }
-          },
-          {
-            "id": "r-barcoder",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-barcoder.json"
             }
           },
           {
