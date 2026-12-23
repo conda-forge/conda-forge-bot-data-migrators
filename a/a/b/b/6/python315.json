@@ -58,15 +58,15 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "aim",
-            "payload": {
-              "__lazy_json__": "node_attrs/aim.json"
-            }
-          },
-          {
             "id": "arcsi",
             "payload": {
               "__lazy_json__": "node_attrs/arcsi.json"
+            }
+          },
+          {
+            "id": "lfpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/lfpy.json"
             }
           },
           {
@@ -14175,10 +14175,6 @@
           },
           {
             "source": "cython",
-            "target": "neuron"
-          },
-          {
-            "source": "cython",
             "target": "nipy"
           },
           {
@@ -14656,10 +14652,6 @@
           {
             "source": "cython",
             "target": "pyiceberg"
-          },
-          {
-            "source": "cython",
-            "target": "pyjnius"
           },
           {
             "source": "cython",
@@ -30723,10 +30715,6 @@
           },
           {
             "source": "microarch-level",
-            "target": "neuron"
-          },
-          {
-            "source": "microarch-level",
             "target": "nurikit"
           },
           {
@@ -31200,138 +31188,6 @@
           {
             "source": "mkl_umath",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "alchemlyb"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "asapdiscovery"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "atom-ml"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "biogeme"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "cached_interpolate"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "caiman"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "deepface"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "deepmd-kit"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "endstate_correction"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "forcebalance"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "geowombat"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "grain"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "gymnasium"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "jax-finufft"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "jaxlib"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "mamba-ssm"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "molsimplify"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "mpi4jax"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "mujoco"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "nannos"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "nnetsauce"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "onnx"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "riskparityportfolio"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "rubinenv"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "simsopt"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "skscope"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "tensorflow"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "tensorstore"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "tinygrad"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "transformer-engine"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "veloxchem"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "wisdem"
           },
           {
             "source": "mlinsights",
@@ -34004,14 +33860,6 @@
           {
             "source": "neuromorphic-drivers",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "neuron",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "neuron",
-            "target": "lfpy"
           },
           {
             "source": "new-fave",
@@ -38363,10 +38211,6 @@
           },
           {
             "source": "numpy",
-            "target": "ml_dtypes"
-          },
-          {
-            "source": "numpy",
             "target": "mlinsights"
           },
           {
@@ -38632,10 +38476,6 @@
           {
             "source": "numpy",
             "target": "neuromorphic-drivers"
-          },
-          {
-            "source": "numpy",
-            "target": "neuron"
           },
           {
             "source": "numpy",
@@ -42596,10 +42436,6 @@
           {
             "source": "opencv",
             "target": "icub-main"
-          },
-          {
-            "source": "opencv",
-            "target": "imp"
           },
           {
             "source": "opencv",
@@ -52364,14 +52200,6 @@
           {
             "source": "pyjion",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pyjnius",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pyjnius",
-            "target": "pyserini"
           },
           {
             "source": "pyjpegls",
@@ -66291,10 +66119,6 @@
           },
           {
             "source": "scipy",
-            "target": "neuron"
-          },
-          {
-            "source": "scipy",
             "target": "new-fave"
           },
           {
@@ -76219,10 +76043,6 @@
           },
           {
             "source": "tbb",
-            "target": "ml_dtypes"
-          },
-          {
-            "source": "tbb",
             "target": "mlinsights"
           },
           {
@@ -76676,10 +76496,6 @@
           {
             "source": "tbb",
             "target": "neuromorphic-drivers"
-          },
-          {
-            "source": "tbb",
-            "target": "neuron"
           },
           {
             "source": "tbb",
@@ -78828,10 +78644,6 @@
           {
             "source": "tbb",
             "target": "pyjion"
-          },
-          {
-            "source": "tbb",
-            "target": "pyjnius"
           },
           {
             "source": "tbb",
@@ -98805,12 +98617,6 @@
             }
           },
           {
-            "id": "ml_dtypes",
-            "payload": {
-              "__lazy_json__": "node_attrs/ml_dtypes.json"
-            }
-          },
-          {
             "id": "mlinsights",
             "payload": {
               "__lazy_json__": "node_attrs/mlinsights.json"
@@ -99474,12 +99280,6 @@
             "id": "neuromorphic-drivers",
             "payload": {
               "__lazy_json__": "node_attrs/neuromorphic-drivers.json"
-            }
-          },
-          {
-            "id": "neuron",
-            "payload": {
-              "__lazy_json__": "node_attrs/neuron.json"
             }
           },
           {
@@ -102582,12 +102382,6 @@
             "id": "pyjion",
             "payload": {
               "__lazy_json__": "node_attrs/pyjion.json"
-            }
-          },
-          {
-            "id": "pyjnius",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyjnius.json"
             }
           },
           {
