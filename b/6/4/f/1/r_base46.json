@@ -692,6 +692,12 @@
             }
           },
           {
+            "id": "r-matchit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-matchit.json"
+            }
+          },
+          {
             "id": "r-mbest",
             "payload": {
               "__lazy_json__": "node_attrs/r-mbest.json"
@@ -728,9 +734,9 @@
             }
           },
           {
-            "id": "r-mirtcat",
+            "id": "r-mirt",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mirtcat.json"
+              "__lazy_json__": "node_attrs/r-mirt.json"
             }
           },
           {
@@ -1304,12 +1310,6 @@
             }
           },
           {
-            "id": "r-tidycensus",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tidycensus.json"
-            }
-          },
-          {
             "id": "r-tidygraph",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidygraph.json"
@@ -1319,6 +1319,12 @@
             "id": "r-tidysdm",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidysdm.json"
+            }
+          },
+          {
+            "id": "r-tigris",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tigris.json"
             }
           },
           {
@@ -2649,6 +2655,10 @@
           {
             "source": "r-arg",
             "target": "r-cobalt"
+          },
+          {
+            "source": "r-arg",
+            "target": "r-matchit"
           },
           {
             "source": "r-arg",
@@ -5552,6 +5562,10 @@
           },
           {
             "source": "r-boot",
+            "target": "r-mirt"
+          },
+          {
+            "source": "r-boot",
             "target": "r-multiroc"
           },
           {
@@ -8020,6 +8034,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-caret"
+          },
+          {
+            "source": "r-cli",
             "target": "r-cbioportalr"
           },
           {
@@ -8817,6 +8835,10 @@
           {
             "source": "r-cli",
             "target": "r-tidyverse"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-tigris"
           },
           {
             "source": "r-cli",
@@ -11537,6 +11559,10 @@
           {
             "source": "r-curl",
             "target": "r-conflr"
+          },
+          {
+            "source": "r-curl",
+            "target": "r-covr"
           },
           {
             "source": "r-curl",
@@ -18115,10 +18141,6 @@
             "target": "r-tsibble"
           },
           {
-            "source": "r-ellipsis",
-            "target": "r-usethis"
-          },
-          {
             "source": "r-elliptic",
             "target": "conda-forge-pinning"
           },
@@ -22957,6 +22979,10 @@
           {
             "source": "r-ggdist",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-ggdist",
+            "target": "r-bayesplot"
           },
           {
             "source": "r-ggdist",
@@ -30720,6 +30746,10 @@
           },
           {
             "source": "r-httr2",
+            "target": "r-covr"
+          },
+          {
+            "source": "r-httr2",
             "target": "r-ctrdata"
           },
           {
@@ -30789,6 +30819,10 @@
           {
             "source": "r-httr2",
             "target": "r-tidyquant"
+          },
+          {
+            "source": "r-httr2",
+            "target": "r-tigris"
           },
           {
             "source": "r-httr",
@@ -30889,10 +30923,6 @@
           {
             "source": "r-httr",
             "target": "r-conflr"
-          },
-          {
-            "source": "r-httr",
-            "target": "r-covr"
           },
           {
             "source": "r-httr",
@@ -36784,6 +36814,10 @@
           },
           {
             "source": "r-lifecycle",
+            "target": "r-bayesplot"
+          },
+          {
+            "source": "r-lifecycle",
             "target": "r-bigrquery"
           },
           {
@@ -37281,6 +37315,10 @@
           {
             "source": "r-lifecycle",
             "target": "r-svglite"
+          },
+          {
+            "source": "r-lifecycle",
+            "target": "r-svmisc"
           },
           {
             "source": "r-lifecycle",
@@ -45223,10 +45261,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-modelmetrics",
-            "target": "r-caret"
-          },
-          {
             "source": "r-modelr",
             "target": "conda-forge-pinning"
           },
@@ -48404,6 +48438,10 @@
           },
           {
             "source": "r-otel",
+            "target": "r-callr"
+          },
+          {
+            "source": "r-otel",
             "target": "r-promises"
           },
           {
@@ -48529,6 +48567,10 @@
           {
             "source": "r-pak",
             "target": "r-thisutils"
+          },
+          {
+            "source": "r-pak",
+            "target": "r-usethis"
           },
           {
             "source": "r-palaeoverse",
@@ -52621,10 +52663,6 @@
           {
             "source": "r-proc",
             "target": "r-biomod2"
-          },
-          {
-            "source": "r-proc",
-            "target": "r-caret"
           },
           {
             "source": "r-proc",
@@ -61960,10 +61998,6 @@
           },
           {
             "source": "r-readr",
-            "target": "r-haven"
-          },
-          {
-            "source": "r-readr",
             "target": "r-homologene"
           },
           {
@@ -64252,6 +64286,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-covr"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-cowplot"
           },
           {
@@ -66117,6 +66155,10 @@
           {
             "source": "r-rlang",
             "target": "r-tigger"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-tigris"
           },
           {
             "source": "r-rlang",
@@ -69084,6 +69126,10 @@
           },
           {
             "source": "r-s7",
+            "target": "r-haven"
+          },
+          {
+            "source": "r-s7",
             "target": "r-ife"
           },
           {
@@ -69173,6 +69219,10 @@
           {
             "source": "r-sandwich",
             "target": "r-didforbigdata"
+          },
+          {
+            "source": "r-sandwich",
+            "target": "r-drc"
           },
           {
             "source": "r-sandwich",
@@ -76040,6 +76090,10 @@
           },
           {
             "source": "r-strucchange",
+            "target": "r-partykit"
+          },
+          {
+            "source": "r-strucchange",
             "target": "r-svars"
           },
           {
@@ -76969,6 +77023,10 @@
           {
             "source": "r-sys",
             "target": "r-askpass"
+          },
+          {
+            "source": "r-sys",
+            "target": "r-covr"
           },
           {
             "source": "r-sys",
@@ -83048,6 +83106,10 @@
           },
           {
             "source": "r-vctrs",
+            "target": "r-caret"
+          },
+          {
+            "source": "r-vctrs",
             "target": "r-cereal"
           },
           {
@@ -86188,6 +86250,10 @@
           },
           {
             "source": "r-xts",
+            "target": "r-robstattm"
+          },
+          {
+            "source": "r-xts",
             "target": "r-shinystan"
           },
           {
@@ -86540,6 +86606,10 @@
           },
           {
             "source": "r-yardstick",
+            "target": "r-caret"
+          },
+          {
+            "source": "r-yardstick",
             "target": "r-dicer"
           },
           {
@@ -86815,6 +86885,10 @@
             "target": "r-smdocker"
           },
           {
+            "source": "r-zip",
+            "target": "r-tigris"
+          },
+          {
             "source": "r-zoib",
             "target": "conda-forge-pinning"
           },
@@ -86977,6 +87051,10 @@
           {
             "source": "r-zoo",
             "target": "r-rastervis"
+          },
+          {
+            "source": "r-zoo",
+            "target": "r-robstattm"
           },
           {
             "source": "r-zoo",
