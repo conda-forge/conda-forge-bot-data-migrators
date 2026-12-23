@@ -51,6 +51,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
             }
+          },
+          {
+            "id": "statsmodels",
+            "payload": {
+              "__lazy_json__": "node_attrs/statsmodels.json"
+            }
           }
         ]
       }
@@ -534,10 +540,6 @@
           },
           {
             "source": "backports.zstd",
-            "target": "statsmodels"
-          },
-          {
-            "source": "backports.zstd",
             "target": "tiktoken"
           },
           {
@@ -746,10 +748,6 @@
           },
           {
             "source": "brotli",
-            "target": "statsmodels"
-          },
-          {
-            "source": "brotli",
             "target": "tiktoken"
           },
           {
@@ -930,10 +928,6 @@
           },
           {
             "source": "cffi",
-            "target": "statsmodels"
-          },
-          {
-            "source": "cffi",
             "target": "ukkonen"
           },
           {
@@ -971,10 +965,6 @@
           {
             "source": "charset-normalizer",
             "target": "scipy"
-          },
-          {
-            "source": "charset-normalizer",
-            "target": "statsmodels"
           },
           {
             "source": "charset-normalizer",
@@ -1353,10 +1343,6 @@
             "target": "sdl"
           },
           {
-            "source": "dbus",
-            "target": "statsmodels"
-          },
-          {
             "source": "dlpack",
             "target": "decord"
           },
@@ -1375,10 +1361,6 @@
           {
             "source": "doxygen",
             "target": "placo"
-          },
-          {
-            "source": "dulwich",
-            "target": "statsmodels"
           },
           {
             "source": "eigen",
@@ -3962,10 +3944,6 @@
           },
           {
             "source": "markupsafe",
-            "target": "statsmodels"
-          },
-          {
-            "source": "markupsafe",
             "target": "vllm"
           },
           {
@@ -4279,10 +4257,6 @@
           {
             "source": "msgpack-python",
             "target": "gymnasium"
-          },
-          {
-            "source": "msgpack-python",
-            "target": "statsmodels"
           },
           {
             "source": "msgspec",
@@ -6429,10 +6403,6 @@
             "target": "pyside2"
           },
           {
-            "source": "rapidfuzz",
-            "target": "statsmodels"
-          },
-          {
             "source": "rapidjson",
             "target": "arrow-cpp"
           },
@@ -7027,10 +6997,6 @@
           {
             "source": "uv",
             "target": "rerun-sdk"
-          },
-          {
-            "source": "uv",
-            "target": "statsmodels"
           },
           {
             "source": "uv",
@@ -8607,10 +8573,6 @@
           {
             "source": "zstandard",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "zstandard",
-            "target": "statsmodels"
           },
           {
             "source": "zstd",
