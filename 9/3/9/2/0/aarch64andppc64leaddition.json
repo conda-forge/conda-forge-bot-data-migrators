@@ -5363,19 +5363,7 @@
           },
           {
             "source": "backward-cpp",
-            "target": "libignition-fuel-tools"
-          },
-          {
-            "source": "backward-cpp",
-            "target": "libignition-msgs1"
-          },
-          {
-            "source": "backward-cpp",
-            "target": "libignition-plugin"
-          },
-          {
-            "source": "backward-cpp",
-            "target": "libignition-transport4"
+            "target": "libignition-tools"
           },
           {
             "source": "backward-cpp",
@@ -7279,10 +7267,6 @@
           },
           {
             "source": "bash",
-            "target": "libignition-fuel-tools"
-          },
-          {
-            "source": "bash",
             "target": "libignition-math4"
           },
           {
@@ -7291,7 +7275,7 @@
           },
           {
             "source": "bash",
-            "target": "libignition-plugin"
+            "target": "libignition-tools"
           },
           {
             "source": "bash",
@@ -7796,10 +7780,6 @@
           {
             "source": "bash",
             "target": "metaio"
-          },
-          {
-            "source": "bash",
-            "target": "metis"
           },
           {
             "source": "bash",
@@ -21795,6 +21775,10 @@
           },
           {
             "source": "cmake",
+            "target": "libignition-tools"
+          },
+          {
+            "source": "cmake",
             "target": "libignition-transport4"
           },
           {
@@ -22160,10 +22144,6 @@
           {
             "source": "cmake",
             "target": "memray"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -46598,6 +46578,22 @@
             "target": "libignition-physics"
           },
           {
+            "source": "libignition-tools",
+            "target": "libignition-fuel-tools"
+          },
+          {
+            "source": "libignition-tools",
+            "target": "libignition-msgs1"
+          },
+          {
+            "source": "libignition-tools",
+            "target": "libignition-plugin"
+          },
+          {
+            "source": "libignition-tools",
+            "target": "libignition-transport4"
+          },
+          {
             "source": "libignition-utils",
             "target": "libignition-common"
           },
@@ -50471,10 +50467,6 @@
           },
           {
             "source": "libtool",
-            "target": "libignition-fuel-tools"
-          },
-          {
-            "source": "libtool",
             "target": "libignition-math4"
           },
           {
@@ -50483,7 +50475,7 @@
           },
           {
             "source": "libtool",
-            "target": "libignition-plugin"
+            "target": "libignition-tools"
           },
           {
             "source": "libtool",
@@ -50984,10 +50976,6 @@
           {
             "source": "libtool",
             "target": "metaio"
-          },
-          {
-            "source": "libtool",
-            "target": "metis"
           },
           {
             "source": "libtool",
@@ -60788,62 +60776,6 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -73383,7 +73315,7 @@
           },
           {
             "source": "pkg-config",
-            "target": "libignition-transport4"
+            "target": "libignition-tools"
           },
           {
             "source": "pkg-config",
@@ -100347,19 +100279,7 @@
           },
           {
             "source": "ruby",
-            "target": "libignition-fuel-tools"
-          },
-          {
-            "source": "ruby",
-            "target": "libignition-msgs1"
-          },
-          {
-            "source": "ruby",
-            "target": "libignition-plugin"
-          },
-          {
-            "source": "ruby",
-            "target": "libignition-transport4"
+            "target": "libignition-tools"
           },
           {
             "source": "ruby",
@@ -123011,6 +122931,12 @@
             }
           },
           {
+            "id": "libignition-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/libignition-tools.json"
+            }
+          },
+          {
             "id": "libignition-transport4",
             "payload": {
               "__lazy_json__": "node_attrs/libignition-transport4.json"
@@ -124196,12 +124122,6 @@
             "id": "metaio",
             "payload": {
               "__lazy_json__": "node_attrs/metaio.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
