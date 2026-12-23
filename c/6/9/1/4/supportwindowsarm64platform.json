@@ -45,7 +45,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "libsndfile",
+            "payload": {
+              "__lazy_json__": "node_attrs/libsndfile.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -4044,6 +4057,10 @@
           {
             "source": "cmake",
             "target": "mbedtls"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -9555,10 +9572,6 @@
           },
           {
             "source": "libiconv",
-            "target": "libflac"
-          },
-          {
-            "source": "libiconv",
             "target": "libgd"
           },
           {
@@ -11463,10 +11476,6 @@
           },
           {
             "source": "make",
-            "target": "libflac"
-          },
-          {
-            "source": "make",
             "target": "libgcrypt"
           },
           {
@@ -11604,6 +11613,10 @@
           {
             "source": "make",
             "target": "matplotlib"
+          },
+          {
+            "source": "make",
+            "target": "metis"
           },
           {
             "source": "make",
@@ -12544,6 +12557,10 @@
           {
             "source": "menuinst",
             "target": "conda-standalone"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
           },
           {
             "source": "micromamba",
@@ -15288,10 +15305,6 @@
           {
             "source": "pandoc",
             "target": "libcst"
-          },
-          {
-            "source": "pandoc",
-            "target": "libflac"
           },
           {
             "source": "pandoc",
@@ -26450,6 +26463,12 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
+            }
+          },
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
