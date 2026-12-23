@@ -110,6 +110,12 @@
             }
           },
           {
+            "id": "r-bain",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bain.json"
+            }
+          },
+          {
             "id": "r-baseline",
             "payload": {
               "__lazy_json__": "node_attrs/r-baseline.json"
@@ -119,6 +125,12 @@
             "id": "r-batchjobs",
             "payload": {
               "__lazy_json__": "node_attrs/r-batchjobs.json"
+            }
+          },
+          {
+            "id": "r-bayesrel",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bayesrel.json"
             }
           },
           {
@@ -137,6 +149,12 @@
             "id": "r-bipartite",
             "payload": {
               "__lazy_json__": "node_attrs/r-bipartite.json"
+            }
+          },
+          {
+            "id": "r-bonsai",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-bonsai.json"
             }
           },
           {
@@ -248,15 +266,15 @@
             }
           },
           {
-            "id": "r-dials",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-dials.json"
-            }
-          },
-          {
             "id": "r-diffusionmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-diffusionmap.json"
+            }
+          },
+          {
+            "id": "r-discrim",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-discrim.json"
             }
           },
           {
@@ -392,12 +410,6 @@
             }
           },
           {
-            "id": "r-geojsonsf",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-geojsonsf.json"
-            }
-          },
-          {
             "id": "r-geoprocessor",
             "payload": {
               "__lazy_json__": "node_attrs/r-geoprocessor.json"
@@ -506,12 +518,6 @@
             }
           },
           {
-            "id": "r-hypergeo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hypergeo.json"
-            }
-          },
-          {
             "id": "r-iccbeta",
             "payload": {
               "__lazy_json__": "node_attrs/r-iccbeta.json"
@@ -575,12 +581,6 @@
             "id": "r-languageserver",
             "payload": {
               "__lazy_json__": "node_attrs/r-languageserver.json"
-            }
-          },
-          {
-            "id": "r-lavaan",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-lavaan.json"
             }
           },
           {
@@ -764,6 +764,12 @@
             }
           },
           {
+            "id": "r-pathmodelfit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pathmodelfit.json"
+            }
+          },
+          {
             "id": "r-pgenlibr",
             "payload": {
               "__lazy_json__": "node_attrs/r-pgenlibr.json"
@@ -890,6 +896,12 @@
             }
           },
           {
+            "id": "r-regsem",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-regsem.json"
+            }
+          },
+          {
             "id": "r-relaimpo",
             "payload": {
               "__lazy_json__": "node_attrs/r-relaimpo.json"
@@ -1007,6 +1019,12 @@
             "id": "r-sem",
             "payload": {
               "__lazy_json__": "node_attrs/r-sem.json"
+            }
+          },
+          {
+            "id": "r-semtools",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-semtools.json"
             }
           },
           {
@@ -3500,6 +3518,10 @@
           },
           {
             "source": "r-bammtools",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-barcoder",
             "target": "conda-forge-pinning"
           },
           {
@@ -17157,6 +17179,10 @@
           {
             "source": "r-dtplyr",
             "target": "r-tidyverse"
+          },
+          {
+            "source": "r-dt",
+            "target": "r-barcoder"
           },
           {
             "source": "r-dt",
@@ -44064,6 +44090,10 @@
           },
           {
             "source": "r-miniui",
+            "target": "r-barcoder"
+          },
+          {
+            "source": "r-miniui",
             "target": "r-chatgpt"
           },
           {
@@ -54561,6 +54591,10 @@
           {
             "source": "r-qrcode",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-qrcode",
+            "target": "r-barcoder"
           },
           {
             "source": "r-qrcode",
@@ -68048,6 +68082,10 @@
           },
           {
             "source": "r-rstudioapi",
+            "target": "r-barcoder"
+          },
+          {
+            "source": "r-rstudioapi",
             "target": "r-causact"
           },
           {
@@ -71201,6 +71239,10 @@
           {
             "source": "r-shiny",
             "target": "r-autoshiny"
+          },
+          {
+            "source": "r-shiny",
+            "target": "r-barcoder"
           },
           {
             "source": "r-shiny",
@@ -87837,6 +87879,12 @@
             "id": "r-bammtools",
             "payload": {
               "__lazy_json__": "node_attrs/r-bammtools.json"
+            }
+          },
+          {
+            "id": "r-barcoder",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-barcoder.json"
             }
           },
           {
