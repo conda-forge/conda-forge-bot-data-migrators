@@ -64,6 +64,12 @@
             }
           },
           {
+            "id": "arcsi",
+            "payload": {
+              "__lazy_json__": "node_attrs/arcsi.json"
+            }
+          },
+          {
             "id": "stellarmesh",
             "payload": {
               "__lazy_json__": "node_attrs/stellarmesh.json"
@@ -6337,10 +6343,6 @@
           },
           {
             "source": "boost",
-            "target": "rsgislib"
-          },
-          {
-            "source": "boost",
             "target": "rubinenv"
           },
           {
@@ -8836,10 +8838,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "carterbox-torch-radon",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "cartopy",
             "target": "agg-regrid"
           },
@@ -10158,10 +10156,6 @@
           {
             "source": "cffi",
             "target": "rubinenv"
-          },
-          {
-            "source": "cffi",
-            "target": "rvlib"
           },
           {
             "source": "cffi",
@@ -18684,10 +18678,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "flit_install_py2",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "floret",
             "target": "conda-forge-pinning"
           },
@@ -19178,10 +19168,6 @@
           {
             "source": "gdal",
             "target": "richdem"
-          },
-          {
-            "source": "gdal",
-            "target": "rsgislib"
           },
           {
             "source": "gdal",
@@ -21937,10 +21923,6 @@
           },
           {
             "source": "h5py",
-            "target": "rsgislib"
-          },
-          {
-            "source": "h5py",
             "target": "rubinenv"
           },
           {
@@ -23729,15 +23711,15 @@
           },
           {
             "source": "kealib",
+            "target": "arcsi"
+          },
+          {
+            "source": "kealib",
             "target": "conda-forge-pinning"
           },
           {
             "source": "kealib",
             "target": "gdal"
-          },
-          {
-            "source": "kealib",
-            "target": "rsgislib"
           },
           {
             "source": "kenlm",
@@ -29513,10 +29495,6 @@
           },
           {
             "source": "matplotlib",
-            "target": "rsgislib"
-          },
-          {
-            "source": "matplotlib",
             "target": "rtopy"
           },
           {
@@ -34617,10 +34595,6 @@
           },
           {
             "source": "numba",
-            "target": "rvlib"
-          },
-          {
-            "source": "numba",
             "target": "sasview"
           },
           {
@@ -35718,10 +35692,6 @@
           {
             "source": "numpy",
             "target": "carputils"
-          },
-          {
-            "source": "numpy",
-            "target": "carterbox-torch-radon"
           },
           {
             "source": "numpy",
@@ -40837,10 +40807,6 @@
           },
           {
             "source": "numpy",
-            "target": "rsgislib"
-          },
-          {
-            "source": "numpy",
             "target": "rt1"
           },
           {
@@ -40870,10 +40836,6 @@
           {
             "source": "numpy",
             "target": "ruptures"
-          },
-          {
-            "source": "numpy",
-            "target": "rvlib"
           },
           {
             "source": "numpy",
@@ -56669,10 +56631,6 @@
           },
           {
             "source": "pytorch-cpu",
-            "target": "carterbox-torch-radon"
-          },
-          {
-            "source": "pytorch-cpu",
             "target": "causal-conv1d"
           },
           {
@@ -59881,10 +59839,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "rvlib"
-          },
-          {
-            "source": "pyyaml",
             "target": "sage"
           },
           {
@@ -62692,14 +62646,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "rsgislib",
-            "target": "arcsi"
-          },
-          {
-            "source": "rsgislib",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "rsloop",
             "target": "conda-forge-pinning"
           },
@@ -63241,10 +63187,6 @@
           },
           {
             "source": "rustypot",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rvlib",
             "target": "conda-forge-pinning"
           },
           {
@@ -65074,10 +65016,6 @@
           {
             "source": "scipy",
             "target": "carputils"
-          },
-          {
-            "source": "scipy",
-            "target": "carterbox-torch-radon"
           },
           {
             "source": "scipy",
@@ -67278,10 +67216,6 @@
           {
             "source": "scipy",
             "target": "rsatoolbox"
-          },
-          {
-            "source": "scipy",
-            "target": "rsgislib"
           },
           {
             "source": "scipy",
@@ -71581,10 +71515,6 @@
           },
           {
             "source": "tbb",
-            "target": "carterbox-torch-radon"
-          },
-          {
-            "source": "tbb",
             "target": "cartopy"
           },
           {
@@ -73842,10 +73772,6 @@
           {
             "source": "tbb",
             "target": "flatsurf"
-          },
-          {
-            "source": "tbb",
-            "target": "flit_install_py2"
           },
           {
             "source": "tbb",
@@ -80785,10 +80711,6 @@
           },
           {
             "source": "tbb",
-            "target": "rsgislib"
-          },
-          {
-            "source": "tbb",
             "target": "rsloop"
           },
           {
@@ -80870,10 +80792,6 @@
           {
             "source": "tbb",
             "target": "rustypot"
-          },
-          {
-            "source": "tbb",
-            "target": "rvlib"
           },
           {
             "source": "tbb",
@@ -91993,12 +91911,6 @@
             }
           },
           {
-            "id": "carterbox-torch-radon",
-            "payload": {
-              "__lazy_json__": "node_attrs/carterbox-torch-radon.json"
-            }
-          },
-          {
             "id": "cartopy",
             "payload": {
               "__lazy_json__": "node_attrs/cartopy.json"
@@ -95314,12 +95226,6 @@
             "id": "flatsurf",
             "payload": {
               "__lazy_json__": "node_attrs/flatsurf.json"
-            }
-          },
-          {
-            "id": "flit_install_py2",
-            "payload": {
-              "__lazy_json__": "node_attrs/flit_install_py2.json"
             }
           },
           {
@@ -105433,12 +105339,6 @@
             }
           },
           {
-            "id": "rsgislib",
-            "payload": {
-              "__lazy_json__": "node_attrs/rsgislib.json"
-            }
-          },
-          {
             "id": "rsloop",
             "payload": {
               "__lazy_json__": "node_attrs/rsloop.json"
@@ -105562,12 +105462,6 @@
             "id": "rustypot",
             "payload": {
               "__lazy_json__": "node_attrs/rustypot.json"
-            }
-          },
-          {
-            "id": "rvlib",
-            "payload": {
-              "__lazy_json__": "node_attrs/rvlib.json"
             }
           },
           {
