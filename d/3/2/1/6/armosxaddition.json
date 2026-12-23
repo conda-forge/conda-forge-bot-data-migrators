@@ -58675,6 +58675,10 @@
           },
           {
             "source": "make",
+            "target": "r-strucchange"
+          },
+          {
+            "source": "make",
             "target": "r-suppdists"
           },
           {
@@ -105011,10 +105015,6 @@
           },
           {
             "source": "r-backports",
-            "target": "r-matchit"
-          },
-          {
-            "source": "r-backports",
             "target": "r-mice"
           },
           {
@@ -106424,6 +106424,10 @@
           {
             "source": "r-base",
             "target": "r-stringmagic"
+          },
+          {
+            "source": "r-base",
+            "target": "r-strucchange"
           },
           {
             "source": "r-base",
@@ -107954,6 +107958,10 @@
             "target": "r-keyring"
           },
           {
+            "source": "r-ggdist",
+            "target": "r-rstanarm"
+          },
+          {
             "source": "r-ggiraph",
             "target": "r-mess"
           },
@@ -108080,10 +108088,6 @@
           {
             "source": "r-glue",
             "target": "r-mapdeck"
-          },
-          {
-            "source": "r-glue",
-            "target": "r-matchit"
           },
           {
             "source": "r-glue",
@@ -111522,6 +111526,10 @@
             "target": "r-fixest"
           },
           {
+            "source": "r-strucchange",
+            "target": "r-partykit"
+          },
+          {
             "source": "r-survival",
             "target": "r-bart"
           },
@@ -112416,6 +112424,10 @@
           {
             "source": "r-zoo",
             "target": "r-performanceanalytics"
+          },
+          {
+            "source": "r-zoo",
+            "target": "r-strucchange"
           },
           {
             "source": "r-zoo",
@@ -152346,6 +152358,12 @@
             "id": "r-stringmagic",
             "payload": {
               "__lazy_json__": "node_attrs/r-stringmagic.json"
+            }
+          },
+          {
+            "id": "r-strucchange",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-strucchange.json"
             }
           },
           {
