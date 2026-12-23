@@ -188,12 +188,6 @@
             }
           },
           {
-            "id": "r-canopy",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-canopy.json"
-            }
-          },
-          {
             "id": "r-cartography",
             "payload": {
               "__lazy_json__": "node_attrs/r-cartography.json"
@@ -293,12 +287,6 @@
             "id": "r-dataretrieval",
             "payload": {
               "__lazy_json__": "node_attrs/r-dataretrieval.json"
-            }
-          },
-          {
-            "id": "r-deeptime",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-deeptime.json"
             }
           },
           {
@@ -548,12 +536,6 @@
             }
           },
           {
-            "id": "r-hier.part",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hier.part.json"
-            }
-          },
-          {
             "id": "r-hmisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-hmisc.json"
@@ -593,12 +575,6 @@
             "id": "r-interp",
             "payload": {
               "__lazy_json__": "node_attrs/r-interp.json"
-            }
-          },
-          {
-            "id": "r-invariantcausalprediction",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-invariantcausalprediction.json"
             }
           },
           {
@@ -671,12 +647,6 @@
             "id": "r-mbest",
             "payload": {
               "__lazy_json__": "node_attrs/r-mbest.json"
-            }
-          },
-          {
-            "id": "r-mcmcprecision",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mcmcprecision.json"
             }
           },
           {
@@ -782,12 +752,6 @@
             }
           },
           {
-            "id": "r-opencpu",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-opencpu.json"
-            }
-          },
-          {
             "id": "r-openeo",
             "payload": {
               "__lazy_json__": "node_attrs/r-openeo.json"
@@ -863,12 +827,6 @@
             "id": "r-pre",
             "payload": {
               "__lazy_json__": "node_attrs/r-pre.json"
-            }
-          },
-          {
-            "id": "r-prim",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-prim.json"
             }
           },
           {
@@ -1220,12 +1178,6 @@
             }
           },
           {
-            "id": "r-topicmodels",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-topicmodels.json"
-            }
-          },
-          {
             "id": "r-treeman",
             "payload": {
               "__lazy_json__": "node_attrs/r-treeman.json"
@@ -1325,12 +1277,6 @@
             "id": "yggdrasil",
             "payload": {
               "__lazy_json__": "node_attrs/yggdrasil.json"
-            }
-          },
-          {
-            "id": "r-hera",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hera.json"
             }
           }
         ]
@@ -10859,6 +10805,10 @@
             "target": "r-wk"
           },
           {
+            "source": "r-cpp11",
+            "target": "xeus-r"
+          },
+          {
             "source": "r-cpp4r",
             "target": "conda-forge-pinning"
           },
@@ -18481,10 +18431,6 @@
           {
             "source": "r-evaluate",
             "target": "r-testthat"
-          },
-          {
-            "source": "r-evaluate",
-            "target": "xeus-r"
           },
           {
             "source": "r-evd",
@@ -27303,10 +27249,6 @@
             "target": "r-zephyr"
           },
           {
-            "source": "r-glue",
-            "target": "xeus-r"
-          },
-          {
             "source": "r-gmcm",
             "target": "conda-forge-pinning"
           },
@@ -29061,6 +29003,10 @@
           {
             "source": "r-hera",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-hera",
+            "target": "xeus-r"
           },
           {
             "source": "r-here",
@@ -32461,10 +32407,6 @@
           {
             "source": "r-irdisplay",
             "target": "r-openeo"
-          },
-          {
-            "source": "r-irdisplay",
-            "target": "xeus-r"
           },
           {
             "source": "r-irkernel",
@@ -62713,10 +62655,6 @@
           {
             "source": "r-repr",
             "target": "r-skimr"
-          },
-          {
-            "source": "r-repr",
-            "target": "xeus-r"
           },
           {
             "source": "r-repurrrsive",
