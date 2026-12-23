@@ -222,6 +222,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "agentfem",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "agg-regrid",
             "target": "conda-forge-pinning"
           },
@@ -18491,6 +18495,10 @@
           },
           {
             "source": "fenics-dolfinx",
+            "target": "agentfem"
+          },
+          {
+            "source": "fenics-dolfinx",
             "target": "conda-forge-pinning"
           },
           {
@@ -21168,6 +21176,10 @@
           {
             "source": "h5py",
             "target": "affogato"
+          },
+          {
+            "source": "h5py",
+            "target": "agentfem"
           },
           {
             "source": "h5py",
@@ -27799,6 +27811,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "agentfem"
+          },
+          {
+            "source": "matplotlib",
             "target": "agg-regrid"
           },
           {
@@ -31507,6 +31523,10 @@
           },
           {
             "source": "mpi4py",
+            "target": "agentfem"
+          },
+          {
+            "source": "mpi4py",
             "target": "bodo"
           },
           {
@@ -35120,6 +35140,10 @@
           {
             "source": "numpy",
             "target": "afni"
+          },
+          {
+            "source": "numpy",
+            "target": "agentfem"
           },
           {
             "source": "numpy",
@@ -64699,6 +64723,10 @@
           },
           {
             "source": "scipy",
+            "target": "agentfem"
+          },
+          {
+            "source": "scipy",
             "target": "agg-regrid"
           },
           {
@@ -70544,6 +70572,10 @@
           {
             "source": "tbb",
             "target": "afni"
+          },
+          {
+            "source": "tbb",
+            "target": "agentfem"
           },
           {
             "source": "tbb",
@@ -86643,6 +86675,10 @@
           },
           {
             "source": "vtk",
+            "target": "agentfem"
+          },
+          {
+            "source": "vtk",
             "target": "alphacsc"
           },
           {
@@ -90476,6 +90512,12 @@
             "id": "afni",
             "payload": {
               "__lazy_json__": "node_attrs/afni.json"
+            }
+          },
+          {
+            "id": "agentfem",
+            "payload": {
+              "__lazy_json__": "node_attrs/agentfem.json"
             }
           },
           {
