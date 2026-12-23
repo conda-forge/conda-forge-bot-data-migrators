@@ -54,7 +54,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "rubinenv",
+            "payload": {
+              "__lazy_json__": "node_attrs/rubinenv.json"
+            }
+          },
+          {
+            "id": "mumble-voip",
+            "payload": {
+              "__lazy_json__": "node_attrs/mumble-voip.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -172,6 +185,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "mumble-voip",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "osm2pgrouting",
             "target": "conda-forge-pinning"
           },
@@ -234,6 +251,10 @@
           {
             "source": "qt-main",
             "target": "grouper"
+          },
+          {
+            "source": "qt-main",
+            "target": "mumble-voip"
           },
           {
             "source": "qt-main",
@@ -434,6 +455,12 @@
             "id": "soci",
             "payload": {
               "__lazy_json__": "node_attrs/soci.json"
+            }
+          },
+          {
+            "id": "mumble-voip",
+            "payload": {
+              "__lazy_json__": "node_attrs/mumble-voip.json"
             }
           }
         ]
