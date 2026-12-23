@@ -64,12 +64,6 @@
             }
           },
           {
-            "id": "lfpy",
-            "payload": {
-              "__lazy_json__": "node_attrs/lfpy.json"
-            }
-          },
-          {
             "id": "stellarmesh",
             "payload": {
               "__lazy_json__": "node_attrs/stellarmesh.json"
@@ -14172,6 +14166,10 @@
           {
             "source": "cython",
             "target": "networkx-metis"
+          },
+          {
+            "source": "cython",
+            "target": "neuron"
           },
           {
             "source": "cython",
@@ -30715,6 +30713,10 @@
           },
           {
             "source": "microarch-level",
+            "target": "neuron"
+          },
+          {
+            "source": "microarch-level",
             "target": "nurikit"
           },
           {
@@ -33860,6 +33862,14 @@
           {
             "source": "neuromorphic-drivers",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "neuron",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "neuron",
+            "target": "lfpy"
           },
           {
             "source": "new-fave",
@@ -38476,6 +38486,10 @@
           {
             "source": "numpy",
             "target": "neuromorphic-drivers"
+          },
+          {
+            "source": "numpy",
+            "target": "neuron"
           },
           {
             "source": "numpy",
@@ -66119,6 +66133,10 @@
           },
           {
             "source": "scipy",
+            "target": "neuron"
+          },
+          {
+            "source": "scipy",
             "target": "new-fave"
           },
           {
@@ -76496,6 +76514,10 @@
           {
             "source": "tbb",
             "target": "neuromorphic-drivers"
+          },
+          {
+            "source": "tbb",
+            "target": "neuron"
           },
           {
             "source": "tbb",
@@ -99280,6 +99302,12 @@
             "id": "neuromorphic-drivers",
             "payload": {
               "__lazy_json__": "node_attrs/neuromorphic-drivers.json"
+            }
+          },
+          {
+            "id": "neuron",
+            "payload": {
+              "__lazy_json__": "node_attrs/neuron.json"
             }
           },
           {
