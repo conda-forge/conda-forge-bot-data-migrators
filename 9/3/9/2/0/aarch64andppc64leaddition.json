@@ -45654,6 +45654,22 @@
             "target": "symengine"
           },
           {
+            "source": "libfuse",
+            "target": "fuse-overlayfs"
+          },
+          {
+            "source": "libfuse",
+            "target": "mvapich"
+          },
+          {
+            "source": "libfuse",
+            "target": "shs-libcxi"
+          },
+          {
+            "source": "libfuse",
+            "target": "squashfuse"
+          },
+          {
             "source": "libgbm",
             "target": "qt-webengine"
           },
@@ -46339,10 +46355,6 @@
           },
           {
             "source": "libiconv",
-            "target": "fuse-overlayfs"
-          },
-          {
-            "source": "libiconv",
             "target": "gdal"
           },
           {
@@ -46411,6 +46423,10 @@
           },
           {
             "source": "libiconv",
+            "target": "libfuse"
+          },
+          {
+            "source": "libiconv",
             "target": "libunistring"
           },
           {
@@ -46436,10 +46452,6 @@
           {
             "source": "libiconv",
             "target": "minizip"
-          },
-          {
-            "source": "libiconv",
-            "target": "mvapich"
           },
           {
             "source": "libiconv",
@@ -46491,15 +46503,7 @@
           },
           {
             "source": "libiconv",
-            "target": "shs-libcxi"
-          },
-          {
-            "source": "libiconv",
             "target": "slang"
-          },
-          {
-            "source": "libiconv",
-            "target": "squashfuse"
           },
           {
             "source": "libiconv",
@@ -63607,10 +63611,6 @@
           },
           {
             "source": "ninja",
-            "target": "fuse-overlayfs"
-          },
-          {
-            "source": "ninja",
             "target": "fvdb-core"
           },
           {
@@ -64136,6 +64136,10 @@
           {
             "source": "ninja",
             "target": "libftdi"
+          },
+          {
+            "source": "ninja",
+            "target": "libfuse"
           },
           {
             "source": "ninja",
@@ -65467,10 +65471,6 @@
           },
           {
             "source": "ninja",
-            "target": "shs-libcxi"
-          },
-          {
-            "source": "ninja",
             "target": "silx"
           },
           {
@@ -65572,10 +65572,6 @@
           {
             "source": "ninja",
             "target": "sqsgenerator"
-          },
-          {
-            "source": "ninja",
-            "target": "squashfuse"
           },
           {
             "source": "ninja",
@@ -73375,6 +73371,10 @@
           },
           {
             "source": "pkg-config",
+            "target": "libfuse"
+          },
+          {
+            "source": "pkg-config",
             "target": "libgit2"
           },
           {
@@ -73700,10 +73700,6 @@
           {
             "source": "pkg-config",
             "target": "mupdf"
-          },
-          {
-            "source": "pkg-config",
-            "target": "mvapich"
           },
           {
             "source": "pkg-config",
@@ -74383,10 +74379,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "shs-libcxi"
-          },
-          {
-            "source": "pkg-config",
             "target": "silicon"
           },
           {
@@ -74416,10 +74408,6 @@
           {
             "source": "pkg-config",
             "target": "sqsgenerator"
-          },
-          {
-            "source": "pkg-config",
-            "target": "squashfuse"
           },
           {
             "source": "pkg-config",
@@ -81023,10 +81011,6 @@
           },
           {
             "source": "python",
-            "target": "fuse-overlayfs"
-          },
-          {
-            "source": "python",
             "target": "fvdb-core"
           },
           {
@@ -81816,6 +81800,10 @@
           {
             "source": "python",
             "target": "libftdi"
+          },
+          {
+            "source": "python",
+            "target": "libfuse"
           },
           {
             "source": "python",
@@ -83867,10 +83855,6 @@
           },
           {
             "source": "python",
-            "target": "shs-libcxi"
-          },
-          {
-            "source": "python",
             "target": "silx"
           },
           {
@@ -83988,10 +83972,6 @@
           {
             "source": "python",
             "target": "sqsgenerator"
-          },
-          {
-            "source": "python",
-            "target": "squashfuse"
           },
           {
             "source": "python",
@@ -122890,6 +122870,12 @@
             "id": "libftdi",
             "payload": {
               "__lazy_json__": "node_attrs/libftdi.json"
+            }
+          },
+          {
+            "id": "libfuse",
+            "payload": {
+              "__lazy_json__": "node_attrs/libfuse.json"
             }
           },
           {
