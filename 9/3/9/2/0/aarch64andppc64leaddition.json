@@ -6839,10 +6839,6 @@
           },
           {
             "source": "bash",
-            "target": "jaxlib"
-          },
-          {
-            "source": "bash",
             "target": "jbig"
           },
           {
@@ -7807,6 +7803,10 @@
           },
           {
             "source": "bash",
+            "target": "ml_dtypes"
+          },
+          {
+            "source": "bash",
             "target": "mlip"
           },
           {
@@ -8160,10 +8160,6 @@
           {
             "source": "bash",
             "target": "oniguruma"
-          },
-          {
-            "source": "bash",
-            "target": "onnx"
           },
           {
             "source": "bash",
@@ -11404,10 +11400,6 @@
           {
             "source": "bash",
             "target": "tensorrt"
-          },
-          {
-            "source": "bash",
-            "target": "tensorstore"
           },
           {
             "source": "bash",
@@ -21459,10 +21451,6 @@
           },
           {
             "source": "cmake",
-            "target": "jaxlib"
-          },
-          {
-            "source": "cmake",
             "target": "jpype1"
           },
           {
@@ -22184,6 +22172,10 @@
           {
             "source": "cmake",
             "target": "minizip"
+          },
+          {
+            "source": "cmake",
+            "target": "ml_dtypes"
           },
           {
             "source": "cmake",
@@ -23439,10 +23431,6 @@
           },
           {
             "source": "cmake",
-            "target": "tensorstore"
-          },
-          {
-            "source": "cmake",
             "target": "termcolor-cpp"
           },
           {
@@ -24343,6 +24331,10 @@
           },
           {
             "source": "coverage",
+            "target": "crcmod-plus"
+          },
+          {
+            "source": "coverage",
             "target": "cuda-core"
           },
           {
@@ -24711,10 +24703,6 @@
           },
           {
             "source": "coverage",
-            "target": "jaxlib"
-          },
-          {
-            "source": "coverage",
             "target": "jpype1"
           },
           {
@@ -24904,6 +24892,10 @@
           {
             "source": "coverage",
             "target": "mitmproxy-rs"
+          },
+          {
+            "source": "coverage",
+            "target": "ml_dtypes"
           },
           {
             "source": "coverage",
@@ -50059,10 +50051,6 @@
           },
           {
             "source": "libtool",
-            "target": "jaxlib"
-          },
-          {
-            "source": "libtool",
             "target": "jbig"
           },
           {
@@ -51023,6 +51011,10 @@
           },
           {
             "source": "libtool",
+            "target": "ml_dtypes"
+          },
+          {
+            "source": "libtool",
             "target": "mlip"
           },
           {
@@ -51372,10 +51364,6 @@
           {
             "source": "libtool",
             "target": "oniguruma"
-          },
-          {
-            "source": "libtool",
-            "target": "onnx"
           },
           {
             "source": "libtool",
@@ -54616,10 +54604,6 @@
           {
             "source": "libtool",
             "target": "tensorrt"
-          },
-          {
-            "source": "libtool",
-            "target": "tensorstore"
           },
           {
             "source": "libtool",
@@ -60904,6 +60888,38 @@
           {
             "source": "miniz",
             "target": "mujoco"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "ale-py"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "gymnasium"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "jaxlib"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "onnx"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "tensorflow"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "tensorstore"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "tilelang"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "veloxchem"
           },
           {
             "source": "mlip",
@@ -67636,6 +67652,10 @@
           {
             "source": "numpy",
             "target": "minorminer"
+          },
+          {
+            "source": "numpy",
+            "target": "ml_dtypes"
           },
           {
             "source": "numpy",
@@ -82268,6 +82288,10 @@
           {
             "source": "python",
             "target": "mitmproxy-rs"
+          },
+          {
+            "source": "python",
+            "target": "ml_dtypes"
           },
           {
             "source": "python",
@@ -124288,6 +124312,12 @@
             "id": "mitmproxy-rs",
             "payload": {
               "__lazy_json__": "node_attrs/mitmproxy-rs.json"
+            }
+          },
+          {
+            "id": "ml_dtypes",
+            "payload": {
+              "__lazy_json__": "node_attrs/ml_dtypes.json"
             }
           },
           {
