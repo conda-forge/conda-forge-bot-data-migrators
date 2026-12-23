@@ -45,20 +45,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "iperf",
-            "payload": {
-              "__lazy_json__": "node_attrs/iperf.json"
-            }
-          },
-          {
-            "id": "ripser",
-            "payload": {
-              "__lazy_json__": "node_attrs/ripser.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "graph": {
@@ -7797,10 +7784,6 @@
           {
             "source": "bash",
             "target": "metaio"
-          },
-          {
-            "source": "bash",
-            "target": "metis"
           },
           {
             "source": "bash",
@@ -18360,10 +18343,6 @@
           },
           {
             "source": "cffi",
-            "target": "rvlib"
-          },
-          {
-            "source": "cffi",
             "target": "sage"
           },
           {
@@ -22169,10 +22148,6 @@
           {
             "source": "cmake",
             "target": "memray"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -51012,10 +50987,6 @@
           },
           {
             "source": "libtool",
-            "target": "metis"
-          },
-          {
-            "source": "libtool",
             "target": "metplus"
           },
           {
@@ -60807,62 +60778,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -66736,10 +66651,6 @@
           },
           {
             "source": "numba",
-            "target": "rvlib"
-          },
-          {
-            "source": "numba",
             "target": "scikit-gstat"
           },
           {
@@ -68245,10 +68156,6 @@
           {
             "source": "numpy",
             "target": "rustworkx"
-          },
-          {
-            "source": "numpy",
-            "target": "rvlib"
           },
           {
             "source": "numpy",
@@ -83760,10 +83667,6 @@
           },
           {
             "source": "python",
-            "target": "rvlib"
-          },
-          {
-            "source": "python",
             "target": "safetensors"
           },
           {
@@ -87073,10 +86976,6 @@
           {
             "source": "pyyaml",
             "target": "rustac"
-          },
-          {
-            "source": "pyyaml",
-            "target": "rvlib"
           },
           {
             "source": "pyyaml",
@@ -124270,12 +124169,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -130699,12 +130592,6 @@
             "id": "rustworkx",
             "payload": {
               "__lazy_json__": "node_attrs/rustworkx.json"
-            }
-          },
-          {
-            "id": "rvlib",
-            "payload": {
-              "__lazy_json__": "node_attrs/rvlib.json"
             }
           },
           {
