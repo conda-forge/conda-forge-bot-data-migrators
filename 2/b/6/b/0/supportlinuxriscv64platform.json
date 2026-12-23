@@ -2817,14 +2817,6 @@
             "target": "sdl2_mixer"
           },
           {
-            "source": "libfuse",
-            "target": "mvapich"
-          },
-          {
-            "source": "libfuse",
-            "target": "shs-libcxi"
-          },
-          {
             "source": "libgbm",
             "target": "qt-webengine"
           },
@@ -2998,10 +2990,6 @@
           },
           {
             "source": "libiconv",
-            "target": "libfuse"
-          },
-          {
-            "source": "libiconv",
             "target": "libpython"
           },
           {
@@ -3055,6 +3043,10 @@
           {
             "source": "libiconv",
             "target": "rsync"
+          },
+          {
+            "source": "libiconv",
+            "target": "shs-libcxi"
           },
           {
             "source": "libiconv",
@@ -4089,6 +4081,14 @@
             "target": "conda-forge-ci-setup"
           },
           {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "spral"
+          },
+          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4099,18 +4099,6 @@
           {
             "source": "miniz",
             "target": "mujoco"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "gymnasium"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "mujoco"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "onnx"
           },
           {
             "source": "mpc",
@@ -4575,10 +4563,6 @@
           {
             "source": "numpy",
             "target": "matplotlib"
-          },
-          {
-            "source": "numpy",
-            "target": "ml_dtypes"
           },
           {
             "source": "numpy",
@@ -5811,10 +5795,6 @@
           {
             "source": "python",
             "target": "menuinst"
-          },
-          {
-            "source": "python",
-            "target": "ml_dtypes"
           },
           {
             "source": "python",
@@ -9856,12 +9836,6 @@
             }
           },
           {
-            "id": "libfuse",
-            "payload": {
-              "__lazy_json__": "node_attrs/libfuse.json"
-            }
-          },
-          {
             "id": "libgbm",
             "payload": {
               "__lazy_json__": "node_attrs/libgbm.json"
@@ -10312,6 +10286,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -10333,12 +10313,6 @@
             "id": "minizip",
             "payload": {
               "__lazy_json__": "node_attrs/minizip.json"
-            }
-          },
-          {
-            "id": "ml_dtypes",
-            "payload": {
-              "__lazy_json__": "node_attrs/ml_dtypes.json"
             }
           },
           {
@@ -12136,6 +12110,7 @@
         "lz4-c",
         "lzo",
         "mbedtls",
+        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
