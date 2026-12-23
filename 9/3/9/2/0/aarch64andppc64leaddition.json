@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-ggdist",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggdist.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -9428,6 +9435,10 @@
           {
             "source": "bash",
             "target": "r-gert"
+          },
+          {
+            "source": "bash",
+            "target": "r-ggdist"
           },
           {
             "source": "bash",
@@ -23964,6 +23975,10 @@
           {
             "source": "coreutils",
             "target": "openssh"
+          },
+          {
+            "source": "coreutils",
+            "target": "r-ggdist"
           },
           {
             "source": "coreutils",
@@ -52423,6 +52438,10 @@
           },
           {
             "source": "libtool",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "libtool",
             "target": "r-ggforce"
           },
           {
@@ -73907,10 +73926,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "r-tiff"
-          },
-          {
-            "source": "pkg-config",
             "target": "r-tkrplot"
           },
           {
@@ -75000,6 +75015,10 @@
           {
             "source": "pkgconf",
             "target": "r-rmysql"
+          },
+          {
+            "source": "pkgconf",
+            "target": "r-tiff"
           },
           {
             "source": "pkgconf",
@@ -88231,6 +88250,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-base",
             "target": "r-ggforce"
           },
           {
@@ -90039,6 +90062,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-cli",
             "target": "r-ggforce"
           },
           {
@@ -90939,6 +90966,10 @@
           },
           {
             "source": "r-ellipsis",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-ellipsis",
             "target": "r-haven"
           },
           {
@@ -91011,6 +91042,10 @@
           },
           {
             "source": "r-fansi",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-fansi",
             "target": "r-rstan"
           },
           {
@@ -91064,6 +91099,10 @@
           {
             "source": "r-farver",
             "target": "r-geepack"
+          },
+          {
+            "source": "r-farver",
+            "target": "r-ggdist"
           },
           {
             "source": "r-farver",
@@ -91354,6 +91393,14 @@
             "target": "r-ddalpha"
           },
           {
+            "source": "r-ggdist",
+            "target": "r-brms"
+          },
+          {
+            "source": "r-ggdist",
+            "target": "r-rstanarm"
+          },
+          {
             "source": "r-ggforce",
             "target": "r-ggraph"
           },
@@ -91460,6 +91507,10 @@
           {
             "source": "r-glue",
             "target": "r-geepack"
+          },
+          {
+            "source": "r-glue",
+            "target": "r-ggdist"
           },
           {
             "source": "r-glue",
@@ -92040,6 +92091,10 @@
           {
             "source": "r-isoband",
             "target": "r-geepack"
+          },
+          {
+            "source": "r-isoband",
+            "target": "r-ggdist"
           },
           {
             "source": "r-isoband",
@@ -93907,6 +93962,10 @@
           },
           {
             "source": "r-quadprog",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-quadprog",
             "target": "r-mess"
           },
           {
@@ -94336,6 +94395,10 @@
           {
             "source": "r-rcpp",
             "target": "r-geometry"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-ggdist"
           },
           {
             "source": "r-rcpp",
@@ -94943,6 +95006,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-ggforce"
           },
           {
@@ -95412,6 +95479,10 @@
           {
             "source": "r-s7",
             "target": "r-geepack"
+          },
+          {
+            "source": "r-s7",
+            "target": "r-ggdist"
           },
           {
             "source": "r-s7",
@@ -95930,6 +96001,10 @@
             "target": "r-party"
           },
           {
+            "source": "r-strucchange",
+            "target": "r-partykit"
+          },
+          {
             "source": "r-subplex",
             "target": "r-geiger"
           },
@@ -96215,6 +96290,10 @@
           },
           {
             "source": "r-tibble",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-tibble",
             "target": "r-harmony"
           },
           {
@@ -96455,6 +96534,10 @@
           },
           {
             "source": "r-utf8",
+            "target": "r-ggdist"
+          },
+          {
+            "source": "r-utf8",
             "target": "r-rstan"
           },
           {
@@ -96548,6 +96631,10 @@
           {
             "source": "r-vctrs",
             "target": "r-geepack"
+          },
+          {
+            "source": "r-vctrs",
+            "target": "r-ggdist"
           },
           {
             "source": "r-vctrs",
@@ -101380,6 +101467,10 @@
           {
             "source": "sed",
             "target": "r-base"
+          },
+          {
+            "source": "sed",
+            "target": "r-ggdist"
           },
           {
             "source": "sed",
@@ -114188,6 +114279,10 @@
           {
             "source": "zip",
             "target": "r-base"
+          },
+          {
+            "source": "zip",
+            "target": "r-ggdist"
           },
           {
             "source": "zip",
@@ -127404,6 +127499,12 @@
             "id": "r-gert",
             "payload": {
               "__lazy_json__": "node_attrs/r-gert.json"
+            }
+          },
+          {
+            "id": "r-ggdist",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggdist.json"
             }
           },
           {
