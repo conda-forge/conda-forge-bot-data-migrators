@@ -5862,6 +5862,46 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "ml_dtypes",
+            "target": "cached_interpolate"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "gymnasium"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "jax-finufft"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "jaxlib"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "mujoco"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "onnx"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "tensorflow"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "tensorstore"
+          },
+          {
+            "source": "ml_dtypes",
+            "target": "wisdem"
+          },
+          {
             "source": "mlx",
             "target": "conda-forge-pinning"
           },
@@ -6904,6 +6944,10 @@
           {
             "source": "numpy",
             "target": "mkl_umath"
+          },
+          {
+            "source": "numpy",
+            "target": "ml_dtypes"
           },
           {
             "source": "numpy",
@@ -12591,6 +12635,10 @@
           },
           {
             "source": "tbb",
+            "target": "ml_dtypes"
+          },
+          {
+            "source": "tbb",
             "target": "mlx"
           },
           {
@@ -17086,6 +17134,12 @@
             "id": "mkl_umath",
             "payload": {
               "__lazy_json__": "node_attrs/mkl_umath.json"
+            }
+          },
+          {
+            "id": "ml_dtypes",
+            "payload": {
+              "__lazy_json__": "node_attrs/ml_dtypes.json"
             }
           },
           {
