@@ -45,7 +45,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "iperf",
+            "payload": {
+              "__lazy_json__": "node_attrs/iperf.json"
+            }
+          },
+          {
+            "id": "ripser",
+            "payload": {
+              "__lazy_json__": "node_attrs/ripser.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -6796,6 +6809,10 @@
           {
             "source": "bash",
             "target": "intel_repack"
+          },
+          {
+            "source": "bash",
+            "target": "iperf"
           },
           {
             "source": "bash",
@@ -25419,6 +25436,10 @@
           },
           {
             "source": "coverage",
+            "target": "ripser"
+          },
+          {
+            "source": "coverage",
             "target": "rivet"
           },
           {
@@ -29104,6 +29125,10 @@
           {
             "source": "cython",
             "target": "rerun-sdk"
+          },
+          {
+            "source": "cython",
+            "target": "ripser"
           },
           {
             "source": "cython",
@@ -50003,6 +50028,10 @@
           },
           {
             "source": "libtool",
+            "target": "iperf"
+          },
+          {
+            "source": "libtool",
             "target": "ipopt"
           },
           {
@@ -59863,6 +59892,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "ripser"
+          },
+          {
+            "source": "matplotlib",
             "target": "rivet"
           },
           {
@@ -68188,6 +68221,10 @@
           {
             "source": "numpy",
             "target": "rerun-sdk"
+          },
+          {
+            "source": "numpy",
+            "target": "ripser"
           },
           {
             "source": "numpy",
@@ -83668,6 +83705,10 @@
           {
             "source": "python",
             "target": "resolve-robotics-uri-cpp"
+          },
+          {
+            "source": "python",
+            "target": "ripser"
           },
           {
             "source": "python",
@@ -100587,6 +100628,10 @@
           },
           {
             "source": "scikit-learn",
+            "target": "ripser"
+          },
+          {
+            "source": "scikit-learn",
             "target": "scikit-allel"
           },
           {
@@ -101128,6 +101173,10 @@
           {
             "source": "scipy",
             "target": "reproject"
+          },
+          {
+            "source": "scipy",
+            "target": "ripser"
           },
           {
             "source": "scipy",
@@ -121929,6 +121978,12 @@
             }
           },
           {
+            "id": "iperf",
+            "payload": {
+              "__lazy_json__": "node_attrs/iperf.json"
+            }
+          },
+          {
             "id": "ipopt",
             "payload": {
               "__lazy_json__": "node_attrs/ipopt.json"
@@ -130515,6 +130570,12 @@
             }
           },
           {
+            "id": "ripser",
+            "payload": {
+              "__lazy_json__": "node_attrs/ripser.json"
+            }
+          },
+          {
             "id": "rivet",
             "payload": {
               "__lazy_json__": "node_attrs/rivet.json"
@@ -133515,6 +133576,7 @@
         "indicators",
         "inetutils",
         "integratorxx",
+        "iperf",
         "ipopt",
         "ipykernel",
         "ipython",
@@ -134349,6 +134411,7 @@
         "resvg",
         "rhumba",
         "rich",
+        "ripser",
         "rise",
         "rivet",
         "rjieba",
