@@ -2817,6 +2817,14 @@
             "target": "sdl2_mixer"
           },
           {
+            "source": "libfuse",
+            "target": "mvapich"
+          },
+          {
+            "source": "libfuse",
+            "target": "shs-libcxi"
+          },
+          {
             "source": "libgbm",
             "target": "qt-webengine"
           },
@@ -2990,6 +2998,10 @@
           },
           {
             "source": "libiconv",
+            "target": "libfuse"
+          },
+          {
+            "source": "libiconv",
             "target": "libpython"
           },
           {
@@ -3043,10 +3055,6 @@
           {
             "source": "libiconv",
             "target": "rsync"
-          },
-          {
-            "source": "libiconv",
-            "target": "shs-libcxi"
           },
           {
             "source": "libiconv",
@@ -9853,6 +9861,12 @@
             "id": "libflac",
             "payload": {
               "__lazy_json__": "node_attrs/libflac.json"
+            }
+          },
+          {
+            "id": "libfuse",
+            "payload": {
+              "__lazy_json__": "node_attrs/libfuse.json"
             }
           },
           {
