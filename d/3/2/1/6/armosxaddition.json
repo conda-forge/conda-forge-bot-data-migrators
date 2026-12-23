@@ -3551,10 +3551,6 @@
           },
           {
             "source": "autoconf",
-            "target": "leptonica"
-          },
-          {
-            "source": "autoconf",
             "target": "less"
           },
           {
@@ -4163,6 +4159,10 @@
           },
           {
             "source": "autoconf",
+            "target": "tesserocr"
+          },
+          {
+            "source": "autoconf",
             "target": "texinfo"
           },
           {
@@ -4528,10 +4528,6 @@
           {
             "source": "automake",
             "target": "lenstool"
-          },
-          {
-            "source": "automake",
-            "target": "leptonica"
           },
           {
             "source": "automake",
@@ -5148,6 +5144,10 @@
           {
             "source": "automake",
             "target": "tesseract"
+          },
+          {
+            "source": "automake",
+            "target": "tesserocr"
           },
           {
             "source": "automake",
@@ -6843,11 +6843,31 @@
           },
           {
             "source": "backward-cpp",
+            "target": "libignition-fuel-tools"
+          },
+          {
+            "source": "backward-cpp",
+            "target": "libignition-gazebo"
+          },
+          {
+            "source": "backward-cpp",
+            "target": "libignition-gui"
+          },
+          {
+            "source": "backward-cpp",
             "target": "libignition-launch"
           },
           {
             "source": "backward-cpp",
-            "target": "libignition-tools"
+            "target": "libignition-msgs1"
+          },
+          {
+            "source": "backward-cpp",
+            "target": "libignition-plugin"
+          },
+          {
+            "source": "backward-cpp",
+            "target": "libignition-transport4"
           },
           {
             "source": "backward-cpp",
@@ -8220,10 +8240,6 @@
           {
             "source": "bison",
             "target": "nco"
-          },
-          {
-            "source": "bison",
-            "target": "neuron"
           },
           {
             "source": "bison",
@@ -17087,10 +17103,6 @@
           },
           {
             "source": "cli11",
-            "target": "neuron"
-          },
-          {
-            "source": "cli11",
             "target": "remage"
           },
           {
@@ -18795,6 +18807,10 @@
           },
           {
             "source": "cmake",
+            "target": "jaxlib"
+          },
+          {
+            "source": "cmake",
             "target": "jpype1"
           },
           {
@@ -18912,10 +18928,6 @@
           {
             "source": "cmake",
             "target": "lemon"
-          },
-          {
-            "source": "cmake",
-            "target": "leptonica"
           },
           {
             "source": "cmake",
@@ -19116,10 +19128,6 @@
           {
             "source": "cmake",
             "target": "libignition-sensors"
-          },
-          {
-            "source": "cmake",
-            "target": "libignition-tools"
           },
           {
             "source": "cmake",
@@ -19503,6 +19511,10 @@
           },
           {
             "source": "cmake",
+            "target": "metis"
+          },
+          {
+            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19547,10 +19559,6 @@
           },
           {
             "source": "cmake",
-            "target": "ml_dtypes"
-          },
-          {
-            "source": "cmake",
             "target": "mlir"
           },
           {
@@ -19572,6 +19580,10 @@
           {
             "source": "cmake",
             "target": "mpas_tools"
+          },
+          {
+            "source": "cmake",
+            "target": "mpi4jax"
           },
           {
             "source": "cmake",
@@ -19620,10 +19632,6 @@
           {
             "source": "cmake",
             "target": "multinest"
-          },
-          {
-            "source": "cmake",
-            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -19712,10 +19720,6 @@
           {
             "source": "cmake",
             "target": "netgen"
-          },
-          {
-            "source": "cmake",
-            "target": "neuron"
           },
           {
             "source": "cmake",
@@ -21131,7 +21135,19 @@
           },
           {
             "source": "cmake",
+            "target": "tensorstore"
+          },
+          {
+            "source": "cmake",
             "target": "termcolor-cpp"
+          },
+          {
+            "source": "cmake",
+            "target": "tesseract"
+          },
+          {
+            "source": "cmake",
+            "target": "tesserocr"
           },
           {
             "source": "cmake",
@@ -22927,6 +22943,10 @@
           },
           {
             "source": "coverage",
+            "target": "jaxlib"
+          },
+          {
+            "source": "coverage",
             "target": "jpype1"
           },
           {
@@ -23148,10 +23168,6 @@
           {
             "source": "coverage",
             "target": "mitmproxy-rs"
-          },
-          {
-            "source": "coverage",
-            "target": "ml_dtypes"
           },
           {
             "source": "coverage",
@@ -27180,10 +27196,6 @@
           {
             "source": "cython",
             "target": "netcdf4"
-          },
-          {
-            "source": "cython",
-            "target": "neuron"
           },
           {
             "source": "cython",
@@ -31511,10 +31523,6 @@
           },
           {
             "source": "eigen",
-            "target": "neuron"
-          },
-          {
-            "source": "eigen",
             "target": "niftyreg"
           },
           {
@@ -34543,10 +34551,6 @@
           },
           {
             "source": "flex",
-            "target": "neuron"
-          },
-          {
-            "source": "flex",
             "target": "openmotif"
           },
           {
@@ -34704,10 +34708,6 @@
           {
             "source": "fmt",
             "target": "mu"
-          },
-          {
-            "source": "fmt",
-            "target": "neuron"
           },
           {
             "source": "fmt",
@@ -36563,10 +36563,6 @@
           },
           {
             "source": "giflib",
-            "target": "leptonica"
-          },
-          {
-            "source": "giflib",
             "target": "libjxl-split"
           },
           {
@@ -36584,6 +36580,14 @@
           {
             "source": "giflib",
             "target": "tensorflow"
+          },
+          {
+            "source": "giflib",
+            "target": "tesseract"
+          },
+          {
+            "source": "giflib",
+            "target": "tesserocr"
           },
           {
             "source": "giflib",
@@ -47030,14 +47034,6 @@
             "target": "vigra"
           },
           {
-            "source": "leptonica",
-            "target": "tesseract"
-          },
-          {
-            "source": "leptonica",
-            "target": "tesserocr"
-          },
-          {
             "source": "lerc",
             "target": "gdal"
           },
@@ -48562,34 +48558,6 @@
             "target": "libignition-gazebo"
           },
           {
-            "source": "libignition-tools",
-            "target": "libignition-fuel-tools"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-gazebo"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-launch"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-msgs1"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-plugin"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-transport4"
-          },
-          {
             "source": "libignition-transport4",
             "target": "libignition-gazebo"
           },
@@ -48767,10 +48735,6 @@
           },
           {
             "source": "libjpeg-turbo",
-            "target": "leptonica"
-          },
-          {
-            "source": "libjpeg-turbo",
             "target": "libgd"
           },
           {
@@ -48908,6 +48872,14 @@
           {
             "source": "libjpeg-turbo",
             "target": "tensorstore"
+          },
+          {
+            "source": "libjpeg-turbo",
+            "target": "tesseract"
+          },
+          {
+            "source": "libjpeg-turbo",
+            "target": "tesserocr"
           },
           {
             "source": "libjpeg-turbo",
@@ -49487,10 +49459,6 @@
           },
           {
             "source": "libpng",
-            "target": "leptonica"
-          },
-          {
-            "source": "libpng",
             "target": "libgd"
           },
           {
@@ -49684,6 +49652,14 @@
           {
             "source": "libpng",
             "target": "tensorstore"
+          },
+          {
+            "source": "libpng",
+            "target": "tesseract"
+          },
+          {
+            "source": "libpng",
+            "target": "tesserocr"
           },
           {
             "source": "libpng",
@@ -50475,10 +50451,6 @@
           },
           {
             "source": "libtiff",
-            "target": "leptonica"
-          },
-          {
-            "source": "libtiff",
             "target": "libgd"
           },
           {
@@ -50584,6 +50556,10 @@
           {
             "source": "libtiff",
             "target": "tesseract"
+          },
+          {
+            "source": "libtiff",
+            "target": "tesserocr"
           },
           {
             "source": "libtiff",
@@ -50919,10 +50895,6 @@
           },
           {
             "source": "libtool",
-            "target": "leptonica"
-          },
-          {
-            "source": "libtool",
             "target": "lftp"
           },
           {
@@ -51159,10 +51131,6 @@
           },
           {
             "source": "libtool",
-            "target": "neuron"
-          },
-          {
-            "source": "libtool",
             "target": "nfft"
           },
           {
@@ -51312,6 +51280,10 @@
           {
             "source": "libtool",
             "target": "tesseract"
+          },
+          {
+            "source": "libtool",
+            "target": "tesserocr"
           },
           {
             "source": "libtool",
@@ -51763,10 +51735,6 @@
           },
           {
             "source": "libwebp",
-            "target": "leptonica"
-          },
-          {
-            "source": "libwebp",
             "target": "libgd"
           },
           {
@@ -51792,6 +51760,14 @@
           {
             "source": "libwebp",
             "target": "tensorstore"
+          },
+          {
+            "source": "libwebp",
+            "target": "tesseract"
+          },
+          {
+            "source": "libwebp",
+            "target": "tesserocr"
           },
           {
             "source": "libwebp",
@@ -53403,10 +53379,6 @@
           },
           {
             "source": "m4",
-            "target": "leptonica"
-          },
-          {
-            "source": "m4",
             "target": "lftp"
           },
           {
@@ -53528,6 +53500,14 @@
           {
             "source": "m4",
             "target": "stow"
+          },
+          {
+            "source": "m4",
+            "target": "tesseract"
+          },
+          {
+            "source": "m4",
+            "target": "tesserocr"
           },
           {
             "source": "m4",
@@ -55415,10 +55395,6 @@
           },
           {
             "source": "make",
-            "target": "leptonica"
-          },
-          {
-            "source": "make",
             "target": "lerc"
           },
           {
@@ -55611,6 +55587,10 @@
           },
           {
             "source": "make",
+            "target": "libignition-fuel-tools"
+          },
+          {
+            "source": "make",
             "target": "libignition-gazebo"
           },
           {
@@ -55631,15 +55611,15 @@
           },
           {
             "source": "make",
+            "target": "libignition-plugin"
+          },
+          {
+            "source": "make",
             "target": "libignition-rendering4"
           },
           {
             "source": "make",
             "target": "libignition-sensors"
-          },
-          {
-            "source": "make",
-            "target": "libignition-tools"
           },
           {
             "source": "make",
@@ -56067,6 +56047,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "metplus"
           },
           {
@@ -56100,10 +56084,6 @@
           {
             "source": "make",
             "target": "mne-lsl"
-          },
-          {
-            "source": "make",
-            "target": "moab"
           },
           {
             "source": "make",
@@ -56272,10 +56252,6 @@
           {
             "source": "make",
             "target": "nettle"
-          },
-          {
-            "source": "make",
-            "target": "neuron"
           },
           {
             "source": "make",
@@ -59432,6 +59408,10 @@
           {
             "source": "make",
             "target": "tesseract"
+          },
+          {
+            "source": "make",
+            "target": "tesserocr"
           },
           {
             "source": "make",
@@ -63898,6 +63878,86 @@
             "target": "lalmetaio"
           },
           {
+            "source": "metis",
+            "target": "cadet"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
+          },
+          {
+            "source": "metis",
+            "target": "cppad-mixed"
+          },
+          {
+            "source": "metis",
+            "target": "cvxopt"
+          },
+          {
+            "source": "metis",
+            "target": "dgl"
+          },
+          {
+            "source": "metis",
+            "target": "finesse"
+          },
+          {
+            "source": "metis",
+            "target": "gmsh"
+          },
+          {
+            "source": "metis",
+            "target": "julia"
+          },
+          {
+            "source": "metis",
+            "target": "kahip"
+          },
+          {
+            "source": "metis",
+            "target": "moab"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "octave"
+          },
+          {
+            "source": "metis",
+            "target": "petsc"
+          },
+          {
+            "source": "metis",
+            "target": "photospline"
+          },
+          {
+            "source": "metis",
+            "target": "pybammsolvers"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-sparse"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-umfpack"
+          },
+          {
+            "source": "metis",
+            "target": "scilab"
+          },
+          {
+            "source": "metis",
+            "target": "sundials"
+          },
+          {
+            "source": "metis",
+            "target": "superlu_dist"
+          },
+          {
             "source": "metview",
             "target": "metplus"
           },
@@ -63948,46 +64008,6 @@
           {
             "source": "minuit2",
             "target": "cosmosis"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "ale-py"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "caiman"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "geowombat"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "gymnasium"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "jaxlib"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "mpi4jax"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "onnx"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "tensorflow"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "tensorstore"
-          },
-          {
-            "source": "ml_dtypes",
-            "target": "veloxchem"
           },
           {
             "source": "mlx",
@@ -64540,10 +64560,6 @@
           {
             "source": "mpich",
             "target": "netcdf4"
-          },
-          {
-            "source": "mpich",
-            "target": "neuron"
           },
           {
             "source": "mpich",
@@ -66879,10 +66895,6 @@
           },
           {
             "source": "ncurses",
-            "target": "neuron"
-          },
-          {
-            "source": "ncurses",
             "target": "nexus"
           },
           {
@@ -68532,10 +68544,6 @@
           {
             "source": "ninja",
             "target": "ldc"
-          },
-          {
-            "source": "ninja",
-            "target": "leptonica"
           },
           {
             "source": "ninja",
@@ -70276,6 +70284,14 @@
           {
             "source": "ninja",
             "target": "tensorflow"
+          },
+          {
+            "source": "ninja",
+            "target": "tesseract"
+          },
+          {
+            "source": "ninja",
+            "target": "tesserocr"
           },
           {
             "source": "ninja",
@@ -73487,10 +73503,6 @@
           },
           {
             "source": "numpy",
-            "target": "ml_dtypes"
-          },
-          {
-            "source": "numpy",
             "target": "mlx"
           },
           {
@@ -73584,10 +73596,6 @@
           {
             "source": "numpy",
             "target": "netgen"
-          },
-          {
-            "source": "numpy",
-            "target": "neuron"
           },
           {
             "source": "numpy",
@@ -75695,10 +75703,6 @@
           },
           {
             "source": "openjpeg",
-            "target": "leptonica"
-          },
-          {
-            "source": "openjpeg",
             "target": "libvips"
           },
           {
@@ -75732,6 +75736,14 @@
           {
             "source": "openjpeg",
             "target": "sunpy"
+          },
+          {
+            "source": "openjpeg",
+            "target": "tesseract"
+          },
+          {
+            "source": "openjpeg",
+            "target": "tesserocr"
           },
           {
             "source": "openjph",
@@ -76176,10 +76188,6 @@
           {
             "source": "openmpi",
             "target": "netcdf4"
-          },
-          {
-            "source": "openmpi",
-            "target": "neuron"
           },
           {
             "source": "openmp",
@@ -82955,7 +82963,7 @@
           },
           {
             "source": "pkg-config",
-            "target": "libignition-tools"
+            "target": "libignition-transport4"
           },
           {
             "source": "pkg-config",
@@ -83280,10 +83288,6 @@
           {
             "source": "pkg-config",
             "target": "netpbm"
-          },
-          {
-            "source": "pkg-config",
-            "target": "neuron"
           },
           {
             "source": "pkg-config",
@@ -84611,10 +84615,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "leptonica"
-          },
-          {
-            "source": "pkgconf",
             "target": "libbson"
           },
           {
@@ -85052,6 +85052,10 @@
           {
             "source": "pkgconf",
             "target": "tesseract"
+          },
+          {
+            "source": "pkgconf",
+            "target": "tesserocr"
           },
           {
             "source": "pkgconf",
@@ -95711,10 +95715,6 @@
           },
           {
             "source": "python",
-            "target": "ml_dtypes"
-          },
-          {
-            "source": "python",
             "target": "mlx"
           },
           {
@@ -95912,10 +95912,6 @@
           {
             "source": "python",
             "target": "netgen"
-          },
-          {
-            "source": "python",
-            "target": "neuron"
           },
           {
             "source": "python",
@@ -113475,10 +113471,6 @@
           },
           {
             "source": "readline",
-            "target": "neuron"
-          },
-          {
-            "source": "readline",
             "target": "nexus"
           },
           {
@@ -117231,7 +117223,31 @@
           },
           {
             "source": "ruby",
-            "target": "libignition-tools"
+            "target": "libignition-fuel-tools"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-gazebo"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-gui"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-launch"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-msgs1"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-plugin"
+          },
+          {
+            "source": "ruby",
+            "target": "libignition-transport4"
           },
           {
             "source": "ruby",
@@ -118312,10 +118328,6 @@
           {
             "source": "scipy",
             "target": "nest-simulator"
-          },
-          {
-            "source": "scipy",
-            "target": "neuron"
           },
           {
             "source": "scipy",
@@ -136095,10 +136107,6 @@
           },
           {
             "source": "zlib",
-            "target": "leptonica"
-          },
-          {
-            "source": "zlib",
             "target": "lfortran"
           },
           {
@@ -136964,6 +136972,10 @@
           {
             "source": "zlib",
             "target": "tesseract"
+          },
+          {
+            "source": "zlib",
+            "target": "tesserocr"
           },
           {
             "source": "zlib",
@@ -144319,12 +144331,6 @@
             }
           },
           {
-            "id": "leptonica",
-            "payload": {
-              "__lazy_json__": "node_attrs/leptonica.json"
-            }
-          },
-          {
             "id": "lerc",
             "payload": {
               "__lazy_json__": "node_attrs/lerc.json"
@@ -144862,12 +144868,6 @@
             "id": "libignition-sensors",
             "payload": {
               "__lazy_json__": "node_attrs/libignition-sensors.json"
-            }
-          },
-          {
-            "id": "libignition-tools",
-            "payload": {
-              "__lazy_json__": "node_attrs/libignition-tools.json"
             }
           },
           {
@@ -146137,6 +146137,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -146230,12 +146236,6 @@
             "id": "mitmproxy-rs",
             "payload": {
               "__lazy_json__": "node_attrs/mitmproxy-rs.json"
-            }
-          },
-          {
-            "id": "ml_dtypes",
-            "payload": {
-              "__lazy_json__": "node_attrs/ml_dtypes.json"
             }
           },
           {
@@ -146710,12 +146710,6 @@
             "id": "nettle",
             "payload": {
               "__lazy_json__": "node_attrs/nettle.json"
-            }
-          },
-          {
-            "id": "neuron",
-            "payload": {
-              "__lazy_json__": "node_attrs/neuron.json"
             }
           },
           {
