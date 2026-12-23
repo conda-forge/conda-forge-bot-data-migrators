@@ -874,6 +874,10 @@
             "target": "jpype1"
           },
           {
+            "source": "apache-ant",
+            "target": "pyjnius"
+          },
+          {
             "source": "apache-beam",
             "target": "apache-flink"
           },
@@ -8764,6 +8768,10 @@
           {
             "source": "bash",
             "target": "pyinterp"
+          },
+          {
+            "source": "bash",
+            "target": "pyjnius"
           },
           {
             "source": "bash",
@@ -25219,6 +25227,10 @@
           },
           {
             "source": "coverage",
+            "target": "pyjnius"
+          },
+          {
+            "source": "coverage",
             "target": "pykrige"
           },
           {
@@ -28932,6 +28944,10 @@
           {
             "source": "cython",
             "target": "pyinterp"
+          },
+          {
+            "source": "cython",
+            "target": "pyjnius"
           },
           {
             "source": "cython",
@@ -51967,6 +51983,10 @@
           },
           {
             "source": "libtool",
+            "target": "pyjnius"
+          },
+          {
+            "source": "libtool",
             "target": "pykdtree"
           },
           {
@@ -68967,6 +68987,10 @@
           },
           {
             "source": "openjdk",
+            "target": "pyjnius"
+          },
+          {
+            "source": "openjdk",
             "target": "r-base"
           },
           {
@@ -83084,6 +83108,10 @@
           {
             "source": "python",
             "target": "pyinterp"
+          },
+          {
+            "source": "python",
+            "target": "pyjnius"
           },
           {
             "source": "python",
@@ -101848,6 +101876,10 @@
           {
             "source": "sed",
             "target": "pyinterp"
+          },
+          {
+            "source": "sed",
+            "target": "pyjnius"
           },
           {
             "source": "sed",
@@ -126530,6 +126562,12 @@
             "id": "pyinterp",
             "payload": {
               "__lazy_json__": "node_attrs/pyinterp.json"
+            }
+          },
+          {
+            "id": "pyjnius",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyjnius.json"
             }
           },
           {
