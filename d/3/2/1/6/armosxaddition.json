@@ -8855,10 +8855,6 @@
           },
           {
             "source": "blas",
-            "target": "r-ks"
-          },
-          {
-            "source": "blas",
             "target": "r-leidenbase"
           },
           {
@@ -8883,6 +8879,10 @@
           },
           {
             "source": "blas",
+            "target": "r-mgcv"
+          },
+          {
+            "source": "blas",
             "target": "r-minpack.lm"
           },
           {
@@ -8904,10 +8904,6 @@
           {
             "source": "blas",
             "target": "r-phangorn"
-          },
-          {
-            "source": "blas",
-            "target": "r-qgam"
           },
           {
             "source": "blas",
@@ -8960,10 +8956,6 @@
           {
             "source": "blas",
             "target": "r-sctransform"
-          },
-          {
-            "source": "blas",
-            "target": "r-skpr"
           },
           {
             "source": "blas",
@@ -13503,7 +13495,7 @@
           },
           {
             "source": "cargo-bundle-licenses",
-            "target": "snowflake-snowpark-python"
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cargo-bundle-licenses",
@@ -15059,7 +15051,7 @@
           },
           {
             "source": "cffi",
-            "target": "snowflake-snowpark-python"
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cffi",
@@ -19483,10 +19475,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19600,6 +19588,10 @@
           {
             "source": "cmake",
             "target": "multinest"
+          },
+          {
+            "source": "cmake",
+            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -24147,7 +24139,7 @@
           },
           {
             "source": "coverage",
-            "target": "snowflake-snowpark-python"
+            "target": "snowflake-connector-python"
           },
           {
             "source": "coverage",
@@ -27983,7 +27975,7 @@
           },
           {
             "source": "cython",
-            "target": "snowflake-snowpark-python"
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cython",
@@ -45771,10 +45763,6 @@
           },
           {
             "source": "lapack",
-            "target": "r-ks"
-          },
-          {
-            "source": "lapack",
             "target": "r-leidenbase"
           },
           {
@@ -45799,6 +45787,10 @@
           },
           {
             "source": "lapack",
+            "target": "r-mgcv"
+          },
+          {
+            "source": "lapack",
             "target": "r-minpack.lm"
           },
           {
@@ -45820,10 +45812,6 @@
           {
             "source": "lapack",
             "target": "r-phangorn"
-          },
-          {
-            "source": "lapack",
-            "target": "r-qgam"
           },
           {
             "source": "lapack",
@@ -45876,10 +45864,6 @@
           {
             "source": "lapack",
             "target": "r-sctransform"
-          },
-          {
-            "source": "lapack",
-            "target": "r-skpr"
           },
           {
             "source": "lapack",
@@ -49892,6 +49876,10 @@
           {
             "source": "libprotobuf",
             "target": "singlejar"
+          },
+          {
+            "source": "libprotobuf",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "libprotobuf",
@@ -56055,10 +56043,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "metplus"
           },
           {
@@ -56092,6 +56076,10 @@
           {
             "source": "make",
             "target": "mne-lsl"
+          },
+          {
+            "source": "make",
+            "target": "moab"
           },
           {
             "source": "make",
@@ -58064,6 +58052,10 @@
           {
             "source": "make",
             "target": "r-mess"
+          },
+          {
+            "source": "make",
+            "target": "r-mgcv"
           },
           {
             "source": "make",
@@ -63852,86 +63844,6 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
-          },
-          {
-            "source": "metis",
-            "target": "cadet"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cppad-mixed"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "finesse"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "moab"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "photospline"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-sparse"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-umfpack"
-          },
-          {
-            "source": "metis",
-            "target": "scilab"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -76627,7 +76539,7 @@
           },
           {
             "source": "openmp",
-            "target": "r-ks"
+            "target": "r-mgcv"
           },
           {
             "source": "openmp",
@@ -76636,10 +76548,6 @@
           {
             "source": "openmp",
             "target": "r-mvnfast"
-          },
-          {
-            "source": "openmp",
-            "target": "r-qgam"
           },
           {
             "source": "openmp",
@@ -76660,14 +76568,6 @@
           {
             "source": "openmp",
             "target": "r-sitmo"
-          },
-          {
-            "source": "openmp",
-            "target": "r-skpr"
-          },
-          {
-            "source": "openmp",
-            "target": "r-vegan"
           },
           {
             "source": "openmp",
@@ -87116,6 +87016,10 @@
           {
             "source": "protobuf",
             "target": "slepc4py"
+          },
+          {
+            "source": "protobuf",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "protobuf",
@@ -97987,6 +97891,10 @@
           },
           {
             "source": "python",
+            "target": "snowflake-connector-python"
+          },
+          {
+            "source": "python",
             "target": "snowflake-snowpark-python"
           },
           {
@@ -105703,6 +105611,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-mgcv"
+          },
+          {
+            "source": "r-base",
             "target": "r-mice"
           },
           {
@@ -109147,6 +109059,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-mgcv"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-mirt"
           },
           {
@@ -109164,10 +109080,6 @@
           {
             "source": "r-matrix",
             "target": "r-poolfstat"
-          },
-          {
-            "source": "r-matrix",
-            "target": "r-qgam"
           },
           {
             "source": "r-matrix",
@@ -109254,10 +109166,6 @@
             "target": "r-uwot"
           },
           {
-            "source": "r-matrix",
-            "target": "r-vegan"
-          },
-          {
             "source": "r-matrixstats",
             "target": "r-conquer"
           },
@@ -109288,6 +109196,26 @@
           {
             "source": "r-mclust",
             "target": "r-ks"
+          },
+          {
+            "source": "r-mgcv",
+            "target": "r-ks"
+          },
+          {
+            "source": "r-mgcv",
+            "target": "r-mirt"
+          },
+          {
+            "source": "r-mgcv",
+            "target": "r-qgam"
+          },
+          {
+            "source": "r-mgcv",
+            "target": "r-skpr"
+          },
+          {
+            "source": "r-mgcv",
+            "target": "r-vegan"
           },
           {
             "source": "r-microbenchmark",
@@ -109411,15 +109339,11 @@
           },
           {
             "source": "r-nlme",
-            "target": "r-ks"
-          },
-          {
-            "source": "r-nlme",
             "target": "r-lme4"
           },
           {
             "source": "r-nlme",
-            "target": "r-mirt"
+            "target": "r-mgcv"
           },
           {
             "source": "r-nlme",
@@ -109428,10 +109352,6 @@
           {
             "source": "r-nlme",
             "target": "r-picante"
-          },
-          {
-            "source": "r-nlme",
-            "target": "r-qgam"
           },
           {
             "source": "r-nlme",
@@ -109452,10 +109372,6 @@
           {
             "source": "r-nlme",
             "target": "r-urca"
-          },
-          {
-            "source": "r-nlme",
-            "target": "r-vegan"
           },
           {
             "source": "r-nloptr",
@@ -120688,6 +120604,10 @@
           {
             "source": "snappy",
             "target": "tensorflow"
+          },
+          {
+            "source": "snowflake-connector-python",
+            "target": "snowflake-snowpark-python"
           },
           {
             "source": "soapysdr",
@@ -146041,12 +145961,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -151231,6 +151145,12 @@
             }
           },
           {
+            "id": "r-mgcv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mgcv.json"
+            }
+          },
+          {
             "id": "r-mice",
             "payload": {
               "__lazy_json__": "node_attrs/r-mice.json"
@@ -153484,6 +153404,12 @@
             "id": "sncosmo",
             "payload": {
               "__lazy_json__": "node_attrs/sncosmo.json"
+            }
+          },
+          {
+            "id": "snowflake-connector-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/snowflake-connector-python.json"
             }
           },
           {
