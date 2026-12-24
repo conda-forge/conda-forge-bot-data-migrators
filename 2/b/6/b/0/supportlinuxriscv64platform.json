@@ -2578,7 +2578,11 @@
           },
           {
             "source": "libavif",
-            "target": "sdl2_image"
+            "target": "pygame"
+          },
+          {
+            "source": "libavif",
+            "target": "pygame-ce"
           },
           {
             "source": "libavif",
@@ -3090,11 +3094,11 @@
           },
           {
             "source": "libjpeg-turbo",
-            "target": "qt-main"
+            "target": "pygame-ce"
           },
           {
             "source": "libjpeg-turbo",
-            "target": "sdl2_image"
+            "target": "qt-main"
           },
           {
             "source": "libjpeg-turbo",
@@ -3242,15 +3246,15 @@
           },
           {
             "source": "libpng",
+            "target": "pygame-ce"
+          },
+          {
+            "source": "libpng",
             "target": "qt-main"
           },
           {
             "source": "libpng",
             "target": "qt-webengine"
-          },
-          {
-            "source": "libpng",
-            "target": "sdl2_image"
           },
           {
             "source": "libpng",
@@ -3410,15 +3414,19 @@
           },
           {
             "source": "libtiff",
+            "target": "pygame"
+          },
+          {
+            "source": "libtiff",
+            "target": "pygame-ce"
+          },
+          {
+            "source": "libtiff",
             "target": "qt-main"
           },
           {
             "source": "libtiff",
             "target": "qt-webengine"
-          },
-          {
-            "source": "libtiff",
-            "target": "sdl2_image"
           },
           {
             "source": "libtommath",
@@ -3554,7 +3562,11 @@
           },
           {
             "source": "libwebp-base",
-            "target": "sdl2_image"
+            "target": "pygame"
+          },
+          {
+            "source": "libwebp-base",
+            "target": "pygame-ce"
           },
           {
             "source": "libwebp-base",
@@ -5398,10 +5410,6 @@
           },
           {
             "source": "pulseaudio",
-            "target": "sdl2_image"
-          },
-          {
-            "source": "pulseaudio",
             "target": "sdl2_mixer"
           },
           {
@@ -6589,14 +6597,6 @@
             "target": "mumps"
           },
           {
-            "source": "sdl2_image",
-            "target": "pygame"
-          },
-          {
-            "source": "sdl2_image",
-            "target": "pygame-ce"
-          },
-          {
             "source": "sdl2_mixer",
             "target": "pygame"
           },
@@ -7374,10 +7374,6 @@
           },
           {
             "source": "xorg-libx11",
-            "target": "sdl2_image"
-          },
-          {
-            "source": "xorg-libx11",
             "target": "sdl2_mixer"
           },
           {
@@ -7562,10 +7558,6 @@
           },
           {
             "source": "xorg-libxext",
-            "target": "sdl2_image"
-          },
-          {
-            "source": "xorg-libxext",
             "target": "sdl2_mixer"
           },
           {
@@ -7635,10 +7627,6 @@
           {
             "source": "xorg-libxfixes",
             "target": "sdl"
-          },
-          {
-            "source": "xorg-libxfixes",
-            "target": "sdl2_image"
           },
           {
             "source": "xorg-libxfixes",
@@ -8470,6 +8458,10 @@
           },
           {
             "source": "zlib",
+            "target": "pygame-ce"
+          },
+          {
+            "source": "zlib",
             "target": "pygobject"
           },
           {
@@ -8507,10 +8499,6 @@
           {
             "source": "zlib",
             "target": "scotch"
-          },
-          {
-            "source": "zlib",
-            "target": "sdl2_image"
           },
           {
             "source": "zlib",
@@ -11227,12 +11215,6 @@
             "id": "sdl",
             "payload": {
               "__lazy_json__": "node_attrs/sdl.json"
-            }
-          },
-          {
-            "id": "sdl2_image",
-            "payload": {
-              "__lazy_json__": "node_attrs/sdl2_image.json"
             }
           },
           {
