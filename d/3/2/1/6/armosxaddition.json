@@ -4095,6 +4095,10 @@
           },
           {
             "source": "autoconf",
+            "target": "sdl2_image"
+          },
+          {
+            "source": "autoconf",
             "target": "sdl2_mixer"
           },
           {
@@ -20739,6 +20743,10 @@
           },
           {
             "source": "cmake",
+            "target": "sdl2_image"
+          },
+          {
+            "source": "cmake",
             "target": "sdl2_mixer"
           },
           {
@@ -21188,6 +21196,10 @@
           {
             "source": "cmake",
             "target": "uproc"
+          },
+          {
+            "source": "cmake",
+            "target": "upv"
           },
           {
             "source": "cmake",
@@ -40563,6 +40575,10 @@
           },
           {
             "source": "gwollum",
+            "target": "upv"
+          },
+          {
+            "source": "gwollum",
             "target": "vetoperf"
           },
           {
@@ -47031,15 +47047,7 @@
           },
           {
             "source": "libavif",
-            "target": "pygame"
-          },
-          {
-            "source": "libavif",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "libavif",
-            "target": "pysdl2"
+            "target": "sdl2_image"
           },
           {
             "source": "libavif",
@@ -48683,14 +48691,6 @@
           },
           {
             "source": "libjpeg-turbo",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "libjpeg-turbo",
-            "target": "pysdl2"
-          },
-          {
-            "source": "libjpeg-turbo",
             "target": "qpdf"
           },
           {
@@ -48724,6 +48724,10 @@
           {
             "source": "libjpeg-turbo",
             "target": "rstudio"
+          },
+          {
+            "source": "libjpeg-turbo",
+            "target": "sdl2_image"
           },
           {
             "source": "libjpeg-turbo",
@@ -49431,10 +49435,6 @@
           },
           {
             "source": "libpng",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "libpng",
             "target": "pygrib"
           },
           {
@@ -49444,10 +49444,6 @@
           {
             "source": "libpng",
             "target": "pyngl"
-          },
-          {
-            "source": "libpng",
-            "target": "pysdl2"
           },
           {
             "source": "libpng",
@@ -49500,6 +49496,10 @@
           {
             "source": "libpng",
             "target": "sage"
+          },
+          {
+            "source": "libpng",
+            "target": "sdl2_image"
           },
           {
             "source": "libpng",
@@ -50383,19 +50383,7 @@
           },
           {
             "source": "libtiff",
-            "target": "pygame"
-          },
-          {
-            "source": "libtiff",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "libtiff",
             "target": "pylibtiff"
-          },
-          {
-            "source": "libtiff",
-            "target": "pysdl2"
           },
           {
             "source": "libtiff",
@@ -50424,6 +50412,10 @@
           {
             "source": "libtiff",
             "target": "root"
+          },
+          {
+            "source": "libtiff",
+            "target": "sdl2_image"
           },
           {
             "source": "libtiff",
@@ -51583,15 +51575,7 @@
           },
           {
             "source": "libwebp-base",
-            "target": "pygame"
-          },
-          {
-            "source": "libwebp-base",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "libwebp-base",
-            "target": "pysdl2"
+            "target": "sdl2_image"
           },
           {
             "source": "libwebp-base",
@@ -58947,6 +58931,10 @@
           },
           {
             "source": "make",
+            "target": "sdl2_image"
+          },
+          {
+            "source": "make",
             "target": "sdl2_mixer"
           },
           {
@@ -59436,6 +59424,10 @@
           {
             "source": "make",
             "target": "uproc"
+          },
+          {
+            "source": "make",
+            "target": "upv"
           },
           {
             "source": "make",
@@ -69947,6 +69939,10 @@
           },
           {
             "source": "ninja",
+            "target": "sdl2_image"
+          },
+          {
+            "source": "ninja",
             "target": "sdl2_mixer"
           },
           {
@@ -75204,6 +75200,10 @@
           {
             "source": "ogre",
             "target": "libignition-sensors"
+          },
+          {
+            "source": "omicron",
+            "target": "upv"
           },
           {
             "source": "omicron",
@@ -83727,6 +83727,10 @@
           },
           {
             "source": "pkg-config",
+            "target": "sdl2_image"
+          },
+          {
+            "source": "pkg-config",
             "target": "sdl2_mixer"
           },
           {
@@ -83896,6 +83900,10 @@
           {
             "source": "pkg-config",
             "target": "uproc"
+          },
+          {
+            "source": "pkg-config",
+            "target": "upv"
           },
           {
             "source": "pkg-config",
@@ -84896,6 +84904,10 @@
           {
             "source": "pkgconf",
             "target": "universal-ctags"
+          },
+          {
+            "source": "pkgconf",
+            "target": "upv"
           },
           {
             "source": "pkgconf",
@@ -114307,6 +114319,10 @@
           },
           {
             "source": "root",
+            "target": "upv"
+          },
+          {
+            "source": "root",
             "target": "vetoperf"
           },
           {
@@ -118735,6 +118751,18 @@
           },
           {
             "source": "sdl2_gfx",
+            "target": "pysdl2"
+          },
+          {
+            "source": "sdl2_image",
+            "target": "pygame"
+          },
+          {
+            "source": "sdl2_image",
+            "target": "pygame-ce"
+          },
+          {
+            "source": "sdl2_image",
             "target": "pysdl2"
           },
           {
@@ -127662,6 +127690,10 @@
             "target": "vega-lite-cli"
           },
           {
+            "source": "vetoperf",
+            "target": "upv"
+          },
+          {
             "source": "vigra",
             "target": "affogato"
           },
@@ -136335,10 +136367,6 @@
           },
           {
             "source": "zlib",
-            "target": "pygame-ce"
-          },
-          {
-            "source": "zlib",
             "target": "pygobject"
           },
           {
@@ -136380,10 +136408,6 @@
           {
             "source": "zlib",
             "target": "pyreadstat"
-          },
-          {
-            "source": "zlib",
-            "target": "pysdl2"
           },
           {
             "source": "zlib",
@@ -136560,6 +136584,10 @@
           {
             "source": "zlib",
             "target": "scotch"
+          },
+          {
+            "source": "zlib",
+            "target": "sdl2_image"
           },
           {
             "source": "zlib",
@@ -152909,6 +152937,12 @@
             }
           },
           {
+            "id": "sdl2_image",
+            "payload": {
+              "__lazy_json__": "node_attrs/sdl2_image.json"
+            }
+          },
+          {
             "id": "sdl2_mixer",
             "payload": {
               "__lazy_json__": "node_attrs/sdl2_mixer.json"
@@ -154454,6 +154488,12 @@
             "id": "upterm",
             "payload": {
               "__lazy_json__": "node_attrs/upterm.json"
+            }
+          },
+          {
+            "id": "upv",
+            "payload": {
+              "__lazy_json__": "node_attrs/upv.json"
             }
           },
           {
