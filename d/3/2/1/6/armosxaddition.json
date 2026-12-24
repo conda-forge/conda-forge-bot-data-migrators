@@ -14823,6 +14823,10 @@
           },
           {
             "source": "cffi",
+            "target": "pymseed"
+          },
+          {
+            "source": "cffi",
             "target": "pynacl"
           },
           {
@@ -51827,15 +51831,15 @@
           },
           {
             "source": "libxcrypt",
-            "target": "ambertools"
-          },
-          {
-            "source": "libxcrypt",
             "target": "inetutils"
           },
           {
             "source": "libxcrypt",
             "target": "libblst"
+          },
+          {
+            "source": "libxcrypt",
+            "target": "tcsh"
           },
           {
             "source": "libxcrypt",
@@ -59371,6 +59375,10 @@
           },
           {
             "source": "make",
+            "target": "tcsh"
+          },
+          {
+            "source": "make",
             "target": "teensy_loader_cli"
           },
           {
@@ -66787,10 +66795,6 @@
           },
           {
             "source": "ncurses",
-            "target": "ambertools"
-          },
-          {
-            "source": "ncurses",
             "target": "bladerf"
           },
           {
@@ -66960,6 +66964,10 @@
           {
             "source": "ncurses",
             "target": "tapi"
+          },
+          {
+            "source": "ncurses",
+            "target": "tcsh"
           },
           {
             "source": "ncurses",
@@ -78332,6 +78340,10 @@
           {
             "source": "orjson",
             "target": "pymatgen"
+          },
+          {
+            "source": "orjson",
+            "target": "pymseed"
           },
           {
             "source": "orjson",
@@ -96952,6 +96964,10 @@
           {
             "source": "python",
             "target": "pymongo"
+          },
+          {
+            "source": "python",
+            "target": "pymseed"
           },
           {
             "source": "python",
@@ -121912,6 +121928,10 @@
           {
             "source": "tblite",
             "target": "xtb"
+          },
+          {
+            "source": "tcsh",
+            "target": "ambertools"
           },
           {
             "source": "tempest-remap",
@@ -149215,6 +149235,12 @@
             }
           },
           {
+            "id": "pymseed",
+            "payload": {
+              "__lazy_json__": "node_attrs/pymseed.json"
+            }
+          },
+          {
             "id": "pymssql",
             "payload": {
               "__lazy_json__": "node_attrs/pymssql.json"
@@ -154126,6 +154152,12 @@
             "id": "tcplotter",
             "payload": {
               "__lazy_json__": "node_attrs/tcplotter.json"
+            }
+          },
+          {
+            "id": "tcsh",
+            "payload": {
+              "__lazy_json__": "node_attrs/tcsh.json"
             }
           },
           {
