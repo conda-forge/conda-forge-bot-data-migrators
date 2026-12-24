@@ -1984,6 +1984,10 @@
             "target": "freecad"
           },
           {
+            "source": "pcl",
+            "target": "python-pcl"
+          },
+          {
             "source": "pcmsolver-split",
             "target": "conda-forge-pinning"
           },
@@ -2206,6 +2210,10 @@
           {
             "source": "python-gfal2",
             "target": "rubinenv"
+          },
+          {
+            "source": "python-pcl",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "pyvinecopulib",
@@ -2718,6 +2726,10 @@
           {
             "source": "vtk",
             "target": "pcl"
+          },
+          {
+            "source": "vtk",
+            "target": "python-pcl"
           },
           {
             "source": "vtk",
@@ -4216,6 +4228,12 @@
             "id": "python-gfal2",
             "payload": {
               "__lazy_json__": "node_attrs/python-gfal2.json"
+            }
+          },
+          {
+            "id": "python-pcl",
+            "payload": {
+              "__lazy_json__": "node_attrs/python-pcl.json"
             }
           },
           {
