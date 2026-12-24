@@ -1667,10 +1667,6 @@
           },
           {
             "source": "cffi",
-            "target": "snowflake-connector-python"
-          },
-          {
-            "source": "cffi",
             "target": "tblite-python"
           },
           {
@@ -2939,10 +2935,6 @@
           },
           {
             "source": "cython",
-            "target": "pynini"
-          },
-          {
-            "source": "cython",
             "target": "pyodps"
           },
           {
@@ -3120,10 +3112,6 @@
           {
             "source": "cython",
             "target": "sisl"
-          },
-          {
-            "source": "cython",
-            "target": "snowflake-connector-python"
           },
           {
             "source": "cython",
@@ -8459,10 +8447,6 @@
           },
           {
             "source": "protobuf",
-            "target": "snowflake-connector-python"
-          },
-          {
-            "source": "protobuf",
             "target": "tensorflow"
           },
           {
@@ -9294,10 +9278,6 @@
             "target": "torchaudio"
           },
           {
-            "source": "pynini",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pynng",
             "target": "conda-forge-pinning"
           },
@@ -9340,10 +9320,6 @@
           {
             "source": "pyobjc-core",
             "target": "pyobjc-framework-coretext"
-          },
-          {
-            "source": "pyobjc-core",
-            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "pyobjc-core",
@@ -9407,11 +9383,11 @@
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coretext"
+            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-fsevents"
+            "target": "pyobjc-framework-coretext"
           },
           {
             "source": "pyobjc-framework-cocoa",
@@ -9472,14 +9448,6 @@
           {
             "source": "pyobjc-framework-coretext",
             "target": "pyobjc-framework-applicationservices"
-          },
-          {
-            "source": "pyobjc-framework-fsevents",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pyobjc-framework-fsevents",
-            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyobjc-framework-metal",
@@ -10586,10 +10554,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "rjsmin",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "rloop",
             "target": "conda-forge-pinning"
           },
@@ -11391,10 +11355,6 @@
           },
           {
             "source": "sisl",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "snowflake-connector-python",
             "target": "conda-forge-pinning"
           },
           {
@@ -13223,10 +13183,6 @@
           },
           {
             "source": "tbb",
-            "target": "pynini"
-          },
-          {
-            "source": "tbb",
             "target": "pynng"
           },
           {
@@ -13268,10 +13224,6 @@
           {
             "source": "tbb",
             "target": "pyobjc-framework-coretext"
-          },
-          {
-            "source": "tbb",
-            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "tbb",
@@ -13631,10 +13583,6 @@
           },
           {
             "source": "tbb",
-            "target": "rjsmin"
-          },
-          {
-            "source": "tbb",
             "target": "rloop"
           },
           {
@@ -13796,10 +13744,6 @@
           {
             "source": "tbb",
             "target": "sisl"
-          },
-          {
-            "source": "tbb",
-            "target": "snowflake-connector-python"
           },
           {
             "source": "tbb",
@@ -18013,12 +17957,6 @@
             }
           },
           {
-            "id": "pynini",
-            "payload": {
-              "__lazy_json__": "node_attrs/pynini.json"
-            }
-          },
-          {
             "id": "pynng",
             "payload": {
               "__lazy_json__": "node_attrs/pynng.json"
@@ -18082,12 +18020,6 @@
             "id": "pyobjc-framework-coretext",
             "payload": {
               "__lazy_json__": "node_attrs/pyobjc-framework-coretext.json"
-            }
-          },
-          {
-            "id": "pyobjc-framework-fsevents",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyobjc-framework-fsevents.json"
             }
           },
           {
@@ -18625,12 +18557,6 @@
             }
           },
           {
-            "id": "rjsmin",
-            "payload": {
-              "__lazy_json__": "node_attrs/rjsmin.json"
-            }
-          },
-          {
             "id": "rloop",
             "payload": {
               "__lazy_json__": "node_attrs/rloop.json"
@@ -18874,12 +18800,6 @@
             "id": "sisl",
             "payload": {
               "__lazy_json__": "node_attrs/sisl.json"
-            }
-          },
-          {
-            "id": "snowflake-connector-python",
-            "payload": {
-              "__lazy_json__": "node_attrs/snowflake-connector-python.json"
             }
           },
           {
