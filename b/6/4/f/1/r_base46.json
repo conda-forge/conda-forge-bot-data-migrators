@@ -68,9 +68,9 @@
             }
           },
           {
-            "id": "r-amelia",
+            "id": "r-agricolae",
             "payload": {
-              "__lazy_json__": "node_attrs/r-amelia.json"
+              "__lazy_json__": "node_attrs/r-agricolae.json"
             }
           },
           {
@@ -398,12 +398,6 @@
             }
           },
           {
-            "id": "r-ggrastr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggrastr.json"
-            }
-          },
-          {
             "id": "r-ggseqplot",
             "payload": {
               "__lazy_json__": "node_attrs/r-ggseqplot.json"
@@ -716,6 +710,12 @@
             }
           },
           {
+            "id": "r-pgirmess",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pgirmess.json"
+            }
+          },
+          {
             "id": "r-phangorn",
             "payload": {
               "__lazy_json__": "node_attrs/r-phangorn.json"
@@ -860,12 +860,6 @@
             }
           },
           {
-            "id": "r-rmacrostrat",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rmacrostrat.json"
-            }
-          },
-          {
             "id": "r-rmr2",
             "payload": {
               "__lazy_json__": "node_attrs/r-rmr2.json"
@@ -971,6 +965,12 @@
             "id": "r-sortable",
             "payload": {
               "__lazy_json__": "node_attrs/r-sortable.json"
+            }
+          },
+          {
+            "id": "r-spatialreg",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-spatialreg.json"
             }
           },
           {
@@ -7259,6 +7259,10 @@
             "target": "r-sqldf"
           },
           {
+            "source": "r-chunked",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-cicerone",
             "target": "conda-forge-pinning"
           },
@@ -11428,10 +11432,6 @@
           },
           {
             "source": "r-curl",
-            "target": "r-rmacrostrat"
-          },
-          {
-            "source": "r-curl",
             "target": "r-robis"
           },
           {
@@ -12785,6 +12785,10 @@
           {
             "source": "r-dbi",
             "target": "r-cansim"
+          },
+          {
+            "source": "r-dbi",
+            "target": "r-chunked"
           },
           {
             "source": "r-dbi",
@@ -15305,6 +15309,10 @@
           {
             "source": "r-dplyr",
             "target": "r-chronicler"
+          },
+          {
+            "source": "r-dplyr",
+            "target": "r-chunked"
           },
           {
             "source": "r-dplyr",
@@ -22233,10 +22241,6 @@
           {
             "source": "r-geojsonsf",
             "target": "r-mapdeck"
-          },
-          {
-            "source": "r-geojsonsf",
-            "target": "r-rmacrostrat"
           },
           {
             "source": "r-geojsonsf",
@@ -30920,10 +30924,6 @@
           },
           {
             "source": "r-httr",
-            "target": "r-rmacrostrat"
-          },
-          {
-            "source": "r-httr",
             "target": "r-rnaturalearth"
           },
           {
@@ -33708,10 +33708,6 @@
           },
           {
             "source": "r-jsonlite",
-            "target": "r-rmacrostrat"
-          },
-          {
-            "source": "r-jsonlite",
             "target": "r-rmapshaper"
           },
           {
@@ -35237,6 +35233,10 @@
           {
             "source": "r-laf",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-laf",
+            "target": "r-chunked"
           },
           {
             "source": "r-laf",
@@ -52488,6 +52488,10 @@
           },
           {
             "source": "r-progress",
+            "target": "r-chunked"
+          },
+          {
+            "source": "r-progress",
             "target": "r-cliapp"
           },
           {
@@ -63924,6 +63928,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-chunked"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-clarify"
           },
           {
@@ -66153,10 +66161,6 @@
           {
             "source": "r-rly",
             "target": "r-ggconf"
-          },
-          {
-            "source": "r-rmacrostrat",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "r-rmagic",
@@ -70640,10 +70644,6 @@
           },
           {
             "source": "r-sf",
-            "target": "r-rmacrostrat"
-          },
-          {
-            "source": "r-sf",
             "target": "r-rmapshaper"
           },
           {
@@ -74308,6 +74308,10 @@
           },
           {
             "source": "r-stringdist",
+            "target": "r-fsa"
+          },
+          {
+            "source": "r-stringdist",
             "target": "r-fuzzyjoin"
           },
           {
@@ -77521,10 +77525,6 @@
           {
             "source": "r-testthat",
             "target": "r-rhino"
-          },
-          {
-            "source": "r-testthat",
-            "target": "r-rmacrostrat"
           },
           {
             "source": "r-testthat",
@@ -89407,6 +89407,12 @@
             "id": "r-chronicler",
             "payload": {
               "__lazy_json__": "node_attrs/r-chronicler.json"
+            }
+          },
+          {
+            "id": "r-chunked",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-chunked.json"
             }
           },
           {
@@ -103927,12 +103933,6 @@
             "id": "r-rly",
             "payload": {
               "__lazy_json__": "node_attrs/r-rly.json"
-            }
-          },
-          {
-            "id": "r-rmacrostrat",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rmacrostrat.json"
             }
           },
           {
