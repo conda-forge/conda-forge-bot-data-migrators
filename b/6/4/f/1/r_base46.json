@@ -836,6 +836,12 @@
             }
           },
           {
+            "id": "r-lime",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-lime.json"
+            }
+          },
+          {
             "id": "r-longitudinal",
             "payload": {
               "__lazy_json__": "node_attrs/r-longitudinal.json"
@@ -2432,11 +2438,11 @@
           },
           {
             "source": "r-algdesign",
-            "target": "r-bwstools"
+            "target": "r-cbctools"
           },
           {
             "source": "r-algdesign",
-            "target": "r-cbctools"
+            "target": "r-crossdes"
           },
           {
             "source": "r-allcontributors",
@@ -3444,6 +3450,10 @@
           },
           {
             "source": "r-assertthat",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-assertthat",
             "target": "r-lmds"
           },
           {
@@ -4352,11 +4362,11 @@
           },
           {
             "source": "r-bayesplot",
-            "target": "r-shinystan"
+            "target": "r-rstanarm"
           },
           {
             "source": "r-bayesplot",
-            "target": "r-tidyposterior"
+            "target": "r-shinystan"
           },
           {
             "source": "r-bayesrel",
@@ -4873,6 +4883,10 @@
           {
             "source": "r-bh",
             "target": "r-rstan"
+          },
+          {
+            "source": "r-bh",
+            "target": "r-rstanarm"
           },
           {
             "source": "r-bh",
@@ -11453,6 +11467,14 @@
           {
             "source": "r-cropcircles",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-crossdes",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-crossdes",
+            "target": "r-bwstools"
           },
           {
             "source": "r-crosstalk",
@@ -24536,6 +24558,10 @@
           },
           {
             "source": "r-ggplot2",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-ggplot2",
             "target": "r-liver"
           },
           {
@@ -24981,6 +25007,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-rstan"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-rstanarm"
           },
           {
             "source": "r-ggplot2",
@@ -26420,6 +26450,10 @@
           },
           {
             "source": "r-glmnet",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-glmnet",
             "target": "r-maxnet"
           },
           {
@@ -27608,6 +27642,10 @@
           },
           {
             "source": "r-gower",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-gower",
             "target": "r-recipes"
           },
           {
@@ -28544,11 +28582,11 @@
           },
           {
             "source": "r-gtools",
-            "target": "r-bwstools"
+            "target": "r-conting"
           },
           {
             "source": "r-gtools",
-            "target": "r-conting"
+            "target": "r-crossdes"
           },
           {
             "source": "r-gtools",
@@ -30316,6 +30354,10 @@
           },
           {
             "source": "r-htmlwidgets",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-htmlwidgets",
             "target": "r-listviewer"
           },
           {
@@ -30881,6 +30923,10 @@
           {
             "source": "r-httr",
             "target": "r-europepmc"
+          },
+          {
+            "source": "r-httr",
+            "target": "r-fds"
           },
           {
             "source": "r-httr",
@@ -36148,6 +36194,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-rmisc"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-robust"
           },
           {
@@ -37523,6 +37573,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-lime",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-limsolve",
             "target": "conda-forge-pinning"
           },
@@ -37844,6 +37898,10 @@
           },
           {
             "source": "r-lme4",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-lme4",
             "target": "r-rvaidememoire"
           },
           {
@@ -37865,10 +37923,6 @@
           {
             "source": "r-lme4",
             "target": "r-tidybf"
-          },
-          {
-            "source": "r-lme4",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-lme4",
@@ -38340,7 +38394,7 @@
           },
           {
             "source": "r-loo",
-            "target": "r-tidyposterior"
+            "target": "r-rstanarm"
           },
           {
             "source": "r-loose.rock",
@@ -41764,6 +41818,10 @@
           },
           {
             "source": "r-mass",
+            "target": "r-vam"
+          },
+          {
+            "source": "r-mass",
             "target": "r-vars"
           },
           {
@@ -42480,6 +42538,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-lmds"
           },
           {
@@ -42888,6 +42950,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-rstpm2"
           },
           {
@@ -43092,10 +43158,6 @@
           },
           {
             "source": "r-matrix",
-            "target": "r-tidyposterior"
-          },
-          {
-            "source": "r-matrix",
             "target": "r-tidytext"
           },
           {
@@ -43137,6 +43199,10 @@
           {
             "source": "r-matrix",
             "target": "r-uwot"
+          },
+          {
+            "source": "r-matrix",
+            "target": "r-vam"
           },
           {
             "source": "r-matrix",
@@ -47052,6 +47118,10 @@
           },
           {
             "source": "r-nlme",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-nlme",
             "target": "r-rstpm2"
           },
           {
@@ -47097,10 +47167,6 @@
           {
             "source": "r-nlme",
             "target": "r-thisutils"
-          },
-          {
-            "source": "r-nlme",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-nlme",
@@ -51529,6 +51595,10 @@
           {
             "source": "r-plyr",
             "target": "r-ridigbio"
+          },
+          {
+            "source": "r-plyr",
+            "target": "r-rmisc"
           },
           {
             "source": "r-plyr",
@@ -58692,6 +58762,10 @@
           },
           {
             "source": "r-rcppeigen",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-rcppeigen",
             "target": "r-lme4"
           },
           {
@@ -58804,6 +58878,10 @@
           },
           {
             "source": "r-rcppeigen",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-rcppeigen",
             "target": "r-rvcg"
           },
           {
@@ -58841,10 +58919,6 @@
           {
             "source": "r-rcppeigen",
             "target": "r-tidypopgen"
-          },
-          {
-            "source": "r-rcppeigen",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-rcppeigen",
@@ -59024,6 +59098,10 @@
           },
           {
             "source": "r-rcppparallel",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-rcppparallel",
             "target": "r-rstantools"
           },
           {
@@ -59041,10 +59119,6 @@
           {
             "source": "r-rcppparallel",
             "target": "r-stringfish"
-          },
-          {
-            "source": "r-rcppparallel",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-rcppplanc",
@@ -60076,6 +60150,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-lme4"
           },
           {
@@ -60952,6 +61030,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-rstantools"
           },
           {
@@ -61268,10 +61350,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-tidyposterior"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-tidyxl"
           },
           {
@@ -61533,10 +61611,6 @@
           {
             "source": "r-rcurl",
             "target": "r-downscaler"
-          },
-          {
-            "source": "r-rcurl",
-            "target": "r-fds"
           },
           {
             "source": "r-rcurl",
@@ -66739,6 +66813,10 @@
             "target": "r-tidypopgen"
           },
           {
+            "source": "r-rmisc",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-rmixmod",
             "target": "conda-forge-pinning"
           },
@@ -68119,6 +68197,14 @@
             "target": "r-sits"
           },
           {
+            "source": "r-rstanarm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rstanarm",
+            "target": "r-tidyposterior"
+          },
+          {
             "source": "r-rstan",
             "target": "conda-forge-pinning"
           },
@@ -68152,15 +68238,15 @@
           },
           {
             "source": "r-rstan",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-rstan",
             "target": "r-shinystan"
           },
           {
             "source": "r-rstan",
             "target": "r-stanova"
-          },
-          {
-            "source": "r-rstan",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-rstantools",
@@ -68200,11 +68286,11 @@
           },
           {
             "source": "r-rstantools",
-            "target": "r-statsexpressions"
+            "target": "r-rstanarm"
           },
           {
             "source": "r-rstantools",
-            "target": "r-tidyposterior"
+            "target": "r-statsexpressions"
           },
           {
             "source": "r-rstatix",
@@ -71584,6 +71670,10 @@
           },
           {
             "source": "r-shiny",
+            "target": "r-lime"
+          },
+          {
+            "source": "r-shiny",
             "target": "r-listviewer"
           },
           {
@@ -71984,7 +72074,7 @@
           },
           {
             "source": "r-shinystan",
-            "target": "r-tidyposterior"
+            "target": "r-rstanarm"
           },
           {
             "source": "r-shinytest",
@@ -72001,6 +72091,10 @@
           {
             "source": "r-shinythemes",
             "target": "r-gfdsurv"
+          },
+          {
+            "source": "r-shinythemes",
+            "target": "r-lime"
           },
           {
             "source": "r-shinythemes",
@@ -74060,11 +74154,11 @@
           },
           {
             "source": "r-stanheaders",
-            "target": "r-rxode2ll"
+            "target": "r-rstanarm"
           },
           {
             "source": "r-stanheaders",
-            "target": "r-tidyposterior"
+            "target": "r-rxode2ll"
           },
           {
             "source": "r-stanova",
@@ -74593,6 +74687,10 @@
           {
             "source": "r-stringi",
             "target": "r-languageserver"
+          },
+          {
+            "source": "r-stringi",
+            "target": "r-lime"
           },
           {
             "source": "r-stringi",
@@ -76480,6 +76578,10 @@
           },
           {
             "source": "r-survival",
+            "target": "r-rstanarm"
+          },
+          {
+            "source": "r-survival",
             "target": "r-rstpm2"
           },
           {
@@ -76561,10 +76663,6 @@
           {
             "source": "r-survival",
             "target": "r-tidycmprsk"
-          },
-          {
-            "source": "r-survival",
-            "target": "r-tidyposterior"
           },
           {
             "source": "r-survival",
@@ -79732,6 +79830,10 @@
           },
           {
             "source": "r-tidyr",
+            "target": "r-dials"
+          },
+          {
+            "source": "r-tidyr",
             "target": "r-dicer"
           },
           {
@@ -80645,6 +80747,10 @@
           {
             "source": "r-tidyselect",
             "target": "r-dfidx"
+          },
+          {
+            "source": "r-tidyselect",
+            "target": "r-dials"
           },
           {
             "source": "r-tidyselect",
@@ -82769,6 +82875,10 @@
           {
             "source": "r-value",
             "target": "r-climate4r.value"
+          },
+          {
+            "source": "r-vam",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-vapour",
@@ -90364,6 +90474,12 @@
             }
           },
           {
+            "id": "r-crossdes",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-crossdes.json"
+            }
+          },
+          {
             "id": "r-crosstalk",
             "payload": {
               "__lazy_json__": "node_attrs/r-crosstalk.json"
@@ -97057,6 +97173,12 @@
             "id": "r-lim",
             "payload": {
               "__lazy_json__": "node_attrs/r-lim.json"
+            }
+          },
+          {
+            "id": "r-lime",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-lime.json"
             }
           },
           {
@@ -103870,6 +103992,12 @@
             }
           },
           {
+            "id": "r-rmisc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmisc.json"
+            }
+          },
+          {
             "id": "r-rmixmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-rmixmod.json"
@@ -104479,6 +104607,12 @@
             "id": "r-rstan",
             "payload": {
               "__lazy_json__": "node_attrs/r-rstan.json"
+            }
+          },
+          {
+            "id": "r-rstanarm",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rstanarm.json"
             }
           },
           {
@@ -108835,6 +108969,12 @@
             "id": "r-value",
             "payload": {
               "__lazy_json__": "node_attrs/r-value.json"
+            }
+          },
+          {
+            "id": "r-vam",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-vam.json"
             }
           },
           {
