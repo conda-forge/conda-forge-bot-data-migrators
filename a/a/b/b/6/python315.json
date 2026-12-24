@@ -14860,6 +14860,10 @@
           },
           {
             "source": "cython",
+            "target": "pyreadstat"
+          },
+          {
+            "source": "cython",
             "target": "pyregion"
           },
           {
@@ -39108,6 +39112,10 @@
           },
           {
             "source": "numpy",
+            "target": "pennylane-lightning"
+          },
+          {
+            "source": "numpy",
             "target": "pentapy"
           },
           {
@@ -40193,6 +40201,10 @@
           {
             "source": "numpy",
             "target": "pyre"
+          },
+          {
+            "source": "numpy",
+            "target": "pyreadstat"
           },
           {
             "source": "numpy",
@@ -45491,8 +45503,16 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pennylane-lightning",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pennylane",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pennylane",
+            "target": "pennylane-lightning"
           },
           {
             "source": "pennylane",
@@ -54436,6 +54456,10 @@
           },
           {
             "source": "pyreadr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pyreadstat",
             "target": "conda-forge-pinning"
           },
           {
@@ -77492,6 +77516,10 @@
           },
           {
             "source": "tbb",
+            "target": "pennylane-lightning"
+          },
+          {
+            "source": "tbb",
             "target": "pennylane-lightning-gpu"
           },
           {
@@ -79421,6 +79449,10 @@
           {
             "source": "tbb",
             "target": "pyreadr"
+          },
+          {
+            "source": "tbb",
+            "target": "pyreadstat"
           },
           {
             "source": "tbb",
@@ -100644,6 +100676,12 @@
             }
           },
           {
+            "id": "pennylane-lightning",
+            "payload": {
+              "__lazy_json__": "node_attrs/pennylane-lightning.json"
+            }
+          },
+          {
             "id": "pennylane-lightning-gpu",
             "payload": {
               "__lazy_json__": "node_attrs/pennylane-lightning-gpu.json"
@@ -103431,6 +103469,12 @@
             "id": "pyreadr",
             "payload": {
               "__lazy_json__": "node_attrs/pyreadr.json"
+            }
+          },
+          {
+            "id": "pyreadstat",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyreadstat.json"
             }
           },
           {
