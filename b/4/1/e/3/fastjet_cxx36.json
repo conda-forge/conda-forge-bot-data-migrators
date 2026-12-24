@@ -52,9 +52,20 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "herwig",
+            "target": "conda-forge-pinning"
+          }
+        ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
           {
             "id": "herwig",
             "payload": {
