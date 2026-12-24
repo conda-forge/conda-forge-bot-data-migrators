@@ -90358,6 +90358,10 @@
             "target": "pyobjc-framework-coreservices"
           },
           {
+            "source": "pyobjc-core",
+            "target": "pyobjc-framework-fsevents"
+          },
+          {
             "source": "pyobjc-framework-cocoa",
             "target": "adios2"
           },
@@ -90899,7 +90903,7 @@
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coreservices"
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "pyobjc-framework-cocoa",
@@ -91196,6 +91200,10 @@
           {
             "source": "pyobjc-framework-coreservices",
             "target": "spyder"
+          },
+          {
+            "source": "pyobjc-framework-fsevents",
+            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyodbc",
@@ -96736,6 +96744,10 @@
           {
             "source": "python",
             "target": "pyobjc-framework-coreservices"
+          },
+          {
+            "source": "python",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "python",
@@ -148912,6 +148924,12 @@
             "id": "pyobjc-framework-coreservices",
             "payload": {
               "__lazy_json__": "node_attrs/pyobjc-framework-coreservices.json"
+            }
+          },
+          {
+            "id": "pyobjc-framework-fsevents",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyobjc-framework-fsevents.json"
             }
           },
           {
