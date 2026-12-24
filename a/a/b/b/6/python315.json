@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "kalpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/kalpy.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -6308,10 +6315,6 @@
           },
           {
             "source": "boost",
-            "target": "python-pcl"
-          },
-          {
-            "source": "boost",
             "target": "pyvinecopulib"
           },
           {
@@ -10000,10 +10003,6 @@
           },
           {
             "source": "cffi",
-            "target": "pymseed"
-          },
-          {
-            "source": "cffi",
             "target": "pymunk"
           },
           {
@@ -10204,7 +10203,7 @@
           },
           {
             "source": "cffi",
-            "target": "snowflake-connector-python"
+            "target": "snowflake-snowpark-python"
           },
           {
             "source": "cffi",
@@ -14784,10 +14783,6 @@
           },
           {
             "source": "cython",
-            "target": "pynini"
-          },
-          {
-            "source": "cython",
             "target": "pyoctomap"
           },
           {
@@ -14857,10 +14852,6 @@
           {
             "source": "cython",
             "target": "pyreadr"
-          },
-          {
-            "source": "cython",
-            "target": "pyreadstat"
           },
           {
             "source": "cython",
@@ -15005,10 +14996,6 @@
           {
             "source": "cython",
             "target": "python-mumps"
-          },
-          {
-            "source": "cython",
-            "target": "python-pcl"
           },
           {
             "source": "cython",
@@ -15437,10 +15424,6 @@
           {
             "source": "cython",
             "target": "sncosmo"
-          },
-          {
-            "source": "cython",
-            "target": "snowflake-connector-python"
           },
           {
             "source": "cython",
@@ -30976,10 +30959,6 @@
           },
           {
             "source": "microarch-level",
-            "target": "python-pcl"
-          },
-          {
-            "source": "microarch-level",
             "target": "python-pdal"
           },
           {
@@ -40204,10 +40183,6 @@
           },
           {
             "source": "numpy",
-            "target": "pyreadstat"
-          },
-          {
-            "source": "numpy",
             "target": "pyregion"
           },
           {
@@ -40449,10 +40424,6 @@
           {
             "source": "numpy",
             "target": "python-mumps"
-          },
-          {
-            "source": "numpy",
-            "target": "python-pcl"
           },
           {
             "source": "numpy",
@@ -43377,10 +43348,6 @@
           {
             "source": "orjson",
             "target": "pymatgen"
-          },
-          {
-            "source": "orjson",
-            "target": "pymseed"
           },
           {
             "source": "orjson",
@@ -47653,10 +47620,6 @@
           {
             "source": "protobuf",
             "target": "skein"
-          },
-          {
-            "source": "protobuf",
-            "target": "snowflake-connector-python"
           },
           {
             "source": "protobuf",
@@ -52267,10 +52230,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "pygubu",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pygwb",
             "target": "conda-forge-pinning"
           },
@@ -52851,10 +52810,6 @@
             "target": "dlltracer"
           },
           {
-            "source": "pymseed",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pymssql",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
@@ -52939,14 +52894,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "pynini",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pynini",
-            "target": "kalpy"
-          },
-          {
             "source": "pynng",
             "target": "conda-forge-pinning"
           },
@@ -53025,10 +52972,6 @@
           {
             "source": "pyobjc-core",
             "target": "pyobjc-framework-coretext"
-          },
-          {
-            "source": "pyobjc-core",
-            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "pyobjc-core",
@@ -53340,11 +53283,11 @@
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coretext"
+            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-fsevents"
+            "target": "pyobjc-framework-coretext"
           },
           {
             "source": "pyobjc-framework-cocoa",
@@ -53523,14 +53466,6 @@
             "target": "pyobjc-framework-applicationservices"
           },
           {
-            "source": "pyobjc-framework-fsevents",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pyobjc-framework-fsevents",
-            "target": "pyobjc-framework-coreservices"
-          },
-          {
             "source": "pyobjc-framework-metal",
             "target": "conda-forge-pinning"
           },
@@ -53621,10 +53556,6 @@
           {
             "source": "pyodbc",
             "target": "pyomo.extras"
-          },
-          {
-            "source": "pyodbc",
-            "target": "pytsql"
           },
           {
             "source": "pyodbc",
@@ -54472,10 +54403,6 @@
           },
           {
             "source": "pyreadr",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pyreadstat",
             "target": "conda-forge-pinning"
           },
           {
@@ -55776,10 +55703,6 @@
           },
           {
             "source": "python-openid",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "python-pcl",
             "target": "conda-forge-pinning"
           },
           {
@@ -57176,10 +57099,6 @@
           },
           {
             "source": "pytorchrl",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pytsql",
             "target": "conda-forge-pinning"
           },
           {
@@ -61888,10 +61807,6 @@
           },
           {
             "source": "rjieba",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rjsmin",
             "target": "conda-forge-pinning"
           },
           {
@@ -68787,10 +68702,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "single-source",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "sip",
             "target": "conda-forge-pinning"
           },
@@ -69017,26 +68928,6 @@
           {
             "source": "snoopy-log-collator",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "snowflake-connector-python",
-            "target": "apache-airflow-backport-providers-cncf-kubernetes"
-          },
-          {
-            "source": "snowflake-connector-python",
-            "target": "aria-tools"
-          },
-          {
-            "source": "snowflake-connector-python",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "snowflake-connector-python",
-            "target": "pandas-plink"
-          },
-          {
-            "source": "snowflake-connector-python",
-            "target": "snowflake-snowpark-python"
           },
           {
             "source": "snowflake-snowpark-python",
@@ -69741,10 +69632,6 @@
           {
             "source": "sqlalchemy",
             "target": "pylbl"
-          },
-          {
-            "source": "sqlalchemy",
-            "target": "pytsql"
           },
           {
             "source": "sqlalchemy",
@@ -78796,10 +78683,6 @@
           },
           {
             "source": "tbb",
-            "target": "pygubu"
-          },
-          {
-            "source": "tbb",
             "target": "pygwb"
           },
           {
@@ -79132,10 +79015,6 @@
           },
           {
             "source": "tbb",
-            "target": "pymseed"
-          },
-          {
-            "source": "tbb",
             "target": "pymssql"
           },
           {
@@ -79204,10 +79083,6 @@
           },
           {
             "source": "tbb",
-            "target": "pynini"
-          },
-          {
-            "source": "tbb",
             "target": "pynng"
           },
           {
@@ -79265,10 +79140,6 @@
           {
             "source": "tbb",
             "target": "pyobjc-framework-coretext"
-          },
-          {
-            "source": "tbb",
-            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "tbb",
@@ -79477,10 +79348,6 @@
           {
             "source": "tbb",
             "target": "pyreadr"
-          },
-          {
-            "source": "tbb",
-            "target": "pyreadstat"
           },
           {
             "source": "tbb",
@@ -79980,10 +79847,6 @@
           },
           {
             "source": "tbb",
-            "target": "python-pcl"
-          },
-          {
-            "source": "tbb",
             "target": "python-pdal"
           },
           {
@@ -80157,10 +80020,6 @@
           {
             "source": "tbb",
             "target": "pytorchrl"
-          },
-          {
-            "source": "tbb",
-            "target": "pytsql"
           },
           {
             "source": "tbb",
@@ -80669,10 +80528,6 @@
           {
             "source": "tbb",
             "target": "rjieba"
-          },
-          {
-            "source": "tbb",
-            "target": "rjsmin"
           },
           {
             "source": "tbb",
@@ -81304,10 +81159,6 @@
           },
           {
             "source": "tbb",
-            "target": "single-source"
-          },
-          {
-            "source": "tbb",
             "target": "sip"
           },
           {
@@ -81425,10 +81276,6 @@
           {
             "source": "tbb",
             "target": "snoopy-log-collator"
-          },
-          {
-            "source": "tbb",
-            "target": "snowflake-connector-python"
           },
           {
             "source": "tbb",
@@ -86889,10 +86736,6 @@
           {
             "source": "vtk",
             "target": "python-mint"
-          },
-          {
-            "source": "vtk",
-            "target": "python-pcl"
           },
           {
             "source": "vtk",
@@ -102526,12 +102369,6 @@
             }
           },
           {
-            "id": "pygubu",
-            "payload": {
-              "__lazy_json__": "node_attrs/pygubu.json"
-            }
-          },
-          {
             "id": "pygwb",
             "payload": {
               "__lazy_json__": "node_attrs/pygwb.json"
@@ -103000,12 +102837,6 @@
             }
           },
           {
-            "id": "pymseed",
-            "payload": {
-              "__lazy_json__": "node_attrs/pymseed.json"
-            }
-          },
-          {
             "id": "pymssql",
             "payload": {
               "__lazy_json__": "node_attrs/pymssql.json"
@@ -103108,12 +102939,6 @@
             }
           },
           {
-            "id": "pynini",
-            "payload": {
-              "__lazy_json__": "node_attrs/pynini.json"
-            }
-          },
-          {
             "id": "pynng",
             "payload": {
               "__lazy_json__": "node_attrs/pynng.json"
@@ -103195,12 +103020,6 @@
             "id": "pyobjc-framework-coretext",
             "payload": {
               "__lazy_json__": "node_attrs/pyobjc-framework-coretext.json"
-            }
-          },
-          {
-            "id": "pyobjc-framework-fsevents",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyobjc-framework-fsevents.json"
             }
           },
           {
@@ -103507,12 +103326,6 @@
             "id": "pyreadr",
             "payload": {
               "__lazy_json__": "node_attrs/pyreadr.json"
-            }
-          },
-          {
-            "id": "pyreadstat",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyreadstat.json"
             }
           },
           {
@@ -104242,12 +104055,6 @@
             }
           },
           {
-            "id": "python-pcl",
-            "payload": {
-              "__lazy_json__": "node_attrs/python-pcl.json"
-            }
-          },
-          {
             "id": "python-pdal",
             "payload": {
               "__lazy_json__": "node_attrs/python-pdal.json"
@@ -104503,12 +104310,6 @@
             "id": "pytorchrl",
             "payload": {
               "__lazy_json__": "node_attrs/pytorchrl.json"
-            }
-          },
-          {
-            "id": "pytsql",
-            "payload": {
-              "__lazy_json__": "node_attrs/pytsql.json"
             }
           },
           {
@@ -105265,12 +105066,6 @@
             "id": "rjieba",
             "payload": {
               "__lazy_json__": "node_attrs/rjieba.json"
-            }
-          },
-          {
-            "id": "rjsmin",
-            "payload": {
-              "__lazy_json__": "node_attrs/rjsmin.json"
             }
           },
           {
@@ -106204,12 +105999,6 @@
             }
           },
           {
-            "id": "single-source",
-            "payload": {
-              "__lazy_json__": "node_attrs/single-source.json"
-            }
-          },
-          {
             "id": "sip",
             "payload": {
               "__lazy_json__": "node_attrs/sip.json"
@@ -106381,12 +106170,6 @@
             "id": "snoopy-log-collator",
             "payload": {
               "__lazy_json__": "node_attrs/snoopy-log-collator.json"
-            }
-          },
-          {
-            "id": "snowflake-connector-python",
-            "payload": {
-              "__lazy_json__": "node_attrs/snowflake-connector-python.json"
             }
           },
           {
