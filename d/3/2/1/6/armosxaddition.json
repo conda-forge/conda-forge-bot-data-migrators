@@ -19475,6 +19475,10 @@
           },
           {
             "source": "cmake",
+            "target": "metis"
+          },
+          {
+            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19588,10 +19592,6 @@
           {
             "source": "cmake",
             "target": "multinest"
-          },
-          {
-            "source": "cmake",
-            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -56043,6 +56043,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "metplus"
           },
           {
@@ -56076,10 +56080,6 @@
           {
             "source": "make",
             "target": "mne-lsl"
-          },
-          {
-            "source": "make",
-            "target": "moab"
           },
           {
             "source": "make",
@@ -58024,6 +58024,10 @@
           {
             "source": "make",
             "target": "r-marginaleffects"
+          },
+          {
+            "source": "make",
+            "target": "r-marquee"
           },
           {
             "source": "make",
@@ -63844,6 +63848,86 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
+          },
+          {
+            "source": "metis",
+            "target": "cadet"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
+          },
+          {
+            "source": "metis",
+            "target": "cppad-mixed"
+          },
+          {
+            "source": "metis",
+            "target": "cvxopt"
+          },
+          {
+            "source": "metis",
+            "target": "dgl"
+          },
+          {
+            "source": "metis",
+            "target": "finesse"
+          },
+          {
+            "source": "metis",
+            "target": "gmsh"
+          },
+          {
+            "source": "metis",
+            "target": "julia"
+          },
+          {
+            "source": "metis",
+            "target": "kahip"
+          },
+          {
+            "source": "metis",
+            "target": "moab"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "octave"
+          },
+          {
+            "source": "metis",
+            "target": "petsc"
+          },
+          {
+            "source": "metis",
+            "target": "photospline"
+          },
+          {
+            "source": "metis",
+            "target": "pybammsolvers"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-sparse"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-umfpack"
+          },
+          {
+            "source": "metis",
+            "target": "scilab"
+          },
+          {
+            "source": "metis",
+            "target": "sundials"
+          },
+          {
+            "source": "metis",
+            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -105583,6 +105667,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-marquee"
+          },
+          {
+            "source": "r-base",
             "target": "r-mass"
           },
           {
@@ -106735,6 +106823,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-marquee"
+          },
+          {
+            "source": "r-cli",
             "target": "r-matchit"
           },
           {
@@ -107883,6 +107975,10 @@
           },
           {
             "source": "r-glue",
+            "target": "r-marquee"
+          },
+          {
+            "source": "r-glue",
             "target": "r-mess"
           },
           {
@@ -108384,6 +108480,10 @@
           {
             "source": "r-jpeg",
             "target": "r-gridtext"
+          },
+          {
+            "source": "r-jpeg",
+            "target": "r-marquee"
           },
           {
             "source": "r-jsonify",
@@ -108904,6 +109004,10 @@
           {
             "source": "r-maps",
             "target": "r-mapdata"
+          },
+          {
+            "source": "r-marquee",
+            "target": "r-ggforce"
           },
           {
             "source": "r-mass",
@@ -109539,6 +109643,10 @@
           },
           {
             "source": "r-png",
+            "target": "r-marquee"
+          },
+          {
+            "source": "r-png",
             "target": "r-reticulate"
           },
           {
@@ -109799,10 +109907,6 @@
           },
           {
             "source": "r-rcppeigen",
-            "target": "r-ggforce"
-          },
-          {
-            "source": "r-rcppeigen",
             "target": "r-glmnet"
           },
           {
@@ -110008,10 +110112,6 @@
           {
             "source": "r-rcpp",
             "target": "r-ggdist"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-ggforce"
           },
           {
             "source": "r-rcpp",
@@ -110567,6 +110667,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-marquee"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-matchit"
           },
           {
@@ -110884,6 +110988,10 @@
           {
             "source": "r-s7",
             "target": "r-hmisc"
+          },
+          {
+            "source": "r-s7",
+            "target": "r-marquee"
           },
           {
             "source": "r-s7",
@@ -111379,11 +111487,11 @@
           },
           {
             "source": "r-systemfonts",
-            "target": "r-ggforce"
+            "target": "r-ggiraph"
           },
           {
             "source": "r-systemfonts",
-            "target": "r-ggiraph"
+            "target": "r-marquee"
           },
           {
             "source": "r-systemfonts",
@@ -111524,6 +111632,10 @@
           {
             "source": "r-testthat",
             "target": "rstudio"
+          },
+          {
+            "source": "r-textshaping",
+            "target": "r-marquee"
           },
           {
             "source": "r-textshaping",
@@ -111848,6 +111960,10 @@
           {
             "source": "r-vctrs",
             "target": "r-igraph"
+          },
+          {
+            "source": "r-vctrs",
+            "target": "r-marquee"
           },
           {
             "source": "r-vctrs",
@@ -145961,6 +146077,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -151100,6 +151222,12 @@
             "id": "r-marginaleffects",
             "payload": {
               "__lazy_json__": "node_attrs/r-marginaleffects.json"
+            }
+          },
+          {
+            "id": "r-marquee",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-marquee.json"
             }
           },
           {
