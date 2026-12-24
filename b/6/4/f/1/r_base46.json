@@ -464,12 +464,6 @@
             }
           },
           {
-            "id": "r-filesstrings",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-filesstrings.json"
-            }
-          },
-          {
             "id": "r-flexsurv",
             "payload": {
               "__lazy_json__": "node_attrs/r-flexsurv.json"
@@ -629,12 +623,6 @@
             "id": "r-h3jsr",
             "payload": {
               "__lazy_json__": "node_attrs/r-h3jsr.json"
-            }
-          },
-          {
-            "id": "r-hdanova",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hdanova.json"
             }
           },
           {
@@ -1442,12 +1430,6 @@
             }
           },
           {
-            "id": "r-textminer",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-textminer.json"
-            }
-          },
-          {
             "id": "r-textrecipes",
             "payload": {
               "__lazy_json__": "node_attrs/r-textrecipes.json"
@@ -1463,12 +1445,6 @@
             "id": "r-thisplot",
             "payload": {
               "__lazy_json__": "node_attrs/r-thisplot.json"
-            }
-          },
-          {
-            "id": "r-tibblify",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tibblify.json"
             }
           },
           {
@@ -1562,12 +1538,6 @@
             }
           },
           {
-            "id": "r-webshot2",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-webshot2.json"
-            }
-          },
-          {
             "id": "r-weightedcluster",
             "payload": {
               "__lazy_json__": "node_attrs/r-weightedcluster.json"
@@ -1583,12 +1553,6 @@
             "id": "r-wheatmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-wheatmap.json"
-            }
-          },
-          {
-            "id": "r-whirl",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-whirl.json"
             }
           },
           {
@@ -15860,6 +15824,10 @@
           },
           {
             "source": "r-dplyr",
+            "target": "r-gghoriplot"
+          },
+          {
+            "source": "r-dplyr",
             "target": "r-ggiraph"
           },
           {
@@ -23023,6 +22991,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-gghoriplot",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-ggimage",
             "target": "conda-forge-pinning"
           },
@@ -23881,6 +23853,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-gghighlight"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-gghoriplot"
           },
           {
             "source": "r-ggplot2",
@@ -26649,6 +26625,10 @@
           {
             "source": "r-glue",
             "target": "r-ggdist"
+          },
+          {
+            "source": "r-glue",
+            "target": "r-gghoriplot"
           },
           {
             "source": "r-glue",
@@ -38091,6 +38071,10 @@
             "target": "r-mbest"
           },
           {
+            "source": "r-logging",
+            "target": "r-wrswor"
+          },
+          {
             "source": "r-logicreg",
             "target": "conda-forge-pinning"
           },
@@ -39201,6 +39185,10 @@
           {
             "source": "r-magrittr",
             "target": "r-gggenomes"
+          },
+          {
+            "source": "r-magrittr",
+            "target": "r-gghoriplot"
           },
           {
             "source": "r-magrittr",
@@ -61088,6 +61076,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-wrswor"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-xplorerr"
           },
           {
@@ -75072,6 +75064,10 @@
           },
           {
             "source": "r-stringr",
+            "target": "r-gghoriplot"
+          },
+          {
+            "source": "r-stringr",
             "target": "r-gginnards"
           },
           {
@@ -79781,6 +79777,10 @@
           {
             "source": "r-tidyr",
             "target": "r-gggenomes"
+          },
+          {
+            "source": "r-tidyr",
+            "target": "r-gghoriplot"
           },
           {
             "source": "r-tidyr",
@@ -84945,6 +84945,10 @@
           {
             "source": "r-wrs2",
             "target": "r-statsexpressions"
+          },
+          {
+            "source": "r-wrswor",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-wto",
@@ -93935,6 +93939,12 @@
             "id": "r-gghighlight",
             "payload": {
               "__lazy_json__": "node_attrs/r-gghighlight.json"
+            }
+          },
+          {
+            "id": "r-gghoriplot",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-gghoriplot.json"
             }
           },
           {
@@ -109469,6 +109479,12 @@
             "id": "r-wrs2",
             "payload": {
               "__lazy_json__": "node_attrs/r-wrs2.json"
+            }
+          },
+          {
+            "id": "r-wrswor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-wrswor.json"
             }
           },
           {
