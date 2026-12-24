@@ -2939,6 +2939,10 @@
           },
           {
             "source": "cython",
+            "target": "pynini"
+          },
+          {
+            "source": "cython",
             "target": "pyodps"
           },
           {
@@ -9290,6 +9294,10 @@
             "target": "torchaudio"
           },
           {
+            "source": "pynini",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pynng",
             "target": "conda-forge-pinning"
           },
@@ -13200,6 +13208,10 @@
           {
             "source": "tbb",
             "target": "pynacl"
+          },
+          {
+            "source": "tbb",
+            "target": "pynini"
           },
           {
             "source": "tbb",
@@ -17982,6 +17994,12 @@
             "id": "pynacl",
             "payload": {
               "__lazy_json__": "node_attrs/pynacl.json"
+            }
+          },
+          {
+            "id": "pynini",
+            "payload": {
+              "__lazy_json__": "node_attrs/pynini.json"
             }
           },
           {
