@@ -776,12 +776,6 @@
             }
           },
           {
-            "id": "r-ptw",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ptw.json"
-            }
-          },
-          {
             "id": "r-qgg",
             "payload": {
               "__lazy_json__": "node_attrs/r-qgg.json"
@@ -9349,6 +9343,10 @@
           {
             "source": "r-codetools",
             "target": "r-densestbayes"
+          },
+          {
+            "source": "r-codetools",
+            "target": "r-fasterize"
           },
           {
             "source": "r-codetools",
@@ -18761,6 +18759,14 @@
           {
             "source": "r-fastdummies",
             "target": "r-seurat"
+          },
+          {
+            "source": "r-fasterize",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-fasterize",
+            "target": "r-bien"
           },
           {
             "source": "r-fastghquad",
@@ -56672,6 +56678,10 @@
           },
           {
             "source": "r-raster",
+            "target": "r-fasterize"
+          },
+          {
+            "source": "r-raster",
             "target": "r-gdistance"
           },
           {
@@ -57416,10 +57426,6 @@
           },
           {
             "source": "r-rcpparmadillo",
-            "target": "r-bien"
-          },
-          {
-            "source": "r-rcpparmadillo",
             "target": "r-biglasso"
           },
           {
@@ -57533,6 +57539,10 @@
           {
             "source": "r-rcpparmadillo",
             "target": "r-extradistr"
+          },
+          {
+            "source": "r-rcpparmadillo",
+            "target": "r-fasterize"
           },
           {
             "source": "r-rcpparmadillo",
@@ -58812,10 +58822,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-bien"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-bigalgebra"
           },
           {
@@ -59181,6 +59187,10 @@
           {
             "source": "r-rcpp",
             "target": "r-fable"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-fasterize"
           },
           {
             "source": "r-rcpp",
@@ -84692,7 +84702,7 @@
           },
           {
             "source": "r-wk",
-            "target": "r-bien"
+            "target": "r-fasterize"
           },
           {
             "source": "r-wk",
@@ -92449,6 +92459,12 @@
             "id": "r-fastdummies",
             "payload": {
               "__lazy_json__": "node_attrs/r-fastdummies.json"
+            }
+          },
+          {
+            "id": "r-fasterize",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fasterize.json"
             }
           },
           {
