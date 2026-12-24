@@ -446,12 +446,6 @@
             }
           },
           {
-            "id": "r-forestfloor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-forestfloor.json"
-            }
-          },
-          {
             "id": "r-fpp2",
             "payload": {
               "__lazy_json__": "node_attrs/r-fpp2.json"
@@ -497,12 +491,6 @@
             "id": "r-ggmulti",
             "payload": {
               "__lazy_json__": "node_attrs/r-ggmulti.json"
-            }
-          },
-          {
-            "id": "r-ggpage",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggpage.json"
             }
           },
           {
@@ -986,12 +974,6 @@
             }
           },
           {
-            "id": "r-readtext",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-readtext.json"
-            }
-          },
-          {
             "id": "r-recordlinkage",
             "payload": {
               "__lazy_json__": "node_attrs/r-recordlinkage.json"
@@ -1058,12 +1040,6 @@
             }
           },
           {
-            "id": "r-rmallow",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rmallow.json"
-            }
-          },
-          {
             "id": "r-rmpfr",
             "payload": {
               "__lazy_json__": "node_attrs/r-rmpfr.json"
@@ -1103,12 +1079,6 @@
             "id": "r-rskc",
             "payload": {
               "__lazy_json__": "node_attrs/r-rskc.json"
-            }
-          },
-          {
-            "id": "r-rsq",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rsq.json"
             }
           },
           {
@@ -1397,12 +1367,6 @@
             "id": "r-whitening",
             "payload": {
               "__lazy_json__": "node_attrs/r-whitening.json"
-            }
-          },
-          {
-            "id": "r-widyr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-widyr.json"
             }
           },
           {
@@ -30702,10 +30666,6 @@
           },
           {
             "source": "r-httr",
-            "target": "r-greybox"
-          },
-          {
-            "source": "r-httr",
             "target": "r-htmltab"
           },
           {
@@ -31003,6 +30963,10 @@
           {
             "source": "r-httr",
             "target": "r-teamr"
+          },
+          {
+            "source": "r-httr",
+            "target": "r-texreg"
           },
           {
             "source": "r-httr",
@@ -77637,6 +77601,14 @@
             "target": "rstudio"
           },
           {
+            "source": "r-texreg",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-texreg",
+            "target": "r-greybox"
+          },
+          {
             "source": "r-text2vec",
             "target": "conda-forge-pinning"
           },
@@ -107617,6 +107589,12 @@
             "id": "r-testthat",
             "payload": {
               "__lazy_json__": "node_attrs/r-testthat.json"
+            }
+          },
+          {
+            "id": "r-texreg",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-texreg.json"
             }
           },
           {
