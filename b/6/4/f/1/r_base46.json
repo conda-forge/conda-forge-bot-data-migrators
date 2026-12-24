@@ -320,12 +320,6 @@
             }
           },
           {
-            "id": "r-finetune",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-finetune.json"
-            }
-          },
-          {
             "id": "r-flowchart",
             "payload": {
               "__lazy_json__": "node_attrs/r-flowchart.json"
@@ -500,12 +494,6 @@
             }
           },
           {
-            "id": "r-iterpc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-iterpc.json"
-            }
-          },
-          {
             "id": "r-jmv",
             "payload": {
               "__lazy_json__": "node_attrs/r-jmv.json"
@@ -587,6 +575,12 @@
             "id": "r-medicalrisk",
             "payload": {
               "__lazy_json__": "node_attrs/r-medicalrisk.json"
+            }
+          },
+          {
+            "id": "r-mendelianrandomization",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mendelianrandomization.json"
             }
           },
           {
@@ -689,12 +683,6 @@
             "id": "r-opera",
             "payload": {
               "__lazy_json__": "node_attrs/r-opera.json"
-            }
-          },
-          {
-            "id": "r-ordpens",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ordpens.json"
             }
           },
           {
@@ -836,12 +824,6 @@
             }
           },
           {
-            "id": "r-refund",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-refund.json"
-            }
-          },
-          {
             "id": "r-relaimpo",
             "payload": {
               "__lazy_json__": "node_attrs/r-relaimpo.json"
@@ -944,12 +926,6 @@
             }
           },
           {
-            "id": "r-seeds",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-seeds.json"
-            }
-          },
-          {
             "id": "r-sem",
             "payload": {
               "__lazy_json__": "node_attrs/r-sem.json"
@@ -1001,12 +977,6 @@
             "id": "r-spatstat.geom",
             "payload": {
               "__lazy_json__": "node_attrs/r-spatstat.geom.json"
-            }
-          },
-          {
-            "id": "r-spray",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-spray.json"
             }
           },
           {
@@ -24270,6 +24240,10 @@
           },
           {
             "source": "r-ggplot2",
+            "target": "r-kaos"
+          },
+          {
+            "source": "r-ggplot2",
             "target": "r-kdetrees"
           },
           {
@@ -28490,6 +28464,10 @@
           },
           {
             "source": "r-gt",
+            "target": "r-metalite.ae"
+          },
+          {
+            "source": "r-gt",
             "target": "r-modeltime"
           },
           {
@@ -30474,6 +30452,10 @@
           },
           {
             "source": "r-httr2",
+            "target": "r-cansim"
+          },
+          {
+            "source": "r-httr2",
             "target": "r-contentanalysis"
           },
           {
@@ -30623,10 +30605,6 @@
           {
             "source": "r-httr",
             "target": "r-cancensus"
-          },
-          {
-            "source": "r-httr",
-            "target": "r-cansim"
           },
           {
             "source": "r-httr",
@@ -34231,6 +34209,10 @@
           {
             "source": "r-kableextra",
             "target": "r-whirl"
+          },
+          {
+            "source": "r-kaos",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-kappalab",
@@ -62695,6 +62677,10 @@
           {
             "source": "r-reshape2",
             "target": "r-intrinsic"
+          },
+          {
+            "source": "r-reshape2",
+            "target": "r-kaos"
           },
           {
             "source": "r-reshape2",
@@ -96423,6 +96409,12 @@
             "id": "r-kableextra",
             "payload": {
               "__lazy_json__": "node_attrs/r-kableextra.json"
+            }
+          },
+          {
+            "id": "r-kaos",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-kaos.json"
             }
           },
           {
