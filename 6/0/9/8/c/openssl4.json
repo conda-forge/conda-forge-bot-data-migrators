@@ -3845,6 +3845,10 @@
           },
           {
             "source": "python",
+            "target": "tectonic"
+          },
+          {
+            "source": "python",
             "target": "tensorboard-data-server"
           },
           {
@@ -4434,6 +4438,10 @@
           {
             "source": "rsync",
             "target": "srm-ifce"
+          },
+          {
+            "source": "rsync",
+            "target": "tectonic"
           },
           {
             "source": "rsync",
@@ -5049,6 +5057,10 @@
           },
           {
             "source": "sigtool",
+            "target": "tectonic"
+          },
+          {
+            "source": "sigtool",
             "target": "tensorflow"
           },
           {
@@ -5225,6 +5237,10 @@
           },
           {
             "source": "taplo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tectonic",
             "target": "conda-forge-pinning"
           },
           {
@@ -7250,6 +7266,12 @@
             "id": "taplo",
             "payload": {
               "__lazy_json__": "node_attrs/taplo.json"
+            }
+          },
+          {
+            "id": "tectonic",
+            "payload": {
+              "__lazy_json__": "node_attrs/tectonic.json"
             }
           },
           {
