@@ -3235,6 +3235,10 @@
           },
           {
             "source": "cython",
+            "target": "pynini"
+          },
+          {
+            "source": "cython",
             "target": "pyodps"
           },
           {
@@ -8678,6 +8682,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pynini",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pynng",
             "target": "conda-forge-pinning"
           },
@@ -12548,6 +12556,10 @@
           {
             "source": "tbb",
             "target": "pymupdf"
+          },
+          {
+            "source": "tbb",
+            "target": "pynini"
           },
           {
             "source": "tbb",
@@ -17126,6 +17138,12 @@
             "id": "pymupdf",
             "payload": {
               "__lazy_json__": "node_attrs/pymupdf.json"
+            }
+          },
+          {
+            "id": "pynini",
+            "payload": {
+              "__lazy_json__": "node_attrs/pynini.json"
             }
           },
           {
