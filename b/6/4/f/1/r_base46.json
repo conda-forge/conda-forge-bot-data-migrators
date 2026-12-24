@@ -152,12 +152,6 @@
             }
           },
           {
-            "id": "r-bamlss",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-bamlss.json"
-            }
-          },
-          {
             "id": "r-baseline",
             "payload": {
               "__lazy_json__": "node_attrs/r-baseline.json"
@@ -404,12 +398,6 @@
             }
           },
           {
-            "id": "r-dtwclust",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-dtwclust.json"
-            }
-          },
-          {
             "id": "r-dyndimred",
             "payload": {
               "__lazy_json__": "node_attrs/r-dyndimred.json"
@@ -482,21 +470,9 @@
             }
           },
           {
-            "id": "r-finetune",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-finetune.json"
-            }
-          },
-          {
             "id": "r-flexsurv",
             "payload": {
               "__lazy_json__": "node_attrs/r-flexsurv.json"
-            }
-          },
-          {
-            "id": "r-flowml",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-flowml.json"
             }
           },
           {
@@ -773,12 +749,6 @@
             "id": "r-languageserver",
             "payload": {
               "__lazy_json__": "node_attrs/r-languageserver.json"
-            }
-          },
-          {
-            "id": "r-lasr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-lasr.json"
             }
           },
           {
@@ -1316,9 +1286,9 @@
             }
           },
           {
-            "id": "r-scatterpie",
+            "id": "r-sandpaper",
             "payload": {
-              "__lazy_json__": "node_attrs/r-scatterpie.json"
+              "__lazy_json__": "node_attrs/r-sandpaper.json"
             }
           },
           {
@@ -1631,12 +1601,6 @@
             "id": "r-widyr",
             "payload": {
               "__lazy_json__": "node_attrs/r-widyr.json"
-            }
-          },
-          {
-            "id": "r-yarrr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-yarrr.json"
             }
           },
           {
@@ -7500,6 +7464,10 @@
           },
           {
             "source": "r-checkmate",
+            "target": "r-precrec"
+          },
+          {
+            "source": "r-checkmate",
             "target": "r-pushoverr"
           },
           {
@@ -8328,6 +8296,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-ggforce"
+          },
+          {
+            "source": "r-cli",
             "target": "r-ggfun"
           },
           {
@@ -8645,6 +8617,10 @@
           {
             "source": "r-cli",
             "target": "r-precommit"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-precrec"
           },
           {
             "source": "r-cli",
@@ -10928,6 +10904,10 @@
           },
           {
             "source": "r-cpp11",
+            "target": "r-ggforce"
+          },
+          {
+            "source": "r-cpp11",
             "target": "r-ggraph"
           },
           {
@@ -12280,6 +12260,10 @@
           },
           {
             "source": "r-data.table",
+            "target": "r-dplr"
+          },
+          {
+            "source": "r-data.table",
             "target": "r-dtplyr"
           },
           {
@@ -12629,6 +12613,10 @@
           {
             "source": "r-data.table",
             "target": "r-poolfstat"
+          },
+          {
+            "source": "r-data.table",
+            "target": "r-precrec"
           },
           {
             "source": "r-data.table",
@@ -21736,6 +21724,10 @@
           },
           {
             "source": "r-gbrd",
+            "target": "r-dosefinding"
+          },
+          {
+            "source": "r-gbrd",
             "target": "r-ergm"
           },
           {
@@ -24773,6 +24765,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-poppr"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-precrec"
           },
           {
             "source": "r-ggplot2",
@@ -27961,6 +27957,10 @@
           {
             "source": "r-gridextra",
             "target": "r-plnmodels"
+          },
+          {
+            "source": "r-gridextra",
+            "target": "r-precrec"
           },
           {
             "source": "r-gridextra",
@@ -36936,6 +36936,10 @@
           },
           {
             "source": "r-lifecycle",
+            "target": "r-dplr"
+          },
+          {
+            "source": "r-lifecycle",
             "target": "r-dplyr"
           },
           {
@@ -37017,6 +37021,10 @@
           {
             "source": "r-lifecycle",
             "target": "r-ggbeeswarm"
+          },
+          {
+            "source": "r-lifecycle",
+            "target": "r-ggforce"
           },
           {
             "source": "r-lifecycle",
@@ -40589,6 +40597,10 @@
           {
             "source": "r-marquee",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-marquee",
+            "target": "r-ggforce"
           },
           {
             "source": "r-mashr",
@@ -51156,10 +51168,6 @@
           },
           {
             "source": "r-plyr",
-            "target": "r-dplr"
-          },
-          {
-            "source": "r-plyr",
             "target": "r-eikosograms"
           },
           {
@@ -52300,6 +52308,10 @@
           },
           {
             "source": "r-pre",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-precrec",
             "target": "conda-forge-pinning"
           },
           {
@@ -57164,6 +57176,10 @@
           },
           {
             "source": "r-rbibutils",
+            "target": "r-dosefinding"
+          },
+          {
+            "source": "r-rbibutils",
             "target": "r-ergm"
           },
           {
@@ -58584,10 +58600,6 @@
           },
           {
             "source": "r-rcppeigen",
-            "target": "r-ggforce"
-          },
-          {
-            "source": "r-rcppeigen",
             "target": "r-glmmtmb"
           },
           {
@@ -59720,10 +59732,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-ggforce"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-ggiraph"
           },
           {
@@ -60453,6 +60461,10 @@
           {
             "source": "r-rcpp",
             "target": "r-pqlseq"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-precrec"
           },
           {
             "source": "r-rcpp",
@@ -65305,6 +65317,10 @@
           {
             "source": "r-rlang",
             "target": "r-precommit"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-precrec"
           },
           {
             "source": "r-rlang",
@@ -76856,10 +76872,6 @@
           },
           {
             "source": "r-systemfonts",
-            "target": "r-ggforce"
-          },
-          {
-            "source": "r-systemfonts",
             "target": "r-ggiraph"
           },
           {
@@ -82960,6 +82972,10 @@
           },
           {
             "source": "r-vctrs",
+            "target": "r-ggforce"
+          },
+          {
+            "source": "r-vctrs",
             "target": "r-gggenomes"
           },
           {
@@ -84573,6 +84589,10 @@
           {
             "source": "r-withr",
             "target": "r-precommit"
+          },
+          {
+            "source": "r-withr",
+            "target": "r-precrec"
           },
           {
             "source": "r-withr",
@@ -101513,6 +101533,12 @@
             "id": "r-precommit",
             "payload": {
               "__lazy_json__": "node_attrs/r-precommit.json"
+            }
+          },
+          {
+            "id": "r-precrec",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-precrec.json"
             }
           },
           {
