@@ -54,32 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "delphes",
-            "payload": {
-              "__lazy_json__": "node_attrs/delphes.json"
-            }
-          },
-          {
-            "id": "fastjet",
-            "payload": {
-              "__lazy_json__": "node_attrs/fastjet.json"
-            }
-          },
-          {
-            "id": "mg5amcnlo",
-            "payload": {
-              "__lazy_json__": "node_attrs/mg5amcnlo.json"
-            }
-          },
-          {
-            "id": "rivet",
-            "payload": {
-              "__lazy_json__": "node_attrs/rivet.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -345,7 +320,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 10,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
