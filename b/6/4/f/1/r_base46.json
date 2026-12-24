@@ -140,12 +140,6 @@
             }
           },
           {
-            "id": "r-baguette",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-baguette.json"
-            }
-          },
-          {
             "id": "r-bain",
             "payload": {
               "__lazy_json__": "node_attrs/r-bain.json"
@@ -218,21 +212,9 @@
             }
           },
           {
-            "id": "r-bsvars",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-bsvars.json"
-            }
-          },
-          {
             "id": "r-cancensus",
             "payload": {
               "__lazy_json__": "node_attrs/r-cancensus.json"
-            }
-          },
-          {
-            "id": "r-carrier",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-carrier.json"
             }
           },
           {
@@ -269,12 +251,6 @@
             "id": "r-clusterr",
             "payload": {
               "__lazy_json__": "node_attrs/r-clusterr.json"
-            }
-          },
-          {
-            "id": "r-clustvarsel",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-clustvarsel.json"
             }
           },
           {
@@ -383,12 +359,6 @@
             "id": "r-drake",
             "payload": {
               "__lazy_json__": "node_attrs/r-drake.json"
-            }
-          },
-          {
-            "id": "r-drc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-drc.json"
             }
           },
           {
@@ -608,12 +578,6 @@
             }
           },
           {
-            "id": "r-graphtweets",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-graphtweets.json"
-            }
-          },
-          {
             "id": "r-gtsummary",
             "payload": {
               "__lazy_json__": "node_attrs/r-gtsummary.json"
@@ -770,12 +734,6 @@
             }
           },
           {
-            "id": "r-magicaxis",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-magicaxis.json"
-            }
-          },
-          {
             "id": "r-marmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-marmap.json"
@@ -920,12 +878,6 @@
             }
           },
           {
-            "id": "r-olsrr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-olsrr.json"
-            }
-          },
-          {
             "id": "r-openeo",
             "payload": {
               "__lazy_json__": "node_attrs/r-openeo.json"
@@ -935,12 +887,6 @@
             "id": "r-opera",
             "payload": {
               "__lazy_json__": "node_attrs/r-opera.json"
-            }
-          },
-          {
-            "id": "r-pacotest",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-pacotest.json"
             }
           },
           {
@@ -1031,12 +977,6 @@
             "id": "r-ptw",
             "payload": {
               "__lazy_json__": "node_attrs/r-ptw.json"
-            }
-          },
-          {
-            "id": "r-qdap",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-qdap.json"
             }
           },
           {
@@ -1220,12 +1160,6 @@
             }
           },
           {
-            "id": "r-rselenium",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rselenium.json"
-            }
-          },
-          {
             "id": "r-rskc",
             "payload": {
               "__lazy_json__": "node_attrs/r-rskc.json"
@@ -1289,12 +1223,6 @@
             "id": "r-sda",
             "payload": {
               "__lazy_json__": "node_attrs/r-sda.json"
-            }
-          },
-          {
-            "id": "r-sdtm.oak",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-sdtm.oak.json"
             }
           },
           {
@@ -1418,12 +1346,6 @@
             }
           },
           {
-            "id": "r-tcpl",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tcpl.json"
-            }
-          },
-          {
             "id": "r-tergm",
             "payload": {
               "__lazy_json__": "node_attrs/r-tergm.json"
@@ -1487,12 +1409,6 @@
             "id": "r-trend",
             "payload": {
               "__lazy_json__": "node_attrs/r-trend.json"
-            }
-          },
-          {
-            "id": "r-usemodels",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-usemodels.json"
             }
           },
           {
@@ -7875,6 +7791,14 @@
             "target": "r-climate4r"
           },
           {
+            "source": "r-climate4r.datasets",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-climate4r.datasets",
+            "target": "r-climate4r"
+          },
+          {
             "source": "r-climate4r.hub",
             "target": "conda-forge-pinning"
           },
@@ -11641,6 +11565,10 @@
           {
             "source": "r-curl",
             "target": "r-emayili"
+          },
+          {
+            "source": "r-curl",
+            "target": "r-enrichr"
           },
           {
             "source": "r-curl",
@@ -18111,6 +18039,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-enrichr",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-enrichwith",
             "target": "conda-forge-pinning"
           },
@@ -23541,6 +23473,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-enmeval"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-enrichr"
           },
           {
             "source": "r-ggplot2",
@@ -30697,6 +30633,10 @@
           {
             "source": "r-httr",
             "target": "r-emlassemblyline"
+          },
+          {
+            "source": "r-httr",
+            "target": "r-enrichr"
           },
           {
             "source": "r-httr",
@@ -63684,6 +63624,10 @@
           },
           {
             "source": "r-rjson",
+            "target": "r-enrichr"
+          },
+          {
+            "source": "r-rjson",
             "target": "r-flowml"
           },
           {
@@ -84931,6 +84875,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-writexls",
+            "target": "r-enrichr"
+          },
+          {
             "source": "r-wrmisc",
             "target": "conda-forge-pinning"
           },
@@ -89484,6 +89432,12 @@
             }
           },
           {
+            "id": "r-climate4r.datasets",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-climate4r.datasets.json"
+            }
+          },
+          {
             "id": "r-climate4r.hub",
             "payload": {
               "__lazy_json__": "node_attrs/r-climate4r.hub.json"
@@ -91989,6 +91943,12 @@
             "id": "r-enmeval",
             "payload": {
               "__lazy_json__": "node_attrs/r-enmeval.json"
+            }
+          },
+          {
+            "id": "r-enrichr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-enrichr.json"
             }
           },
           {
