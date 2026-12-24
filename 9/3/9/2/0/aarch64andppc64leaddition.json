@@ -19183,6 +19183,10 @@
           },
           {
             "source": "clang-compiler-activation",
+            "target": "pyobjc-framework-fsevents"
+          },
+          {
+            "source": "clang-compiler-activation",
             "target": "pysimdjson"
           },
           {
@@ -19704,6 +19708,10 @@
           {
             "source": "clangdev",
             "target": "pyobjc-framework-coreservices"
+          },
+          {
+            "source": "clangdev",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "clangdev",
@@ -26424,6 +26432,10 @@
           {
             "source": "ctng-compilers",
             "target": "pyobjc-framework-coreservices"
+          },
+          {
+            "source": "ctng-compilers",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "ctng-compilers",
@@ -78122,6 +78134,10 @@
             "target": "pyobjc-framework-coreservices"
           },
           {
+            "source": "pyobjc-core",
+            "target": "pyobjc-framework-fsevents"
+          },
+          {
             "source": "pyobjc-framework-cocoa",
             "target": "adios2"
           },
@@ -78395,7 +78411,7 @@
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coreservices"
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "pyobjc-framework-cocoa",
@@ -78568,6 +78584,10 @@
           {
             "source": "pyobjc-framework-coreservices",
             "target": "spyder"
+          },
+          {
+            "source": "pyobjc-framework-fsevents",
+            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyodbc",
@@ -82504,6 +82524,10 @@
           {
             "source": "python",
             "target": "pyobjc-framework-coreservices"
+          },
+          {
+            "source": "python",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "python",
@@ -98647,6 +98671,10 @@
           },
           {
             "source": "rsync",
+            "target": "pyobjc-framework-fsevents"
+          },
+          {
+            "source": "rsync",
             "target": "pysimdjson"
           },
           {
@@ -101144,6 +101172,10 @@
           {
             "source": "sed",
             "target": "pyobjc-framework-coreservices"
+          },
+          {
+            "source": "sed",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "sed",
@@ -125742,6 +125774,12 @@
             "id": "pyobjc-framework-coreservices",
             "payload": {
               "__lazy_json__": "node_attrs/pyobjc-framework-coreservices.json"
+            }
+          },
+          {
+            "id": "pyobjc-framework-fsevents",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyobjc-framework-fsevents.json"
             }
           },
           {
