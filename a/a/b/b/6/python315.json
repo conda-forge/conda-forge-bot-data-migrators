@@ -10203,7 +10203,7 @@
           },
           {
             "source": "cffi",
-            "target": "snowflake-snowpark-python"
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cffi",
@@ -15424,6 +15424,10 @@
           {
             "source": "cython",
             "target": "sncosmo"
+          },
+          {
+            "source": "cython",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cython",
@@ -47623,6 +47627,10 @@
           },
           {
             "source": "protobuf",
+            "target": "snowflake-connector-python"
+          },
+          {
+            "source": "protobuf",
             "target": "snowflake-snowpark-python"
           },
           {
@@ -68930,6 +68938,26 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "snowflake-connector-python",
+            "target": "apache-airflow-backport-providers-cncf-kubernetes"
+          },
+          {
+            "source": "snowflake-connector-python",
+            "target": "aria-tools"
+          },
+          {
+            "source": "snowflake-connector-python",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "snowflake-connector-python",
+            "target": "pandas-plink"
+          },
+          {
+            "source": "snowflake-connector-python",
+            "target": "snowflake-snowpark-python"
+          },
+          {
             "source": "snowflake-snowpark-python",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
@@ -81276,6 +81304,10 @@
           {
             "source": "tbb",
             "target": "snoopy-log-collator"
+          },
+          {
+            "source": "tbb",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "tbb",
@@ -106170,6 +106202,12 @@
             "id": "snoopy-log-collator",
             "payload": {
               "__lazy_json__": "node_attrs/snoopy-log-collator.json"
+            }
+          },
+          {
+            "id": "snowflake-connector-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/snowflake-connector-python.json"
             }
           },
           {
