@@ -576,6 +576,10 @@
           },
           {
             "source": "clangdev",
+            "target": "mold"
+          },
+          {
+            "source": "clangdev",
             "target": "mysql"
           },
           {
@@ -1167,6 +1171,14 @@
             "target": "stablehlo"
           },
           {
+            "source": "mold",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mold",
+            "target": "zed"
+          },
+          {
             "source": "mysql-connector-cpp",
             "target": "conda-forge-pinning"
           },
@@ -1577,6 +1589,10 @@
           {
             "source": "python",
             "target": "mlir-python-bindings"
+          },
+          {
+            "source": "python",
+            "target": "mold"
           },
           {
             "source": "python",
@@ -2743,6 +2759,12 @@
             "id": "mlir-python-bindings",
             "payload": {
               "__lazy_json__": "node_attrs/mlir-python-bindings.json"
+            }
+          },
+          {
+            "id": "mold",
+            "payload": {
+              "__lazy_json__": "node_attrs/mold.json"
             }
           },
           {
