@@ -320,12 +320,6 @@
             }
           },
           {
-            "id": "r-fake",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-fake.json"
-            }
-          },
-          {
             "id": "r-fateid",
             "payload": {
               "__lazy_json__": "node_attrs/r-fateid.json"
@@ -446,12 +440,6 @@
             }
           },
           {
-            "id": "r-graphlayouts",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-graphlayouts.json"
-            }
-          },
-          {
             "id": "r-gtsummary",
             "payload": {
               "__lazy_json__": "node_attrs/r-gtsummary.json"
@@ -467,12 +455,6 @@
             "id": "r-hergm",
             "payload": {
               "__lazy_json__": "node_attrs/r-hergm.json"
-            }
-          },
-          {
-            "id": "r-hmisc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hmisc.json"
             }
           },
           {
@@ -737,12 +719,6 @@
             "id": "r-pmcmrplus",
             "payload": {
               "__lazy_json__": "node_attrs/r-pmcmrplus.json"
-            }
-          },
-          {
-            "id": "r-pre",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-pre.json"
             }
           },
           {
@@ -6141,6 +6117,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-candisc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-candisc",
+            "target": "r-smacof"
+          },
+          {
             "source": "r-canopy",
             "target": "conda-forge-pinning"
           },
@@ -6334,6 +6318,10 @@
           },
           {
             "source": "r-car",
+            "target": "r-candisc"
+          },
+          {
+            "source": "r-car",
             "target": "r-drc"
           },
           {
@@ -6463,10 +6451,6 @@
           {
             "source": "r-car",
             "target": "r-skpr"
-          },
-          {
-            "source": "r-car",
-            "target": "r-smacof"
           },
           {
             "source": "r-car",
@@ -13942,6 +13926,10 @@
           },
           {
             "source": "r-digest",
+            "target": "r-geneset"
+          },
+          {
+            "source": "r-digest",
             "target": "r-geometa"
           },
           {
@@ -15242,6 +15230,10 @@
           },
           {
             "source": "r-dplyr",
+            "target": "r-candisc"
+          },
+          {
+            "source": "r-dplyr",
             "target": "r-cansim"
           },
           {
@@ -15651,10 +15643,6 @@
           {
             "source": "r-dplyr",
             "target": "r-gender"
-          },
-          {
-            "source": "r-dplyr",
-            "target": "r-geneset"
           },
           {
             "source": "r-dplyr",
@@ -16583,10 +16571,6 @@
           {
             "source": "r-dplyr",
             "target": "r-slidecna"
-          },
-          {
-            "source": "r-dplyr",
-            "target": "r-smacof"
           },
           {
             "source": "r-dplyr",
@@ -23218,6 +23202,10 @@
           },
           {
             "source": "r-ggplot2",
+            "target": "r-candisc"
+          },
+          {
+            "source": "r-ggplot2",
             "target": "r-caret"
           },
           {
@@ -24875,10 +24863,6 @@
           {
             "source": "r-ggplot2",
             "target": "r-slidecna"
-          },
-          {
-            "source": "r-ggplot2",
-            "target": "r-smacof"
           },
           {
             "source": "r-ggplot2",
@@ -28882,7 +28866,7 @@
           },
           {
             "source": "r-heplots",
-            "target": "r-smacof"
+            "target": "r-candisc"
           },
           {
             "source": "r-hera",
@@ -32002,6 +31986,10 @@
           },
           {
             "source": "r-insight",
+            "target": "r-candisc"
+          },
+          {
+            "source": "r-insight",
             "target": "r-clarify"
           },
           {
@@ -32079,10 +32067,6 @@
           {
             "source": "r-insight",
             "target": "r-sjstats"
-          },
-          {
-            "source": "r-insight",
-            "target": "r-smacof"
           },
           {
             "source": "r-insight",
@@ -33211,6 +33195,10 @@
           {
             "source": "r-jsonlite",
             "target": "r-gender"
+          },
+          {
+            "source": "r-jsonlite",
+            "target": "r-geneset"
           },
           {
             "source": "r-jsonlite",
@@ -35011,6 +34999,10 @@
           {
             "source": "r-knitr",
             "target": "r-vcdextra"
+          },
+          {
+            "source": "r-knitr",
+            "target": "r-vcpen"
           },
           {
             "source": "r-knitr",
@@ -43566,7 +43558,15 @@
           },
           {
             "source": "r-meta",
+            "target": "r-metarep"
+          },
+          {
+            "source": "r-meta",
             "target": "r-netmeta"
+          },
+          {
+            "source": "r-metarep",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-metarnaseq",
@@ -58062,6 +58062,10 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-vcpen"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-wcorr"
           },
           {
@@ -60923,6 +60927,10 @@
           {
             "source": "r-rcpp",
             "target": "r-vcfr"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-vcpen"
           },
           {
             "source": "r-rcpp",
@@ -74974,10 +74982,6 @@
           },
           {
             "source": "r-stringr",
-            "target": "r-geneset"
-          },
-          {
-            "source": "r-stringr",
             "target": "r-geniebpc"
           },
           {
@@ -82745,6 +82749,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-vcpen",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-vcr",
             "target": "conda-forge-pinning"
           },
@@ -88909,6 +88917,12 @@
             "id": "r-cancerr",
             "payload": {
               "__lazy_json__": "node_attrs/r-cancerr.json"
+            }
+          },
+          {
+            "id": "r-candisc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-candisc.json"
             }
           },
           {
@@ -98137,6 +98151,12 @@
             "id": "r-metaplus",
             "payload": {
               "__lazy_json__": "node_attrs/r-metaplus.json"
+            }
+          },
+          {
+            "id": "r-metarep",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-metarep.json"
             }
           },
           {
@@ -109021,6 +109041,12 @@
             "id": "r-vcfr",
             "payload": {
               "__lazy_json__": "node_attrs/r-vcfr.json"
+            }
+          },
+          {
+            "id": "r-vcpen",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-vcpen.json"
             }
           },
           {
