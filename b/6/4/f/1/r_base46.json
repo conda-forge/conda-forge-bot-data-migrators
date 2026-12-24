@@ -374,12 +374,6 @@
             }
           },
           {
-            "id": "r-flexsurv",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-flexsurv.json"
-            }
-          },
-          {
             "id": "r-fme",
             "payload": {
               "__lazy_json__": "node_attrs/r-fme.json"
@@ -1133,12 +1127,6 @@
             "id": "r-svars",
             "payload": {
               "__lazy_json__": "node_attrs/r-svars.json"
-            }
-          },
-          {
-            "id": "r-svyvgam",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-svyvgam.json"
             }
           },
           {
@@ -5557,6 +5545,42 @@
             "target": "r-survxai"
           },
           {
+            "source": "r-brew",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-batchjobs"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-batchtools"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-forestly"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-leafpop"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-opencpu"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-rook"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-roxygen2"
+          },
+          {
+            "source": "r-brew",
+            "target": "r-sos"
+          },
+          {
             "source": "r-brglm2",
             "target": "conda-forge-pinning"
           },
@@ -7911,6 +7935,10 @@
           {
             "source": "r-cli",
             "target": "r-duckplyr"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-echarts4r"
           },
           {
             "source": "r-cli",
@@ -11086,6 +11114,10 @@
           },
           {
             "source": "r-crosstalk",
+            "target": "r-echarts4r"
+          },
+          {
+            "source": "r-crosstalk",
             "target": "r-forestly"
           },
           {
@@ -13126,6 +13158,10 @@
           },
           {
             "source": "r-ddoutlier",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-ddpcr",
             "target": "conda-forge-pinning"
           },
           {
@@ -15258,6 +15294,10 @@
           },
           {
             "source": "r-dplyr",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-dplyr",
             "target": "r-destinie"
           },
           {
@@ -15423,6 +15463,10 @@
           {
             "source": "r-dplyr",
             "target": "r-fabletools"
+          },
+          {
+            "source": "r-dplyr",
+            "target": "r-fabricatr"
           },
           {
             "source": "r-dplyr",
@@ -16991,6 +17035,10 @@
           {
             "source": "r-dt",
             "target": "r-clustassess"
+          },
+          {
+            "source": "r-dt",
+            "target": "r-ddpcr"
           },
           {
             "source": "r-dt",
@@ -23222,6 +23270,10 @@
           },
           {
             "source": "r-ggplot2",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-ggplot2",
             "target": "r-deeptime"
           },
           {
@@ -27067,6 +27119,10 @@
           {
             "source": "r-gmp",
             "target": "r-iterpc"
+          },
+          {
+            "source": "r-gmp",
+            "target": "r-multicool"
           },
           {
             "source": "r-gmp",
@@ -35966,6 +36022,10 @@
           },
           {
             "source": "r-lazyeval",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-lazyeval",
             "target": "r-geojson"
           },
           {
@@ -38759,6 +38819,10 @@
           {
             "source": "r-magrittr",
             "target": "r-dbplyr"
+          },
+          {
+            "source": "r-magrittr",
+            "target": "r-ddpcr"
           },
           {
             "source": "r-magrittr",
@@ -44371,6 +44435,10 @@
           {
             "source": "r-mixtools",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mixtools",
+            "target": "r-ddpcr"
           },
           {
             "source": "r-mixtools",
@@ -50886,6 +50954,10 @@
           },
           {
             "source": "r-plyr",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-plyr",
             "target": "r-eikosograms"
           },
           {
@@ -53463,6 +53535,10 @@
           {
             "source": "r-purrr",
             "target": "r-ezcox"
+          },
+          {
+            "source": "r-purrr",
+            "target": "r-fabricatr"
           },
           {
             "source": "r-purrr",
@@ -61578,6 +61654,10 @@
           },
           {
             "source": "r-readr",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-readr",
             "target": "r-desctools"
           },
           {
@@ -64123,6 +64203,10 @@
           {
             "source": "r-rlang",
             "target": "r-easypubmed"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-echarts4r"
           },
           {
             "source": "r-rlang",
@@ -70997,6 +71081,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-shinydisconnect",
+            "target": "r-ddpcr"
+          },
+          {
             "source": "r-shinyeffects",
             "target": "conda-forge-pinning"
           },
@@ -71051,6 +71139,10 @@
           {
             "source": "r-shinyjs",
             "target": "r-dataeditr"
+          },
+          {
+            "source": "r-shinyjs",
+            "target": "r-ddpcr"
           },
           {
             "source": "r-shinyjs",
@@ -71219,6 +71311,10 @@
           {
             "source": "r-shiny",
             "target": "r-datamods"
+          },
+          {
+            "source": "r-shiny",
+            "target": "r-ddpcr"
           },
           {
             "source": "r-shiny",
@@ -75813,6 +75909,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-superexacttest",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-superheat",
             "target": "conda-forge-pinning"
           },
@@ -78006,6 +78106,10 @@
           },
           {
             "source": "r-tibble",
+            "target": "r-ddpcr"
+          },
+          {
+            "source": "r-tibble",
             "target": "r-diagrammer"
           },
           {
@@ -78115,6 +78219,10 @@
           {
             "source": "r-tibble",
             "target": "r-fabletools"
+          },
+          {
+            "source": "r-tibble",
+            "target": "r-fabricatr"
           },
           {
             "source": "r-tibble",
@@ -88596,6 +88704,12 @@
             }
           },
           {
+            "id": "r-brew",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-brew.json"
+            }
+          },
+          {
             "id": "r-brglm",
             "payload": {
               "__lazy_json__": "node_attrs/r-brglm.json"
@@ -90597,6 +90711,12 @@
             "id": "r-ddoutlier",
             "payload": {
               "__lazy_json__": "node_attrs/r-ddoutlier.json"
+            }
+          },
+          {
+            "id": "r-ddpcr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ddpcr.json"
             }
           },
           {
@@ -106971,6 +107091,12 @@
             "id": "r-supercell",
             "payload": {
               "__lazy_json__": "node_attrs/r-supercell.json"
+            }
+          },
+          {
+            "id": "r-superexacttest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-superexacttest.json"
             }
           },
           {
