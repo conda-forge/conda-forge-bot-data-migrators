@@ -9343,6 +9343,10 @@
           },
           {
             "source": "pyobjc-core",
+            "target": "pyobjc-framework-fsevents"
+          },
+          {
+            "source": "pyobjc-core",
             "target": "pyobjc-framework-metal"
           },
           {
@@ -9403,11 +9407,11 @@
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coreservices"
+            "target": "pyobjc-framework-coretext"
           },
           {
             "source": "pyobjc-framework-cocoa",
-            "target": "pyobjc-framework-coretext"
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "pyobjc-framework-cocoa",
@@ -9468,6 +9472,14 @@
           {
             "source": "pyobjc-framework-coretext",
             "target": "pyobjc-framework-applicationservices"
+          },
+          {
+            "source": "pyobjc-framework-fsevents",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pyobjc-framework-fsevents",
+            "target": "pyobjc-framework-coreservices"
           },
           {
             "source": "pyobjc-framework-metal",
@@ -13256,6 +13268,10 @@
           {
             "source": "tbb",
             "target": "pyobjc-framework-coretext"
+          },
+          {
+            "source": "tbb",
+            "target": "pyobjc-framework-fsevents"
           },
           {
             "source": "tbb",
@@ -18066,6 +18082,12 @@
             "id": "pyobjc-framework-coretext",
             "payload": {
               "__lazy_json__": "node_attrs/pyobjc-framework-coretext.json"
+            }
+          },
+          {
+            "id": "pyobjc-framework-fsevents",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyobjc-framework-fsevents.json"
             }
           },
           {
