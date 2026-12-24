@@ -1667,6 +1667,10 @@
           },
           {
             "source": "cffi",
+            "target": "snowflake-connector-python"
+          },
+          {
+            "source": "cffi",
             "target": "tblite-python"
           },
           {
@@ -3112,6 +3116,10 @@
           {
             "source": "cython",
             "target": "sisl"
+          },
+          {
+            "source": "cython",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "cython",
@@ -8447,6 +8455,10 @@
           },
           {
             "source": "protobuf",
+            "target": "snowflake-connector-python"
+          },
+          {
+            "source": "protobuf",
             "target": "tensorflow"
           },
           {
@@ -11358,6 +11370,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "snowflake-connector-python",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "spglib",
             "target": "conda-forge-pinning"
           },
@@ -13744,6 +13760,10 @@
           {
             "source": "tbb",
             "target": "sisl"
+          },
+          {
+            "source": "tbb",
+            "target": "snowflake-connector-python"
           },
           {
             "source": "tbb",
@@ -18800,6 +18820,12 @@
             "id": "sisl",
             "payload": {
               "__lazy_json__": "node_attrs/sisl.json"
+            }
+          },
+          {
+            "id": "snowflake-connector-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/snowflake-connector-python.json"
             }
           },
           {
