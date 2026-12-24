@@ -53612,6 +53612,10 @@
           },
           {
             "source": "pyodbc",
+            "target": "pytsql"
+          },
+          {
+            "source": "pyodbc",
             "target": "sqlalchemy"
           },
           {
@@ -57160,6 +57164,10 @@
           },
           {
             "source": "pytorchrl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pytsql",
             "target": "conda-forge-pinning"
           },
           {
@@ -69724,6 +69732,10 @@
           },
           {
             "source": "sqlalchemy",
+            "target": "pytsql"
+          },
+          {
+            "source": "sqlalchemy",
             "target": "pywim"
           },
           {
@@ -80129,6 +80141,10 @@
           {
             "source": "tbb",
             "target": "pytorchrl"
+          },
+          {
+            "source": "tbb",
+            "target": "pytsql"
           },
           {
             "source": "tbb",
@@ -104465,6 +104481,12 @@
             "id": "pytorchrl",
             "payload": {
               "__lazy_json__": "node_attrs/pytorchrl.json"
+            }
+          },
+          {
+            "id": "pytsql",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytsql.json"
             }
           },
           {
