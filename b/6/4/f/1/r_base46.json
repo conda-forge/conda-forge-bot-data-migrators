@@ -332,6 +332,12 @@
             }
           },
           {
+            "id": "r-flow",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-flow.json"
+            }
+          },
+          {
             "id": "r-fme",
             "payload": {
               "__lazy_json__": "node_attrs/r-fme.json"
@@ -506,12 +512,6 @@
             }
           },
           {
-            "id": "r-intrinsic",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-intrinsic.json"
-            }
-          },
-          {
             "id": "r-jomo",
             "payload": {
               "__lazy_json__": "node_attrs/r-jomo.json"
@@ -668,18 +668,6 @@
             }
           },
           {
-            "id": "r-noisefiltersr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-noisefiltersr.json"
-            }
-          },
-          {
-            "id": "r-nomnoml",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-nomnoml.json"
-            }
-          },
-          {
             "id": "r-openeo",
             "payload": {
               "__lazy_json__": "node_attrs/r-openeo.json"
@@ -743,6 +731,12 @@
             "id": "r-plsvarsel",
             "payload": {
               "__lazy_json__": "node_attrs/r-plsvarsel.json"
+            }
+          },
+          {
+            "id": "r-pmcmrplus",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pmcmrplus.json"
             }
           },
           {
@@ -875,12 +869,6 @@
             "id": "r-rmacrostrat",
             "payload": {
               "__lazy_json__": "node_attrs/r-rmacrostrat.json"
-            }
-          },
-          {
-            "id": "r-rmpfr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rmpfr.json"
             }
           },
           {
@@ -1088,12 +1076,6 @@
             }
           },
           {
-            "id": "r-vcdextra",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-vcdextra.json"
-            }
-          },
-          {
             "id": "r-vetiver",
             "payload": {
               "__lazy_json__": "node_attrs/r-vetiver.json"
@@ -1121,6 +1103,12 @@
             "id": "r-weightedcluster",
             "payload": {
               "__lazy_json__": "node_attrs/r-weightedcluster.json"
+            }
+          },
+          {
+            "id": "r-wemix",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-wemix.json"
             }
           },
           {
@@ -82685,6 +82673,14 @@
             "target": "r-moreparty"
           },
           {
+            "source": "r-varnish",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-varnish",
+            "target": "r-sandpaper"
+          },
+          {
             "source": "r-vars",
             "target": "conda-forge-pinning"
           },
@@ -108977,6 +108973,12 @@
             "id": "r-varimp",
             "payload": {
               "__lazy_json__": "node_attrs/r-varimp.json"
+            }
+          },
+          {
+            "id": "r-varnish",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-varnish.json"
             }
           },
           {
