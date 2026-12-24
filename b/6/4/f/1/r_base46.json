@@ -860,6 +860,12 @@
             }
           },
           {
+            "id": "r-rmacrostrat",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmacrostrat.json"
+            }
+          },
+          {
             "id": "r-rmr2",
             "payload": {
               "__lazy_json__": "node_attrs/r-rmr2.json"
@@ -11429,6 +11435,10 @@
           {
             "source": "r-curl",
             "target": "r-riskmetric"
+          },
+          {
+            "source": "r-curl",
+            "target": "r-rmacrostrat"
           },
           {
             "source": "r-curl",
@@ -22244,6 +22254,10 @@
           },
           {
             "source": "r-geojsonsf",
+            "target": "r-rmacrostrat"
+          },
+          {
+            "source": "r-geojsonsf",
             "target": "r-spatialwidget"
           },
           {
@@ -30924,6 +30938,10 @@
           },
           {
             "source": "r-httr",
+            "target": "r-rmacrostrat"
+          },
+          {
+            "source": "r-httr",
             "target": "r-rnaturalearth"
           },
           {
@@ -33705,6 +33723,10 @@
           {
             "source": "r-jsonlite",
             "target": "r-rlist"
+          },
+          {
+            "source": "r-jsonlite",
+            "target": "r-rmacrostrat"
           },
           {
             "source": "r-jsonlite",
@@ -66163,6 +66185,10 @@
             "target": "r-ggconf"
           },
           {
+            "source": "r-rmacrostrat",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-rmagic",
             "target": "conda-forge-pinning"
           },
@@ -70641,6 +70667,10 @@
           {
             "source": "r-sf",
             "target": "r-resourcecode"
+          },
+          {
+            "source": "r-sf",
+            "target": "r-rmacrostrat"
           },
           {
             "source": "r-sf",
@@ -77525,6 +77555,10 @@
           {
             "source": "r-testthat",
             "target": "r-rhino"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-rmacrostrat"
           },
           {
             "source": "r-testthat",
@@ -103933,6 +103967,12 @@
             "id": "r-rly",
             "payload": {
               "__lazy_json__": "node_attrs/r-rly.json"
+            }
+          },
+          {
+            "id": "r-rmacrostrat",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rmacrostrat.json"
             }
           },
           {
