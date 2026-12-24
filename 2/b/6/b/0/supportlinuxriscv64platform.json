@@ -8362,6 +8362,10 @@
           },
           {
             "source": "zlib",
+            "target": "mold"
+          },
+          {
+            "source": "zlib",
             "target": "mvapich"
           },
           {
@@ -8619,6 +8623,10 @@
           {
             "source": "zstd",
             "target": "minizip"
+          },
+          {
+            "source": "zstd",
+            "target": "mold"
           },
           {
             "source": "zstd",
@@ -10289,6 +10297,12 @@
             "id": "ml_dtypes",
             "payload": {
               "__lazy_json__": "node_attrs/ml_dtypes.json"
+            }
+          },
+          {
+            "id": "mold",
+            "payload": {
+              "__lazy_json__": "node_attrs/mold.json"
             }
           },
           {
