@@ -78638,6 +78638,10 @@
             "target": "spyder"
           },
           {
+            "source": "pyodbc",
+            "target": "pytsql"
+          },
+          {
             "source": "pyogrio",
             "target": "geohexviz"
           },
@@ -82816,6 +82820,10 @@
           {
             "source": "python",
             "target": "pytorch_scatter"
+          },
+          {
+            "source": "python",
+            "target": "pytsql"
           },
           {
             "source": "python",
@@ -102532,6 +102540,10 @@
           {
             "source": "sqlalchemy",
             "target": "oso"
+          },
+          {
+            "source": "sqlalchemy",
+            "target": "pytsql"
           },
           {
             "source": "sqlalchemy",
@@ -126182,6 +126194,12 @@
             "id": "pytorch_scatter",
             "payload": {
               "__lazy_json__": "node_attrs/pytorch_scatter.json"
+            }
+          },
+          {
+            "id": "pytsql",
+            "payload": {
+              "__lazy_json__": "node_attrs/pytsql.json"
             }
           },
           {
