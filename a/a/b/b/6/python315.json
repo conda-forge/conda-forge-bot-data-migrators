@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "spidev",
+            "payload": {
+              "__lazy_json__": "node_attrs/spidev.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -16657,10 +16664,6 @@
           {
             "source": "debugpy",
             "target": "wisdem"
-          },
-          {
-            "source": "debugpy",
-            "target": "xeus-python"
           },
           {
             "source": "debugpy",
@@ -69523,6 +69526,10 @@
             "target": "rubinenv"
           },
           {
+            "source": "spidev",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "spikeinterface",
             "target": "conda-forge-pinning"
           },
@@ -109713,6 +109720,12 @@
             "id": "fast-text-splitter",
             "payload": {
               "__lazy_json__": "node_attrs/fast-text-splitter.json"
+            }
+          },
+          {
+            "id": "spidev",
+            "payload": {
+              "__lazy_json__": "node_attrs/spidev.json"
             }
           }
         ]
