@@ -116,12 +116,6 @@
             }
           },
           {
-            "id": "r-ast2ast",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ast2ast.json"
-            }
-          },
-          {
             "id": "r-autothresholdr",
             "payload": {
               "__lazy_json__": "node_attrs/r-autothresholdr.json"
@@ -149,12 +143,6 @@
             "id": "r-bc3net",
             "payload": {
               "__lazy_json__": "node_attrs/r-bc3net.json"
-            }
-          },
-          {
-            "id": "r-bestglm",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-bestglm.json"
             }
           },
           {
@@ -221,12 +209,6 @@
             "id": "r-checkpoint",
             "payload": {
               "__lazy_json__": "node_attrs/r-checkpoint.json"
-            }
-          },
-          {
-            "id": "r-chemometricswithr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-chemometricswithr.json"
             }
           },
           {
@@ -371,12 +353,6 @@
             "id": "r-effectsize",
             "payload": {
               "__lazy_json__": "node_attrs/r-effectsize.json"
-            }
-          },
-          {
-            "id": "r-emstreer",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-emstreer.json"
             }
           },
           {
@@ -554,12 +530,6 @@
             }
           },
           {
-            "id": "r-hitandrun",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hitandrun.json"
-            }
-          },
-          {
             "id": "r-hmisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-hmisc.json"
@@ -593,12 +563,6 @@
             "id": "r-idm",
             "payload": {
               "__lazy_json__": "node_attrs/r-idm.json"
-            }
-          },
-          {
-            "id": "r-imager",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-imager.json"
             }
           },
           {
@@ -1010,12 +974,6 @@
             }
           },
           {
-            "id": "r-rfoc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rfoc.json"
-            }
-          },
-          {
             "id": "r-ridigbio",
             "payload": {
               "__lazy_json__": "node_attrs/r-ridigbio.json"
@@ -1073,12 +1031,6 @@
             "id": "r-rphylopic",
             "payload": {
               "__lazy_json__": "node_attrs/r-rphylopic.json"
-            }
-          },
-          {
-            "id": "r-rskc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rskc.json"
             }
           },
           {
@@ -1307,12 +1259,6 @@
             "id": "r-uwot",
             "payload": {
               "__lazy_json__": "node_attrs/r-uwot.json"
-            }
-          },
-          {
-            "id": "r-variancegamma",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-variancegamma.json"
             }
           },
           {
@@ -6799,6 +6745,10 @@
           {
             "source": "r-ccdralgorithm",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-ccdralgorithm",
+            "target": "r-sparsebn"
           },
           {
             "source": "r-cchsflow",
@@ -14547,6 +14497,10 @@
           {
             "source": "r-discretecdalgorithm",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-discretecdalgorithm",
+            "target": "r-sparsebn"
           },
           {
             "source": "r-discretization",
@@ -35931,6 +35885,10 @@
           {
             "source": "r-lattice",
             "target": "r-synthpop"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-tdboost"
           },
           {
             "source": "r-lattice",
@@ -72829,6 +72787,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-sparsebn",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-sparsebnutils",
             "target": "conda-forge-pinning"
           },
@@ -72839,6 +72801,10 @@
           {
             "source": "r-sparsebnutils",
             "target": "r-discretecdalgorithm"
+          },
+          {
+            "source": "r-sparsebnutils",
+            "target": "r-sparsebn"
           },
           {
             "source": "r-sparseinv",
@@ -76987,6 +76953,10 @@
           {
             "source": "r-tcplfit2",
             "target": "r-tcpl"
+          },
+          {
+            "source": "r-tdboost",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-teachingdemos",
@@ -106272,6 +106242,12 @@
             }
           },
           {
+            "id": "r-sparsebn",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-sparsebn.json"
+            }
+          },
+          {
             "id": "r-sparsebnutils",
             "payload": {
               "__lazy_json__": "node_attrs/r-sparsebnutils.json"
@@ -107481,6 +107457,12 @@
             "id": "r-tcplfit2",
             "payload": {
               "__lazy_json__": "node_attrs/r-tcplfit2.json"
+            }
+          },
+          {
+            "id": "r-tdboost",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tdboost.json"
             }
           },
           {
