@@ -392,6 +392,12 @@
             }
           },
           {
+            "id": "r-did",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-did.json"
+            }
+          },
+          {
             "id": "r-disk.frame",
             "payload": {
               "__lazy_json__": "node_attrs/r-disk.frame.json"
@@ -1373,6 +1379,12 @@
             "id": "r-rscc",
             "payload": {
               "__lazy_json__": "node_attrs/r-rscc.json"
+            }
+          },
+          {
+            "id": "r-rselenium",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rselenium.json"
             }
           },
           {
@@ -61993,6 +62005,10 @@
           {
             "source": "r-rdpack",
             "target": "r-idefix"
+          },
+          {
+            "source": "r-rdpack",
+            "target": "r-lme4"
           },
           {
             "source": "r-rdpack",
