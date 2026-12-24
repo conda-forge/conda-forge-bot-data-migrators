@@ -39108,10 +39108,6 @@
           },
           {
             "source": "numpy",
-            "target": "pennylane-lightning"
-          },
-          {
-            "source": "numpy",
             "target": "pentapy"
           },
           {
@@ -45495,16 +45491,8 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "pennylane-lightning",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pennylane",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pennylane",
-            "target": "pennylane-lightning"
           },
           {
             "source": "pennylane",
@@ -52256,6 +52244,10 @@
           },
           {
             "source": "pygtide",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pygubu",
             "target": "conda-forge-pinning"
           },
           {
@@ -77500,10 +77492,6 @@
           },
           {
             "source": "tbb",
-            "target": "pennylane-lightning"
-          },
-          {
-            "source": "tbb",
             "target": "pennylane-lightning-gpu"
           },
           {
@@ -78753,6 +78741,10 @@
           {
             "source": "tbb",
             "target": "pygtide"
+          },
+          {
+            "source": "tbb",
+            "target": "pygubu"
           },
           {
             "source": "tbb",
@@ -100652,12 +100644,6 @@
             }
           },
           {
-            "id": "pennylane-lightning",
-            "payload": {
-              "__lazy_json__": "node_attrs/pennylane-lightning.json"
-            }
-          },
-          {
             "id": "pennylane-lightning-gpu",
             "payload": {
               "__lazy_json__": "node_attrs/pennylane-lightning-gpu.json"
@@ -102467,6 +102453,12 @@
             "id": "pygsti",
             "payload": {
               "__lazy_json__": "node_attrs/pygsti.json"
+            }
+          },
+          {
+            "id": "pygubu",
+            "payload": {
+              "__lazy_json__": "node_attrs/pygubu.json"
             }
           },
           {
