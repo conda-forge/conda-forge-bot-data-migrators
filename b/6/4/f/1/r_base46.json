@@ -68,12 +68,6 @@
             }
           },
           {
-            "id": "r-alphahull",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-alphahull.json"
-            }
-          },
-          {
             "id": "r-ampir",
             "payload": {
               "__lazy_json__": "node_attrs/r-ampir.json"
@@ -350,12 +344,6 @@
             }
           },
           {
-            "id": "r-hh",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hh.json"
-            }
-          },
-          {
             "id": "r-hotelling",
             "payload": {
               "__lazy_json__": "node_attrs/r-hotelling.json"
@@ -431,6 +419,12 @@
             "id": "r-marmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-marmap.json"
+            }
+          },
+          {
+            "id": "r-mbess",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mbess.json"
             }
           },
           {
@@ -644,12 +638,6 @@
             }
           },
           {
-            "id": "r-rastervis",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rastervis.json"
-            }
-          },
-          {
             "id": "r-rdimtools",
             "payload": {
               "__lazy_json__": "node_attrs/r-rdimtools.json"
@@ -734,6 +722,12 @@
             }
           },
           {
+            "id": "r-sampsurf",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-sampsurf.json"
+            }
+          },
+          {
             "id": "r-sccs",
             "payload": {
               "__lazy_json__": "node_attrs/r-sccs.json"
@@ -743,12 +737,6 @@
             "id": "r-sda",
             "payload": {
               "__lazy_json__": "node_attrs/r-sda.json"
-            }
-          },
-          {
-            "id": "r-sem",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-sem.json"
             }
           },
           {
@@ -785,12 +773,6 @@
             "id": "r-sombrero",
             "payload": {
               "__lazy_json__": "node_attrs/r-sombrero.json"
-            }
-          },
-          {
-            "id": "r-spatstat.explore",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-spatstat.explore.json"
             }
           },
           {
@@ -881,12 +863,6 @@
             "id": "r-vim",
             "payload": {
               "__lazy_json__": "node_attrs/r-vim.json"
-            }
-          },
-          {
-            "id": "r-visualizer",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-visualizer.json"
             }
           },
           {
@@ -18601,6 +18577,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-fastshap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-fastshap",
+            "target": "r-flowml"
+          },
+          {
             "source": "r-fasttime",
             "target": "conda-forge-pinning"
           },
@@ -19714,15 +19698,15 @@
           },
           {
             "source": "r-foreach",
+            "target": "r-fastshap"
+          },
+          {
+            "source": "r-foreach",
             "target": "r-fdasrvf"
           },
           {
             "source": "r-foreach",
             "target": "r-fect"
-          },
-          {
-            "source": "r-foreach",
-            "target": "r-flowml"
           },
           {
             "source": "r-foreach",
@@ -57246,6 +57230,10 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-fastshap"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-fclust"
           },
           {
@@ -57255,10 +57243,6 @@
           {
             "source": "r-rcpparmadillo",
             "target": "r-fect"
-          },
-          {
-            "source": "r-rcpparmadillo",
-            "target": "r-flowml"
           },
           {
             "source": "r-rcpparmadillo",
@@ -58910,6 +58894,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-fastshap"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-fclust"
           },
           {
@@ -58943,10 +58931,6 @@
           {
             "source": "r-rcpp",
             "target": "r-flock"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-flowml"
           },
           {
             "source": "r-rcpp",
@@ -92425,6 +92409,12 @@
             "id": "r-fastqcr",
             "payload": {
               "__lazy_json__": "node_attrs/r-fastqcr.json"
+            }
+          },
+          {
+            "id": "r-fastshap",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fastshap.json"
             }
           },
           {
