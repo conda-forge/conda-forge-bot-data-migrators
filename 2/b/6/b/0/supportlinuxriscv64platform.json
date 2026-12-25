@@ -4057,14 +4057,6 @@
             "target": "conda-forge-ci-setup"
           },
           {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4350,6 +4342,10 @@
           },
           {
             "source": "ninja",
+            "target": "gymnasium"
+          },
+          {
+            "source": "ninja",
             "target": "matplotlib"
           },
           {
@@ -4370,6 +4366,10 @@
           },
           {
             "source": "ninja",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "ninja",
             "target": "scikit-image"
           },
           {
@@ -4383,10 +4383,6 @@
           {
             "source": "ninja",
             "target": "statsmodels"
-          },
-          {
-            "source": "ninja",
-            "target": "turbohtml"
           },
           {
             "source": "ninja",
@@ -6102,10 +6098,6 @@
           },
           {
             "source": "python",
-            "target": "turbohtml"
-          },
-          {
-            "source": "python",
             "target": "ujson"
           },
           {
@@ -6899,18 +6891,6 @@
           {
             "source": "triton",
             "target": "xgrammar"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gymnasium"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rerun-sdk"
-          },
-          {
-            "source": "turbohtml",
-            "target": "vllm"
           },
           {
             "source": "tzcode",
@@ -10256,12 +10236,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -11868,12 +11842,6 @@
             "payload": {
               "__lazy_json__": "node_attrs/kernels.json"
             }
-          },
-          {
-            "id": "turbohtml",
-            "payload": {
-              "__lazy_json__": "node_attrs/turbohtml.json"
-            }
           }
         ]
       }
@@ -12080,7 +12048,6 @@
         "lz4-c",
         "lzo",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
