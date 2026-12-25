@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pymks",
+            "payload": {
+              "__lazy_json__": "node_attrs/pymks.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -4128,10 +4135,6 @@
           },
           {
             "source": "backports.zstd",
-            "target": "python-xapian"
-          },
-          {
-            "source": "backports.zstd",
             "target": "pytorch-cpu"
           },
           {
@@ -4461,10 +4464,6 @@
           {
             "source": "backports.zstd",
             "target": "tantivy-py"
-          },
-          {
-            "source": "backports.zstd",
-            "target": "taospy"
           },
           {
             "source": "backports.zstd",
@@ -6352,10 +6351,6 @@
           },
           {
             "source": "boost",
-            "target": "scirooplot"
-          },
-          {
-            "source": "boost",
             "target": "simsopt"
           },
           {
@@ -6421,10 +6416,6 @@
           {
             "source": "boost",
             "target": "trilinos"
-          },
-          {
-            "source": "boost",
-            "target": "triqs"
           },
           {
             "source": "boost",
@@ -8056,10 +8047,6 @@
           },
           {
             "source": "brotli",
-            "target": "python-xapian"
-          },
-          {
-            "source": "brotli",
             "target": "pytorch-cpu"
           },
           {
@@ -8389,10 +8376,6 @@
           {
             "source": "brotli",
             "target": "tantivy-py"
-          },
-          {
-            "source": "brotli",
-            "target": "taospy"
           },
           {
             "source": "brotli",
@@ -9224,6 +9207,10 @@
           },
           {
             "source": "cffi",
+            "target": "ahead_python"
+          },
+          {
+            "source": "cffi",
             "target": "aiida-crystal17"
           },
           {
@@ -9468,6 +9455,10 @@
           },
           {
             "source": "cffi",
+            "target": "dclab"
+          },
+          {
+            "source": "cffi",
             "target": "ddsp"
           },
           {
@@ -9685,6 +9676,10 @@
           {
             "source": "cffi",
             "target": "invert4geom"
+          },
+          {
+            "source": "cffi",
+            "target": "iterativewgcna"
           },
           {
             "source": "cffi",
@@ -10116,10 +10111,6 @@
           },
           {
             "source": "cffi",
-            "target": "rchitect"
-          },
-          {
-            "source": "cffi",
             "target": "reflink"
           },
           {
@@ -10148,11 +10139,11 @@
           },
           {
             "source": "cffi",
-            "target": "rpy2"
+            "target": "rubinenv"
           },
           {
             "source": "cffi",
-            "target": "rubinenv"
+            "target": "sage"
           },
           {
             "source": "cffi",
@@ -15360,10 +15351,6 @@
           },
           {
             "source": "cython",
-            "target": "sfepy"
-          },
-          {
-            "source": "cython",
             "target": "sha256"
           },
           {
@@ -15592,10 +15579,6 @@
           },
           {
             "source": "cython",
-            "target": "tkwant"
-          },
-          {
-            "source": "cython",
             "target": "toad"
           },
           {
@@ -15756,15 +15739,7 @@
           },
           {
             "source": "cython",
-            "target": "xtcocotools"
-          },
-          {
-            "source": "cython",
             "target": "xypattern"
-          },
-          {
-            "source": "cython",
-            "target": "yac"
           },
           {
             "source": "cython",
@@ -19756,6 +19731,10 @@
           },
           {
             "source": "gmpy2",
+            "target": "pymks"
+          },
+          {
+            "source": "gmpy2",
             "target": "pyodesys"
           },
           {
@@ -19800,10 +19779,6 @@
           },
           {
             "source": "gmpy2",
-            "target": "sfepy"
-          },
-          {
-            "source": "gmpy2",
             "target": "shenfun"
           },
           {
@@ -19845,10 +19820,6 @@
           {
             "source": "gmpy2",
             "target": "tardis-sn"
-          },
-          {
-            "source": "gmpy2",
-            "target": "tkwant"
           },
           {
             "source": "gmpy2",
@@ -21820,6 +21791,10 @@
           },
           {
             "source": "h5py",
+            "target": "pymks"
+          },
+          {
+            "source": "h5py",
             "target": "pymvpa2"
           },
           {
@@ -21953,10 +21928,6 @@
           {
             "source": "h5py",
             "target": "seismon"
-          },
-          {
-            "source": "h5py",
-            "target": "sfepy"
           },
           {
             "source": "h5py",
@@ -22409,10 +22380,6 @@
           {
             "source": "hepmc3",
             "target": "rivet"
-          },
-          {
-            "source": "hepmc3",
-            "target": "sherpa"
           },
           {
             "source": "heyoka.py",
@@ -23879,10 +23846,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "kwant",
-            "target": "tkwant"
-          },
-          {
             "source": "labmaze",
             "target": "conda-forge-pinning"
           },
@@ -24893,10 +24856,6 @@
           {
             "source": "lhapdf",
             "target": "pythia8"
-          },
-          {
-            "source": "lhapdf",
-            "target": "sherpa"
           },
           {
             "source": "libadjoint",
@@ -26356,6 +26315,10 @@
           },
           {
             "source": "markupsafe",
+            "target": "ahead_python"
+          },
+          {
+            "source": "markupsafe",
             "target": "aiida-crystal17"
           },
           {
@@ -26620,6 +26583,10 @@
           },
           {
             "source": "markupsafe",
+            "target": "dclab"
+          },
+          {
+            "source": "markupsafe",
             "target": "deepface"
           },
           {
@@ -26881,6 +26848,10 @@
           {
             "source": "markupsafe",
             "target": "ipywe"
+          },
+          {
+            "source": "markupsafe",
+            "target": "iterativewgcna"
           },
           {
             "source": "markupsafe",
@@ -27372,10 +27343,6 @@
           },
           {
             "source": "markupsafe",
-            "target": "python-xapian"
-          },
-          {
-            "source": "markupsafe",
             "target": "pytorch-cpu"
           },
           {
@@ -27449,10 +27416,6 @@
           {
             "source": "markupsafe",
             "target": "root"
-          },
-          {
-            "source": "markupsafe",
-            "target": "rpy2"
           },
           {
             "source": "markupsafe",
@@ -27652,11 +27615,35 @@
           },
           {
             "source": "markupsafe",
-            "target": "trintrin"
+            "target": "triqs_cthyb"
           },
           {
             "source": "markupsafe",
-            "target": "triqs"
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_ctseg"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_dft_tools"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_modest"
+          },
+          {
+            "source": "markupsafe",
+            "target": "triqs_tprf"
           },
           {
             "source": "markupsafe",
@@ -29568,10 +29555,6 @@
           },
           {
             "source": "matplotlib",
-            "target": "sfepy"
-          },
-          {
-            "source": "matplotlib",
             "target": "shadow3"
           },
           {
@@ -29764,10 +29747,6 @@
           },
           {
             "source": "matplotlib",
-            "target": "tkwant"
-          },
-          {
-            "source": "matplotlib",
             "target": "toad"
           },
           {
@@ -29784,7 +29763,35 @@
           },
           {
             "source": "matplotlib",
-            "target": "triqs"
+            "target": "triqs_cthyb"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_ctseg"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_dft_tools"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_modest"
+          },
+          {
+            "source": "matplotlib",
+            "target": "triqs_tprf"
           },
           {
             "source": "matplotlib",
@@ -29869,10 +29876,6 @@
           {
             "source": "matplotlib",
             "target": "xtb-python"
-          },
-          {
-            "source": "matplotlib",
-            "target": "xtcocotools"
           },
           {
             "source": "matplotlib",
@@ -31752,10 +31755,6 @@
           },
           {
             "source": "mpi4py",
-            "target": "tkwant"
-          },
-          {
-            "source": "mpi4py",
             "target": "toast"
           },
           {
@@ -31764,7 +31763,35 @@
           },
           {
             "source": "mpi4py",
-            "target": "triqs"
+            "target": "triqs_cthyb"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_ctseg"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_dft_tools"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_modest"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_tprf"
           },
           {
             "source": "mpi4py",
@@ -31777,10 +31804,6 @@
           {
             "source": "mpi4py",
             "target": "windmapper"
-          },
-          {
-            "source": "mpi4py",
-            "target": "yac"
           },
           {
             "source": "mpi4py",
@@ -33868,6 +33891,10 @@
           },
           {
             "source": "netcdf4",
+            "target": "pymks"
+          },
+          {
+            "source": "netcdf4",
             "target": "pymt"
           },
           {
@@ -33917,10 +33944,6 @@
           {
             "source": "netcdf4",
             "target": "seapy"
-          },
-          {
-            "source": "netcdf4",
-            "target": "sfepy"
           },
           {
             "source": "netcdf4",
@@ -40472,10 +40495,6 @@
           },
           {
             "source": "numpy",
-            "target": "pythoncdt"
-          },
-          {
-            "source": "numpy",
             "target": "pythonfmu3"
           },
           {
@@ -40812,10 +40831,6 @@
           },
           {
             "source": "numpy",
-            "target": "rpy2"
-          },
-          {
-            "source": "numpy",
             "target": "rsatoolbox"
           },
           {
@@ -41064,10 +41079,6 @@
           },
           {
             "source": "numpy",
-            "target": "sfepy"
-          },
-          {
-            "source": "numpy",
             "target": "sgdpy"
           },
           {
@@ -41305,10 +41316,6 @@
           {
             "source": "numpy",
             "target": "speedups"
-          },
-          {
-            "source": "numpy",
-            "target": "spglib"
           },
           {
             "source": "numpy",
@@ -41628,10 +41635,6 @@
           },
           {
             "source": "numpy",
-            "target": "tkwant"
-          },
-          {
-            "source": "numpy",
             "target": "tl2cgen"
           },
           {
@@ -41745,10 +41748,6 @@
           {
             "source": "numpy",
             "target": "trilinos"
-          },
-          {
-            "source": "numpy",
-            "target": "triqs"
           },
           {
             "source": "numpy",
@@ -42140,19 +42139,11 @@
           },
           {
             "source": "numpy",
-            "target": "xtcocotools"
-          },
-          {
-            "source": "numpy",
             "target": "xtensor-python"
           },
           {
             "source": "numpy",
             "target": "xypattern"
-          },
-          {
-            "source": "numpy",
-            "target": "yac"
           },
           {
             "source": "numpy",
@@ -44865,10 +44856,6 @@
           {
             "source": "pandas",
             "target": "rosco"
-          },
-          {
-            "source": "pandas",
-            "target": "rpy2"
           },
           {
             "source": "pandas",
@@ -49172,10 +49159,6 @@
           },
           {
             "source": "psutil",
-            "target": "rpy2"
-          },
-          {
-            "source": "psutil",
             "target": "rte_rrtmgp"
           },
           {
@@ -49237,10 +49220,6 @@
           {
             "source": "psutil",
             "target": "sevenn"
-          },
-          {
-            "source": "psutil",
-            "target": "sfepy"
           },
           {
             "source": "psutil",
@@ -55032,6 +55011,10 @@
           },
           {
             "source": "pytables",
+            "target": "pymks"
+          },
+          {
+            "source": "pytables",
             "target": "pyne"
           },
           {
@@ -55053,10 +55036,6 @@
           {
             "source": "pytables",
             "target": "rubinenv"
-          },
-          {
-            "source": "pytables",
-            "target": "sfepy"
           },
           {
             "source": "pytables",
@@ -55875,10 +55854,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "python-xapian",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "python-xxhash",
             "target": "agentfem"
           },
@@ -56245,10 +56220,6 @@
           {
             "source": "python.app",
             "target": "spyder"
-          },
-          {
-            "source": "pythoncdt",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "pythonfmu3",
@@ -59980,10 +59951,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "spglib"
-          },
-          {
-            "source": "pyyaml",
             "target": "spikeinterface"
           },
           {
@@ -61291,10 +61258,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "rchitect",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "rcssmin",
             "target": "conda-forge-pinning"
           },
@@ -61988,10 +61951,6 @@
           },
           {
             "source": "root",
-            "target": "scirooplot"
-          },
-          {
-            "source": "root",
             "target": "stir"
           },
           {
@@ -62643,26 +62602,6 @@
             "target": "xraylarch"
           },
           {
-            "source": "rpy2",
-            "target": "ahead_python"
-          },
-          {
-            "source": "rpy2",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rpy2",
-            "target": "dclab"
-          },
-          {
-            "source": "rpy2",
-            "target": "iterativewgcna"
-          },
-          {
-            "source": "rpy2",
-            "target": "sage"
-          },
-          {
             "source": "rrdtool-bindings",
             "target": "conda-forge-pinning"
           },
@@ -63216,10 +63155,6 @@
           },
           {
             "source": "rustypot",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ryaml",
             "target": "conda-forge-pinning"
           },
           {
@@ -67408,10 +67343,6 @@
           },
           {
             "source": "scipy",
-            "target": "sfepy"
-          },
-          {
-            "source": "scipy",
             "target": "sgpp"
           },
           {
@@ -67696,10 +67627,6 @@
           },
           {
             "source": "scipy",
-            "target": "tkwant"
-          },
-          {
-            "source": "scipy",
             "target": "tl2cgen"
           },
           {
@@ -67744,11 +67671,35 @@
           },
           {
             "source": "scipy",
-            "target": "triqs"
+            "target": "triqs_cthyb"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_ctseg"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_dft_tools"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_dftkit"
           },
           {
             "source": "scipy",
             "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_modest"
+          },
+          {
+            "source": "scipy",
+            "target": "triqs_tprf"
           },
           {
             "source": "scipy",
@@ -67909,10 +67860,6 @@
           {
             "source": "scipy",
             "target": "zipline-reloaded"
-          },
-          {
-            "source": "scirooplot",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "scisoftpy",
@@ -68177,14 +68124,6 @@
           {
             "source": "sevenn",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "sfepy",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "sfepy",
-            "target": "pymks"
           },
           {
             "source": "sgdpy",
@@ -68576,10 +68515,6 @@
           },
           {
             "source": "sherlockml-dataclean",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "sherpa",
             "target": "conda-forge-pinning"
           },
           {
@@ -69361,98 +69296,6 @@
           {
             "source": "speedups",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "spglib",
-            "target": "aiida-crystal17"
-          },
-          {
-            "source": "spglib",
-            "target": "alamode"
-          },
-          {
-            "source": "spglib",
-            "target": "alm"
-          },
-          {
-            "source": "spglib",
-            "target": "ase2sprkkr"
-          },
-          {
-            "source": "spglib",
-            "target": "atomman"
-          },
-          {
-            "source": "spglib",
-            "target": "boltztrap2"
-          },
-          {
-            "source": "spglib",
-            "target": "clease"
-          },
-          {
-            "source": "spglib",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "spglib",
-            "target": "dftbephy"
-          },
-          {
-            "source": "spglib",
-            "target": "dynaphopy"
-          },
-          {
-            "source": "spglib",
-            "target": "euphonic"
-          },
-          {
-            "source": "spglib",
-            "target": "grace-runtime"
-          },
-          {
-            "source": "spglib",
-            "target": "icet"
-          },
-          {
-            "source": "spglib",
-            "target": "matid"
-          },
-          {
-            "source": "spglib",
-            "target": "mattersim"
-          },
-          {
-            "source": "spglib",
-            "target": "openmc"
-          },
-          {
-            "source": "spglib",
-            "target": "pwtools"
-          },
-          {
-            "source": "spglib",
-            "target": "pychemia"
-          },
-          {
-            "source": "spglib",
-            "target": "pymatgen"
-          },
-          {
-            "source": "spglib",
-            "target": "pypolymlp"
-          },
-          {
-            "source": "spglib",
-            "target": "python-sscha"
-          },
-          {
-            "source": "spglib",
-            "target": "sovapy"
-          },
-          {
-            "source": "spglib",
-            "target": "xraylarch"
           },
           {
             "source": "spherely",
@@ -70383,10 +70226,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "swashes",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "swift-sim",
             "target": "conda-forge-pinning"
           },
@@ -70496,10 +70335,6 @@
           },
           {
             "source": "tantivy",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "taospy",
             "target": "conda-forge-pinning"
           },
           {
@@ -80048,10 +79883,6 @@
           },
           {
             "source": "tbb",
-            "target": "python-xapian"
-          },
-          {
-            "source": "tbb",
             "target": "python-xxhash"
           },
           {
@@ -80065,10 +79896,6 @@
           {
             "source": "tbb",
             "target": "python.app"
-          },
-          {
-            "source": "tbb",
-            "target": "pythoncdt"
           },
           {
             "source": "tbb",
@@ -80484,10 +80311,6 @@
           },
           {
             "source": "tbb",
-            "target": "rchitect"
-          },
-          {
-            "source": "tbb",
             "target": "rcssmin"
           },
           {
@@ -80728,10 +80551,6 @@
           },
           {
             "source": "tbb",
-            "target": "rpy2"
-          },
-          {
-            "source": "tbb",
             "target": "rrdtool-bindings"
           },
           {
@@ -80825,10 +80644,6 @@
           {
             "source": "tbb",
             "target": "rustypot"
-          },
-          {
-            "source": "tbb",
-            "target": "ryaml"
           },
           {
             "source": "tbb",
@@ -81060,10 +80875,6 @@
           },
           {
             "source": "tbb",
-            "target": "scirooplot"
-          },
-          {
-            "source": "tbb",
             "target": "scisoftpy"
           },
           {
@@ -81164,10 +80975,6 @@
           },
           {
             "source": "tbb",
-            "target": "sfepy"
-          },
-          {
-            "source": "tbb",
             "target": "sgdpy"
           },
           {
@@ -81217,10 +81024,6 @@
           {
             "source": "tbb",
             "target": "sherlockml-dataclean"
-          },
-          {
-            "source": "tbb",
-            "target": "sherpa"
           },
           {
             "source": "tbb",
@@ -81580,10 +81383,6 @@
           },
           {
             "source": "tbb",
-            "target": "spglib"
-          },
-          {
-            "source": "tbb",
             "target": "spherely"
           },
           {
@@ -81920,10 +81719,6 @@
           },
           {
             "source": "tbb",
-            "target": "swashes"
-          },
-          {
-            "source": "tbb",
             "target": "swift-sim"
           },
           {
@@ -81993,10 +81788,6 @@
           {
             "source": "tbb",
             "target": "tantivy-py"
-          },
-          {
-            "source": "tbb",
-            "target": "taospy"
           },
           {
             "source": "tbb",
@@ -82128,10 +81919,6 @@
           },
           {
             "source": "tbb",
-            "target": "tibs"
-          },
-          {
-            "source": "tbb",
             "target": "tidalpy"
           },
           {
@@ -82181,10 +81968,6 @@
           {
             "source": "tbb",
             "target": "tinyobjloader"
-          },
-          {
-            "source": "tbb",
-            "target": "tkwant"
           },
           {
             "source": "tbb",
@@ -82408,15 +82191,7 @@
           },
           {
             "source": "tbb",
-            "target": "trintrin"
-          },
-          {
-            "source": "tbb",
             "target": "trio-parallel"
-          },
-          {
-            "source": "tbb",
-            "target": "triqs"
           },
           {
             "source": "tbb",
@@ -83196,19 +82971,11 @@
           },
           {
             "source": "tbb",
-            "target": "xtcocotools"
-          },
-          {
-            "source": "tbb",
             "target": "xtensor-python"
           },
           {
             "source": "tbb",
             "target": "xypattern"
-          },
-          {
-            "source": "tbb",
-            "target": "yac"
           },
           {
             "source": "tbb",
@@ -83655,18 +83422,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "tibs",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "tibs",
-            "target": "sourmash_plugin_branchwater"
-          },
-          {
-            "source": "tibs",
-            "target": "sourmash_plugin_directsketch"
-          },
-          {
             "source": "tidalpy",
             "target": "conda-forge-pinning"
           },
@@ -83751,10 +83506,6 @@
             "target": "kwant"
           },
           {
-            "source": "tinyarray",
-            "target": "tkwant"
-          },
-          {
             "source": "tinygrad",
             "target": "conda-forge-pinning"
           },
@@ -83769,10 +83520,6 @@
           {
             "source": "tinyobjloader",
             "target": "open3d"
-          },
-          {
-            "source": "tkwant",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "tl2cgen",
@@ -85019,14 +84766,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "trintrin",
-            "target": "bipedal-locomotion-framework"
-          },
-          {
-            "source": "trintrin",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "trio-parallel",
             "target": "conda-forge-pinning"
           },
@@ -85069,42 +84808,6 @@
           {
             "source": "triqs_tprf",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "triqs",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_cthyb"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_ctint"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_ctseg"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_dft_tools"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_dftkit"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_hartree_fock"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_modest"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_tprf"
           },
           {
             "source": "triton",
@@ -88248,10 +87951,6 @@
           },
           {
             "source": "wcwidth",
-            "target": "rpy2"
-          },
-          {
-            "source": "wcwidth",
             "target": "rtoml"
           },
           {
@@ -88297,10 +87996,6 @@
           {
             "source": "wcwidth",
             "target": "seml"
-          },
-          {
-            "source": "wcwidth",
-            "target": "sfepy"
           },
           {
             "source": "wcwidth",
@@ -89703,10 +89398,6 @@
             "target": "veloxchem"
           },
           {
-            "source": "xtcocotools",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "xtensor-python",
             "target": "affogato"
           },
@@ -89819,10 +89510,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "yac",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "yaff",
             "target": "conda-forge-pinning"
           },
@@ -89913,10 +89600,6 @@
           {
             "source": "yarp",
             "target": "icub-main"
-          },
-          {
-            "source": "yarp",
-            "target": "trintrin"
           },
           {
             "source": "yggdrasil-python-rapidjson",
@@ -104352,12 +104035,6 @@
             }
           },
           {
-            "id": "python-xapian",
-            "payload": {
-              "__lazy_json__": "node_attrs/python-xapian.json"
-            }
-          },
-          {
             "id": "python-xxhash",
             "payload": {
               "__lazy_json__": "node_attrs/python-xxhash.json"
@@ -105000,12 +104677,6 @@
             }
           },
           {
-            "id": "rchitect",
-            "payload": {
-              "__lazy_json__": "node_attrs/rchitect.json"
-            }
-          },
-          {
             "id": "rcssmin",
             "payload": {
               "__lazy_json__": "node_attrs/rcssmin.json"
@@ -105360,12 +105031,6 @@
             }
           },
           {
-            "id": "rpy2",
-            "payload": {
-              "__lazy_json__": "node_attrs/rpy2.json"
-            }
-          },
-          {
             "id": "rs1090",
             "payload": {
               "__lazy_json__": "node_attrs/rs1090.json"
@@ -105501,12 +105166,6 @@
             "id": "rustypot",
             "payload": {
               "__lazy_json__": "node_attrs/rustypot.json"
-            }
-          },
-          {
-            "id": "ryaml",
-            "payload": {
-              "__lazy_json__": "node_attrs/ryaml.json"
             }
           },
           {
@@ -105846,12 +105505,6 @@
             }
           },
           {
-            "id": "scirooplot",
-            "payload": {
-              "__lazy_json__": "node_attrs/scirooplot.json"
-            }
-          },
-          {
             "id": "scisoftpy",
             "payload": {
               "__lazy_json__": "node_attrs/scisoftpy.json"
@@ -106002,12 +105655,6 @@
             }
           },
           {
-            "id": "sfepy",
-            "payload": {
-              "__lazy_json__": "node_attrs/sfepy.json"
-            }
-          },
-          {
             "id": "sgdpy",
             "payload": {
               "__lazy_json__": "node_attrs/sgdpy.json"
@@ -106083,12 +105730,6 @@
             "id": "sherlockml-dataclean",
             "payload": {
               "__lazy_json__": "node_attrs/sherlockml-dataclean.json"
-            }
-          },
-          {
-            "id": "sherpa",
-            "payload": {
-              "__lazy_json__": "node_attrs/sherpa.json"
             }
           },
           {
@@ -106602,12 +106243,6 @@
             }
           },
           {
-            "id": "spglib",
-            "payload": {
-              "__lazy_json__": "node_attrs/spglib.json"
-            }
-          },
-          {
             "id": "spherely",
             "payload": {
               "__lazy_json__": "node_attrs/spherely.json"
@@ -107082,12 +106717,6 @@
             }
           },
           {
-            "id": "swashes",
-            "payload": {
-              "__lazy_json__": "node_attrs/swashes.json"
-            }
-          },
-          {
             "id": "swift-sim",
             "payload": {
               "__lazy_json__": "node_attrs/swift-sim.json"
@@ -107187,12 +106816,6 @@
             "id": "tantivy-py",
             "payload": {
               "__lazy_json__": "node_attrs/tantivy-py.json"
-            }
-          },
-          {
-            "id": "taospy",
-            "payload": {
-              "__lazy_json__": "node_attrs/taospy.json"
             }
           },
           {
@@ -107394,12 +107017,6 @@
             }
           },
           {
-            "id": "tibs",
-            "payload": {
-              "__lazy_json__": "node_attrs/tibs.json"
-            }
-          },
-          {
             "id": "tidalpy",
             "payload": {
               "__lazy_json__": "node_attrs/tidalpy.json"
@@ -107469,12 +107086,6 @@
             "id": "tinyobjloader",
             "payload": {
               "__lazy_json__": "node_attrs/tinyobjloader.json"
-            }
-          },
-          {
-            "id": "tkwant",
-            "payload": {
-              "__lazy_json__": "node_attrs/tkwant.json"
             }
           },
           {
@@ -107796,21 +107407,9 @@
             }
           },
           {
-            "id": "trintrin",
-            "payload": {
-              "__lazy_json__": "node_attrs/trintrin.json"
-            }
-          },
-          {
             "id": "trio-parallel",
             "payload": {
               "__lazy_json__": "node_attrs/trio-parallel.json"
-            }
-          },
-          {
-            "id": "triqs",
-            "payload": {
-              "__lazy_json__": "node_attrs/triqs.json"
             }
           },
           {
@@ -108918,12 +108517,6 @@
             }
           },
           {
-            "id": "xtcocotools",
-            "payload": {
-              "__lazy_json__": "node_attrs/xtcocotools.json"
-            }
-          },
-          {
             "id": "xtensor-python",
             "payload": {
               "__lazy_json__": "node_attrs/xtensor-python.json"
@@ -109224,12 +108817,6 @@
             }
           },
           {
-            "id": "yac",
-            "payload": {
-              "__lazy_json__": "node_attrs/yac.json"
-            }
-          },
-          {
             "id": "polars-pairing",
             "payload": {
               "__lazy_json__": "node_attrs/polars-pairing.json"
@@ -109479,12 +109066,6 @@
             "id": "pygfnff",
             "payload": {
               "__lazy_json__": "node_attrs/pygfnff.json"
-            }
-          },
-          {
-            "id": "pythoncdt",
-            "payload": {
-              "__lazy_json__": "node_attrs/pythoncdt.json"
             }
           },
           {
