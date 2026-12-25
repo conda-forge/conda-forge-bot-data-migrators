@@ -80,12 +80,6 @@
             }
           },
           {
-            "id": "r-asbio",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-asbio.json"
-            }
-          },
-          {
             "id": "r-baseline",
             "payload": {
               "__lazy_json__": "node_attrs/r-baseline.json"
@@ -119,12 +113,6 @@
             "id": "r-bipartite",
             "payload": {
               "__lazy_json__": "node_attrs/r-bipartite.json"
-            }
-          },
-          {
-            "id": "r-cancensus",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-cancensus.json"
             }
           },
           {
@@ -191,12 +179,6 @@
             "id": "r-edsurvey",
             "payload": {
               "__lazy_json__": "node_attrs/r-edsurvey.json"
-            }
-          },
-          {
-            "id": "r-effectsize",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-effectsize.json"
             }
           },
           {
@@ -320,12 +302,6 @@
             }
           },
           {
-            "id": "r-lim",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-lim.json"
-            }
-          },
-          {
             "id": "r-longitudinal",
             "payload": {
               "__lazy_json__": "node_attrs/r-longitudinal.json"
@@ -431,12 +407,6 @@
             "id": "r-openeo",
             "payload": {
               "__lazy_json__": "node_attrs/r-openeo.json"
-            }
-          },
-          {
-            "id": "r-paralleldist",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-paralleldist.json"
             }
           },
           {
@@ -49105,6 +49075,30 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-pdftools",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-pdftools",
+            "target": "r-contentanalysis"
+          },
+          {
+            "source": "r-pdftools",
+            "target": "r-dtrackr"
+          },
+          {
+            "source": "r-pdftools",
+            "target": "r-readtext"
+          },
+          {
+            "source": "r-pdftools",
+            "target": "r-statcheck"
+          },
+          {
+            "source": "r-pdftools",
+            "target": "r-tesseract"
+          },
+          {
             "source": "r-pdist",
             "target": "conda-forge-pinning"
           },
@@ -54058,15 +54052,7 @@
           },
           {
             "source": "r-qpdf",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-qpdf",
             "target": "r-dispersionindicators"
-          },
-          {
-            "source": "r-qpdf",
-            "target": "r-dtrackr"
           },
           {
             "source": "r-qpdf",
@@ -54074,7 +54060,7 @@
           },
           {
             "source": "r-qpdf",
-            "target": "r-readtext"
+            "target": "r-pdftools"
           },
           {
             "source": "r-qpdf",
@@ -54083,14 +54069,6 @@
           {
             "source": "r-qpdf",
             "target": "r-statcanr"
-          },
-          {
-            "source": "r-qpdf",
-            "target": "r-statcheck"
-          },
-          {
-            "source": "r-qpdf",
-            "target": "r-tesseract"
           },
           {
             "source": "r-qqconf",
@@ -58542,10 +58520,6 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-rcpp",
             "target": "r-coxrobust"
           },
           {
@@ -58691,10 +58665,6 @@
           {
             "source": "r-rcpp",
             "target": "r-drimpute"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-dtrackr"
           },
           {
             "source": "r-rcpp",
@@ -59574,6 +59544,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-pdftools"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-penalized"
           },
           {
@@ -59923,10 +59897,6 @@
           {
             "source": "r-rcpp",
             "target": "r-readstata13"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-readtext"
           },
           {
             "source": "r-rcpp",
@@ -60303,10 +60273,6 @@
           {
             "source": "r-rcpp",
             "target": "r-spray"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-statcheck"
           },
           {
             "source": "r-rcpp",
@@ -100303,6 +100269,12 @@
             "id": "r-pdfcluster",
             "payload": {
               "__lazy_json__": "node_attrs/r-pdfcluster.json"
+            }
+          },
+          {
+            "id": "r-pdftools",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-pdftools.json"
             }
           },
           {
