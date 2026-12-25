@@ -19451,10 +19451,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19571,6 +19567,10 @@
           },
           {
             "source": "cmake",
+            "target": "mumps"
+          },
+          {
+            "source": "cmake",
             "target": "muparser"
           },
           {
@@ -19584,10 +19584,6 @@
           {
             "source": "cmake",
             "target": "mysql-connector-cpp"
-          },
-          {
-            "source": "cmake",
-            "target": "mysql-connector-odbc"
           },
           {
             "source": "cmake",
@@ -21924,10 +21920,6 @@
           {
             "source": "coverage",
             "target": "arch-py"
-          },
-          {
-            "source": "coverage",
-            "target": "arcjetcv"
           },
           {
             "source": "coverage",
@@ -42007,10 +41999,6 @@
           },
           {
             "source": "hf-xet",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "hf-xet",
             "target": "geowombat"
           },
           {
@@ -43000,10 +42988,6 @@
           {
             "source": "hypothesis",
             "target": "antio"
-          },
-          {
-            "source": "hypothesis",
-            "target": "arcjetcv"
           },
           {
             "source": "hypothesis",
@@ -55927,10 +55911,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "metplus"
           },
           {
@@ -55964,6 +55944,10 @@
           {
             "source": "make",
             "target": "mne-lsl"
+          },
+          {
+            "source": "make",
+            "target": "moab"
           },
           {
             "source": "make",
@@ -61199,10 +61183,6 @@
           },
           {
             "source": "matplotlib",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "matplotlib",
             "target": "aria-tools"
           },
           {
@@ -63724,86 +63704,6 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
-          },
-          {
-            "source": "metis",
-            "target": "cadet"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cppad-mixed"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "finesse"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "moab"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "photospline"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-sparse"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-umfpack"
-          },
-          {
-            "source": "metis",
-            "target": "scilab"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -66535,10 +66435,6 @@
           },
           {
             "source": "mysql",
-            "target": "mysql-connector-odbc"
-          },
-          {
-            "source": "mysql",
             "target": "mysql-connector-python"
           },
           {
@@ -68995,10 +68891,6 @@
           },
           {
             "source": "ninja",
-            "target": "mysql-connector-odbc"
-          },
-          {
-            "source": "ninja",
             "target": "nanoarrow"
           },
           {
@@ -70248,10 +70140,6 @@
           {
             "source": "ninja",
             "target": "trollimage"
-          },
-          {
-            "source": "ninja",
-            "target": "turbohtml"
           },
           {
             "source": "ninja",
@@ -71972,10 +71860,6 @@
           {
             "source": "numpy",
             "target": "arch-py"
-          },
-          {
-            "source": "numpy",
-            "target": "arcjetcv"
           },
           {
             "source": "numpy",
@@ -75351,10 +75235,6 @@
           },
           {
             "source": "opencv",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "opencv",
             "target": "bipedal-locomotion-framework"
           },
           {
@@ -78300,10 +78180,6 @@
           {
             "source": "pandas",
             "target": "arch-py"
-          },
-          {
-            "source": "pandas",
-            "target": "arcjetcv"
           },
           {
             "source": "pandas",
@@ -81551,10 +81427,6 @@
           },
           {
             "source": "pillow",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "pillow",
             "target": "arosics"
           },
           {
@@ -84179,7 +84051,51 @@
           },
           {
             "source": "pkgconf",
+            "target": "adios2"
+          },
+          {
+            "source": "pkgconf",
+            "target": "adrt"
+          },
+          {
+            "source": "pkgconf",
+            "target": "allennlp"
+          },
+          {
+            "source": "pkgconf",
+            "target": "allennlp-models"
+          },
+          {
+            "source": "pkgconf",
+            "target": "allennlp-server"
+          },
+          {
+            "source": "pkgconf",
+            "target": "almosthere"
+          },
+          {
+            "source": "pkgconf",
+            "target": "antio"
+          },
+          {
+            "source": "pkgconf",
+            "target": "aria-tools"
+          },
+          {
+            "source": "pkgconf",
+            "target": "arm_pyart"
+          },
+          {
+            "source": "pkgconf",
             "target": "armadillo"
+          },
+          {
+            "source": "pkgconf",
+            "target": "arosics"
+          },
+          {
+            "source": "pkgconf",
+            "target": "ast-serialize"
           },
           {
             "source": "pkgconf",
@@ -84195,6 +84111,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "bgen"
+          },
+          {
+            "source": "pkgconf",
             "target": "bipedal-locomotion-framework"
           },
           {
@@ -84207,11 +84127,23 @@
           },
           {
             "source": "pkgconf",
+            "target": "caiman"
+          },
+          {
+            "source": "pkgconf",
             "target": "cairo"
           },
           {
             "source": "pkgconf",
+            "target": "cantera"
+          },
+          {
+            "source": "pkgconf",
             "target": "casadi"
+          },
+          {
+            "source": "pkgconf",
+            "target": "catboost"
           },
           {
             "source": "pkgconf",
@@ -84223,7 +84155,23 @@
           },
           {
             "source": "pkgconf",
+            "target": "cctbx-base"
+          },
+          {
+            "source": "pkgconf",
             "target": "cern-sso-cli"
+          },
+          {
+            "source": "pkgconf",
+            "target": "cf_units"
+          },
+          {
+            "source": "pkgconf",
+            "target": "cftime"
+          },
+          {
+            "source": "pkgconf",
+            "target": "charset-normalizer"
           },
           {
             "source": "pkgconf",
@@ -84235,7 +84183,23 @@
           },
           {
             "source": "pkgconf",
+            "target": "conda"
+          },
+          {
+            "source": "pkgconf",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "pkgconf",
+            "target": "conda-standalone"
+          },
+          {
+            "source": "pkgconf",
             "target": "contourpy"
+          },
+          {
+            "source": "pkgconf",
+            "target": "cppcolormap"
           },
           {
             "source": "pkgconf",
@@ -84243,7 +84207,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "cql2"
+          },
+          {
+            "source": "pkgconf",
+            "target": "csp"
+          },
+          {
+            "source": "pkgconf",
             "target": "curl"
+          },
+          {
+            "source": "pkgconf",
+            "target": "cwltool"
           },
           {
             "source": "pkgconf",
@@ -84259,6 +84235,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "dask-sql"
+          },
+          {
+            "source": "pkgconf",
             "target": "datui"
           },
           {
@@ -84271,7 +84251,23 @@
           },
           {
             "source": "pkgconf",
+            "target": "deltalake"
+          },
+          {
+            "source": "pkgconf",
+            "target": "detectron2"
+          },
+          {
+            "source": "pkgconf",
             "target": "dftbplus"
+          },
+          {
+            "source": "pkgconf",
+            "target": "dftd3-python"
+          },
+          {
+            "source": "pkgconf",
+            "target": "dgpsi"
           },
           {
             "source": "pkgconf",
@@ -84279,7 +84275,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "distopia"
+          },
+          {
+            "source": "pkgconf",
             "target": "dssp"
+          },
+          {
+            "source": "pkgconf",
+            "target": "dxtbx"
+          },
+          {
+            "source": "pkgconf",
+            "target": "eelbrain"
           },
           {
             "source": "pkgconf",
@@ -84295,11 +84303,67 @@
           },
           {
             "source": "pkgconf",
+            "target": "esptool"
+          },
+          {
+            "source": "pkgconf",
+            "target": "euphonic"
+          },
+          {
+            "source": "pkgconf",
+            "target": "ewah-bool-utils"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fabio"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fast-query-parsers"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fast-simplification"
+          },
+          {
+            "source": "pkgconf",
             "target": "fastar"
           },
           {
             "source": "pkgconf",
+            "target": "fenics-basix"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fenics-dolfinx"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fiatlux"
+          },
+          {
+            "source": "pkgconf",
+            "target": "finesse"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fiona"
+          },
+          {
+            "source": "pkgconf",
+            "target": "firefox"
+          },
+          {
+            "source": "pkgconf",
             "target": "fluidfft"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fluidimage"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fluidsim"
           },
           {
             "source": "pkgconf",
@@ -84311,7 +84375,43 @@
           },
           {
             "source": "pkgconf",
+            "target": "fps-terminals"
+          },
+          {
+            "source": "pkgconf",
             "target": "freetype"
+          },
+          {
+            "source": "pkgconf",
+            "target": "freud"
+          },
+          {
+            "source": "pkgconf",
+            "target": "frictionqpotfem"
+          },
+          {
+            "source": "pkgconf",
+            "target": "frictionqpotspringblock"
+          },
+          {
+            "source": "pkgconf",
+            "target": "frostwork"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fsspec-data"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fsspec-db"
+          },
+          {
+            "source": "pkgconf",
+            "target": "fsspec-rs"
+          },
+          {
+            "source": "pkgconf",
+            "target": "funcparserlib"
           },
           {
             "source": "pkgconf",
@@ -84339,6 +84439,18 @@
           },
           {
             "source": "pkgconf",
+            "target": "geckodriver"
+          },
+          {
+            "source": "pkgconf",
+            "target": "geocat-f2py"
+          },
+          {
+            "source": "pkgconf",
+            "target": "geowombat"
+          },
+          {
+            "source": "pkgconf",
             "target": "gfal2"
           },
           {
@@ -84363,6 +84475,30 @@
           },
           {
             "source": "pkgconf",
+            "target": "gmatelastic"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gmatelastoplastic"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gmatelastoplasticfinitestrainsimo"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gmatelastoplasticqpot"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gmatnonlinearelastic"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gmattensor"
+          },
+          {
+            "source": "pkgconf",
             "target": "gmime"
           },
           {
@@ -84375,6 +84511,22 @@
           },
           {
             "source": "pkgconf",
+            "target": "gooseepm-split"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gooseeye"
+          },
+          {
+            "source": "pkgconf",
+            "target": "goosefem"
+          },
+          {
+            "source": "pkgconf",
+            "target": "grouper"
+          },
+          {
+            "source": "pkgconf",
             "target": "grpc-cpp"
           },
           {
@@ -84383,11 +84535,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "gsw"
+          },
+          {
+            "source": "pkgconf",
             "target": "gtk4"
           },
           {
             "source": "pkgconf",
             "target": "gts"
+          },
+          {
+            "source": "pkgconf",
+            "target": "gymnasium"
           },
           {
             "source": "pkgconf",
@@ -84403,6 +84563,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "hazelbean"
+          },
+          {
+            "source": "pkgconf",
             "target": "hdf5"
           },
           {
@@ -84415,6 +84579,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "htcondor"
+          },
+          {
+            "source": "pkgconf",
             "target": "htop"
           },
           {
@@ -84423,7 +84591,15 @@
           },
           {
             "source": "pkgconf",
+            "target": "hypothesis"
+          },
+          {
+            "source": "pkgconf",
             "target": "imagecodecs"
+          },
+          {
+            "source": "pkgconf",
+            "target": "indexed_gzip"
           },
           {
             "source": "pkgconf",
@@ -84432,6 +84608,14 @@
           {
             "source": "pkgconf",
             "target": "json-c"
+          },
+          {
+            "source": "pkgconf",
+            "target": "kealib"
+          },
+          {
+            "source": "pkgconf",
+            "target": "kernels"
           },
           {
             "source": "pkgconf",
@@ -84447,6 +84631,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "laspy"
+          },
+          {
+            "source": "pkgconf",
             "target": "lcalc"
           },
           {
@@ -84455,11 +84643,27 @@
           },
           {
             "source": "pkgconf",
+            "target": "lfortran"
+          },
+          {
+            "source": "pkgconf",
             "target": "libbson"
           },
           {
             "source": "pkgconf",
+            "target": "libconeangle"
+          },
+          {
+            "source": "pkgconf",
+            "target": "libcst"
+          },
+          {
+            "source": "pkgconf",
             "target": "libcups"
+          },
+          {
+            "source": "pkgconf",
+            "target": "libdlfind"
           },
           {
             "source": "pkgconf",
@@ -84571,7 +84775,15 @@
           },
           {
             "source": "pkgconf",
+            "target": "ligo.skymap"
+          },
+          {
+            "source": "pkgconf",
             "target": "linbox"
+          },
+          {
+            "source": "pkgconf",
+            "target": "llama-cpp-python"
           },
           {
             "source": "pkgconf",
@@ -84583,6 +84795,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "magentropy"
+          },
+          {
+            "source": "pkgconf",
             "target": "manimpango"
           },
           {
@@ -84591,11 +84807,31 @@
           },
           {
             "source": "pkgconf",
+            "target": "mcstas-suite"
+          },
+          {
+            "source": "pkgconf",
             "target": "mediainfo"
           },
           {
             "source": "pkgconf",
             "target": "mesalib"
+          },
+          {
+            "source": "pkgconf",
+            "target": "minijinja"
+          },
+          {
+            "source": "pkgconf",
+            "target": "mpas_tools"
+          },
+          {
+            "source": "pkgconf",
+            "target": "multidict"
+          },
+          {
+            "source": "pkgconf",
+            "target": "mypy"
           },
           {
             "source": "pkgconf",
@@ -84611,11 +84847,51 @@
           },
           {
             "source": "pkgconf",
+            "target": "napari-nd-annotator"
+          },
+          {
+            "source": "pkgconf",
+            "target": "natcap.invest"
+          },
+          {
+            "source": "pkgconf",
+            "target": "nepenthe"
+          },
+          {
+            "source": "pkgconf",
+            "target": "nest-simulator"
+          },
+          {
+            "source": "pkgconf",
+            "target": "netcdf4"
+          },
+          {
+            "source": "pkgconf",
             "target": "nghttp2"
           },
           {
             "source": "pkgconf",
+            "target": "nh3"
+          },
+          {
+            "source": "pkgconf",
+            "target": "nitime"
+          },
+          {
+            "source": "pkgconf",
             "target": "nono"
+          },
+          {
+            "source": "pkgconf",
+            "target": "numba"
+          },
+          {
+            "source": "pkgconf",
+            "target": "numba-cfunc-compiler"
+          },
+          {
+            "source": "pkgconf",
+            "target": "numbalsoda"
           },
           {
             "source": "pkgconf",
@@ -84624,6 +84900,10 @@
           {
             "source": "pkgconf",
             "target": "numpy"
+          },
+          {
+            "source": "pkgconf",
+            "target": "nutpie"
           },
           {
             "source": "pkgconf",
@@ -84651,7 +84931,27 @@
           },
           {
             "source": "pkgconf",
+            "target": "openconnect-sso"
+          },
+          {
+            "source": "pkgconf",
+            "target": "opencv"
+          },
+          {
+            "source": "pkgconf",
             "target": "openexr"
+          },
+          {
+            "source": "pkgconf",
+            "target": "openmc"
+          },
+          {
+            "source": "pkgconf",
+            "target": "openmeeg"
+          },
+          {
+            "source": "pkgconf",
+            "target": "openmm"
           },
           {
             "source": "pkgconf",
@@ -84668,6 +84968,10 @@
           {
             "source": "pkgconf",
             "target": "openvino"
+          },
+          {
+            "source": "pkgconf",
+            "target": "orange3"
           },
           {
             "source": "pkgconf",
@@ -84699,7 +85003,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "petsc4py"
+          },
+          {
+            "source": "pkgconf",
+            "target": "photutils"
+          },
+          {
+            "source": "pkgconf",
             "target": "php"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pillow"
           },
           {
             "source": "pkgconf",
@@ -84711,11 +85027,23 @@
           },
           {
             "source": "pkgconf",
+            "target": "pixy"
+          },
+          {
+            "source": "pkgconf",
+            "target": "polars"
+          },
+          {
+            "source": "pkgconf",
             "target": "polymer"
           },
           {
             "source": "pkgconf",
             "target": "poppler"
+          },
+          {
+            "source": "pkgconf",
+            "target": "porespy"
           },
           {
             "source": "pkgconf",
@@ -84735,11 +85063,99 @@
           },
           {
             "source": "pkgconf",
+            "target": "prrng"
+          },
+          {
+            "source": "pkgconf",
+            "target": "py-rattler"
+          },
+          {
+            "source": "pkgconf",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyagrum"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyarrow"
+          },
+          {
+            "source": "pkgconf",
             "target": "pycairo"
           },
           {
             "source": "pkgconf",
+            "target": "pycalphad"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pycontrails"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pycrdt"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyerfa"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pygmo"
+          },
+          {
+            "source": "pkgconf",
             "target": "pygobject"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pykrige"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pylsqpack"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pynacl"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pypeit"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyproject-fmt-rust"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyqstrat"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyrage"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyresample"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyrte_rrtmgp"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyshtools"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pyspice"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pystan"
           },
           {
             "source": "pkgconf",
@@ -84751,11 +85167,35 @@
           },
           {
             "source": "pkgconf",
+            "target": "python-blosc"
+          },
+          {
+            "source": "pkgconf",
+            "target": "python-box"
+          },
+          {
+            "source": "pkgconf",
             "target": "python-gfal2"
           },
           {
             "source": "pkgconf",
             "target": "python-igraph"
+          },
+          {
+            "source": "pkgconf",
+            "target": "python-infomap"
+          },
+          {
+            "source": "pkgconf",
+            "target": "python-stratify"
+          },
+          {
+            "source": "pkgconf",
+            "target": "python-symengine"
+          },
+          {
+            "source": "pkgconf",
+            "target": "pytorch-cpu"
           },
           {
             "source": "pkgconf",
@@ -84771,6 +85211,18 @@
           },
           {
             "source": "pkgconf",
+            "target": "qiskit"
+          },
+          {
+            "source": "pkgconf",
+            "target": "qiskit-aer"
+          },
+          {
+            "source": "pkgconf",
+            "target": "qpot"
+          },
+          {
+            "source": "pkgconf",
             "target": "qt-main"
           },
           {
@@ -84780,6 +85232,14 @@
           {
             "source": "pkgconf",
             "target": "quantizr"
+          },
+          {
+            "source": "pkgconf",
+            "target": "quarto"
+          },
+          {
+            "source": "pkgconf",
+            "target": "quickjs-ng"
           },
           {
             "source": "pkgconf",
@@ -84811,7 +85271,35 @@
           },
           {
             "source": "pkgconf",
+            "target": "r-rpostgres"
+          },
+          {
+            "source": "pkgconf",
+            "target": "raider"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rasterio"
+          },
+          {
+            "source": "pkgconf",
+            "target": "ray-packages"
+          },
+          {
+            "source": "pkgconf",
             "target": "readline"
+          },
+          {
+            "source": "pkgconf",
+            "target": "remage"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rerun-sdk"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rlic"
           },
           {
             "source": "pkgconf",
@@ -84819,7 +85307,27 @@
           },
           {
             "source": "pkgconf",
+            "target": "rosettasciio"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rpy2"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rte_rrtmgp"
+          },
+          {
+            "source": "pkgconf",
             "target": "ruby"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rustac"
+          },
+          {
+            "source": "pkgconf",
+            "target": "rustfits"
           },
           {
             "source": "pkgconf",
@@ -84831,7 +85339,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "sasview"
+          },
+          {
+            "source": "pkgconf",
             "target": "scdoc"
+          },
+          {
+            "source": "pkgconf",
+            "target": "schema-salad"
+          },
+          {
+            "source": "pkgconf",
+            "target": "scikit-allel"
           },
           {
             "source": "pkgconf",
@@ -84851,6 +85371,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "screeninfo"
+          },
+          {
+            "source": "pkgconf",
             "target": "scs"
           },
           {
@@ -84863,7 +85387,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "sfepy"
+          },
+          {
+            "source": "pkgconf",
+            "target": "shap"
+          },
+          {
+            "source": "pkgconf",
             "target": "shapely"
+          },
+          {
+            "source": "pkgconf",
+            "target": "silx"
           },
           {
             "source": "pkgconf",
@@ -84879,6 +85415,26 @@
           },
           {
             "source": "pkgconf",
+            "target": "sktime"
+          },
+          {
+            "source": "pkgconf",
+            "target": "slepc4py"
+          },
+          {
+            "source": "pkgconf",
+            "target": "spaday"
+          },
+          {
+            "source": "pkgconf",
+            "target": "spam"
+          },
+          {
+            "source": "pkgconf",
+            "target": "spyder"
+          },
+          {
+            "source": "pkgconf",
             "target": "srm-ifce"
           },
           {
@@ -84887,7 +85443,15 @@
           },
           {
             "source": "pkgconf",
+            "target": "sunpy"
+          },
+          {
+            "source": "pkgconf",
             "target": "systemd"
+          },
+          {
+            "source": "pkgconf",
+            "target": "tango"
           },
           {
             "source": "pkgconf",
@@ -84903,11 +85467,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "tensorflow"
+          },
+          {
+            "source": "pkgconf",
             "target": "tesseract"
           },
           {
             "source": "pkgconf",
             "target": "texlive-core"
+          },
+          {
+            "source": "pkgconf",
+            "target": "thinc"
           },
           {
             "source": "pkgconf",
@@ -84919,11 +85491,31 @@
           },
           {
             "source": "pkgconf",
-            "target": "turbohtml"
+            "target": "torchdata"
+          },
+          {
+            "source": "pkgconf",
+            "target": "torchtext"
+          },
+          {
+            "source": "pkgconf",
+            "target": "torchvision"
+          },
+          {
+            "source": "pkgconf",
+            "target": "transports"
+          },
+          {
+            "source": "pkgconf",
+            "target": "trollimage"
           },
           {
             "source": "pkgconf",
             "target": "unicorn"
+          },
+          {
+            "source": "pkgconf",
+            "target": "unidist-packages"
           },
           {
             "source": "pkgconf",
@@ -84939,6 +85531,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "uwsift"
+          },
+          {
+            "source": "pkgconf",
             "target": "vala"
           },
           {
@@ -84951,7 +85547,31 @@
           },
           {
             "source": "pkgconf",
+            "target": "vega"
+          },
+          {
+            "source": "pkgconf",
+            "target": "vl-convert-python"
+          },
+          {
+            "source": "pkgconf",
             "target": "voms"
+          },
+          {
+            "source": "pkgconf",
+            "target": "vpython"
+          },
+          {
+            "source": "pkgconf",
+            "target": "watchfiles"
+          },
+          {
+            "source": "pkgconf",
+            "target": "wcwidth"
+          },
+          {
+            "source": "pkgconf",
+            "target": "websockets"
           },
           {
             "source": "pkgconf",
@@ -84964,6 +85584,10 @@
           {
             "source": "pkgconf",
             "target": "xeus"
+          },
+          {
+            "source": "pkgconf",
+            "target": "xeus-cling"
           },
           {
             "source": "pkgconf",
@@ -84980,6 +85604,10 @@
           {
             "source": "pkgconf",
             "target": "xmlsec"
+          },
+          {
+            "source": "pkgconf",
+            "target": "xonsh"
           },
           {
             "source": "pkgconf",
@@ -85007,11 +85635,19 @@
           },
           {
             "source": "pkgconf",
+            "target": "xtb-python"
+          },
+          {
+            "source": "pkgconf",
             "target": "yarp"
           },
           {
             "source": "pkgconf",
             "target": "yoda"
+          },
+          {
+            "source": "pkgconf",
+            "target": "z5py"
           },
           {
             "source": "pkgconf",
@@ -88284,10 +88920,6 @@
           {
             "source": "pyarrow",
             "target": "apache-flink"
-          },
-          {
-            "source": "pyarrow",
-            "target": "arcjetcv"
           },
           {
             "source": "pyarrow",
@@ -92375,10 +93007,6 @@
           },
           {
             "source": "pyside2",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "pyside2",
             "target": "caiman"
           },
           {
@@ -92788,10 +93416,6 @@
           {
             "source": "python",
             "target": "arch-py"
-          },
-          {
-            "source": "python",
-            "target": "arcjetcv"
           },
           {
             "source": "python",
@@ -98227,10 +98851,6 @@
           },
           {
             "source": "python",
-            "target": "turbohtml"
-          },
-          {
-            "source": "python",
             "target": "tvm-py"
           },
           {
@@ -99620,10 +100240,6 @@
           {
             "source": "pytorch-cpu",
             "target": "allennlp-server"
-          },
-          {
-            "source": "pytorch-cpu",
-            "target": "arcjetcv"
           },
           {
             "source": "pytorch-cpu",
@@ -102271,10 +102887,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "pyyaml",
             "target": "aria-tools"
           },
           {
@@ -104300,10 +104912,6 @@
           {
             "source": "qt-graphs",
             "target": "pyside2"
-          },
-          {
-            "source": "qt-main",
-            "target": "arcjetcv"
           },
           {
             "source": "qt-main",
@@ -117047,10 +117655,6 @@
           },
           {
             "source": "safetensors",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "safetensors",
             "target": "geowombat"
           },
           {
@@ -117224,10 +117828,6 @@
           {
             "source": "scikit-learn",
             "target": "ambertools"
-          },
-          {
-            "source": "scikit-learn",
-            "target": "arcjetcv"
           },
           {
             "source": "scikit-learn",
@@ -122107,10 +122707,6 @@
           },
           {
             "source": "torchvision",
-            "target": "arcjetcv"
-          },
-          {
-            "source": "torchvision",
             "target": "caiman"
           },
           {
@@ -123032,826 +123628,6 @@
           {
             "source": "tslearn",
             "target": "sktime"
-          },
-          {
-            "source": "turbohtml",
-            "target": "adios2"
-          },
-          {
-            "source": "turbohtml",
-            "target": "adrt"
-          },
-          {
-            "source": "turbohtml",
-            "target": "allennlp"
-          },
-          {
-            "source": "turbohtml",
-            "target": "allennlp-models"
-          },
-          {
-            "source": "turbohtml",
-            "target": "allennlp-server"
-          },
-          {
-            "source": "turbohtml",
-            "target": "almosthere"
-          },
-          {
-            "source": "turbohtml",
-            "target": "antio"
-          },
-          {
-            "source": "turbohtml",
-            "target": "aria-tools"
-          },
-          {
-            "source": "turbohtml",
-            "target": "arm_pyart"
-          },
-          {
-            "source": "turbohtml",
-            "target": "arosics"
-          },
-          {
-            "source": "turbohtml",
-            "target": "ast-serialize"
-          },
-          {
-            "source": "turbohtml",
-            "target": "bgen"
-          },
-          {
-            "source": "turbohtml",
-            "target": "caiman"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cantera"
-          },
-          {
-            "source": "turbohtml",
-            "target": "catboost"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cctbx-base"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cf_units"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cftime"
-          },
-          {
-            "source": "turbohtml",
-            "target": "charset-normalizer"
-          },
-          {
-            "source": "turbohtml",
-            "target": "conda"
-          },
-          {
-            "source": "turbohtml",
-            "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "turbohtml",
-            "target": "conda-standalone"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cppcolormap"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cql2"
-          },
-          {
-            "source": "turbohtml",
-            "target": "csp"
-          },
-          {
-            "source": "turbohtml",
-            "target": "cwltool"
-          },
-          {
-            "source": "turbohtml",
-            "target": "dask-sql"
-          },
-          {
-            "source": "turbohtml",
-            "target": "deltalake"
-          },
-          {
-            "source": "turbohtml",
-            "target": "detectron2"
-          },
-          {
-            "source": "turbohtml",
-            "target": "dftd3-python"
-          },
-          {
-            "source": "turbohtml",
-            "target": "dgpsi"
-          },
-          {
-            "source": "turbohtml",
-            "target": "distopia"
-          },
-          {
-            "source": "turbohtml",
-            "target": "dxtbx"
-          },
-          {
-            "source": "turbohtml",
-            "target": "eelbrain"
-          },
-          {
-            "source": "turbohtml",
-            "target": "esptool"
-          },
-          {
-            "source": "turbohtml",
-            "target": "euphonic"
-          },
-          {
-            "source": "turbohtml",
-            "target": "ewah-bool-utils"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fabio"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fast-query-parsers"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fast-simplification"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fenics-basix"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fenics-dolfinx"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fiatlux"
-          },
-          {
-            "source": "turbohtml",
-            "target": "finesse"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fiona"
-          },
-          {
-            "source": "turbohtml",
-            "target": "firefox"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fluidfft"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fluidimage"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fluidsim"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fps-terminals"
-          },
-          {
-            "source": "turbohtml",
-            "target": "freud"
-          },
-          {
-            "source": "turbohtml",
-            "target": "frictionqpotfem"
-          },
-          {
-            "source": "turbohtml",
-            "target": "frictionqpotspringblock"
-          },
-          {
-            "source": "turbohtml",
-            "target": "frostwork"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fsspec-data"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fsspec-db"
-          },
-          {
-            "source": "turbohtml",
-            "target": "fsspec-rs"
-          },
-          {
-            "source": "turbohtml",
-            "target": "funcparserlib"
-          },
-          {
-            "source": "turbohtml",
-            "target": "geckodriver"
-          },
-          {
-            "source": "turbohtml",
-            "target": "geocat-f2py"
-          },
-          {
-            "source": "turbohtml",
-            "target": "geowombat"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmatelastic"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmatelastoplastic"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmatelastoplasticfinitestrainsimo"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmatelastoplasticqpot"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmatnonlinearelastic"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gmattensor"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gooseepm-split"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gooseeye"
-          },
-          {
-            "source": "turbohtml",
-            "target": "goosefem"
-          },
-          {
-            "source": "turbohtml",
-            "target": "grouper"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gsw"
-          },
-          {
-            "source": "turbohtml",
-            "target": "gymnasium"
-          },
-          {
-            "source": "turbohtml",
-            "target": "hazelbean"
-          },
-          {
-            "source": "turbohtml",
-            "target": "hf-xet"
-          },
-          {
-            "source": "turbohtml",
-            "target": "htcondor"
-          },
-          {
-            "source": "turbohtml",
-            "target": "hypothesis"
-          },
-          {
-            "source": "turbohtml",
-            "target": "indexed_gzip"
-          },
-          {
-            "source": "turbohtml",
-            "target": "kealib"
-          },
-          {
-            "source": "turbohtml",
-            "target": "kernels"
-          },
-          {
-            "source": "turbohtml",
-            "target": "laspy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "lfortran"
-          },
-          {
-            "source": "turbohtml",
-            "target": "libconeangle"
-          },
-          {
-            "source": "turbohtml",
-            "target": "libcst"
-          },
-          {
-            "source": "turbohtml",
-            "target": "libdlfind"
-          },
-          {
-            "source": "turbohtml",
-            "target": "ligo.skymap"
-          },
-          {
-            "source": "turbohtml",
-            "target": "llama-cpp-python"
-          },
-          {
-            "source": "turbohtml",
-            "target": "magentropy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "mcstas-suite"
-          },
-          {
-            "source": "turbohtml",
-            "target": "minijinja"
-          },
-          {
-            "source": "turbohtml",
-            "target": "mpas_tools"
-          },
-          {
-            "source": "turbohtml",
-            "target": "multidict"
-          },
-          {
-            "source": "turbohtml",
-            "target": "mypy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "napari-nd-annotator"
-          },
-          {
-            "source": "turbohtml",
-            "target": "natcap.invest"
-          },
-          {
-            "source": "turbohtml",
-            "target": "nepenthe"
-          },
-          {
-            "source": "turbohtml",
-            "target": "nest-simulator"
-          },
-          {
-            "source": "turbohtml",
-            "target": "netcdf4"
-          },
-          {
-            "source": "turbohtml",
-            "target": "nh3"
-          },
-          {
-            "source": "turbohtml",
-            "target": "nitime"
-          },
-          {
-            "source": "turbohtml",
-            "target": "numba"
-          },
-          {
-            "source": "turbohtml",
-            "target": "numba-cfunc-compiler"
-          },
-          {
-            "source": "turbohtml",
-            "target": "numbalsoda"
-          },
-          {
-            "source": "turbohtml",
-            "target": "nutpie"
-          },
-          {
-            "source": "turbohtml",
-            "target": "openconnect-sso"
-          },
-          {
-            "source": "turbohtml",
-            "target": "opencv"
-          },
-          {
-            "source": "turbohtml",
-            "target": "openmc"
-          },
-          {
-            "source": "turbohtml",
-            "target": "openmeeg"
-          },
-          {
-            "source": "turbohtml",
-            "target": "openmm"
-          },
-          {
-            "source": "turbohtml",
-            "target": "orange3"
-          },
-          {
-            "source": "turbohtml",
-            "target": "oxigraph"
-          },
-          {
-            "source": "turbohtml",
-            "target": "perspective"
-          },
-          {
-            "source": "turbohtml",
-            "target": "petsc4py"
-          },
-          {
-            "source": "turbohtml",
-            "target": "photutils"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pillow"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pixy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "polars"
-          },
-          {
-            "source": "turbohtml",
-            "target": "polymer"
-          },
-          {
-            "source": "turbohtml",
-            "target": "porespy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "prrng"
-          },
-          {
-            "source": "turbohtml",
-            "target": "py-rattler"
-          },
-          {
-            "source": "turbohtml",
-            "target": "py-rattler-build"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyagrum"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyarrow"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pycalphad"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pycontrails"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pycrdt"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyerfa"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pygmo"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pykrige"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pylsqpack"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pynacl"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pypeit"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyproject-fmt-rust"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyqstrat"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyrage"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyresample"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyrte_rrtmgp"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyshtools"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyspice"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pystan"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pytango"
-          },
-          {
-            "source": "turbohtml",
-            "target": "python-blosc"
-          },
-          {
-            "source": "turbohtml",
-            "target": "python-box"
-          },
-          {
-            "source": "turbohtml",
-            "target": "python-infomap"
-          },
-          {
-            "source": "turbohtml",
-            "target": "python-stratify"
-          },
-          {
-            "source": "turbohtml",
-            "target": "python-symengine"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pytorch-cpu"
-          },
-          {
-            "source": "turbohtml",
-            "target": "pyzmq"
-          },
-          {
-            "source": "turbohtml",
-            "target": "qiskit"
-          },
-          {
-            "source": "turbohtml",
-            "target": "qiskit-aer"
-          },
-          {
-            "source": "turbohtml",
-            "target": "qpot"
-          },
-          {
-            "source": "turbohtml",
-            "target": "quarto"
-          },
-          {
-            "source": "turbohtml",
-            "target": "quickjs-ng"
-          },
-          {
-            "source": "turbohtml",
-            "target": "r-rpostgres"
-          },
-          {
-            "source": "turbohtml",
-            "target": "raider"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rasterio"
-          },
-          {
-            "source": "turbohtml",
-            "target": "ray-packages"
-          },
-          {
-            "source": "turbohtml",
-            "target": "remage"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rerun-sdk"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rlic"
-          },
-          {
-            "source": "turbohtml",
-            "target": "root"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rosettasciio"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rpy2"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rte_rrtmgp"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rustac"
-          },
-          {
-            "source": "turbohtml",
-            "target": "rustfits"
-          },
-          {
-            "source": "turbohtml",
-            "target": "sage"
-          },
-          {
-            "source": "turbohtml",
-            "target": "sasview"
-          },
-          {
-            "source": "turbohtml",
-            "target": "schema-salad"
-          },
-          {
-            "source": "turbohtml",
-            "target": "scikit-allel"
-          },
-          {
-            "source": "turbohtml",
-            "target": "scikit-image"
-          },
-          {
-            "source": "turbohtml",
-            "target": "screeninfo"
-          },
-          {
-            "source": "turbohtml",
-            "target": "sfepy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "shap"
-          },
-          {
-            "source": "turbohtml",
-            "target": "silx"
-          },
-          {
-            "source": "turbohtml",
-            "target": "skia-pathops"
-          },
-          {
-            "source": "turbohtml",
-            "target": "sktime"
-          },
-          {
-            "source": "turbohtml",
-            "target": "slepc4py"
-          },
-          {
-            "source": "turbohtml",
-            "target": "spaday"
-          },
-          {
-            "source": "turbohtml",
-            "target": "spam"
-          },
-          {
-            "source": "turbohtml",
-            "target": "spyder"
-          },
-          {
-            "source": "turbohtml",
-            "target": "sunpy"
-          },
-          {
-            "source": "turbohtml",
-            "target": "tango"
-          },
-          {
-            "source": "turbohtml",
-            "target": "tensorflow"
-          },
-          {
-            "source": "turbohtml",
-            "target": "thinc"
-          },
-          {
-            "source": "turbohtml",
-            "target": "torchdata"
-          },
-          {
-            "source": "turbohtml",
-            "target": "torchtext"
-          },
-          {
-            "source": "turbohtml",
-            "target": "torchvision"
-          },
-          {
-            "source": "turbohtml",
-            "target": "transports"
-          },
-          {
-            "source": "turbohtml",
-            "target": "trollimage"
-          },
-          {
-            "source": "turbohtml",
-            "target": "unidist-packages"
-          },
-          {
-            "source": "turbohtml",
-            "target": "uwsift"
-          },
-          {
-            "source": "turbohtml",
-            "target": "vega"
-          },
-          {
-            "source": "turbohtml",
-            "target": "vl-convert-python"
-          },
-          {
-            "source": "turbohtml",
-            "target": "vpython"
-          },
-          {
-            "source": "turbohtml",
-            "target": "watchfiles"
-          },
-          {
-            "source": "turbohtml",
-            "target": "wcwidth"
-          },
-          {
-            "source": "turbohtml",
-            "target": "websockets"
-          },
-          {
-            "source": "turbohtml",
-            "target": "xeus-cling"
-          },
-          {
-            "source": "turbohtml",
-            "target": "xeus-octave"
-          },
-          {
-            "source": "turbohtml",
-            "target": "xeus-r"
-          },
-          {
-            "source": "turbohtml",
-            "target": "xonsh"
-          },
-          {
-            "source": "turbohtml",
-            "target": "xtb-python"
-          },
-          {
-            "source": "turbohtml",
-            "target": "z5py"
           },
           {
             "source": "tvm-py",
@@ -124920,10 +124696,6 @@
           {
             "source": "unixodbc",
             "target": "freetds"
-          },
-          {
-            "source": "unixodbc",
-            "target": "mysql-connector-odbc"
           },
           {
             "source": "unixodbc",
@@ -136071,10 +135843,6 @@
           },
           {
             "source": "zlib",
-            "target": "mysql-connector-odbc"
-          },
-          {
-            "source": "zlib",
             "target": "ncdu"
           },
           {
@@ -138342,12 +138110,6 @@
             "id": "arch-py",
             "payload": {
               "__lazy_json__": "node_attrs/arch-py.json"
-            }
-          },
-          {
-            "id": "arcjetcv",
-            "payload": {
-              "__lazy_json__": "node_attrs/arcjetcv.json"
             }
           },
           {
@@ -145803,12 +145565,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -146202,12 +145958,6 @@
             "id": "mysql-connector-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/mysql-connector-cpp.json"
-            }
-          },
-          {
-            "id": "mysql-connector-odbc",
-            "payload": {
-              "__lazy_json__": "node_attrs/mysql-connector-odbc.json"
             }
           },
           {
@@ -155784,12 +155534,6 @@
             "id": "kernels",
             "payload": {
               "__lazy_json__": "node_attrs/kernels.json"
-            }
-          },
-          {
-            "id": "turbohtml",
-            "payload": {
-              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
