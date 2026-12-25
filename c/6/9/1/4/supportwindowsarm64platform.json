@@ -12162,6 +12162,10 @@
           },
           {
             "source": "make",
+            "target": "xorg-libxscrnsaver"
+          },
+          {
+            "source": "make",
             "target": "xorg-libxshmfence"
           },
           {
@@ -16098,6 +16102,10 @@
           },
           {
             "source": "pkg-config",
+            "target": "xorg-libxscrnsaver"
+          },
+          {
+            "source": "pkg-config",
             "target": "xorg-libxshmfence"
           },
           {
@@ -16447,6 +16455,10 @@
           {
             "source": "pkgconf",
             "target": "xorg-libxpm"
+          },
+          {
+            "source": "pkgconf",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "pkgconf",
@@ -18371,6 +18383,10 @@
           {
             "source": "python",
             "target": "xorg-libxrender"
+          },
+          {
+            "source": "python",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "python",
@@ -22542,10 +22558,6 @@
           },
           {
             "source": "xorg-libx11",
-            "target": "poppler"
-          },
-          {
-            "source": "xorg-libx11",
             "target": "pulseaudio"
           },
           {
@@ -22619,6 +22631,10 @@
           {
             "source": "xorg-libx11",
             "target": "xorg-libxrender"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libx11",
@@ -22706,10 +22722,6 @@
           },
           {
             "source": "xorg-libxext",
-            "target": "poppler"
-          },
-          {
-            "source": "xorg-libxext",
             "target": "qt-main"
           },
           {
@@ -22739,6 +22751,10 @@
           {
             "source": "xorg-libxext",
             "target": "xorg-libxrandr"
+          },
+          {
+            "source": "xorg-libxext",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libxext",
@@ -22827,6 +22843,10 @@
           {
             "source": "xorg-libxrender",
             "target": "xorg-libxrandr"
+          },
+          {
+            "source": "xorg-libxscrnsaver",
+            "target": "poppler"
           },
           {
             "source": "xorg-libxshmfence",
@@ -23031,6 +23051,10 @@
           {
             "source": "xorg-util-macros",
             "target": "xorg-libxrender"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-util-macros",
@@ -28181,6 +28205,12 @@
             "id": "xorg-libxrender",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxrender.json"
+            }
+          },
+          {
+            "id": "xorg-libxscrnsaver",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-libxscrnsaver.json"
             }
           },
           {
