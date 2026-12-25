@@ -930,6 +930,10 @@
           },
           {
             "source": "blas",
+            "target": "tkwant"
+          },
+          {
+            "source": "blas",
             "target": "uppasd"
           },
           {
@@ -1502,6 +1506,10 @@
           },
           {
             "source": "lapack",
+            "target": "tkwant"
+          },
+          {
+            "source": "lapack",
             "target": "uppasd"
           },
           {
@@ -1667,6 +1675,10 @@
           {
             "source": "mumps",
             "target": "pynumero_libraries"
+          },
+          {
+            "source": "mumps",
+            "target": "tkwant"
           },
           {
             "source": "mystran",
@@ -1943,6 +1955,10 @@
           {
             "source": "numpy",
             "target": "stripy"
+          },
+          {
+            "source": "numpy",
+            "target": "tkwant"
           },
           {
             "source": "numpy",
@@ -2286,6 +2302,10 @@
           },
           {
             "source": "scipy",
+            "target": "tkwant"
+          },
+          {
+            "source": "scipy",
             "target": "wavespectra"
           },
           {
@@ -2395,6 +2415,10 @@
           {
             "source": "test-drive",
             "target": "xtb"
+          },
+          {
+            "source": "tkwant",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "toml-f",
@@ -3269,6 +3293,12 @@
             "id": "test-drive",
             "payload": {
               "__lazy_json__": "node_attrs/test-drive.json"
+            }
+          },
+          {
+            "id": "tkwant",
+            "payload": {
+              "__lazy_json__": "node_attrs/tkwant.json"
             }
           },
           {
