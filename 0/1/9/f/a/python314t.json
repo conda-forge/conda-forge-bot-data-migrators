@@ -7411,6 +7411,10 @@
           },
           {
             "source": "numpy",
+            "target": "spglib"
+          },
+          {
+            "source": "numpy",
             "target": "spherely"
           },
           {
@@ -10311,6 +10315,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "spglib"
+          },
+          {
+            "source": "pyyaml",
             "target": "tokenizers"
           },
           {
@@ -11368,6 +11376,14 @@
           {
             "source": "snowflake-connector-python",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spglib",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spglib",
+            "target": "matid"
           },
           {
             "source": "spherely",
@@ -13756,6 +13772,10 @@
           {
             "source": "tbb",
             "target": "snowflake-connector-python"
+          },
+          {
+            "source": "tbb",
+            "target": "spglib"
           },
           {
             "source": "tbb",
@@ -18812,6 +18832,12 @@
             "id": "snowflake-connector-python",
             "payload": {
               "__lazy_json__": "node_attrs/snowflake-connector-python.json"
+            }
+          },
+          {
+            "id": "spglib",
+            "payload": {
+              "__lazy_json__": "node_attrs/spglib.json"
             }
           },
           {
