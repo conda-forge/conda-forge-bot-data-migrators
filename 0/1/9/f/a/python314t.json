@@ -1519,10 +1519,6 @@
           },
           {
             "source": "cffi",
-            "target": "dclab"
-          },
-          {
-            "source": "cffi",
             "target": "dftd3-python"
           },
           {
@@ -1644,6 +1640,10 @@
           {
             "source": "cffi",
             "target": "rosettasciio"
+          },
+          {
+            "source": "cffi",
+            "target": "rpy2"
           },
           {
             "source": "cffi",
@@ -5247,10 +5247,6 @@
           },
           {
             "source": "markupsafe",
-            "target": "dclab"
-          },
-          {
-            "source": "markupsafe",
             "target": "fluidimage"
           },
           {
@@ -5324,6 +5320,10 @@
           {
             "source": "markupsafe",
             "target": "ray-packages"
+          },
+          {
+            "source": "markupsafe",
+            "target": "rpy2"
           },
           {
             "source": "markupsafe",
@@ -7335,6 +7335,10 @@
           },
           {
             "source": "numpy",
+            "target": "rpy2"
+          },
+          {
+            "source": "numpy",
             "target": "rustfits"
           },
           {
@@ -7892,6 +7896,10 @@
           {
             "source": "pandas",
             "target": "ray-packages"
+          },
+          {
+            "source": "pandas",
+            "target": "rpy2"
           },
           {
             "source": "pandas",
@@ -8696,6 +8704,10 @@
           {
             "source": "psutil",
             "target": "rpm-tools"
+          },
+          {
+            "source": "psutil",
+            "target": "rpy2"
           },
           {
             "source": "psutil",
@@ -10632,6 +10644,14 @@
           {
             "source": "rpm-tools",
             "target": "libmodulemd"
+          },
+          {
+            "source": "rpy2",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "rpy2",
+            "target": "dclab"
           },
           {
             "source": "rs1090",
@@ -13595,6 +13615,10 @@
           },
           {
             "source": "tbb",
+            "target": "rpy2"
+          },
+          {
+            "source": "tbb",
             "target": "rs1090"
           },
           {
@@ -15024,6 +15048,10 @@
           {
             "source": "wcwidth",
             "target": "rpm-tools"
+          },
+          {
+            "source": "wcwidth",
+            "target": "rpy2"
           },
           {
             "source": "wcwidth",
@@ -18568,6 +18596,12 @@
             "id": "rpm-tools",
             "payload": {
               "__lazy_json__": "node_attrs/rpm-tools.json"
+            }
+          },
+          {
+            "id": "rpy2",
+            "payload": {
+              "__lazy_json__": "node_attrs/rpy2.json"
             }
           },
           {
