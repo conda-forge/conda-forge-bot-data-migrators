@@ -1954,6 +1954,10 @@
           },
           {
             "source": "numpy",
+            "target": "spglib"
+          },
+          {
+            "source": "numpy",
             "target": "stripy"
           },
           {
@@ -2375,6 +2379,10 @@
           {
             "source": "slycot",
             "target": "rosco"
+          },
+          {
+            "source": "spglib",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "stripy",
@@ -3263,6 +3271,12 @@
             "id": "slycot",
             "payload": {
               "__lazy_json__": "node_attrs/slycot.json"
+            }
+          },
+          {
+            "id": "spglib",
+            "payload": {
+              "__lazy_json__": "node_attrs/spglib.json"
             }
           },
           {
