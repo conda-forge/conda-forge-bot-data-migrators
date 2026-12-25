@@ -7743,10 +7743,6 @@
           },
           {
             "source": "bash",
-            "target": "metis"
-          },
-          {
-            "source": "bash",
             "target": "metplus"
           },
           {
@@ -11671,10 +11667,6 @@
           },
           {
             "source": "bash",
-            "target": "xeus-sqlite"
-          },
-          {
-            "source": "bash",
             "target": "xgboost"
           },
           {
@@ -11904,6 +11896,10 @@
           {
             "source": "bash",
             "target": "xvega"
+          },
+          {
+            "source": "bash",
+            "target": "xvega-bindings"
           },
           {
             "source": "bash",
@@ -22023,10 +22019,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -23600,6 +23592,10 @@
           {
             "source": "cmake",
             "target": "xvega"
+          },
+          {
+            "source": "cmake",
+            "target": "xvega-bindings"
           },
           {
             "source": "cmake",
@@ -50691,10 +50687,6 @@
           },
           {
             "source": "libtool",
-            "target": "metis"
-          },
-          {
-            "source": "libtool",
             "target": "metplus"
           },
           {
@@ -54615,10 +54607,6 @@
           },
           {
             "source": "libtool",
-            "target": "xeus-sqlite"
-          },
-          {
-            "source": "libtool",
             "target": "xgboost"
           },
           {
@@ -54848,6 +54836,10 @@
           {
             "source": "libtool",
             "target": "xvega"
+          },
+          {
+            "source": "libtool",
+            "target": "xvega-bindings"
           },
           {
             "source": "libtool",
@@ -60450,62 +60442,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -65664,6 +65600,10 @@
           {
             "source": "nlohmann_json",
             "target": "xvega"
+          },
+          {
+            "source": "nlohmann_json",
+            "target": "xvega-bindings"
           },
           {
             "source": "nlohmann_json",
@@ -113658,8 +113598,16 @@
             "target": "xwebrtc"
           },
           {
+            "source": "xvega-bindings",
+            "target": "xeus-sqlite"
+          },
+          {
             "source": "xvega",
             "target": "xeus-sqlite"
+          },
+          {
+            "source": "xvega",
+            "target": "xvega-bindings"
           },
           {
             "source": "xwidgets",
@@ -123501,12 +123449,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -132144,6 +132086,12 @@
             "id": "xvega",
             "payload": {
               "__lazy_json__": "node_attrs/xvega.json"
+            }
+          },
+          {
+            "id": "xvega-bindings",
+            "payload": {
+              "__lazy_json__": "node_attrs/xvega-bindings.json"
             }
           },
           {
