@@ -394,7 +394,7 @@
           },
           {
             "source": "assimp",
-            "target": "qt-3d"
+            "target": "pyside2"
           },
           {
             "source": "ast-serialize",
@@ -4271,10 +4271,6 @@
           {
             "source": "cmake",
             "target": "qhull"
-          },
-          {
-            "source": "cmake",
-            "target": "qt-3d"
           },
           {
             "source": "cmake",
@@ -9406,10 +9402,6 @@
           },
           {
             "source": "libglvnd",
-            "target": "qt-3d"
-          },
-          {
-            "source": "libglvnd",
             "target": "qt-charts"
           },
           {
@@ -12170,10 +12162,6 @@
           },
           {
             "source": "make",
-            "target": "xorg-libxscrnsaver"
-          },
-          {
-            "source": "make",
             "target": "xorg-libxshmfence"
           },
           {
@@ -14038,10 +14026,6 @@
           },
           {
             "source": "ninja",
-            "target": "qt-3d"
-          },
-          {
-            "source": "ninja",
             "target": "qt-charts"
           },
           {
@@ -15594,7 +15578,7 @@
           },
           {
             "source": "perl",
-            "target": "qt-3d"
+            "target": "pyside2"
           },
           {
             "source": "perl",
@@ -16114,10 +16098,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "xorg-libxscrnsaver"
-          },
-          {
-            "source": "pkg-config",
             "target": "xorg-libxshmfence"
           },
           {
@@ -16467,10 +16447,6 @@
           {
             "source": "pkgconf",
             "target": "xorg-libxpm"
-          },
-          {
-            "source": "pkgconf",
-            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "pkgconf",
@@ -18398,10 +18374,6 @@
           },
           {
             "source": "python",
-            "target": "xorg-libxscrnsaver"
-          },
-          {
-            "source": "python",
             "target": "xorg-libxshmfence"
           },
           {
@@ -18985,10 +18957,6 @@
             "target": "matplotlib"
           },
           {
-            "source": "qt-3d",
-            "target": "pyside2"
-          },
-          {
             "source": "qt-charts",
             "target": "pyside2"
           },
@@ -19007,10 +18975,6 @@
           {
             "source": "qt-main",
             "target": "pyside2"
-          },
-          {
-            "source": "qt-main",
-            "target": "qt-3d"
           },
           {
             "source": "qt-main",
@@ -21714,10 +21678,6 @@
           },
           {
             "source": "vulkan-headers",
-            "target": "qt-3d"
-          },
-          {
-            "source": "vulkan-headers",
             "target": "qt-graphs"
           },
           {
@@ -21759,10 +21719,6 @@
           {
             "source": "vulkan-loader",
             "target": "pyside2"
-          },
-          {
-            "source": "vulkan-loader",
-            "target": "qt-3d"
           },
           {
             "source": "vulkan-loader",
@@ -22261,14 +22217,6 @@
             "target": "pywinpty"
           },
           {
-            "source": "winreg",
-            "target": "mamba"
-          },
-          {
-            "source": "winreg",
-            "target": "micromamba"
-          },
-          {
             "source": "wrapt",
             "target": "ast-serialize"
           },
@@ -22594,6 +22542,10 @@
           },
           {
             "source": "xorg-libx11",
+            "target": "poppler"
+          },
+          {
+            "source": "xorg-libx11",
             "target": "pulseaudio"
           },
           {
@@ -22667,10 +22619,6 @@
           {
             "source": "xorg-libx11",
             "target": "xorg-libxrender"
-          },
-          {
-            "source": "xorg-libx11",
-            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libx11",
@@ -22758,6 +22706,10 @@
           },
           {
             "source": "xorg-libxext",
+            "target": "poppler"
+          },
+          {
+            "source": "xorg-libxext",
             "target": "qt-main"
           },
           {
@@ -22787,10 +22739,6 @@
           {
             "source": "xorg-libxext",
             "target": "xorg-libxrandr"
-          },
-          {
-            "source": "xorg-libxext",
-            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libxext",
@@ -22879,10 +22827,6 @@
           {
             "source": "xorg-libxrender",
             "target": "xorg-libxrandr"
-          },
-          {
-            "source": "xorg-libxscrnsaver",
-            "target": "poppler"
           },
           {
             "source": "xorg-libxshmfence",
@@ -23087,10 +23031,6 @@
           {
             "source": "xorg-util-macros",
             "target": "xorg-libxrender"
-          },
-          {
-            "source": "xorg-util-macros",
-            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-util-macros",
@@ -23914,15 +23854,15 @@
           },
           {
             "source": "zlib",
+            "target": "pyside2"
+          },
+          {
+            "source": "zlib",
             "target": "python"
           },
           {
             "source": "zlib",
             "target": "pytorch-cpu"
-          },
-          {
-            "source": "zlib",
-            "target": "qt-3d"
           },
           {
             "source": "zlib",
@@ -27248,12 +27188,6 @@
             }
           },
           {
-            "id": "qt-3d",
-            "payload": {
-              "__lazy_json__": "node_attrs/qt-3d.json"
-            }
-          },
-          {
             "id": "qt-charts",
             "payload": {
               "__lazy_json__": "node_attrs/qt-charts.json"
@@ -28064,12 +27998,6 @@
             }
           },
           {
-            "id": "winreg",
-            "payload": {
-              "__lazy_json__": "node_attrs/winreg.json"
-            }
-          },
-          {
             "id": "wishlist",
             "payload": {
               "__lazy_json__": "node_attrs/wishlist.json"
@@ -28253,12 +28181,6 @@
             "id": "xorg-libxrender",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxrender.json"
-            }
-          },
-          {
-            "id": "xorg-libxscrnsaver",
-            "payload": {
-              "__lazy_json__": "node_attrs/xorg-libxscrnsaver.json"
             }
           },
           {
@@ -28584,7 +28506,6 @@
         "pandoc",
         "sqlite",
         "ucrt",
-        "winreg",
         "xorg-util-macros"
       ]
     },
