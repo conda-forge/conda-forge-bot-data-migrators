@@ -7414,6 +7414,10 @@
           },
           {
             "source": "xorg-libx11",
+            "target": "xorg-libxscrnsaver"
+          },
+          {
+            "source": "xorg-libx11",
             "target": "xorg-libxtst"
           },
           {
@@ -7566,6 +7570,10 @@
           },
           {
             "source": "xorg-libxext",
+            "target": "xorg-libxscrnsaver"
+          },
+          {
+            "source": "xorg-libxext",
             "target": "xorg-libxtst"
           },
           {
@@ -7721,6 +7729,10 @@
             "target": "xorg-libxrandr"
           },
           {
+            "source": "xorg-libxscrnsaver",
+            "target": "sdl"
+          },
+          {
             "source": "xorg-libxshmfence",
             "target": "qt-webengine"
           },
@@ -7846,10 +7858,6 @@
           },
           {
             "source": "xorg-util-macros",
-            "target": "sdl"
-          },
-          {
-            "source": "xorg-util-macros",
             "target": "vulkan-loader"
           },
           {
@@ -7919,6 +7927,10 @@
           {
             "source": "xorg-util-macros",
             "target": "xorg-libxrender"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-util-macros",
@@ -11717,6 +11729,12 @@
             "id": "xorg-libxrender",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxrender.json"
+            }
+          },
+          {
+            "id": "xorg-libxscrnsaver",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-libxscrnsaver.json"
             }
           },
           {
