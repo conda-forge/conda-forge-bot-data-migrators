@@ -410,12 +410,6 @@
             }
           },
           {
-            "id": "r-paramhelpers",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-paramhelpers.json"
-            }
-          },
-          {
             "id": "r-pastclim",
             "payload": {
               "__lazy_json__": "node_attrs/r-pastclim.json"
@@ -611,6 +605,12 @@
             "id": "r-sombrero",
             "payload": {
               "__lazy_json__": "node_attrs/r-sombrero.json"
+            }
+          },
+          {
+            "id": "r-spatstat.model",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-spatstat.model.json"
             }
           },
           {
@@ -21612,6 +21612,10 @@
           },
           {
             "source": "r-generics",
+            "target": "r-tfdatasets"
+          },
+          {
+            "source": "r-generics",
             "target": "r-themis"
           },
           {
@@ -39297,6 +39301,10 @@
           {
             "source": "r-magrittr",
             "target": "r-textrecipes"
+          },
+          {
+            "source": "r-magrittr",
+            "target": "r-tfdatasets"
           },
           {
             "source": "r-magrittr",
@@ -62500,6 +62508,10 @@
           },
           {
             "source": "r-reticulate",
+            "target": "r-tfdatasets"
+          },
+          {
+            "source": "r-reticulate",
             "target": "r-tfestimators"
           },
           {
@@ -65213,6 +65225,10 @@
           {
             "source": "r-rlang",
             "target": "r-textrecipes"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-tfdatasets"
           },
           {
             "source": "r-rlang",
@@ -76580,6 +76596,10 @@
           },
           {
             "source": "r-tensorflow",
+            "target": "r-tfdatasets"
+          },
+          {
+            "source": "r-tensorflow",
             "target": "r-tfestimators"
           },
           {
@@ -77211,8 +77231,16 @@
             "target": "r-tensorflow"
           },
           {
+            "source": "r-tfdatasets",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-tfestimators",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-tfestimators",
+            "target": "r-tfdatasets"
           },
           {
             "source": "r-tfisher",
@@ -80281,6 +80309,10 @@
           {
             "source": "r-tidyselect",
             "target": "r-targets"
+          },
+          {
+            "source": "r-tidyselect",
+            "target": "r-tfdatasets"
           },
           {
             "source": "r-tidyselect",
@@ -107241,6 +107273,12 @@
             "id": "r-tfautograph",
             "payload": {
               "__lazy_json__": "node_attrs/r-tfautograph.json"
+            }
+          },
+          {
+            "id": "r-tfdatasets",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tfdatasets.json"
             }
           },
           {
