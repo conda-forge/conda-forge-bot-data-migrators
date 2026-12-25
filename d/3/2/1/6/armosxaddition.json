@@ -57923,6 +57923,10 @@
           },
           {
             "source": "make",
+            "target": "r-lmtest"
+          },
+          {
+            "source": "make",
             "target": "r-lobstr"
           },
           {
@@ -105487,6 +105491,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-lmtest"
+          },
+          {
+            "source": "r-base",
             "target": "r-lobstr"
           },
           {
@@ -108652,6 +108660,14 @@
           {
             "source": "r-lmom",
             "target": "r-gld"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-forecast"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-seurat"
           },
           {
             "source": "r-lobstr",
@@ -112155,11 +112171,11 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-performanceanalytics"
+            "target": "r-lmtest"
           },
           {
             "source": "r-zoo",
-            "target": "r-seurat"
+            "target": "r-performanceanalytics"
           },
           {
             "source": "r-zoo",
@@ -150918,6 +150934,12 @@
             "id": "r-lmom",
             "payload": {
               "__lazy_json__": "node_attrs/r-lmom.json"
+            }
+          },
+          {
+            "id": "r-lmtest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-lmtest.json"
             }
           },
           {
