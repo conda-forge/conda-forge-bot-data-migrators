@@ -11051,10 +11051,6 @@
           },
           {
             "source": "bash",
-            "target": "sdl"
-          },
-          {
-            "source": "bash",
             "target": "sdl2_image"
           },
           {
@@ -11800,6 +11796,10 @@
           {
             "source": "bash",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "bash",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "bash",
@@ -22623,10 +22623,6 @@
           },
           {
             "source": "cmake",
-            "target": "pymatgen"
-          },
-          {
-            "source": "cmake",
             "target": "pymdi"
           },
           {
@@ -23156,6 +23152,10 @@
           {
             "source": "cmake",
             "target": "spdlog"
+          },
+          {
+            "source": "cmake",
+            "target": "spglib"
           },
           {
             "source": "cmake",
@@ -39067,15 +39067,7 @@
           },
           {
             "source": "gtest",
-            "target": "mcstas-suite"
-          },
-          {
-            "source": "gtest",
             "target": "msgpack-c"
-          },
-          {
-            "source": "gtest",
-            "target": "pymatgen"
           },
           {
             "source": "gtest",
@@ -39092,6 +39084,10 @@
           {
             "source": "gtest",
             "target": "snappy"
+          },
+          {
+            "source": "gtest",
+            "target": "spglib"
           },
           {
             "source": "gtest",
@@ -53999,10 +53995,6 @@
           },
           {
             "source": "libtool",
-            "target": "sdl"
-          },
-          {
-            "source": "libtool",
             "target": "sdl2_image"
           },
           {
@@ -54748,6 +54740,10 @@
           {
             "source": "libtool",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "libtool",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "libtool",
@@ -64703,10 +64699,6 @@
           },
           {
             "source": "ninja",
-            "target": "pymatgen"
-          },
-          {
-            "source": "ninja",
             "target": "pymdi"
           },
           {
@@ -65180,6 +65172,10 @@
           {
             "source": "ninja",
             "target": "soxr"
+          },
+          {
+            "source": "ninja",
+            "target": "spglib"
           },
           {
             "source": "ninja",
@@ -67944,6 +67940,10 @@
           {
             "source": "numpy",
             "target": "spacy-pkuseg"
+          },
+          {
+            "source": "numpy",
+            "target": "spglib"
           },
           {
             "source": "numpy",
@@ -73919,10 +73919,6 @@
           },
           {
             "source": "pkg-config",
-            "target": "sdl"
-          },
-          {
-            "source": "pkg-config",
             "target": "sdl2_image"
           },
           {
@@ -74236,6 +74232,10 @@
           {
             "source": "pkg-config",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "pkg-config",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "pkg-config",
@@ -74927,10 +74927,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "r-rgl"
-          },
-          {
-            "source": "pkgconf",
             "target": "r-rmariadb"
           },
           {
@@ -75152,6 +75148,10 @@
           {
             "source": "pkgconf",
             "target": "xorg-libxpm"
+          },
+          {
+            "source": "pkgconf",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "pkgconf",
@@ -83311,10 +83311,6 @@
           },
           {
             "source": "python",
-            "target": "sdl"
-          },
-          {
-            "source": "python",
             "target": "seccomp-split"
           },
           {
@@ -83428,6 +83424,10 @@
           {
             "source": "python",
             "target": "spacy-pkuseg"
+          },
+          {
+            "source": "python",
+            "target": "spglib"
           },
           {
             "source": "python",
@@ -84016,6 +84016,10 @@
           {
             "source": "python",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "python",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "python",
@@ -86403,10 +86407,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "pymatgen"
-          },
-          {
-            "source": "pyyaml",
             "target": "pynacl"
           },
           {
@@ -86540,6 +86540,10 @@
           {
             "source": "pyyaml",
             "target": "sortmerna"
+          },
+          {
+            "source": "pyyaml",
+            "target": "spglib"
           },
           {
             "source": "pyyaml",
@@ -102646,6 +102650,14 @@
             "target": "vowpalwabbit"
           },
           {
+            "source": "spglib",
+            "target": "mcstas-suite"
+          },
+          {
+            "source": "spglib",
+            "target": "pymatgen"
+          },
+          {
             "source": "spiceypy",
             "target": "pykep"
           },
@@ -111503,10 +111515,6 @@
           },
           {
             "source": "xorg-libx11",
-            "target": "poppler"
-          },
-          {
-            "source": "xorg-libx11",
             "target": "pulseaudio"
           },
           {
@@ -111672,6 +111680,10 @@
           {
             "source": "xorg-libx11",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "xorg-libx11",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libx11",
@@ -112063,10 +112075,6 @@
           },
           {
             "source": "xorg-libxext",
-            "target": "poppler"
-          },
-          {
-            "source": "xorg-libxext",
             "target": "pygame-ce"
           },
           {
@@ -112176,6 +112184,10 @@
           {
             "source": "xorg-libxext",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "xorg-libxext",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-libxext",
@@ -112714,6 +112726,18 @@
             "target": "vtk"
           },
           {
+            "source": "xorg-libxscrnsaver",
+            "target": "poppler"
+          },
+          {
+            "source": "xorg-libxscrnsaver",
+            "target": "r-rgl"
+          },
+          {
+            "source": "xorg-libxscrnsaver",
+            "target": "sdl"
+          },
+          {
             "source": "xorg-libxshmfence",
             "target": "gst-python"
           },
@@ -113195,10 +113219,6 @@
           },
           {
             "source": "xorg-util-macros",
-            "target": "sdl"
-          },
-          {
-            "source": "xorg-util-macros",
             "target": "sfml"
           },
           {
@@ -113332,6 +113352,10 @@
           {
             "source": "xorg-util-macros",
             "target": "xorg-libxres"
+          },
+          {
+            "source": "xorg-util-macros",
+            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-util-macros",
@@ -130431,6 +130455,12 @@
             }
           },
           {
+            "id": "spglib",
+            "payload": {
+              "__lazy_json__": "node_attrs/spglib.json"
+            }
+          },
+          {
             "id": "spiceypy",
             "payload": {
               "__lazy_json__": "node_attrs/spiceypy.json"
@@ -131934,6 +131964,12 @@
             "id": "xorg-libxres",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxres.json"
+            }
+          },
+          {
+            "id": "xorg-libxscrnsaver",
+            "payload": {
+              "__lazy_json__": "node_attrs/xorg-libxscrnsaver.json"
             }
           },
           {
