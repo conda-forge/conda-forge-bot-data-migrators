@@ -116,12 +116,6 @@
             }
           },
           {
-            "id": "r-broomextra",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-broomextra.json"
-            }
-          },
-          {
             "id": "r-cancensus",
             "payload": {
               "__lazy_json__": "node_attrs/r-cancensus.json"
@@ -137,12 +131,6 @@
             "id": "r-cchsflow",
             "payload": {
               "__lazy_json__": "node_attrs/r-cchsflow.json"
-            }
-          },
-          {
-            "id": "r-cctools",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-cctools.json"
             }
           },
           {
@@ -269,12 +257,6 @@
             "id": "r-geojsonio",
             "payload": {
               "__lazy_json__": "node_attrs/r-geojsonio.json"
-            }
-          },
-          {
-            "id": "r-geoprocessor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-geoprocessor.json"
             }
           },
           {
@@ -26118,10 +26100,6 @@
           },
           {
             "source": "r-glue",
-            "target": "r-data.validator"
-          },
-          {
-            "source": "r-glue",
             "target": "r-dbplyr"
           },
           {
@@ -26611,6 +26589,10 @@
           {
             "source": "r-glue",
             "target": "r-shiny.router"
+          },
+          {
+            "source": "r-glue",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-glue",
@@ -29430,6 +29412,10 @@
           },
           {
             "source": "r-htmltools",
+            "target": "r-shiny.semantic"
+          },
+          {
+            "source": "r-htmltools",
             "target": "r-shinyalert"
           },
           {
@@ -29879,6 +29865,10 @@
           {
             "source": "r-htmlwidgets",
             "target": "r-semantic.assets"
+          },
+          {
+            "source": "r-htmlwidgets",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-htmlwidgets",
@@ -32746,10 +32736,6 @@
           },
           {
             "source": "r-jsonlite",
-            "target": "r-data.validator"
-          },
-          {
-            "source": "r-jsonlite",
             "target": "r-dataretrieval"
           },
           {
@@ -33459,6 +33445,10 @@
           {
             "source": "r-jsonlite",
             "target": "r-shiny.react"
+          },
+          {
+            "source": "r-jsonlite",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-jsonlite",
@@ -37265,6 +37255,82 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-lmtest",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-aer"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-betareg"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-clusterses"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-dharma"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-forecast"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-fsa"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-grf"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-ivreg"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-mlogit"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-onesamplemr"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-orcutt"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-plm"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-prais"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-rcompanion"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-seurat"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-systemfit"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-vars"
+          },
+          {
+            "source": "r-lmtest",
+            "target": "r-vcd"
+          },
+          {
             "source": "r-lmtp",
             "target": "conda-forge-pinning"
           },
@@ -38298,10 +38364,6 @@
           },
           {
             "source": "r-magrittr",
-            "target": "r-data.validator"
-          },
-          {
-            "source": "r-magrittr",
             "target": "r-dbitest"
           },
           {
@@ -39159,6 +39221,10 @@
           {
             "source": "r-magrittr",
             "target": "r-shinipsum"
+          },
+          {
+            "source": "r-magrittr",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-magrittr",
@@ -53494,6 +53560,10 @@
           },
           {
             "source": "r-purrr",
+            "target": "r-shiny.semantic"
+          },
+          {
+            "source": "r-purrr",
             "target": "r-shinymodels"
           },
           {
@@ -55439,6 +55509,10 @@
           {
             "source": "r-r6",
             "target": "r-shiny"
+          },
+          {
+            "source": "r-r6",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-r6",
@@ -69546,7 +69620,7 @@
           },
           {
             "source": "r-semantic.assets",
-            "target": "r-data.validator"
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-semaphore",
@@ -70381,6 +70455,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-shiny.semantic",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-shiny.semantic",
+            "target": "r-data.validator"
+          },
+          {
             "source": "r-shinyace",
             "target": "conda-forge-pinning"
           },
@@ -70987,6 +71069,10 @@
           {
             "source": "r-shiny",
             "target": "r-shiny.router"
+          },
+          {
+            "source": "r-shiny",
+            "target": "r-shiny.semantic"
           },
           {
             "source": "r-shiny",
@@ -85974,10 +86060,6 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-betareg"
-          },
-          {
-            "source": "r-zoo",
             "target": "r-bimets"
           },
           {
@@ -85999,14 +86081,6 @@
           {
             "source": "r-zoo",
             "target": "r-clinify"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-clusterses"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-dharma"
           },
           {
             "source": "r-zoo",
@@ -86050,10 +86124,6 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-fsa"
-          },
-          {
-            "source": "r-zoo",
             "target": "r-ggpp"
           },
           {
@@ -86063,10 +86133,6 @@
           {
             "source": "r-zoo",
             "target": "r-greybox"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-grf"
           },
           {
             "source": "r-zoo",
@@ -86086,15 +86152,11 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-ivreg"
-          },
-          {
-            "source": "r-zoo",
             "target": "r-licors"
           },
           {
             "source": "r-zoo",
-            "target": "r-mlogit"
+            "target": "r-lmtest"
           },
           {
             "source": "r-zoo",
@@ -86103,14 +86165,6 @@
           {
             "source": "r-zoo",
             "target": "r-nanotime"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-onesamplemr"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-orcutt"
           },
           {
             "source": "r-zoo",
@@ -86134,10 +86188,6 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-prais"
-          },
-          {
-            "source": "r-zoo",
             "target": "r-quandl"
           },
           {
@@ -86158,10 +86208,6 @@
           },
           {
             "source": "r-zoo",
-            "target": "r-rcompanion"
-          },
-          {
-            "source": "r-zoo",
             "target": "r-robstattm"
           },
           {
@@ -86175,10 +86221,6 @@
           {
             "source": "r-zoo",
             "target": "r-segclust2d"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-seurat"
           },
           {
             "source": "r-zoo",
@@ -86207,10 +86249,6 @@
           {
             "source": "r-zoo",
             "target": "r-svars"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-systemfit"
           },
           {
             "source": "r-zoo",
@@ -86255,14 +86293,6 @@
           {
             "source": "r-zoo",
             "target": "r-umx"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-vars"
-          },
-          {
-            "source": "r-zoo",
-            "target": "r-vcd"
           },
           {
             "source": "r-zoo",
@@ -96652,6 +96682,12 @@
             }
           },
           {
+            "id": "r-lmtest",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-lmtest.json"
+            }
+          },
+          {
             "id": "r-lmtp",
             "payload": {
               "__lazy_json__": "node_attrs/r-lmtp.json"
@@ -104923,6 +104959,12 @@
             "id": "r-shiny.router",
             "payload": {
               "__lazy_json__": "node_attrs/r-shiny.router.json"
+            }
+          },
+          {
+            "id": "r-shiny.semantic",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-shiny.semantic.json"
             }
           },
           {
