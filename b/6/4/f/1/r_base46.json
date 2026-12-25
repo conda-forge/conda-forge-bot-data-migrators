@@ -272,12 +272,6 @@
             }
           },
           {
-            "id": "r-ggspatial",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggspatial.json"
-            }
-          },
-          {
             "id": "r-ghostknockoff",
             "payload": {
               "__lazy_json__": "node_attrs/r-ghostknockoff.json"
@@ -20315,6 +20309,10 @@
             "target": "r-zoib"
           },
           {
+            "source": "r-fossil",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-fourpno",
             "target": "conda-forge-pinning"
           },
@@ -35531,6 +35529,10 @@
             "target": "r-riskregression"
           },
           {
+            "source": "r-lava",
+            "target": "r-timereg"
+          },
+          {
             "source": "r-lazyeval",
             "target": "conda-forge-pinning"
           },
@@ -39689,6 +39691,10 @@
           {
             "source": "r-maps",
             "target": "r-fields"
+          },
+          {
+            "source": "r-maps",
+            "target": "r-fossil"
           },
           {
             "source": "r-maps",
@@ -46964,10 +46970,6 @@
           },
           {
             "source": "r-numderiv",
-            "target": "r-pec"
-          },
-          {
-            "source": "r-numderiv",
             "target": "r-phytools"
           },
           {
@@ -46977,10 +46979,6 @@
           {
             "source": "r-numderiv",
             "target": "r-qrm"
-          },
-          {
-            "source": "r-numderiv",
-            "target": "r-riskregression"
           },
           {
             "source": "r-numderiv",
@@ -47005,6 +47003,10 @@
           {
             "source": "r-numderiv",
             "target": "r-tcplfit2"
+          },
+          {
+            "source": "r-numderiv",
+            "target": "r-timereg"
           },
           {
             "source": "r-numderiv",
@@ -70364,6 +70366,10 @@
           },
           {
             "source": "r-shapefiles",
+            "target": "r-fossil"
+          },
+          {
+            "source": "r-shapefiles",
             "target": "r-rsaga"
           },
           {
@@ -73057,6 +73063,10 @@
           {
             "source": "r-sp",
             "target": "r-elsa"
+          },
+          {
+            "source": "r-sp",
+            "target": "r-fossil"
           },
           {
             "source": "r-sp",
@@ -75953,6 +75963,10 @@
           {
             "source": "r-survival",
             "target": "r-tidycmprsk"
+          },
+          {
+            "source": "r-survival",
+            "target": "r-timereg"
           },
           {
             "source": "r-survival",
@@ -80561,6 +80575,22 @@
           {
             "source": "r-timedate",
             "target": "r-timetk"
+          },
+          {
+            "source": "r-timereg",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-timereg",
+            "target": "r-mets"
+          },
+          {
+            "source": "r-timereg",
+            "target": "r-pec"
+          },
+          {
+            "source": "r-timereg",
+            "target": "r-riskregression"
           },
           {
             "source": "r-timeroc",
@@ -92583,6 +92613,12 @@
             "id": "r-formula.tools",
             "payload": {
               "__lazy_json__": "node_attrs/r-formula.tools.json"
+            }
+          },
+          {
+            "id": "r-fossil",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fossil.json"
             }
           },
           {
@@ -107607,6 +107643,12 @@
             "id": "r-timedate",
             "payload": {
               "__lazy_json__": "node_attrs/r-timedate.json"
+            }
+          },
+          {
+            "id": "r-timereg",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-timereg.json"
             }
           },
           {
