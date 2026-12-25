@@ -302,12 +302,6 @@
             }
           },
           {
-            "id": "r-ggmulti",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggmulti.json"
-            }
-          },
-          {
             "id": "r-ggpmisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-ggpmisc.json"
@@ -353,6 +347,12 @@
             "id": "r-hergm",
             "payload": {
               "__lazy_json__": "node_attrs/r-hergm.json"
+            }
+          },
+          {
+            "id": "r-hh",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hh.json"
             }
           },
           {
@@ -602,12 +602,6 @@
             }
           },
           {
-            "id": "r-prt",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-prt.json"
-            }
-          },
-          {
             "id": "r-psychtools",
             "payload": {
               "__lazy_json__": "node_attrs/r-psychtools.json"
@@ -650,9 +644,9 @@
             }
           },
           {
-            "id": "r-rcarb",
+            "id": "r-rastervis",
             "payload": {
-              "__lazy_json__": "node_attrs/r-rcarb.json"
+              "__lazy_json__": "node_attrs/r-rastervis.json"
             }
           },
           {
@@ -683,6 +677,12 @@
             "id": "r-ridigbio",
             "payload": {
               "__lazy_json__": "node_attrs/r-ridigbio.json"
+            }
+          },
+          {
+            "id": "r-rlumshiny",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rlumshiny.json"
             }
           },
           {
@@ -755,12 +755,6 @@
             "id": "r-seriation",
             "payload": {
               "__lazy_json__": "node_attrs/r-seriation.json"
-            }
-          },
-          {
-            "id": "r-shapviz",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-shapviz.json"
             }
           },
           {
@@ -872,6 +866,12 @@
             }
           },
           {
+            "id": "r-twang",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-twang.json"
+            }
+          },
+          {
             "id": "r-vetiver",
             "payload": {
               "__lazy_json__": "node_attrs/r-vetiver.json"
@@ -881,6 +881,12 @@
             "id": "r-vim",
             "payload": {
               "__lazy_json__": "node_attrs/r-vim.json"
+            }
+          },
+          {
+            "id": "r-visualizer",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-visualizer.json"
             }
           },
           {
@@ -905,12 +911,6 @@
             "id": "r-whitening",
             "payload": {
               "__lazy_json__": "node_attrs/r-whitening.json"
-            }
-          },
-          {
-            "id": "rstudio",
-            "payload": {
-              "__lazy_json__": "node_attrs/rstudio.json"
             }
           },
           {
@@ -5371,6 +5371,10 @@
           {
             "source": "r-broomextra",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-broomextra",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-broom",
@@ -15574,6 +15578,10 @@
           },
           {
             "source": "r-dplyr",
+            "target": "r-groupedstats"
+          },
+          {
+            "source": "r-dplyr",
             "target": "r-growthcleanr"
           },
           {
@@ -17322,6 +17330,10 @@
           },
           {
             "source": "r-effectsize",
+            "target": "r-groupedstats"
+          },
+          {
+            "source": "r-effectsize",
             "target": "r-modelbased"
           },
           {
@@ -18979,6 +18991,14 @@
           {
             "source": "r-finch",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-findpython",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-findpython",
+            "target": "r-argparse"
           },
           {
             "source": "r-finetune",
@@ -26326,6 +26346,10 @@
           },
           {
             "source": "r-glue",
+            "target": "r-groupedstats"
+          },
+          {
+            "source": "r-glue",
             "target": "r-gt"
           },
           {
@@ -27641,6 +27665,10 @@
             "target": "r-cvms"
           },
           {
+            "source": "r-groupedstats",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-growthcleanr",
             "target": "conda-forge-pinning"
           },
@@ -28395,6 +28423,10 @@
           {
             "source": "r-haven",
             "target": "r-ggseqplot"
+          },
+          {
+            "source": "r-haven",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-haven",
@@ -29835,6 +29867,10 @@
           {
             "source": "r-htmlwidgets",
             "target": "r-nglviewer"
+          },
+          {
+            "source": "r-htmlwidgets",
+            "target": "r-nomnoml"
           },
           {
             "source": "r-htmlwidgets",
@@ -32011,6 +32047,10 @@
           {
             "source": "r-ipmisc",
             "target": "r-broomextra"
+          },
+          {
+            "source": "r-ipmisc",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-ipmisc",
@@ -36598,6 +36638,10 @@
           },
           {
             "source": "r-lifecycle",
+            "target": "r-nomnoml"
+          },
+          {
+            "source": "r-lifecycle",
             "target": "r-openimager"
           },
           {
@@ -37163,6 +37207,10 @@
           {
             "source": "r-lme4",
             "target": "r-grafify"
+          },
+          {
+            "source": "r-lme4",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-lme4",
@@ -46725,6 +46773,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-nomnoml",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-nomnoml",
+            "target": "r-flow"
+          },
+          {
             "source": "r-noncompart",
             "target": "conda-forge-pinning"
           },
@@ -48211,6 +48267,10 @@
           {
             "source": "r-parameters",
             "target": "r-ggstatsplot"
+          },
+          {
+            "source": "r-parameters",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-parameters",
@@ -50990,10 +51050,6 @@
           },
           {
             "source": "r-png",
-            "target": "r-flow"
-          },
-          {
-            "source": "r-png",
             "target": "r-ggmap"
           },
           {
@@ -51059,6 +51115,10 @@
           {
             "source": "r-png",
             "target": "r-marquee"
+          },
+          {
+            "source": "r-png",
+            "target": "r-nomnoml"
           },
           {
             "source": "r-png",
@@ -53227,6 +53287,10 @@
           {
             "source": "r-purrr",
             "target": "r-groupdata2"
+          },
+          {
+            "source": "r-purrr",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-purrr",
@@ -56582,6 +56646,10 @@
           },
           {
             "source": "r-rchoicedialogs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rcircos",
             "target": "conda-forge-pinning"
           },
           {
@@ -63950,10 +64018,6 @@
           },
           {
             "source": "r-rlang",
-            "target": "r-flow"
-          },
-          {
-            "source": "r-rlang",
             "target": "r-flowchart"
           },
           {
@@ -64295,6 +64359,10 @@
           {
             "source": "r-rlang",
             "target": "r-groupdata2"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-rlang",
@@ -64687,6 +64755,10 @@
           {
             "source": "r-rlang",
             "target": "r-neonutilities"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-nomnoml"
           },
           {
             "source": "r-rlang",
@@ -71861,6 +71933,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-skimr",
+            "target": "r-groupedstats"
+          },
+          {
             "source": "r-skmeans",
             "target": "conda-forge-pinning"
           },
@@ -78114,6 +78190,10 @@
           },
           {
             "source": "r-tibble",
+            "target": "r-groupedstats"
+          },
+          {
+            "source": "r-tibble",
             "target": "r-gsdesign"
           },
           {
@@ -79607,6 +79687,10 @@
           {
             "source": "r-tidyr",
             "target": "r-groupdata2"
+          },
+          {
+            "source": "r-tidyr",
+            "target": "r-groupedstats"
           },
           {
             "source": "r-tidyr",
@@ -83726,11 +83810,11 @@
           },
           {
             "source": "r-webshot2",
-            "target": "r-flow"
+            "target": "r-jmv"
           },
           {
             "source": "r-webshot2",
-            "target": "r-jmv"
+            "target": "r-nomnoml"
           },
           {
             "source": "r-webshot",
@@ -92548,6 +92632,12 @@
             }
           },
           {
+            "id": "r-findpython",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-findpython.json"
+            }
+          },
+          {
             "id": "r-finetune",
             "payload": {
               "__lazy_json__": "node_attrs/r-finetune.json"
@@ -94705,6 +94795,12 @@
             "id": "r-groupdata2",
             "payload": {
               "__lazy_json__": "node_attrs/r-groupdata2.json"
+            }
+          },
+          {
+            "id": "r-groupedstats",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-groupedstats.json"
             }
           },
           {
@@ -99436,6 +99532,12 @@
             }
           },
           {
+            "id": "r-nomnoml",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-nomnoml.json"
+            }
+          },
+          {
             "id": "r-noncompart",
             "payload": {
               "__lazy_json__": "node_attrs/r-noncompart.json"
@@ -102535,6 +102637,12 @@
             "id": "r-rchoicedialogs",
             "payload": {
               "__lazy_json__": "node_attrs/r-rchoicedialogs.json"
+            }
+          },
+          {
+            "id": "r-rcircos",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rcircos.json"
             }
           },
           {
