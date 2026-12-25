@@ -234,7 +234,7 @@
           },
           {
             "source": "assimp",
-            "target": "qt-3d"
+            "target": "pyside2"
           },
           {
             "source": "ast-serialize",
@@ -2847,10 +2847,6 @@
           {
             "source": "libglvnd",
             "target": "pyside2"
-          },
-          {
-            "source": "libglvnd",
-            "target": "qt-3d"
           },
           {
             "source": "libglvnd",
@@ -6289,10 +6285,6 @@
             "target": "roboplan"
           },
           {
-            "source": "qt-3d",
-            "target": "pyside2"
-          },
-          {
             "source": "qt-charts",
             "target": "pyside2"
           },
@@ -6311,10 +6303,6 @@
           {
             "source": "qt-main",
             "target": "pyside2"
-          },
-          {
-            "source": "qt-main",
-            "target": "qt-3d"
           },
           {
             "source": "qt-main",
@@ -7014,10 +7002,6 @@
           },
           {
             "source": "vulkan-headers",
-            "target": "qt-3d"
-          },
-          {
-            "source": "vulkan-headers",
             "target": "qt-graphs"
           },
           {
@@ -7059,10 +7043,6 @@
           {
             "source": "vulkan-loader",
             "target": "pyside2"
-          },
-          {
-            "source": "vulkan-loader",
-            "target": "qt-3d"
           },
           {
             "source": "vulkan-loader",
@@ -7434,10 +7414,6 @@
           },
           {
             "source": "xorg-libx11",
-            "target": "xorg-libxscrnsaver"
-          },
-          {
-            "source": "xorg-libx11",
             "target": "xorg-libxtst"
           },
           {
@@ -7590,10 +7566,6 @@
           },
           {
             "source": "xorg-libxext",
-            "target": "xorg-libxscrnsaver"
-          },
-          {
-            "source": "xorg-libxext",
             "target": "xorg-libxtst"
           },
           {
@@ -7749,10 +7721,6 @@
             "target": "xorg-libxrandr"
           },
           {
-            "source": "xorg-libxscrnsaver",
-            "target": "sdl"
-          },
-          {
             "source": "xorg-libxshmfence",
             "target": "qt-webengine"
           },
@@ -7878,6 +7846,10 @@
           },
           {
             "source": "xorg-util-macros",
+            "target": "sdl"
+          },
+          {
+            "source": "xorg-util-macros",
             "target": "vulkan-loader"
           },
           {
@@ -7947,10 +7919,6 @@
           {
             "source": "xorg-util-macros",
             "target": "xorg-libxrender"
-          },
-          {
-            "source": "xorg-util-macros",
-            "target": "xorg-libxscrnsaver"
           },
           {
             "source": "xorg-util-macros",
@@ -8474,15 +8442,15 @@
           },
           {
             "source": "zlib",
+            "target": "pyside2"
+          },
+          {
+            "source": "zlib",
             "target": "python"
           },
           {
             "source": "zlib",
             "target": "pytorch-cpu"
-          },
-          {
-            "source": "zlib",
-            "target": "qt-3d"
           },
           {
             "source": "zlib",
@@ -10966,12 +10934,6 @@
             }
           },
           {
-            "id": "qt-3d",
-            "payload": {
-              "__lazy_json__": "node_attrs/qt-3d.json"
-            }
-          },
-          {
             "id": "qt-charts",
             "payload": {
               "__lazy_json__": "node_attrs/qt-charts.json"
@@ -11755,12 +11717,6 @@
             "id": "xorg-libxrender",
             "payload": {
               "__lazy_json__": "node_attrs/xorg-libxrender.json"
-            }
-          },
-          {
-            "id": "xorg-libxscrnsaver",
-            "payload": {
-              "__lazy_json__": "node_attrs/xorg-libxscrnsaver.json"
             }
           },
           {
