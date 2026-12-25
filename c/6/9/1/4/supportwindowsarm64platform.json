@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -4044,6 +4051,10 @@
           {
             "source": "cmake",
             "target": "mbedtls"
+          },
+          {
+            "source": "cmake",
+            "target": "metis"
           },
           {
             "source": "cmake",
@@ -11595,6 +11606,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "mpc"
           },
           {
@@ -12532,6 +12547,10 @@
           {
             "source": "menuinst",
             "target": "conda-standalone"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
           },
           {
             "source": "micromamba",
@@ -14140,6 +14159,10 @@
           {
             "source": "ninja",
             "target": "tiledb"
+          },
+          {
+            "source": "ninja",
+            "target": "turbohtml"
           },
           {
             "source": "ninja",
@@ -16119,10 +16142,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "ast-serialize"
-          },
-          {
-            "source": "pkgconf",
             "target": "at-spi2-core"
           },
           {
@@ -16143,15 +16162,7 @@
           },
           {
             "source": "pkgconf",
-            "target": "charset-normalizer"
-          },
-          {
-            "source": "pkgconf",
             "target": "check"
-          },
-          {
-            "source": "pkgconf",
-            "target": "conda"
           },
           {
             "source": "pkgconf",
@@ -16159,15 +16170,7 @@
           },
           {
             "source": "pkgconf",
-            "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "pkgconf",
             "target": "conda-mirror"
-          },
-          {
-            "source": "pkgconf",
-            "target": "conda-standalone"
           },
           {
             "source": "pkgconf",
@@ -16219,19 +16222,7 @@
           },
           {
             "source": "pkgconf",
-            "target": "hypothesis"
-          },
-          {
-            "source": "pkgconf",
             "target": "json-c"
-          },
-          {
-            "source": "pkgconf",
-            "target": "kealib"
-          },
-          {
-            "source": "pkgconf",
-            "target": "libcst"
           },
           {
             "source": "pkgconf",
@@ -16303,27 +16294,11 @@
           },
           {
             "source": "pkgconf",
-            "target": "multidict"
-          },
-          {
-            "source": "pkgconf",
             "target": "mvapich"
           },
           {
             "source": "pkgconf",
-            "target": "mypy"
-          },
-          {
-            "source": "pkgconf",
             "target": "nanoarrow"
-          },
-          {
-            "source": "pkgconf",
-            "target": "nh3"
-          },
-          {
-            "source": "pkgconf",
-            "target": "numba"
           },
           {
             "source": "pkgconf",
@@ -16355,10 +16330,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "pillow"
-          },
-          {
-            "source": "pkgconf",
             "target": "pixi"
           },
           {
@@ -16379,31 +16350,11 @@
           },
           {
             "source": "pkgconf",
-            "target": "py-rattler"
-          },
-          {
-            "source": "pkgconf",
-            "target": "py-rattler-build"
-          },
-          {
-            "source": "pkgconf",
-            "target": "pyarrow"
-          },
-          {
-            "source": "pkgconf",
             "target": "pycairo"
           },
           {
             "source": "pkgconf",
             "target": "pygobject"
-          },
-          {
-            "source": "pkgconf",
-            "target": "pynacl"
-          },
-          {
-            "source": "pkgconf",
-            "target": "pytorch-cpu"
           },
           {
             "source": "pkgconf",
@@ -16459,6 +16410,10 @@
           },
           {
             "source": "pkgconf",
+            "target": "turbohtml"
+          },
+          {
+            "source": "pkgconf",
             "target": "ucx-split"
           },
           {
@@ -16468,18 +16423,6 @@
           {
             "source": "pkgconf",
             "target": "valgrind"
-          },
-          {
-            "source": "pkgconf",
-            "target": "watchfiles"
-          },
-          {
-            "source": "pkgconf",
-            "target": "wcwidth"
-          },
-          {
-            "source": "pkgconf",
-            "target": "websockets"
           },
           {
             "source": "pkgconf",
@@ -18304,6 +18247,10 @@
           {
             "source": "python",
             "target": "tornado"
+          },
+          {
+            "source": "python",
+            "target": "turbohtml"
           },
           {
             "source": "python",
@@ -21103,6 +21050,94 @@
           },
           {
             "source": "tornado",
+            "target": "websockets"
+          },
+          {
+            "source": "turbohtml",
+            "target": "ast-serialize"
+          },
+          {
+            "source": "turbohtml",
+            "target": "charset-normalizer"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda-forge-ci-setup"
+          },
+          {
+            "source": "turbohtml",
+            "target": "conda-standalone"
+          },
+          {
+            "source": "turbohtml",
+            "target": "hypothesis"
+          },
+          {
+            "source": "turbohtml",
+            "target": "kealib"
+          },
+          {
+            "source": "turbohtml",
+            "target": "libcst"
+          },
+          {
+            "source": "turbohtml",
+            "target": "multidict"
+          },
+          {
+            "source": "turbohtml",
+            "target": "mypy"
+          },
+          {
+            "source": "turbohtml",
+            "target": "nh3"
+          },
+          {
+            "source": "turbohtml",
+            "target": "numba"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pillow"
+          },
+          {
+            "source": "turbohtml",
+            "target": "py-rattler"
+          },
+          {
+            "source": "turbohtml",
+            "target": "py-rattler-build"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pyarrow"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pynacl"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "turbohtml",
+            "target": "pyzmq"
+          },
+          {
+            "source": "turbohtml",
+            "target": "watchfiles"
+          },
+          {
+            "source": "turbohtml",
+            "target": "wcwidth"
+          },
+          {
+            "source": "turbohtml",
             "target": "websockets"
           },
           {
@@ -26399,6 +26434,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -28316,6 +28357,12 @@
             "id": "zstd",
             "payload": {
               "__lazy_json__": "node_attrs/zstd.json"
+            }
+          },
+          {
+            "id": "turbohtml",
+            "payload": {
+              "__lazy_json__": "node_attrs/turbohtml.json"
             }
           }
         ]
