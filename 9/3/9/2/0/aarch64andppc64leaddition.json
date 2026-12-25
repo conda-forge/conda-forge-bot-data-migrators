@@ -7727,10 +7727,6 @@
           },
           {
             "source": "bash",
-            "target": "metis"
-          },
-          {
-            "source": "bash",
             "target": "metplus"
           },
           {
@@ -21975,10 +21971,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -23568,6 +23560,10 @@
           {
             "source": "cmake",
             "target": "yarp"
+          },
+          {
+            "source": "cmake",
+            "target": "ycm-cmake-modules"
           },
           {
             "source": "cmake",
@@ -50587,10 +50583,6 @@
           },
           {
             "source": "libtool",
-            "target": "metis"
-          },
-          {
-            "source": "libtool",
             "target": "metplus"
           },
           {
@@ -60326,62 +60318,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -65352,6 +65288,10 @@
           {
             "source": "ninja",
             "target": "yarp"
+          },
+          {
+            "source": "ninja",
+            "target": "ycm-cmake-modules"
           },
           {
             "source": "ninja",
@@ -113694,6 +113634,42 @@
             "target": "svt-av1"
           },
           {
+            "source": "ycm-cmake-modules",
+            "target": "dinrail"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "human-dynamics-estimation"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "icub-firmware-shared"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "icub-main"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "librobometry"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "resolve-robotics-uri-cpp"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "sharedlibpp"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "trintrin"
+          },
+          {
+            "source": "ycm-cmake-modules",
+            "target": "yarp"
+          },
+          {
             "source": "yoda",
             "target": "rivet"
           },
@@ -123121,12 +123097,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -131806,6 +131776,12 @@
             "id": "yasm",
             "payload": {
               "__lazy_json__": "node_attrs/yasm.json"
+            }
+          },
+          {
+            "id": "ycm-cmake-modules",
+            "payload": {
+              "__lazy_json__": "node_attrs/ycm-cmake-modules.json"
             }
           },
           {
