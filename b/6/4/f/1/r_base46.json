@@ -434,12 +434,6 @@
             }
           },
           {
-            "id": "r-modelstudio",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-modelstudio.json"
-            }
-          },
-          {
             "id": "r-modelsummary",
             "payload": {
               "__lazy_json__": "node_attrs/r-modelsummary.json"
@@ -461,12 +455,6 @@
             "id": "r-multimode",
             "payload": {
               "__lazy_json__": "node_attrs/r-multimode.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
@@ -524,21 +512,9 @@
             }
           },
           {
-            "id": "r-pkgmaker",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-pkgmaker.json"
-            }
-          },
-          {
             "id": "r-plnmodels",
             "payload": {
               "__lazy_json__": "node_attrs/r-plnmodels.json"
-            }
-          },
-          {
-            "id": "r-plsvarsel",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-plsvarsel.json"
             }
           },
           {
@@ -35224,6 +35200,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -35353,10 +35333,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45509,14 +45485,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98665,12 +98633,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
