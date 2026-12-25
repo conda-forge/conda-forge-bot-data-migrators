@@ -656,12 +656,6 @@
             }
           },
           {
-            "id": "r-sjmisc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-sjmisc.json"
-            }
-          },
-          {
             "id": "r-skynet",
             "payload": {
               "__lazy_json__": "node_attrs/r-skynet.json"
@@ -707,12 +701,6 @@
             "id": "r-synthpop",
             "payload": {
               "__lazy_json__": "node_attrs/r-synthpop.json"
-            }
-          },
-          {
-            "id": "r-tergm",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tergm.json"
             }
           },
           {
@@ -2460,6 +2448,10 @@
           },
           {
             "source": "r-assertthat",
+            "target": "r-cicerone"
+          },
+          {
+            "source": "r-assertthat",
             "target": "r-dgeobj"
           },
           {
@@ -2693,10 +2685,6 @@
           {
             "source": "r-assertthat",
             "target": "r-tibbletime"
-          },
-          {
-            "source": "r-assertthat",
-            "target": "r-tidycdisc"
           },
           {
             "source": "r-assertthat",
@@ -6909,6 +6897,14 @@
           {
             "source": "r-chunked",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-cicerone",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-cicerone",
+            "target": "r-tidycdisc"
           },
           {
             "source": "r-ciftitools",
@@ -31475,6 +31471,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-inaparc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-inaparc",
+            "target": "r-ppclust"
+          },
+          {
             "source": "r-incadata",
             "target": "conda-forge-pinning"
           },
@@ -34680,7 +34684,7 @@
           },
           {
             "source": "r-kpeaks",
-            "target": "r-ppclust"
+            "target": "r-inaparc"
           },
           {
             "source": "r-kpmt",
@@ -36024,11 +36028,11 @@
           },
           {
             "source": "r-lhs",
-            "target": "r-mlrmbo"
+            "target": "r-inaparc"
           },
           {
             "source": "r-lhs",
-            "target": "r-ppclust"
+            "target": "r-mlrmbo"
           },
           {
             "source": "r-lhs",
@@ -55000,6 +55004,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-cicerone"
+          },
+          {
+            "source": "r-r6",
             "target": "r-cliapp"
           },
           {
@@ -55557,10 +55565,6 @@
           {
             "source": "r-r6",
             "target": "r-threebrain"
-          },
-          {
-            "source": "r-r6",
-            "target": "r-tidycdisc"
           },
           {
             "source": "r-r6",
@@ -70192,6 +70196,10 @@
           },
           {
             "source": "r-sf",
+            "target": "r-sftime"
+          },
+          {
+            "source": "r-sf",
             "target": "r-simplevis"
           },
           {
@@ -70301,6 +70309,14 @@
           {
             "source": "r-sfsmisc",
             "target": "r-npregfast"
+          },
+          {
+            "source": "r-sftime",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-sftime",
+            "target": "r-gstat"
           },
           {
             "source": "r-sgdgmf",
@@ -70753,6 +70769,10 @@
           {
             "source": "r-shiny",
             "target": "r-chatgpt"
+          },
+          {
+            "source": "r-shiny",
+            "target": "r-cicerone"
           },
           {
             "source": "r-shiny",
@@ -88864,6 +88884,12 @@
             }
           },
           {
+            "id": "r-cicerone",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cicerone.json"
+            }
+          },
+          {
             "id": "r-ciftitools",
             "payload": {
               "__lazy_json__": "node_attrs/r-ciftitools.json"
@@ -95281,6 +95307,12 @@
             "id": "r-imputets",
             "payload": {
               "__lazy_json__": "node_attrs/r-imputets.json"
+            }
+          },
+          {
+            "id": "r-inaparc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-inaparc.json"
             }
           },
           {
@@ -104869,6 +104901,12 @@
             "id": "r-sfsmisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-sfsmisc.json"
+            }
+          },
+          {
+            "id": "r-sftime",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-sftime.json"
             }
           },
           {
