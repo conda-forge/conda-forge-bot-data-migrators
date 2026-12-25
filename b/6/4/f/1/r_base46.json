@@ -704,12 +704,6 @@
             }
           },
           {
-            "id": "r-sampsurf",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-sampsurf.json"
-            }
-          },
-          {
             "id": "r-sccs",
             "payload": {
               "__lazy_json__": "node_attrs/r-sccs.json"
@@ -809,12 +803,6 @@
             "id": "r-tlmoments",
             "payload": {
               "__lazy_json__": "node_attrs/r-tlmoments.json"
-            }
-          },
-          {
-            "id": "r-treeman",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-treeman.json"
             }
           },
           {
@@ -8771,6 +8759,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-cmls",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-cmls",
+            "target": "r-multiway"
+          },
+          {
             "source": "r-cmplot",
             "target": "conda-forge-pinning"
           },
@@ -14820,10 +14816,6 @@
           },
           {
             "source": "r-dplyr",
-            "target": "r-available"
-          },
-          {
-            "source": "r-dplyr",
             "target": "r-babelgene"
           },
           {
@@ -16521,6 +16513,10 @@
           {
             "source": "r-dplyr",
             "target": "r-tidyseurat"
+          },
+          {
+            "source": "r-dplyr",
+            "target": "r-tidytext"
           },
           {
             "source": "r-dplyr",
@@ -21472,19 +21468,11 @@
           },
           {
             "source": "r-generics",
-            "target": "r-available"
-          },
-          {
-            "source": "r-generics",
             "target": "r-baguette"
           },
           {
             "source": "r-generics",
             "target": "r-bestnormalize"
-          },
-          {
-            "source": "r-generics",
-            "target": "r-bibliometrix"
           },
           {
             "source": "r-generics",
@@ -21501,10 +21489,6 @@
           {
             "source": "r-generics",
             "target": "r-censored"
-          },
-          {
-            "source": "r-generics",
-            "target": "r-contentanalysis"
           },
           {
             "source": "r-generics",
@@ -21549,10 +21533,6 @@
           {
             "source": "r-generics",
             "target": "r-forecast"
-          },
-          {
-            "source": "r-generics",
-            "target": "r-ggpage"
           },
           {
             "source": "r-generics",
@@ -21728,6 +21708,10 @@
           },
           {
             "source": "r-generics",
+            "target": "r-tidytext"
+          },
+          {
+            "source": "r-generics",
             "target": "r-timetk"
           },
           {
@@ -21745,10 +21729,6 @@
           {
             "source": "r-generics",
             "target": "r-weightit"
-          },
-          {
-            "source": "r-generics",
-            "target": "r-widyr"
           },
           {
             "source": "r-generics",
@@ -30780,22 +30760,6 @@
           },
           {
             "source": "r-hunspell",
-            "target": "r-available"
-          },
-          {
-            "source": "r-hunspell",
-            "target": "r-bibliometrix"
-          },
-          {
-            "source": "r-hunspell",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-hunspell",
-            "target": "r-ggpage"
-          },
-          {
-            "source": "r-hunspell",
             "target": "r-spelling"
           },
           {
@@ -30804,7 +30768,7 @@
           },
           {
             "source": "r-hunspell",
-            "target": "r-widyr"
+            "target": "r-tidytext"
           },
           {
             "source": "r-huxtable",
@@ -32240,23 +32204,7 @@
           },
           {
             "source": "r-janeaustenr",
-            "target": "r-available"
-          },
-          {
-            "source": "r-janeaustenr",
-            "target": "r-bibliometrix"
-          },
-          {
-            "source": "r-janeaustenr",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-janeaustenr",
-            "target": "r-ggpage"
-          },
-          {
-            "source": "r-janeaustenr",
-            "target": "r-widyr"
+            "target": "r-tidytext"
           },
           {
             "source": "r-janitor",
@@ -41160,10 +41108,6 @@
           },
           {
             "source": "r-matrix",
-            "target": "r-available"
-          },
-          {
-            "source": "r-matrix",
             "target": "r-backbone"
           },
           {
@@ -41257,10 +41201,6 @@
           {
             "source": "r-matrix",
             "target": "r-conquer"
-          },
-          {
-            "source": "r-matrix",
-            "target": "r-contentanalysis"
           },
           {
             "source": "r-matrix",
@@ -41449,10 +41389,6 @@
           {
             "source": "r-matrix",
             "target": "r-gfd"
-          },
-          {
-            "source": "r-matrix",
-            "target": "r-ggpage"
           },
           {
             "source": "r-matrix",
@@ -42185,6 +42121,10 @@
           {
             "source": "r-matrix",
             "target": "r-thisutils"
+          },
+          {
+            "source": "r-matrix",
+            "target": "r-tidytext"
           },
           {
             "source": "r-matrix",
@@ -52700,10 +52640,6 @@
           },
           {
             "source": "r-purrr",
-            "target": "r-available"
-          },
-          {
-            "source": "r-purrr",
             "target": "r-baguette"
           },
           {
@@ -53680,6 +53616,10 @@
           },
           {
             "source": "r-purrr",
+            "target": "r-tidytext"
+          },
+          {
+            "source": "r-purrr",
             "target": "r-tidytidbits"
           },
           {
@@ -54116,6 +54056,10 @@
           },
           {
             "source": "r-quadprog",
+            "target": "r-cmls"
+          },
+          {
+            "source": "r-quadprog",
             "target": "r-flexsurv"
           },
           {
@@ -54165,10 +54109,6 @@
           {
             "source": "r-quadprog",
             "target": "r-monopoly"
-          },
-          {
-            "source": "r-quadprog",
-            "target": "r-multiway"
           },
           {
             "source": "r-quadprog",
@@ -63184,10 +63124,6 @@
           },
           {
             "source": "r-rlang",
-            "target": "r-available"
-          },
-          {
-            "source": "r-rlang",
             "target": "r-babelgene"
           },
           {
@@ -63213,10 +63149,6 @@
           {
             "source": "r-rlang",
             "target": "r-bench"
-          },
-          {
-            "source": "r-rlang",
-            "target": "r-bibliometrix"
           },
           {
             "source": "r-rlang",
@@ -63429,10 +63361,6 @@
           {
             "source": "r-rlang",
             "target": "r-constructive"
-          },
-          {
-            "source": "r-rlang",
-            "target": "r-contentanalysis"
           },
           {
             "source": "r-rlang",
@@ -65297,6 +65225,10 @@
           {
             "source": "r-rlang",
             "target": "r-tidytable"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-tidytext"
           },
           {
             "source": "r-rlang",
@@ -73588,22 +73520,6 @@
           },
           {
             "source": "r-stopwords",
-            "target": "r-available"
-          },
-          {
-            "source": "r-stopwords",
-            "target": "r-bibliometrix"
-          },
-          {
-            "source": "r-stopwords",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-stopwords",
-            "target": "r-ggpage"
-          },
-          {
-            "source": "r-stopwords",
             "target": "r-quanteda"
           },
           {
@@ -73612,7 +73528,7 @@
           },
           {
             "source": "r-stopwords",
-            "target": "r-widyr"
+            "target": "r-tidytext"
           },
           {
             "source": "r-stormr",
@@ -74153,10 +74069,6 @@
           {
             "source": "r-stringr",
             "target": "r-autothresholdr"
-          },
-          {
-            "source": "r-stringr",
-            "target": "r-available"
           },
           {
             "source": "r-stringr",
@@ -75068,6 +74980,10 @@
           },
           {
             "source": "r-stringr",
+            "target": "r-tidytext"
+          },
+          {
+            "source": "r-stringr",
             "target": "r-tidytidbits"
           },
           {
@@ -75141,10 +75057,6 @@
           {
             "source": "r-stringr",
             "target": "r-whirl"
-          },
-          {
-            "source": "r-stringr",
-            "target": "r-widyr"
           },
           {
             "source": "r-stringr",
@@ -80279,6 +80191,30 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-tidytext",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-tidytext",
+            "target": "r-available"
+          },
+          {
+            "source": "r-tidytext",
+            "target": "r-bibliometrix"
+          },
+          {
+            "source": "r-tidytext",
+            "target": "r-contentanalysis"
+          },
+          {
+            "source": "r-tidytext",
+            "target": "r-ggpage"
+          },
+          {
+            "source": "r-tidytext",
+            "target": "r-widyr"
+          },
+          {
             "source": "r-tidytidbits",
             "target": "conda-forge-pinning"
           },
@@ -80752,22 +80688,6 @@
           },
           {
             "source": "r-tokenizers",
-            "target": "r-available"
-          },
-          {
-            "source": "r-tokenizers",
-            "target": "r-bibliometrix"
-          },
-          {
-            "source": "r-tokenizers",
-            "target": "r-contentanalysis"
-          },
-          {
-            "source": "r-tokenizers",
-            "target": "r-ggpage"
-          },
-          {
-            "source": "r-tokenizers",
             "target": "r-textfeatures"
           },
           {
@@ -80776,7 +80696,7 @@
           },
           {
             "source": "r-tokenizers",
-            "target": "r-widyr"
+            "target": "r-tidytext"
           },
           {
             "source": "r-tolerance",
@@ -85115,6 +85035,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-xnomial",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-xopen",
             "target": "conda-forge-pinning"
           },
@@ -89137,6 +89061,12 @@
             "id": "r-cmdstanr",
             "payload": {
               "__lazy_json__": "node_attrs/r-cmdstanr.json"
+            }
+          },
+          {
+            "id": "r-cmls",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-cmls.json"
             }
           },
           {
@@ -107374,6 +107304,12 @@
             }
           },
           {
+            "id": "r-tidytext",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tidytext.json"
+            }
+          },
+          {
             "id": "r-tidytidbits",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidytidbits.json"
@@ -109033,6 +108969,12 @@
             "id": "r-xmlschema",
             "payload": {
               "__lazy_json__": "node_attrs/r-xmlschema.json"
+            }
+          },
+          {
+            "id": "r-xnomial",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-xnomial.json"
             }
           },
           {
