@@ -56,14 +56,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "pymks",
-            "payload": {
-              "__lazy_json__": "node_attrs/pymks.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "exclude": [
@@ -15363,6 +15356,10 @@
           },
           {
             "source": "cython",
+            "target": "sfepy"
+          },
+          {
+            "source": "cython",
             "target": "sha256"
           },
           {
@@ -19747,10 +19744,6 @@
           },
           {
             "source": "gmpy2",
-            "target": "pymks"
-          },
-          {
-            "source": "gmpy2",
             "target": "pyodesys"
           },
           {
@@ -19792,6 +19785,10 @@
           {
             "source": "gmpy2",
             "target": "sevenn"
+          },
+          {
+            "source": "gmpy2",
+            "target": "sfepy"
           },
           {
             "source": "gmpy2",
@@ -21807,10 +21804,6 @@
           },
           {
             "source": "h5py",
-            "target": "pymks"
-          },
-          {
-            "source": "h5py",
             "target": "pymvpa2"
           },
           {
@@ -21944,6 +21937,10 @@
           {
             "source": "h5py",
             "target": "seismon"
+          },
+          {
+            "source": "h5py",
+            "target": "sfepy"
           },
           {
             "source": "h5py",
@@ -22396,6 +22393,10 @@
           {
             "source": "hepmc3",
             "target": "rivet"
+          },
+          {
+            "source": "hepmc3",
+            "target": "sherpa"
           },
           {
             "source": "heyoka.py",
@@ -24872,6 +24873,10 @@
           {
             "source": "lhapdf",
             "target": "pythia8"
+          },
+          {
+            "source": "lhapdf",
+            "target": "sherpa"
           },
           {
             "source": "libadjoint",
@@ -29579,6 +29584,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "sfepy"
+          },
+          {
+            "source": "matplotlib",
             "target": "shadow3"
           },
           {
@@ -33919,10 +33928,6 @@
           },
           {
             "source": "netcdf4",
-            "target": "pymks"
-          },
-          {
-            "source": "netcdf4",
             "target": "pymt"
           },
           {
@@ -33972,6 +33977,10 @@
           {
             "source": "netcdf4",
             "target": "seapy"
+          },
+          {
+            "source": "netcdf4",
+            "target": "sfepy"
           },
           {
             "source": "netcdf4",
@@ -41104,6 +41113,10 @@
           {
             "source": "numpy",
             "target": "sevenn"
+          },
+          {
+            "source": "numpy",
+            "target": "sfepy"
           },
           {
             "source": "numpy",
@@ -49255,6 +49268,10 @@
           },
           {
             "source": "psutil",
+            "target": "sfepy"
+          },
+          {
+            "source": "psutil",
             "target": "sherlockml-dataclean"
           },
           {
@@ -55043,10 +55060,6 @@
           },
           {
             "source": "pytables",
-            "target": "pymks"
-          },
-          {
-            "source": "pytables",
             "target": "pyne"
           },
           {
@@ -55068,6 +55081,10 @@
           {
             "source": "pytables",
             "target": "rubinenv"
+          },
+          {
+            "source": "pytables",
+            "target": "sfepy"
           },
           {
             "source": "pytables",
@@ -67383,6 +67400,10 @@
           },
           {
             "source": "scipy",
+            "target": "sfepy"
+          },
+          {
+            "source": "scipy",
             "target": "sgpp"
           },
           {
@@ -68170,6 +68191,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "sfepy",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sfepy",
+            "target": "pymks"
+          },
+          {
             "source": "sgdpy",
             "target": "conda-forge-pinning"
           },
@@ -68559,6 +68588,10 @@
           },
           {
             "source": "sherlockml-dataclean",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sherpa",
             "target": "conda-forge-pinning"
           },
           {
@@ -81027,6 +81060,10 @@
           },
           {
             "source": "tbb",
+            "target": "sfepy"
+          },
+          {
+            "source": "tbb",
             "target": "sgdpy"
           },
           {
@@ -81076,6 +81113,10 @@
           {
             "source": "tbb",
             "target": "sherlockml-dataclean"
+          },
+          {
+            "source": "tbb",
+            "target": "sherpa"
           },
           {
             "source": "tbb",
@@ -88064,6 +88105,10 @@
           {
             "source": "wcwidth",
             "target": "seml"
+          },
+          {
+            "source": "wcwidth",
+            "target": "sfepy"
           },
           {
             "source": "wcwidth",
@@ -105743,6 +105788,12 @@
             }
           },
           {
+            "id": "sfepy",
+            "payload": {
+              "__lazy_json__": "node_attrs/sfepy.json"
+            }
+          },
+          {
             "id": "sgdpy",
             "payload": {
               "__lazy_json__": "node_attrs/sgdpy.json"
@@ -105818,6 +105869,12 @@
             "id": "sherlockml-dataclean",
             "payload": {
               "__lazy_json__": "node_attrs/sherlockml-dataclean.json"
+            }
+          },
+          {
+            "id": "sherpa",
+            "payload": {
+              "__lazy_json__": "node_attrs/sherpa.json"
             }
           },
           {
