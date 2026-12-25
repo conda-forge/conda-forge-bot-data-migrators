@@ -82128,6 +82128,10 @@
           },
           {
             "source": "tbb",
+            "target": "tibs"
+          },
+          {
+            "source": "tbb",
             "target": "tidalpy"
           },
           {
@@ -83649,6 +83653,18 @@
           {
             "source": "tiatoolbox",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tibs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tibs",
+            "target": "sourmash_plugin_branchwater"
+          },
+          {
+            "source": "tibs",
+            "target": "sourmash_plugin_directsketch"
           },
           {
             "source": "tidalpy",
@@ -107375,6 +107391,12 @@
             "id": "tiatoolbox",
             "payload": {
               "__lazy_json__": "node_attrs/tiatoolbox.json"
+            }
+          },
+          {
+            "id": "tibs",
+            "payload": {
+              "__lazy_json__": "node_attrs/tibs.json"
             }
           },
           {
