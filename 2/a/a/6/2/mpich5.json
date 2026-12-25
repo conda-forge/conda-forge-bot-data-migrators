@@ -956,6 +956,10 @@
             "target": "xios"
           },
           {
+            "source": "libnetcdf",
+            "target": "yac"
+          },
+          {
             "source": "libomm",
             "target": "conda-forge-pinning"
           },
@@ -1162,6 +1166,10 @@
           {
             "source": "mpi4py",
             "target": "triqs_tprf"
+          },
+          {
+            "source": "mpi4py",
+            "target": "yac"
           },
           {
             "source": "mpifx",
@@ -1852,8 +1860,16 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "yac",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "yaxt",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "yaxt",
+            "target": "yac"
           },
           {
             "source": "zoltan",
@@ -2736,6 +2752,12 @@
             "id": "zoltan",
             "payload": {
               "__lazy_json__": "node_attrs/zoltan.json"
+            }
+          },
+          {
+            "id": "yac",
+            "payload": {
+              "__lazy_json__": "node_attrs/yac.json"
             }
           },
           {
