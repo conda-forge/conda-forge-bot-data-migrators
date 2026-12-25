@@ -441,10 +441,6 @@
           },
           {
             "source": "fftw",
-            "target": "triqs"
-          },
-          {
-            "source": "fftw",
             "target": "triqs_cthyb"
           },
           {
@@ -741,10 +737,6 @@
           },
           {
             "source": "hdf5",
-            "target": "triqs"
-          },
-          {
-            "source": "hdf5",
             "target": "triqs_cthyb"
           },
           {
@@ -964,10 +956,6 @@
             "target": "xios"
           },
           {
-            "source": "libnetcdf",
-            "target": "yac"
-          },
-          {
             "source": "libomm",
             "target": "conda-forge-pinning"
           },
@@ -1145,11 +1133,35 @@
           },
           {
             "source": "mpi4py",
-            "target": "triqs"
+            "target": "triqs_cthyb"
           },
           {
             "source": "mpi4py",
-            "target": "yac"
+            "target": "triqs_ctint"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_ctseg"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_dft_tools"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_dftkit"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_hartree_fock"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_modest"
+          },
+          {
+            "source": "mpi4py",
+            "target": "triqs_tprf"
           },
           {
             "source": "mpifx",
@@ -1828,42 +1840,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "triqs",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_cthyb"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_ctint"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_ctseg"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_dft_tools"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_dftkit"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_hartree_fock"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_modest"
-          },
-          {
-            "source": "triqs",
-            "target": "triqs_tprf"
-          },
-          {
             "source": "vic",
             "target": "conda-forge-pinning"
           },
@@ -1876,16 +1852,8 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "yac",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "yaxt",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "yaxt",
-            "target": "yac"
           },
           {
             "source": "zoltan",
@@ -2717,12 +2685,6 @@
             }
           },
           {
-            "id": "triqs",
-            "payload": {
-              "__lazy_json__": "node_attrs/triqs.json"
-            }
-          },
-          {
             "id": "triqs_cthyb",
             "payload": {
               "__lazy_json__": "node_attrs/triqs_cthyb.json"
@@ -2774,12 +2736,6 @@
             "id": "zoltan",
             "payload": {
               "__lazy_json__": "node_attrs/zoltan.json"
-            }
-          },
-          {
-            "id": "yac",
-            "payload": {
-              "__lazy_json__": "node_attrs/yac.json"
             }
           },
           {
