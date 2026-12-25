@@ -1639,6 +1639,10 @@
           },
           {
             "source": "cffi",
+            "target": "rchitect"
+          },
+          {
+            "source": "cffi",
             "target": "rosettasciio"
           },
           {
@@ -10474,6 +10478,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "rchitect",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "rcssmin",
             "target": "conda-forge-pinning"
           },
@@ -13556,6 +13564,10 @@
           {
             "source": "tbb",
             "target": "raysect"
+          },
+          {
+            "source": "tbb",
+            "target": "rchitect"
           },
           {
             "source": "tbb",
@@ -18484,6 +18496,12 @@
             "id": "raysect",
             "payload": {
               "__lazy_json__": "node_attrs/raysect.json"
+            }
+          },
+          {
+            "id": "rchitect",
+            "payload": {
+              "__lazy_json__": "node_attrs/rchitect.json"
             }
           },
           {
