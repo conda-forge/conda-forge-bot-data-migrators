@@ -47,6 +47,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "charset-normalizer",
+            "payload": {
+              "__lazy_json__": "node_attrs/charset-normalizer.json"
+            }
+          },
+          {
             "id": "shapely",
             "payload": {
               "__lazy_json__": "node_attrs/shapely.json"
@@ -4059,14 +4065,6 @@
           {
             "source": "menuinst",
             "target": "conda-forge-ci-setup"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
           },
           {
             "source": "minio-server",
@@ -10276,12 +10274,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "micromamba",
             "payload": {
               "__lazy_json__": "node_attrs/micromamba.json"
@@ -12106,7 +12098,6 @@
         "lz4-c",
         "lzo",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
