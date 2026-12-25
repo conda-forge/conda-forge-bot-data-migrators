@@ -1519,6 +1519,10 @@
           },
           {
             "source": "cffi",
+            "target": "dclab"
+          },
+          {
+            "source": "cffi",
             "target": "dftd3-python"
           },
           {
@@ -1639,15 +1643,7 @@
           },
           {
             "source": "cffi",
-            "target": "rchitect"
-          },
-          {
-            "source": "cffi",
             "target": "rosettasciio"
-          },
-          {
-            "source": "cffi",
-            "target": "rpy2"
           },
           {
             "source": "cffi",
@@ -5251,6 +5247,10 @@
           },
           {
             "source": "markupsafe",
+            "target": "dclab"
+          },
+          {
+            "source": "markupsafe",
             "target": "fluidimage"
           },
           {
@@ -5324,10 +5324,6 @@
           {
             "source": "markupsafe",
             "target": "ray-packages"
-          },
-          {
-            "source": "markupsafe",
-            "target": "rpy2"
           },
           {
             "source": "markupsafe",
@@ -5675,10 +5671,6 @@
           },
           {
             "source": "maturin",
-            "target": "ryaml"
-          },
-          {
-            "source": "maturin",
             "target": "safetensors"
           },
           {
@@ -5688,10 +5680,6 @@
           {
             "source": "maturin",
             "target": "textual-speedups"
-          },
-          {
-            "source": "maturin",
-            "target": "tibs"
           },
           {
             "source": "maturin",
@@ -7347,10 +7335,6 @@
           },
           {
             "source": "numpy",
-            "target": "rpy2"
-          },
-          {
-            "source": "numpy",
             "target": "rustfits"
           },
           {
@@ -7420,10 +7404,6 @@
           {
             "source": "numpy",
             "target": "sisl"
-          },
-          {
-            "source": "numpy",
-            "target": "spglib"
           },
           {
             "source": "numpy",
@@ -7912,10 +7892,6 @@
           {
             "source": "pandas",
             "target": "ray-packages"
-          },
-          {
-            "source": "pandas",
-            "target": "rpy2"
           },
           {
             "source": "pandas",
@@ -8720,10 +8696,6 @@
           {
             "source": "psutil",
             "target": "rpm-tools"
-          },
-          {
-            "source": "psutil",
-            "target": "rpy2"
           },
           {
             "source": "psutil",
@@ -10327,10 +10299,6 @@
           },
           {
             "source": "pyyaml",
-            "target": "spglib"
-          },
-          {
-            "source": "pyyaml",
             "target": "tokenizers"
           },
           {
@@ -10483,10 +10451,6 @@
           },
           {
             "source": "raysect",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rchitect",
             "target": "conda-forge-pinning"
           },
           {
@@ -10670,14 +10634,6 @@
             "target": "libmodulemd"
           },
           {
-            "source": "rpy2",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rpy2",
-            "target": "dclab"
-          },
-          {
             "source": "rs1090",
             "target": "conda-forge-pinning"
           },
@@ -10727,10 +10683,6 @@
           },
           {
             "source": "rustworkx",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ryaml",
             "target": "conda-forge-pinning"
           },
           {
@@ -11396,14 +11348,6 @@
           {
             "source": "snowflake-connector-python",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "spglib",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "spglib",
-            "target": "matid"
           },
           {
             "source": "spherely",
@@ -13579,10 +13523,6 @@
           },
           {
             "source": "tbb",
-            "target": "rchitect"
-          },
-          {
-            "source": "tbb",
             "target": "rcssmin"
           },
           {
@@ -13655,10 +13595,6 @@
           },
           {
             "source": "tbb",
-            "target": "rpy2"
-          },
-          {
-            "source": "tbb",
             "target": "rs1090"
           },
           {
@@ -13680,10 +13616,6 @@
           {
             "source": "tbb",
             "target": "rustworkx"
-          },
-          {
-            "source": "tbb",
-            "target": "ryaml"
           },
           {
             "source": "tbb",
@@ -13803,10 +13735,6 @@
           },
           {
             "source": "tbb",
-            "target": "spglib"
-          },
-          {
-            "source": "tbb",
             "target": "spherely"
           },
           {
@@ -13888,10 +13816,6 @@
           {
             "source": "tbb",
             "target": "thriftpy2"
-          },
-          {
-            "source": "tbb",
-            "target": "tibs"
           },
           {
             "source": "tbb",
@@ -14207,10 +14131,6 @@
           },
           {
             "source": "thriftpy2",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "tibs",
             "target": "conda-forge-pinning"
           },
           {
@@ -15104,10 +15024,6 @@
           {
             "source": "wcwidth",
             "target": "rpm-tools"
-          },
-          {
-            "source": "wcwidth",
-            "target": "rpy2"
           },
           {
             "source": "wcwidth",
@@ -18547,12 +18463,6 @@
             }
           },
           {
-            "id": "rchitect",
-            "payload": {
-              "__lazy_json__": "node_attrs/rchitect.json"
-            }
-          },
-          {
             "id": "rcssmin",
             "payload": {
               "__lazy_json__": "node_attrs/rcssmin.json"
@@ -18661,12 +18571,6 @@
             }
           },
           {
-            "id": "rpy2",
-            "payload": {
-              "__lazy_json__": "node_attrs/rpy2.json"
-            }
-          },
-          {
             "id": "rs1090",
             "payload": {
               "__lazy_json__": "node_attrs/rs1090.json"
@@ -18700,12 +18604,6 @@
             "id": "rustworkx",
             "payload": {
               "__lazy_json__": "node_attrs/rustworkx.json"
-            }
-          },
-          {
-            "id": "ryaml",
-            "payload": {
-              "__lazy_json__": "node_attrs/ryaml.json"
             }
           },
           {
@@ -18883,12 +18781,6 @@
             }
           },
           {
-            "id": "spglib",
-            "payload": {
-              "__lazy_json__": "node_attrs/spglib.json"
-            }
-          },
-          {
             "id": "spherely",
             "payload": {
               "__lazy_json__": "node_attrs/spherely.json"
@@ -19018,12 +18910,6 @@
             "id": "thriftpy2",
             "payload": {
               "__lazy_json__": "node_attrs/thriftpy2.json"
-            }
-          },
-          {
-            "id": "tibs",
-            "payload": {
-              "__lazy_json__": "node_attrs/tibs.json"
             }
           },
           {
