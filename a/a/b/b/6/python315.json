@@ -1175,6 +1175,10 @@
             "target": "sktime"
           },
           {
+            "source": "arcjetcv",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "arcsi",
             "target": "conda-forge-pinning"
           },
@@ -10109,6 +10113,10 @@
           {
             "source": "cffi",
             "target": "ray-packages"
+          },
+          {
+            "source": "cffi",
+            "target": "rchitect"
           },
           {
             "source": "cffi",
@@ -27876,6 +27884,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "matplotlib",
             "target": "aria-tools"
           },
           {
@@ -35292,6 +35304,10 @@
           },
           {
             "source": "numpy",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "numpy",
             "target": "arcsi"
           },
           {
@@ -42512,6 +42528,10 @@
           },
           {
             "source": "opencv",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "opencv",
             "target": "autogluon.vision"
           },
           {
@@ -43597,6 +43617,10 @@
           {
             "source": "pandas",
             "target": "arch-py"
+          },
+          {
+            "source": "pandas",
+            "target": "arcjetcv"
           },
           {
             "source": "pandas",
@@ -45725,6 +45749,10 @@
           {
             "source": "pillow",
             "target": "apache-beam"
+          },
+          {
+            "source": "pillow",
+            "target": "arcjetcv"
           },
           {
             "source": "pillow",
@@ -49909,6 +49937,10 @@
           {
             "source": "pyarrow",
             "target": "apache-sedona"
+          },
+          {
+            "source": "pyarrow",
+            "target": "arcjetcv"
           },
           {
             "source": "pyarrow",
@@ -54628,6 +54660,10 @@
           },
           {
             "source": "pyside2",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "pyside2",
             "target": "caiman"
           },
           {
@@ -56576,6 +56612,10 @@
           },
           {
             "source": "pytorch-cpu",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "pytorch-cpu",
             "target": "asapdiscovery"
           },
           {
@@ -58421,6 +58461,10 @@
           {
             "source": "pyyaml",
             "target": "apache-beam"
+          },
+          {
+            "source": "pyyaml",
+            "target": "arcjetcv"
           },
           {
             "source": "pyyaml",
@@ -61235,6 +61279,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "rchitect",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "rcssmin",
             "target": "conda-forge-pinning"
           },
@@ -63188,6 +63236,10 @@
           },
           {
             "source": "safetensors",
+            "target": "arcjetcv"
+          },
+          {
+            "source": "safetensors",
             "target": "auto_gptq"
           },
           {
@@ -63785,6 +63837,10 @@
           {
             "source": "scikit-learn",
             "target": "apache-beam"
+          },
+          {
+            "source": "scikit-learn",
+            "target": "arcjetcv"
           },
           {
             "source": "scikit-learn",
@@ -70769,6 +70825,10 @@
           {
             "source": "tbb",
             "target": "arch-py"
+          },
+          {
+            "source": "tbb",
+            "target": "arcjetcv"
           },
           {
             "source": "tbb",
@@ -80408,6 +80468,10 @@
           },
           {
             "source": "tbb",
+            "target": "rchitect"
+          },
+          {
+            "source": "tbb",
             "target": "rcssmin"
           },
           {
@@ -83917,6 +83981,10 @@
           {
             "source": "torchvision",
             "target": "allennlp"
+          },
+          {
+            "source": "torchvision",
+            "target": "arcjetcv"
           },
           {
             "source": "torchvision",
@@ -90497,6 +90565,12 @@
             "id": "arch-py",
             "payload": {
               "__lazy_json__": "node_attrs/arch-py.json"
+            }
+          },
+          {
+            "id": "arcjetcv",
+            "payload": {
+              "__lazy_json__": "node_attrs/arcjetcv.json"
             }
           },
           {
@@ -104591,6 +104665,12 @@
             "id": "rbloom",
             "payload": {
               "__lazy_json__": "node_attrs/rbloom.json"
+            }
+          },
+          {
+            "id": "rchitect",
+            "payload": {
+              "__lazy_json__": "node_attrs/rchitect.json"
             }
           },
           {
