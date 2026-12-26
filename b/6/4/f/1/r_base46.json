@@ -122,6 +122,12 @@
             }
           },
           {
+            "id": "r-correlation",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-correlation.json"
+            }
+          },
+          {
             "id": "r-desctools",
             "payload": {
               "__lazy_json__": "node_attrs/r-desctools.json"
@@ -170,21 +176,27 @@
             }
           },
           {
+            "id": "r-fassets",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fassets.json"
+            }
+          },
+          {
             "id": "r-fateid",
             "payload": {
               "__lazy_json__": "node_attrs/r-fateid.json"
             }
           },
           {
-            "id": "r-fme",
+            "id": "r-fcopulae",
             "payload": {
-              "__lazy_json__": "node_attrs/r-fme.json"
+              "__lazy_json__": "node_attrs/r-fcopulae.json"
             }
           },
           {
-            "id": "r-fmultivar",
+            "id": "r-fme",
             "payload": {
-              "__lazy_json__": "node_attrs/r-fmultivar.json"
+              "__lazy_json__": "node_attrs/r-fme.json"
             }
           },
           {
@@ -218,15 +230,15 @@
             }
           },
           {
-            "id": "r-hergm",
+            "id": "r-groupedstats",
             "payload": {
-              "__lazy_json__": "node_attrs/r-hergm.json"
+              "__lazy_json__": "node_attrs/r-groupedstats.json"
             }
           },
           {
-            "id": "r-hotelling",
+            "id": "r-hergm",
             "payload": {
-              "__lazy_json__": "node_attrs/r-hotelling.json"
+              "__lazy_json__": "node_attrs/r-hergm.json"
             }
           },
           {
@@ -284,15 +296,15 @@
             }
           },
           {
-            "id": "r-mirt",
+            "id": "r-mice",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mirt.json"
+              "__lazy_json__": "node_attrs/r-mice.json"
             }
           },
           {
-            "id": "r-mitml",
+            "id": "r-mirt",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mitml.json"
+              "__lazy_json__": "node_attrs/r-mirt.json"
             }
           },
           {
@@ -305,6 +317,18 @@
             "id": "r-mlr3mbo",
             "payload": {
               "__lazy_json__": "node_attrs/r-mlr3mbo.json"
+            }
+          },
+          {
+            "id": "r-modelbased",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-modelbased.json"
+            }
+          },
+          {
+            "id": "r-modeva",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-modeva.json"
             }
           },
           {
@@ -344,12 +368,6 @@
             }
           },
           {
-            "id": "r-palaeoverse",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-palaeoverse.json"
-            }
-          },
-          {
             "id": "r-pastclim",
             "payload": {
               "__lazy_json__": "node_attrs/r-pastclim.json"
@@ -386,12 +404,6 @@
             }
           },
           {
-            "id": "r-psychtools",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-psychtools.json"
-            }
-          },
-          {
             "id": "r-qgg",
             "payload": {
               "__lazy_json__": "node_attrs/r-qgg.json"
@@ -422,12 +434,6 @@
             }
           },
           {
-            "id": "r-rdimtools",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rdimtools.json"
-            }
-          },
-          {
             "id": "r-recordlinkage",
             "payload": {
               "__lazy_json__": "node_attrs/r-recordlinkage.json"
@@ -440,6 +446,12 @@
             }
           },
           {
+            "id": "r-report",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-report.json"
+            }
+          },
+          {
             "id": "r-resourcecode",
             "payload": {
               "__lazy_json__": "node_attrs/r-resourcecode.json"
@@ -449,12 +461,6 @@
             "id": "r-ridigbio",
             "payload": {
               "__lazy_json__": "node_attrs/r-ridigbio.json"
-            }
-          },
-          {
-            "id": "r-rioja",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rioja.json"
             }
           },
           {
@@ -518,15 +524,15 @@
             }
           },
           {
-            "id": "r-soildb",
+            "id": "r-sjstats",
             "payload": {
-              "__lazy_json__": "node_attrs/r-soildb.json"
+              "__lazy_json__": "node_attrs/r-sjstats.json"
             }
           },
           {
-            "id": "r-spatstat.linnet",
+            "id": "r-soildb",
             "payload": {
-              "__lazy_json__": "node_attrs/r-spatstat.linnet.json"
+              "__lazy_json__": "node_attrs/r-soildb.json"
             }
           },
           {
@@ -563,12 +569,6 @@
             "id": "r-tidycdisc",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidycdisc.json"
-            }
-          },
-          {
-            "id": "r-tidycensus",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tidycensus.json"
             }
           },
           {
@@ -629,6 +629,12 @@
             "id": "r-whitening",
             "payload": {
               "__lazy_json__": "node_attrs/r-whitening.json"
+            }
+          },
+          {
+            "id": "r-zipcoder",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-zipcoder.json"
             }
           }
         ]
@@ -9686,10 +9692,6 @@
           },
           {
             "source": "r-corpcor",
-            "target": "r-hotelling"
-          },
-          {
-            "source": "r-corpcor",
             "target": "r-idm"
           },
           {
@@ -10662,7 +10664,11 @@
           },
           {
             "source": "r-cubature",
-            "target": "r-fmultivar"
+            "target": "r-fassets"
+          },
+          {
+            "source": "r-cubature",
+            "target": "r-fcopulae"
           },
           {
             "source": "r-cubature",
@@ -10670,7 +10676,15 @@
           },
           {
             "source": "r-cubature",
+            "target": "r-latentcor"
+          },
+          {
+            "source": "r-cubature",
             "target": "r-mcmcglmm"
+          },
+          {
+            "source": "r-cubature",
+            "target": "r-mixedcca"
           },
           {
             "source": "r-cubature",
@@ -18446,15 +18460,19 @@
           },
           {
             "source": "r-fbasics",
-            "target": "r-fmultivar"
-          },
-          {
-            "source": "r-fbasics",
             "target": "r-fportfolio"
           },
           {
             "source": "r-fbasics",
             "target": "r-ftrading"
+          },
+          {
+            "source": "r-fbasics",
+            "target": "r-latentcor"
+          },
+          {
+            "source": "r-fbasics",
+            "target": "r-mixedcca"
           },
           {
             "source": "r-fbasics",
@@ -19059,26 +19077,6 @@
           {
             "source": "r-fmstable",
             "target": "r-harmonicmeanp"
-          },
-          {
-            "source": "r-fmultivar",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-fmultivar",
-            "target": "r-fassets"
-          },
-          {
-            "source": "r-fmultivar",
-            "target": "r-fcopulae"
-          },
-          {
-            "source": "r-fmultivar",
-            "target": "r-latentcor"
-          },
-          {
-            "source": "r-fmultivar",
-            "target": "r-mixedcca"
           },
           {
             "source": "r-fnn",
@@ -28758,10 +28756,6 @@
           },
           {
             "source": "r-hostswitch",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-hotelling",
             "target": "conda-forge-pinning"
           },
           {
@@ -45110,6 +45104,14 @@
           },
           {
             "source": "r-mvtnorm",
+            "target": "r-fassets"
+          },
+          {
+            "source": "r-mvtnorm",
+            "target": "r-fcopulae"
+          },
+          {
+            "source": "r-mvtnorm",
             "target": "r-fdasrvf"
           },
           {
@@ -45119,10 +45121,6 @@
           {
             "source": "r-mvtnorm",
             "target": "r-flexsurv"
-          },
-          {
-            "source": "r-mvtnorm",
-            "target": "r-fmultivar"
           },
           {
             "source": "r-mvtnorm",
@@ -45175,6 +45173,10 @@
           {
             "source": "r-mvtnorm",
             "target": "r-ks"
+          },
+          {
+            "source": "r-mvtnorm",
+            "target": "r-latentcor"
           },
           {
             "source": "r-mvtnorm",
@@ -45247,6 +45249,10 @@
           {
             "source": "r-mvtnorm",
             "target": "r-missmda"
+          },
+          {
+            "source": "r-mvtnorm",
+            "target": "r-mixedcca"
           },
           {
             "source": "r-mvtnorm",
@@ -72018,7 +72024,15 @@
           },
           {
             "source": "r-sn",
-            "target": "r-fmultivar"
+            "target": "r-fcopulae"
+          },
+          {
+            "source": "r-sn",
+            "target": "r-latentcor"
+          },
+          {
+            "source": "r-sn",
+            "target": "r-mixedcca"
           },
           {
             "source": "r-sn",
@@ -92408,12 +92422,6 @@
             }
           },
           {
-            "id": "r-fmultivar",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-fmultivar.json"
-            }
-          },
-          {
             "id": "r-fnn",
             "payload": {
               "__lazy_json__": "node_attrs/r-fnn.json"
@@ -94889,12 +94897,6 @@
             "id": "r-hostswitch",
             "payload": {
               "__lazy_json__": "node_attrs/r-hostswitch.json"
-            }
-          },
-          {
-            "id": "r-hotelling",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-hotelling.json"
             }
           },
           {
