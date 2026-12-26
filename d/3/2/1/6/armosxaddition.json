@@ -5575,10 +5575,6 @@
           },
           {
             "source": "azure-core-cpp",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "azure-core-cpp",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -5595,18 +5591,10 @@
           },
           {
             "source": "azure-core-cpp",
-            "target": "tiledb"
-          },
-          {
-            "source": "azure-identity-cpp",
-            "target": "arrow-cpp"
-          },
-          {
-            "source": "azure-identity-cpp",
             "target": "khiops-driver-azure"
           },
           {
-            "source": "azure-identity-cpp",
+            "source": "azure-core-cpp",
             "target": "tiledb"
           },
           {
@@ -15378,10 +15366,6 @@
             "target": "spyder"
           },
           {
-            "source": "charls",
-            "target": "imagecodecs"
-          },
-          {
             "source": "charset-normalizer",
             "target": "adios2"
           },
@@ -17323,10 +17307,6 @@
           },
           {
             "source": "cmake",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "cmake",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -17532,10 +17512,6 @@
           {
             "source": "cmake",
             "target": "cgsi-gsoap"
-          },
-          {
-            "source": "cmake",
-            "target": "charls"
           },
           {
             "source": "cmake",
@@ -18691,6 +18667,10 @@
           },
           {
             "source": "cmake",
+            "target": "imagecodecs"
+          },
+          {
+            "source": "cmake",
             "target": "imath"
           },
           {
@@ -19467,10 +19447,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19584,6 +19560,10 @@
           {
             "source": "cmake",
             "target": "multinest"
+          },
+          {
+            "source": "cmake",
+            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -53799,10 +53779,6 @@
           },
           {
             "source": "make",
-            "target": "charls"
-          },
-          {
-            "source": "make",
             "target": "charset-normalizer"
           },
           {
@@ -55051,6 +55027,10 @@
           },
           {
             "source": "make",
+            "target": "imagecodecs"
+          },
+          {
+            "source": "make",
             "target": "imagemagick"
           },
           {
@@ -55947,10 +55927,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "metplus"
           },
           {
@@ -55984,6 +55960,10 @@
           {
             "source": "make",
             "target": "mne-lsl"
+          },
+          {
+            "source": "make",
+            "target": "moab"
           },
           {
             "source": "make",
@@ -63754,86 +63734,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "cadet"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cppad-mixed"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "finesse"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "moab"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "photospline"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-sparse"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-umfpack"
-          },
-          {
-            "source": "metis",
-            "target": "scilab"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -67319,10 +67219,6 @@
           },
           {
             "source": "ninja",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "ninja",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -70204,6 +70100,10 @@
           {
             "source": "ninja",
             "target": "thrift-cpp"
+          },
+          {
+            "source": "ninja",
+            "target": "tiledb"
           },
           {
             "source": "ninja",
@@ -76847,10 +76747,6 @@
           },
           {
             "source": "openssl",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "openssl",
             "target": "azure-storage-common-cpp"
           },
           {
@@ -77276,6 +77172,10 @@
           {
             "source": "openssl",
             "target": "kernels"
+          },
+          {
+            "source": "openssl",
+            "target": "khiops-driver-azure"
           },
           {
             "source": "openssl",
@@ -138799,12 +138699,6 @@
             }
           },
           {
-            "id": "azure-identity-cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
-            }
-          },
-          {
             "id": "azure-storage",
             "payload": {
               "__lazy_json__": "node_attrs/azure-storage.json"
@@ -139594,12 +139488,6 @@
             "id": "chardet",
             "payload": {
               "__lazy_json__": "node_attrs/chardet.json"
-            }
-          },
-          {
-            "id": "charls",
-            "payload": {
-              "__lazy_json__": "node_attrs/charls.json"
             }
           },
           {
@@ -145864,12 +145752,6 @@
             "id": "metaio",
             "payload": {
               "__lazy_json__": "node_attrs/metaio.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
