@@ -5575,6 +5575,10 @@
           },
           {
             "source": "azure-core-cpp",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "azure-core-cpp",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -5591,10 +5595,18 @@
           },
           {
             "source": "azure-core-cpp",
+            "target": "tiledb"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "azure-identity-cpp",
             "target": "khiops-driver-azure"
           },
           {
-            "source": "azure-core-cpp",
+            "source": "azure-identity-cpp",
             "target": "tiledb"
           },
           {
@@ -8751,6 +8763,10 @@
           },
           {
             "source": "blas",
+            "target": "r-ade4"
+          },
+          {
+            "source": "blas",
             "target": "r-ape"
           },
           {
@@ -8932,10 +8948,6 @@
           {
             "source": "blas",
             "target": "r-sctransform"
-          },
-          {
-            "source": "blas",
-            "target": "r-seqinr"
           },
           {
             "source": "blas",
@@ -15366,6 +15378,10 @@
             "target": "spyder"
           },
           {
+            "source": "charls",
+            "target": "imagecodecs"
+          },
+          {
             "source": "charset-normalizer",
             "target": "adios2"
           },
@@ -17307,6 +17323,10 @@
           },
           {
             "source": "cmake",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "cmake",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -17512,6 +17532,10 @@
           {
             "source": "cmake",
             "target": "cgsi-gsoap"
+          },
+          {
+            "source": "cmake",
+            "target": "charls"
           },
           {
             "source": "cmake",
@@ -18667,10 +18691,6 @@
           },
           {
             "source": "cmake",
-            "target": "imagecodecs"
-          },
-          {
-            "source": "cmake",
             "target": "imath"
           },
           {
@@ -19447,6 +19467,10 @@
           },
           {
             "source": "cmake",
+            "target": "metis"
+          },
+          {
+            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19560,10 +19584,6 @@
           {
             "source": "cmake",
             "target": "multinest"
-          },
-          {
-            "source": "cmake",
-            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -45599,6 +45619,10 @@
           },
           {
             "source": "lapack",
+            "target": "r-ade4"
+          },
+          {
+            "source": "lapack",
             "target": "r-ape"
           },
           {
@@ -45780,10 +45804,6 @@
           {
             "source": "lapack",
             "target": "r-sctransform"
-          },
-          {
-            "source": "lapack",
-            "target": "r-seqinr"
           },
           {
             "source": "lapack",
@@ -53779,6 +53799,10 @@
           },
           {
             "source": "make",
+            "target": "charls"
+          },
+          {
+            "source": "make",
             "target": "charset-normalizer"
           },
           {
@@ -55027,10 +55051,6 @@
           },
           {
             "source": "make",
-            "target": "imagecodecs"
-          },
-          {
-            "source": "make",
             "target": "imagemagick"
           },
           {
@@ -55927,6 +55947,10 @@
           },
           {
             "source": "make",
+            "target": "metis"
+          },
+          {
+            "source": "make",
             "target": "metplus"
           },
           {
@@ -55960,10 +55984,6 @@
           {
             "source": "make",
             "target": "mne-lsl"
-          },
-          {
-            "source": "make",
-            "target": "moab"
           },
           {
             "source": "make",
@@ -57236,6 +57256,10 @@
           {
             "source": "make",
             "target": "qwt"
+          },
+          {
+            "source": "make",
+            "target": "r-ade4"
           },
           {
             "source": "make",
@@ -63730,6 +63754,86 @@
             "target": "lalmetaio"
           },
           {
+            "source": "metis",
+            "target": "cadet"
+          },
+          {
+            "source": "metis",
+            "target": "ceres-solver"
+          },
+          {
+            "source": "metis",
+            "target": "cppad-mixed"
+          },
+          {
+            "source": "metis",
+            "target": "cvxopt"
+          },
+          {
+            "source": "metis",
+            "target": "dgl"
+          },
+          {
+            "source": "metis",
+            "target": "finesse"
+          },
+          {
+            "source": "metis",
+            "target": "gmsh"
+          },
+          {
+            "source": "metis",
+            "target": "julia"
+          },
+          {
+            "source": "metis",
+            "target": "kahip"
+          },
+          {
+            "source": "metis",
+            "target": "moab"
+          },
+          {
+            "source": "metis",
+            "target": "mumps"
+          },
+          {
+            "source": "metis",
+            "target": "octave"
+          },
+          {
+            "source": "metis",
+            "target": "petsc"
+          },
+          {
+            "source": "metis",
+            "target": "photospline"
+          },
+          {
+            "source": "metis",
+            "target": "pybammsolvers"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-sparse"
+          },
+          {
+            "source": "metis",
+            "target": "scikit-umfpack"
+          },
+          {
+            "source": "metis",
+            "target": "scilab"
+          },
+          {
+            "source": "metis",
+            "target": "sundials"
+          },
+          {
+            "source": "metis",
+            "target": "superlu_dist"
+          },
+          {
             "source": "metview",
             "target": "metplus"
           },
@@ -67215,6 +67319,10 @@
           },
           {
             "source": "ninja",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "ninja",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -70100,10 +70208,6 @@
           {
             "source": "ninja",
             "target": "thrift-cpp"
-          },
-          {
-            "source": "ninja",
-            "target": "tiledb"
           },
           {
             "source": "ninja",
@@ -76747,6 +76851,10 @@
           },
           {
             "source": "openssl",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "openssl",
             "target": "azure-storage-common-cpp"
           },
           {
@@ -77172,10 +77280,6 @@
           {
             "source": "openssl",
             "target": "kernels"
-          },
-          {
-            "source": "openssl",
-            "target": "khiops-driver-azure"
           },
           {
             "source": "openssl",
@@ -104586,6 +104690,10 @@
             "target": "qgis"
           },
           {
+            "source": "r-ade4",
+            "target": "r-seqinr"
+          },
+          {
             "source": "r-ape",
             "target": "r-gunifrac"
           },
@@ -104728,6 +104836,10 @@
           {
             "source": "r-base",
             "target": "quarto"
+          },
+          {
+            "source": "r-base",
+            "target": "r-ade4"
           },
           {
             "source": "r-base",
@@ -108751,6 +108863,10 @@
           },
           {
             "source": "r-mass",
+            "target": "r-ade4"
+          },
+          {
+            "source": "r-mass",
             "target": "r-bipartite"
           },
           {
@@ -109583,6 +109699,10 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-ade4"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-bayesm"
           },
           {
@@ -109628,10 +109748,6 @@
           {
             "source": "r-rcpparmadillo",
             "target": "r-sctransform"
-          },
-          {
-            "source": "r-rcpparmadillo",
-            "target": "r-seqinr"
           },
           {
             "source": "r-rcpparmadillo",
@@ -109736,6 +109852,10 @@
           {
             "source": "r-rcppparallel",
             "target": "r-stringfish"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-ade4"
           },
           {
             "source": "r-rcpp",
@@ -110120,10 +110240,6 @@
           {
             "source": "r-rcpp",
             "target": "r-sctransform"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-seqinr"
           },
           {
             "source": "r-rcpp",
@@ -111031,11 +111147,11 @@
           },
           {
             "source": "r-sp",
-            "target": "r-raster"
+            "target": "r-ade4"
           },
           {
             "source": "r-sp",
-            "target": "r-seqinr"
+            "target": "r-raster"
           },
           {
             "source": "r-sp",
@@ -138687,6 +138803,12 @@
             }
           },
           {
+            "id": "azure-identity-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
+            }
+          },
+          {
             "id": "azure-storage",
             "payload": {
               "__lazy_json__": "node_attrs/azure-storage.json"
@@ -139476,6 +139598,12 @@
             "id": "chardet",
             "payload": {
               "__lazy_json__": "node_attrs/chardet.json"
+            }
+          },
+          {
+            "id": "charls",
+            "payload": {
+              "__lazy_json__": "node_attrs/charls.json"
             }
           },
           {
@@ -145743,6 +145871,12 @@
             }
           },
           {
+            "id": "metis",
+            "payload": {
+              "__lazy_json__": "node_attrs/metis.json"
+            }
+          },
+          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -149880,6 +150014,12 @@
             "id": "qwt",
             "payload": {
               "__lazy_json__": "node_attrs/qwt.json"
+            }
+          },
+          {
+            "id": "r-ade4",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ade4.json"
             }
           },
           {
