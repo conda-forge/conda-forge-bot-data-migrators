@@ -122,6 +122,18 @@
             }
           },
           {
+            "id": "r-dorng",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-dorng.json"
+            }
+          },
+          {
+            "id": "r-drought4r",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-drought4r.json"
+            }
+          },
+          {
             "id": "r-easy.utils",
             "payload": {
               "__lazy_json__": "node_attrs/r-easy.utils.json"
@@ -176,12 +188,6 @@
             }
           },
           {
-            "id": "r-isingfit",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-isingfit.json"
-            }
-          },
-          {
             "id": "r-jfa",
             "payload": {
               "__lazy_json__": "node_attrs/r-jfa.json"
@@ -212,12 +218,6 @@
             }
           },
           {
-            "id": "r-mgm",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mgm.json"
-            }
-          },
-          {
             "id": "r-mice",
             "payload": {
               "__lazy_json__": "node_attrs/r-mice.json"
@@ -227,12 +227,6 @@
             "id": "r-mirt",
             "payload": {
               "__lazy_json__": "node_attrs/r-mirt.json"
-            }
-          },
-          {
-            "id": "r-mlr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mlr.json"
             }
           },
           {
@@ -260,9 +254,21 @@
             }
           },
           {
+            "id": "r-networktoolbox",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-networktoolbox.json"
+            }
+          },
+          {
             "id": "r-nlmixr2est",
             "payload": {
               "__lazy_json__": "node_attrs/r-nlmixr2est.json"
+            }
+          },
+          {
+            "id": "r-nmf",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-nmf.json"
             }
           },
           {
@@ -350,12 +356,6 @@
             }
           },
           {
-            "id": "r-rngtools",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-rngtools.json"
-            }
-          },
-          {
             "id": "r-robstattm",
             "payload": {
               "__lazy_json__": "node_attrs/r-robstattm.json"
@@ -410,18 +410,6 @@
             }
           },
           {
-            "id": "r-smoof",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-smoof.json"
-            }
-          },
-          {
-            "id": "r-spei",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-spei.json"
-            }
-          },
-          {
             "id": "r-stable",
             "payload": {
               "__lazy_json__": "node_attrs/r-stable.json"
@@ -431,12 +419,6 @@
             "id": "r-statnet",
             "payload": {
               "__lazy_json__": "node_attrs/r-statnet.json"
-            }
-          },
-          {
-            "id": "r-stm",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-stm.json"
             }
           },
           {
@@ -485,6 +467,12 @@
             "id": "r-trend",
             "payload": {
               "__lazy_json__": "node_attrs/r-trend.json"
+            }
+          },
+          {
+            "id": "r-unbalanced",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-unbalanced.json"
             }
           },
           {
@@ -59752,6 +59740,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-rcpptn"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-rcpptoml"
           },
           {
@@ -60469,6 +60461,14 @@
           {
             "source": "r-rcppthread",
             "target": "r-vinereg"
+          },
+          {
+            "source": "r-rcpptn",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rcpptn",
+            "target": "r-bsvars"
           },
           {
             "source": "r-rcpptoml",
@@ -102489,6 +102489,12 @@
             "id": "r-rcppthread",
             "payload": {
               "__lazy_json__": "node_attrs/r-rcppthread.json"
+            }
+          },
+          {
+            "id": "r-rcpptn",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rcpptn.json"
             }
           },
           {
