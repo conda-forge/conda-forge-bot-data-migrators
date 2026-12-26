@@ -1133,6 +1133,10 @@
           },
           {
             "source": "azure-core-cpp",
+            "target": "azure-identity-cpp"
+          },
+          {
+            "source": "azure-core-cpp",
             "target": "azure-storage-common-cpp"
           },
           {
@@ -1141,6 +1145,22 @@
           },
           {
             "source": "azure-core-cpp",
+            "target": "tiledb"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "arcticdb"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "arrow-cpp"
+          },
+          {
+            "source": "azure-identity-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "azure-identity-cpp",
             "target": "tiledb"
           },
           {
@@ -5530,6 +5550,12 @@
             "id": "azure-core-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/azure-core-cpp.json"
+            }
+          },
+          {
+            "id": "azure-identity-cpp",
+            "payload": {
+              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
             }
           },
           {
