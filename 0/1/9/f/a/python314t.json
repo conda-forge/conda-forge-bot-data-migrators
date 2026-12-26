@@ -5675,6 +5675,10 @@
           },
           {
             "source": "maturin",
+            "target": "ryaml"
+          },
+          {
+            "source": "maturin",
             "target": "safetensors"
           },
           {
@@ -10726,6 +10730,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "ryaml",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "s2geometry",
             "target": "conda-forge-pinning"
           },
@@ -13672,6 +13680,10 @@
           {
             "source": "tbb",
             "target": "rustworkx"
+          },
+          {
+            "source": "tbb",
+            "target": "ryaml"
           },
           {
             "source": "tbb",
@@ -18692,6 +18704,12 @@
             "id": "rustworkx",
             "payload": {
               "__lazy_json__": "node_attrs/rustworkx.json"
+            }
+          },
+          {
+            "id": "ryaml",
+            "payload": {
+              "__lazy_json__": "node_attrs/ryaml.json"
             }
           },
           {
