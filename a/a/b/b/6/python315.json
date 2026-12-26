@@ -62,6 +62,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/pymem3dg.json"
             }
+          },
+          {
+            "id": "chematic",
+            "payload": {
+              "__lazy_json__": "node_attrs/chematic.json"
+            }
           }
         ]
       }
@@ -10619,6 +10625,10 @@
           },
           {
             "source": "cheetah3",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "chematic",
             "target": "conda-forge-pinning"
           },
           {
@@ -35836,6 +35846,10 @@
           {
             "source": "numpy",
             "target": "changeforest"
+          },
+          {
+            "source": "numpy",
+            "target": "chematic"
           },
           {
             "source": "numpy",
@@ -71752,6 +71766,10 @@
           {
             "source": "tbb",
             "target": "cheetah3"
+          },
+          {
+            "source": "tbb",
+            "target": "chematic"
           },
           {
             "source": "tbb",
@@ -109744,6 +109762,12 @@
             "id": "spidev",
             "payload": {
               "__lazy_json__": "node_attrs/spidev.json"
+            }
+          },
+          {
+            "id": "chematic",
+            "payload": {
+              "__lazy_json__": "node_attrs/chematic.json"
             }
           }
         ]
