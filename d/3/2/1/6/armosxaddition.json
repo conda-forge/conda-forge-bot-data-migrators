@@ -2267,15 +2267,7 @@
           },
           {
             "source": "assimp",
-            "target": "puma"
-          },
-          {
-            "source": "assimp",
-            "target": "pyside2"
-          },
-          {
-            "source": "assimp",
-            "target": "qgis"
+            "target": "qt-3d"
           },
           {
             "source": "ast-serialize",
@@ -20492,6 +20484,10 @@
           {
             "source": "cmake",
             "target": "qsimcirq"
+          },
+          {
+            "source": "cmake",
+            "target": "qt-3d"
           },
           {
             "source": "cmake",
@@ -69463,10 +69459,6 @@
           },
           {
             "source": "ninja",
-            "target": "puma"
-          },
-          {
-            "source": "ninja",
             "target": "py-rattler"
           },
           {
@@ -69740,6 +69732,10 @@
           {
             "source": "ninja",
             "target": "qpot"
+          },
+          {
+            "source": "ninja",
+            "target": "qt-3d"
           },
           {
             "source": "ninja",
@@ -81383,19 +81379,11 @@
           },
           {
             "source": "perl",
-            "target": "puma"
-          },
-          {
-            "source": "perl",
             "target": "pymeep"
           },
           {
             "source": "perl",
-            "target": "pyside2"
-          },
-          {
-            "source": "perl",
-            "target": "qgis"
+            "target": "qt-3d"
           },
           {
             "source": "perl",
@@ -104330,6 +104318,18 @@
             "target": "qgis"
           },
           {
+            "source": "qt-3d",
+            "target": "puma"
+          },
+          {
+            "source": "qt-3d",
+            "target": "pyside2"
+          },
+          {
+            "source": "qt-3d",
+            "target": "qgis"
+          },
+          {
             "source": "qt-charts",
             "target": "pyqt"
           },
@@ -104504,6 +104504,10 @@
           {
             "source": "qt-main",
             "target": "qt"
+          },
+          {
+            "source": "qt-main",
+            "target": "qt-3d"
           },
           {
             "source": "qt-main",
@@ -136411,10 +136415,6 @@
           },
           {
             "source": "zlib",
-            "target": "puma"
-          },
-          {
-            "source": "zlib",
             "target": "pyarrow"
           },
           {
@@ -136475,10 +136475,6 @@
           },
           {
             "source": "zlib",
-            "target": "pyside2"
-          },
-          {
-            "source": "zlib",
             "target": "pytables"
           },
           {
@@ -136503,11 +136499,11 @@
           },
           {
             "source": "zlib",
-            "target": "qgis"
+            "target": "qpdf"
           },
           {
             "source": "zlib",
-            "target": "qpdf"
+            "target": "qt-3d"
           },
           {
             "source": "zlib",
@@ -149882,6 +149878,12 @@
             "id": "qt",
             "payload": {
               "__lazy_json__": "node_attrs/qt.json"
+            }
+          },
+          {
+            "id": "qt-3d",
+            "payload": {
+              "__lazy_json__": "node_attrs/qt-3d.json"
             }
           },
           {
