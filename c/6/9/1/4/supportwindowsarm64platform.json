@@ -45,14 +45,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "graph": {
@@ -1242,10 +1235,6 @@
           },
           {
             "source": "azure-core-cpp",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "azure-core-cpp",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -1258,14 +1247,6 @@
           },
           {
             "source": "azure-core-cpp",
-            "target": "tiledb"
-          },
-          {
-            "source": "azure-identity-cpp",
-            "target": "arrow-cpp"
-          },
-          {
-            "source": "azure-identity-cpp",
             "target": "tiledb"
           },
           {
@@ -3474,10 +3455,6 @@
           },
           {
             "source": "cmake",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "cmake",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -4051,10 +4028,6 @@
           {
             "source": "cmake",
             "target": "mbedtls"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -11606,10 +11579,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "mpc"
           },
           {
@@ -12549,10 +12518,6 @@
             "target": "conda-standalone"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
             "source": "micromamba",
             "target": "glib"
           },
@@ -13259,10 +13224,6 @@
           {
             "source": "ninja",
             "target": "azure-core-cpp"
-          },
-          {
-            "source": "ninja",
-            "target": "azure-identity-cpp"
           },
           {
             "source": "ninja",
@@ -24466,12 +24427,6 @@
             }
           },
           {
-            "id": "azure-identity-cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
-            }
-          },
-          {
             "id": "azure-storage-blobs-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/azure-storage-blobs-cpp.json"
@@ -26431,12 +26386,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
