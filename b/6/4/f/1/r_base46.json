@@ -56,9 +56,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-adehabitatlt",
+            "id": "r-adehabitathr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-adehabitatlt.json"
+              "__lazy_json__": "node_attrs/r-adehabitathr.json"
             }
           },
           {
@@ -116,12 +116,6 @@
             }
           },
           {
-            "id": "r-densestbayes",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-densestbayes.json"
-            }
-          },
-          {
             "id": "r-diversity",
             "payload": {
               "__lazy_json__": "node_attrs/r-diversity.json"
@@ -131,12 +125,6 @@
             "id": "r-fportfolio",
             "payload": {
               "__lazy_json__": "node_attrs/r-fportfolio.json"
-            }
-          },
-          {
-            "id": "r-ggiraphextra",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
             }
           },
           {
@@ -212,6 +200,12 @@
             }
           },
           {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          },
+          {
             "id": "r-nanostringr",
             "payload": {
               "__lazy_json__": "node_attrs/r-nanostringr.json"
@@ -272,9 +266,9 @@
             }
           },
           {
-            "id": "r-rlgt",
+            "id": "r-reldist",
             "payload": {
-              "__lazy_json__": "node_attrs/r-rlgt.json"
+              "__lazy_json__": "node_attrs/r-reldist.json"
             }
           },
           {
@@ -287,12 +281,6 @@
             "id": "r-semplot",
             "payload": {
               "__lazy_json__": "node_attrs/r-semplot.json"
-            }
-          },
-          {
-            "id": "r-seqinr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-seqinr.json"
             }
           },
           {
@@ -323,6 +311,12 @@
             "id": "r-sweater",
             "payload": {
               "__lazy_json__": "node_attrs/r-sweater.json"
+            }
+          },
+          {
+            "id": "r-syncsa",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-syncsa.json"
             }
           },
           {
@@ -34848,10 +34842,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34981,6 +34971,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -38489,10 +38483,6 @@
           {
             "source": "r-magrittr",
             "target": "r-maybe"
-          },
-          {
-            "source": "r-magrittr",
-            "target": "r-mcp"
           },
           {
             "source": "r-magrittr",
@@ -45185,6 +45175,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -78563,10 +78561,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-tidybayes",
-            "target": "r-mcp"
-          },
-          {
             "source": "r-tidybf",
             "target": "conda-forge-pinning"
           },
@@ -79893,10 +79887,6 @@
           {
             "source": "r-tidyselect",
             "target": "r-janitor"
-          },
-          {
-            "source": "r-tidyselect",
-            "target": "r-mcp"
           },
           {
             "source": "r-tidyselect",
@@ -98515,6 +98505,12 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
+            }
+          },
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
