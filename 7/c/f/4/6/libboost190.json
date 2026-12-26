@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "octave-dynare",
+            "payload": {
+              "__lazy_json__": "node_attrs/octave-dynare.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1878,6 +1885,10 @@
           {
             "source": "obake",
             "target": "pyaudi"
+          },
+          {
+            "source": "octave-dynare",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "odil",
@@ -4756,6 +4767,12 @@
             "id": "mumble-voip",
             "payload": {
               "__lazy_json__": "node_attrs/mumble-voip.json"
+            }
+          },
+          {
+            "id": "octave-dynare",
+            "payload": {
+              "__lazy_json__": "node_attrs/octave-dynare.json"
             }
           }
         ]
