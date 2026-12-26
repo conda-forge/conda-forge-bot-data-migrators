@@ -458,10 +458,6 @@
           },
           {
             "source": "azure-core-cpp",
-            "target": "azure-identity-cpp"
-          },
-          {
-            "source": "azure-core-cpp",
             "target": "azure-storage-blobs-cpp"
           },
           {
@@ -471,10 +467,6 @@
           {
             "source": "azure-core-cpp",
             "target": "azure-storage-files-datalake-cpp"
-          },
-          {
-            "source": "azure-identity-cpp",
-            "target": "arrow-cpp"
           },
           {
             "source": "azure-storage-blobs-cpp",
@@ -4057,14 +4049,6 @@
             "target": "conda-forge-ci-setup"
           },
           {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
             "source": "minio-server",
             "target": "arrow-cpp"
           },
@@ -4819,10 +4803,6 @@
           {
             "source": "openssl",
             "target": "azure-core-cpp"
-          },
-          {
-            "source": "openssl",
-            "target": "azure-identity-cpp"
           },
           {
             "source": "openssl",
@@ -8870,12 +8850,6 @@
             }
           },
           {
-            "id": "azure-identity-cpp",
-            "payload": {
-              "__lazy_json__": "node_attrs/azure-identity-cpp.json"
-            }
-          },
-          {
             "id": "azure-storage-blobs-cpp",
             "payload": {
               "__lazy_json__": "node_attrs/azure-storage-blobs-cpp.json"
@@ -10253,12 +10227,6 @@
             "id": "menuinst",
             "payload": {
               "__lazy_json__": "node_attrs/menuinst.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
@@ -12080,7 +12048,6 @@
         "lz4-c",
         "lzo",
         "mbedtls",
-        "metis",
         "minio-server",
         "miniz",
         "mpdecimal",
