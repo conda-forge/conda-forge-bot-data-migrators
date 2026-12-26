@@ -98,15 +98,21 @@
             }
           },
           {
+            "id": "r-changepoints",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-changepoints.json"
+            }
+          },
+          {
             "id": "r-checkpoint",
             "payload": {
               "__lazy_json__": "node_attrs/r-checkpoint.json"
             }
           },
           {
-            "id": "r-choroplethr",
+            "id": "r-collapsibletree",
             "payload": {
-              "__lazy_json__": "node_attrs/r-choroplethr.json"
+              "__lazy_json__": "node_attrs/r-collapsibletree.json"
             }
           },
           {
@@ -116,21 +122,9 @@
             }
           },
           {
-            "id": "r-data.tree",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-data.tree.json"
-            }
-          },
-          {
             "id": "r-easy.utils",
             "payload": {
               "__lazy_json__": "node_attrs/r-easy.utils.json"
-            }
-          },
-          {
-            "id": "r-easystats",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-easystats.json"
             }
           },
           {
@@ -308,6 +302,12 @@
             }
           },
           {
+            "id": "r-networkd3",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-networkd3.json"
+            }
+          },
+          {
             "id": "r-nlmixr2est",
             "payload": {
               "__lazy_json__": "node_attrs/r-nlmixr2est.json"
@@ -320,15 +320,15 @@
             }
           },
           {
-            "id": "r-phangorn",
+            "id": "r-obistools",
             "payload": {
-              "__lazy_json__": "node_attrs/r-phangorn.json"
+              "__lazy_json__": "node_attrs/r-obistools.json"
             }
           },
           {
-            "id": "r-piecewisesem",
+            "id": "r-phangorn",
             "payload": {
-              "__lazy_json__": "node_attrs/r-piecewisesem.json"
+              "__lazy_json__": "node_attrs/r-phangorn.json"
             }
           },
           {
@@ -371,6 +371,12 @@
             "id": "r-ragtop",
             "payload": {
               "__lazy_json__": "node_attrs/r-ragtop.json"
+            }
+          },
+          {
+            "id": "r-randomforestsrc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-randomforestsrc.json"
             }
           },
           {
@@ -446,12 +452,6 @@
             }
           },
           {
-            "id": "r-spocc",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-spocc.json"
-            }
-          },
-          {
             "id": "r-stable",
             "payload": {
               "__lazy_json__": "node_attrs/r-stable.json"
@@ -467,12 +467,6 @@
             "id": "r-subselect",
             "payload": {
               "__lazy_json__": "node_attrs/r-subselect.json"
-            }
-          },
-          {
-            "id": "r-surveillance",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-surveillance.json"
             }
           },
           {
@@ -506,6 +500,12 @@
             }
           },
           {
+            "id": "r-tsstudio",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tsstudio.json"
+            }
+          },
+          {
             "id": "r-twang",
             "payload": {
               "__lazy_json__": "node_attrs/r-twang.json"
@@ -515,6 +515,12 @@
             "id": "r-umx",
             "payload": {
               "__lazy_json__": "node_attrs/r-umx.json"
+            }
+          },
+          {
+            "id": "r-userfriendlyscience",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-userfriendlyscience.json"
             }
           },
           {
@@ -536,6 +542,12 @@
             }
           },
           {
+            "id": "r-webchem",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-webchem.json"
+            }
+          },
+          {
             "id": "r-weightedcluster",
             "payload": {
               "__lazy_json__": "node_attrs/r-weightedcluster.json"
@@ -545,6 +557,12 @@
             "id": "r-whitening",
             "payload": {
               "__lazy_json__": "node_attrs/r-whitening.json"
+            }
+          },
+          {
+            "id": "r-xicor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-xicor.json"
             }
           }
         ]
@@ -14082,15 +14100,15 @@
           },
           {
             "source": "r-dofuture",
-            "target": "r-dalex"
-          },
-          {
-            "source": "r-dofuture",
             "target": "r-drtmle"
           },
           {
             "source": "r-dofuture",
             "target": "r-fect"
+          },
+          {
+            "source": "r-dofuture",
+            "target": "r-kernelshap"
           },
           {
             "source": "r-dofuture",
@@ -19374,10 +19392,6 @@
           },
           {
             "source": "r-foreach",
-            "target": "r-dalex"
-          },
-          {
-            "source": "r-foreach",
             "target": "r-dharma"
           },
           {
@@ -19479,6 +19493,10 @@
           {
             "source": "r-foreach",
             "target": "r-intamap"
+          },
+          {
+            "source": "r-foreach",
+            "target": "r-kernelshap"
           },
           {
             "source": "r-foreach",
@@ -33663,6 +33681,14 @@
           {
             "source": "r-kernelknn",
             "target": "r-nmslibr"
+          },
+          {
+            "source": "r-kernelshap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-kernelshap",
+            "target": "r-dalex"
           },
           {
             "source": "r-kernlab",
@@ -95811,6 +95837,12 @@
             "id": "r-kernelknn",
             "payload": {
               "__lazy_json__": "node_attrs/r-kernelknn.json"
+            }
+          },
+          {
+            "id": "r-kernelshap",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-kernelshap.json"
             }
           },
           {
