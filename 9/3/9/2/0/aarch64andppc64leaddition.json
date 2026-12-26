@@ -8895,10 +8895,6 @@
           },
           {
             "source": "bash",
-            "target": "r-ade4"
-          },
-          {
-            "source": "bash",
             "target": "r-adegenet"
           },
           {
@@ -10096,10 +10092,6 @@
           {
             "source": "bash",
             "target": "r-profvis"
-          },
-          {
-            "source": "bash",
-            "target": "r-propr"
           },
           {
             "source": "bash",
@@ -13735,7 +13727,7 @@
           },
           {
             "source": "blas",
-            "target": "r-ade4"
+            "target": "r-adegenet"
           },
           {
             "source": "blas",
@@ -13875,7 +13867,15 @@
           },
           {
             "source": "blas",
+            "target": "r-phylobase"
+          },
+          {
+            "source": "blas",
             "target": "r-polspline"
+          },
+          {
+            "source": "blas",
+            "target": "r-poppr"
           },
           {
             "source": "blas",
@@ -13948,6 +13948,10 @@
           {
             "source": "blas",
             "target": "r-sctransform"
+          },
+          {
+            "source": "blas",
+            "target": "r-seqinr"
           },
           {
             "source": "blas",
@@ -42639,7 +42643,7 @@
           },
           {
             "source": "lapack",
-            "target": "r-ade4"
+            "target": "r-adegenet"
           },
           {
             "source": "lapack",
@@ -42779,7 +42783,15 @@
           },
           {
             "source": "lapack",
+            "target": "r-phylobase"
+          },
+          {
+            "source": "lapack",
             "target": "r-polspline"
+          },
+          {
+            "source": "lapack",
+            "target": "r-poppr"
           },
           {
             "source": "lapack",
@@ -42852,6 +42864,10 @@
           {
             "source": "lapack",
             "target": "r-sctransform"
+          },
+          {
+            "source": "lapack",
+            "target": "r-seqinr"
           },
           {
             "source": "lapack",
@@ -51827,10 +51843,6 @@
           },
           {
             "source": "libtool",
-            "target": "r-ade4"
-          },
-          {
-            "source": "libtool",
             "target": "r-adegenet"
           },
           {
@@ -53028,10 +53040,6 @@
           {
             "source": "libtool",
             "target": "r-profvis"
-          },
-          {
-            "source": "libtool",
-            "target": "r-propr"
           },
           {
             "source": "libtool",
@@ -87338,22 +87346,6 @@
             "target": "qgis"
           },
           {
-            "source": "r-ade4",
-            "target": "r-adegenet"
-          },
-          {
-            "source": "r-ade4",
-            "target": "r-phylobase"
-          },
-          {
-            "source": "r-ade4",
-            "target": "r-poppr"
-          },
-          {
-            "source": "r-ade4",
-            "target": "r-seqinr"
-          },
-          {
             "source": "r-adegenet",
             "target": "r-pegas"
           },
@@ -87540,10 +87532,6 @@
           {
             "source": "r-base",
             "target": "r-acepack"
-          },
-          {
-            "source": "r-base",
-            "target": "r-ade4"
           },
           {
             "source": "r-base",
@@ -88752,10 +88740,6 @@
           {
             "source": "r-base",
             "target": "r-profvis"
-          },
-          {
-            "source": "r-base",
-            "target": "r-propr"
           },
           {
             "source": "r-base",
@@ -92735,10 +92719,6 @@
           },
           {
             "source": "r-mass",
-            "target": "r-ade4"
-          },
-          {
-            "source": "r-mass",
             "target": "r-adegenet"
           },
           {
@@ -92843,11 +92823,15 @@
           },
           {
             "source": "r-mass",
+            "target": "r-phylobase"
+          },
+          {
+            "source": "r-mass",
             "target": "r-pmcmrplus"
           },
           {
             "source": "r-mass",
-            "target": "r-propr"
+            "target": "r-poppr"
           },
           {
             "source": "r-mass",
@@ -93895,7 +93879,7 @@
           },
           {
             "source": "r-rcpparmadillo",
-            "target": "r-ade4"
+            "target": "r-adegenet"
           },
           {
             "source": "r-rcpparmadillo",
@@ -93947,6 +93931,14 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-phylobase"
+          },
+          {
+            "source": "r-rcpparmadillo",
+            "target": "r-poppr"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-rcppplanc"
           },
           {
@@ -93968,6 +93960,10 @@
           {
             "source": "r-rcpparmadillo",
             "target": "r-sctransform"
+          },
+          {
+            "source": "r-rcpparmadillo",
+            "target": "r-seqinr"
           },
           {
             "source": "r-rcpparmadillo",
@@ -94107,7 +94103,7 @@
           },
           {
             "source": "r-rcpp",
-            "target": "r-ade4"
+            "target": "r-adegenet"
           },
           {
             "source": "r-rcpp",
@@ -94407,6 +94403,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-poppr"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-precrec"
           },
           {
@@ -94416,10 +94416,6 @@
           {
             "source": "r-rcpp",
             "target": "r-prodlim"
-          },
-          {
-            "source": "r-rcpp",
-            "target": "r-propr"
           },
           {
             "source": "r-rcpp",
@@ -94576,6 +94572,10 @@
           {
             "source": "r-rcpp",
             "target": "r-sctransform"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-seqinr"
           },
           {
             "source": "r-rcpp",
@@ -95679,7 +95679,7 @@
           },
           {
             "source": "r-sp",
-            "target": "r-ade4"
+            "target": "r-adegenet"
           },
           {
             "source": "r-sp",
@@ -95691,7 +95691,19 @@
           },
           {
             "source": "r-sp",
+            "target": "r-phylobase"
+          },
+          {
+            "source": "r-sp",
+            "target": "r-poppr"
+          },
+          {
+            "source": "r-sp",
             "target": "r-raster"
+          },
+          {
+            "source": "r-sp",
+            "target": "r-seqinr"
           },
           {
             "source": "r-sp",
@@ -126509,12 +126521,6 @@
             }
           },
           {
-            "id": "r-ade4",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ade4.json"
-            }
-          },
-          {
             "id": "r-adegenet",
             "payload": {
               "__lazy_json__": "node_attrs/r-adegenet.json"
@@ -128330,12 +128336,6 @@
             "id": "r-profvis",
             "payload": {
               "__lazy_json__": "node_attrs/r-profvis.json"
-            }
-          },
-          {
-            "id": "r-propr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-propr.json"
             }
           },
           {
