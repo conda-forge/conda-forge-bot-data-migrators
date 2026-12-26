@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "sevenn",
+            "payload": {
+              "__lazy_json__": "node_attrs/sevenn.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -4060,10 +4067,6 @@
           },
           {
             "source": "backports.zstd",
-            "target": "pyreadline3"
-          },
-          {
-            "source": "backports.zstd",
             "target": "pyretis"
           },
           {
@@ -7985,10 +7988,6 @@
           {
             "source": "brotli",
             "target": "pyratbay"
-          },
-          {
-            "source": "brotli",
-            "target": "pyreadline3"
           },
           {
             "source": "brotli",
@@ -27337,10 +27336,6 @@
           {
             "source": "markupsafe",
             "target": "pyopencl"
-          },
-          {
-            "source": "markupsafe",
-            "target": "pyreadline3"
           },
           {
             "source": "markupsafe",
