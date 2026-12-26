@@ -68,9 +68,27 @@
             }
           },
           {
+            "id": "r-autostats",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-autostats.json"
+            }
+          },
+          {
+            "id": "r-baizer",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-baizer.json"
+            }
+          },
+          {
             "id": "r-bigsnpr",
             "payload": {
               "__lazy_json__": "node_attrs/r-bigsnpr.json"
+            }
+          },
+          {
+            "id": "r-biomark",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-biomark.json"
             }
           },
           {
@@ -80,15 +98,21 @@
             }
           },
           {
-            "id": "r-clinify",
+            "id": "r-calendr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-clinify.json"
+              "__lazy_json__": "node_attrs/r-calendr.json"
             }
           },
           {
-            "id": "r-clustersim",
+            "id": "r-corrr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-clustersim.json"
+              "__lazy_json__": "node_attrs/r-corrr.json"
+            }
+          },
+          {
+            "id": "r-denoiser",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-denoiser.json"
             }
           },
           {
@@ -104,27 +128,15 @@
             }
           },
           {
-            "id": "r-epir",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-epir.json"
-            }
-          },
-          {
-            "id": "r-fd",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-fd.json"
-            }
-          },
-          {
             "id": "r-fportfolio",
             "payload": {
               "__lazy_json__": "node_attrs/r-fportfolio.json"
             }
           },
           {
-            "id": "r-ggimage",
+            "id": "r-ggiraphextra",
             "payload": {
-              "__lazy_json__": "node_attrs/r-ggimage.json"
+              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
             }
           },
           {
@@ -143,6 +155,18 @@
             "id": "r-graphicalvar",
             "payload": {
               "__lazy_json__": "node_attrs/r-graphicalvar.json"
+            }
+          },
+          {
+            "id": "r-heatmaply",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-heatmaply.json"
+            }
+          },
+          {
+            "id": "r-ips",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ips.json"
             }
           },
           {
@@ -176,27 +200,39 @@
             }
           },
           {
+            "id": "r-moonbook",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-moonbook.json"
+            }
+          },
+          {
             "id": "r-mosaic",
             "payload": {
               "__lazy_json__": "node_attrs/r-mosaic.json"
             }
           },
           {
-            "id": "r-mycor",
+            "id": "r-nanostringr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
-            "id": "r-officedown",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-officedown.json"
+              "__lazy_json__": "node_attrs/r-nanostringr.json"
             }
           },
           {
             "id": "r-phylobase",
             "payload": {
               "__lazy_json__": "node_attrs/r-phylobase.json"
+            }
+          },
+          {
+            "id": "r-phyloregion",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-phyloregion.json"
+            }
+          },
+          {
+            "id": "r-phytools",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-phytools.json"
             }
           },
           {
@@ -242,9 +278,9 @@
             }
           },
           {
-            "id": "r-rtables.officer",
+            "id": "r-rvaidememoire",
             "payload": {
-              "__lazy_json__": "node_attrs/r-rtables.officer.json"
+              "__lazy_json__": "node_attrs/r-rvaidememoire.json"
             }
           },
           {
@@ -257,12 +293,6 @@
             "id": "r-seqinr",
             "payload": {
               "__lazy_json__": "node_attrs/r-seqinr.json"
-            }
-          },
-          {
-            "id": "r-shadowtext",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-shadowtext.json"
             }
           },
           {
@@ -290,33 +320,27 @@
             }
           },
           {
-            "id": "r-stpphawkes",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-stpphawkes.json"
-            }
-          },
-          {
-            "id": "r-svars",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-svars.json"
-            }
-          },
-          {
             "id": "r-sweater",
             "payload": {
               "__lazy_json__": "node_attrs/r-sweater.json"
             }
           },
           {
-            "id": "r-thinkr",
+            "id": "r-taxize",
             "payload": {
-              "__lazy_json__": "node_attrs/r-thinkr.json"
+              "__lazy_json__": "node_attrs/r-taxize.json"
             }
           },
           {
             "id": "r-tmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-tmap.json"
+            }
+          },
+          {
+            "id": "r-treeheatr",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-treeheatr.json"
             }
           },
           {
@@ -34824,6 +34848,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34953,10 +34981,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45161,14 +45185,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98499,12 +98515,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
