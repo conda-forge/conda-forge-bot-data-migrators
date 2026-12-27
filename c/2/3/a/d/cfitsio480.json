@@ -252,6 +252,10 @@
             "target": "dspsr"
           },
           {
+            "source": "root",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "rubinenv",
             "target": "conda-forge-pinning"
           },
@@ -468,6 +472,12 @@
             "id": "psrchive",
             "payload": {
               "__lazy_json__": "node_attrs/psrchive.json"
+            }
+          },
+          {
+            "id": "root",
+            "payload": {
+              "__lazy_json__": "node_attrs/root.json"
             }
           },
           {
