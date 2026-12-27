@@ -56,12 +56,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-apatables",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-apatables.json"
-            }
-          },
-          {
             "id": "r-bayesforecast",
             "payload": {
               "__lazy_json__": "node_attrs/r-bayesforecast.json"
@@ -92,15 +86,21 @@
             }
           },
           {
-            "id": "r-dunn.test",
+            "id": "r-fsa",
             "payload": {
-              "__lazy_json__": "node_attrs/r-dunn.test.json"
+              "__lazy_json__": "node_attrs/r-fsa.json"
             }
           },
           {
             "id": "r-geiger",
             "payload": {
               "__lazy_json__": "node_attrs/r-geiger.json"
+            }
+          },
+          {
+            "id": "r-ggiraphextra",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
             }
           },
           {
@@ -152,33 +152,9 @@
             }
           },
           {
-            "id": "r-mycor",
+            "id": "r-multiclasspairs",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
-            "id": "r-pegas",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-pegas.json"
-            }
-          },
-          {
-            "id": "r-phylobase",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-phylobase.json"
-            }
-          },
-          {
-            "id": "r-quanteda.textmodels",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-quanteda.textmodels.json"
-            }
-          },
-          {
-            "id": "r-quanteda.textplots",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-quanteda.textplots.json"
+              "__lazy_json__": "node_attrs/r-multiclasspairs.json"
             }
           },
           {
@@ -221,12 +197,6 @@
             "id": "r-sjplot",
             "payload": {
               "__lazy_json__": "node_attrs/r-sjplot.json"
-            }
-          },
-          {
-            "id": "r-stratifyr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-stratifyr.json"
             }
           },
           {
@@ -34774,6 +34744,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34903,10 +34877,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45111,14 +45081,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98449,12 +98411,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
