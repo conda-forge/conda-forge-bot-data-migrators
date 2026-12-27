@@ -56,15 +56,27 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-multiblock",
+            "id": "r-clustree",
             "payload": {
-              "__lazy_json__": "node_attrs/r-multiblock.json"
+              "__lazy_json__": "node_attrs/r-clustree.json"
             }
           },
           {
-            "id": "r-mycor",
+            "id": "r-ggdag",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
+              "__lazy_json__": "node_attrs/r-ggdag.json"
+            }
+          },
+          {
+            "id": "r-goat",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-goat.json"
+            }
+          },
+          {
+            "id": "r-henna",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-henna.json"
             }
           },
           {
@@ -74,21 +86,15 @@
             }
           },
           {
-            "id": "r-pgenlibr",
+            "id": "r-scholar",
             "payload": {
-              "__lazy_json__": "node_attrs/r-pgenlibr.json"
+              "__lazy_json__": "node_attrs/r-scholar.json"
             }
           },
           {
-            "id": "r-tidybf",
+            "id": "r-specr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-tidybf.json"
-            }
-          },
-          {
-            "id": "r-vetiver",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-vetiver.json"
+              "__lazy_json__": "node_attrs/r-specr.json"
             }
           }
         ]
@@ -34594,6 +34600,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34723,10 +34733,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -44931,14 +44937,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98269,12 +98267,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
