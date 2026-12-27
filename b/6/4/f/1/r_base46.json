@@ -56,27 +56,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-adephylo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-adephylo.json"
-            }
-          },
-          {
-            "id": "r-anesrake",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-anesrake.json"
-            }
-          },
-          {
             "id": "r-emlassemblyline",
             "payload": {
               "__lazy_json__": "node_attrs/r-emlassemblyline.json"
-            }
-          },
-          {
-            "id": "r-ggiraphextra",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
             }
           },
           {
@@ -86,27 +68,15 @@
             }
           },
           {
-            "id": "r-mlrmbo",
+            "id": "r-mycor",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mlrmbo.json"
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
-            "id": "r-smacof",
+            "id": "r-tuneranger",
             "payload": {
-              "__lazy_json__": "node_attrs/r-smacof.json"
-            }
-          },
-          {
-            "id": "r-supercell",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-supercell.json"
-            }
-          },
-          {
-            "id": "r-survmetrics",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-survmetrics.json"
+              "__lazy_json__": "node_attrs/r-tuneranger.json"
             }
           }
         ]
@@ -2324,10 +2294,6 @@
           },
           {
             "source": "r-backports",
-            "target": "r-mlrmbo"
-          },
-          {
-            "source": "r-backports",
             "target": "r-nlmixr2est"
           },
           {
@@ -2361,6 +2327,10 @@
           {
             "source": "r-backports",
             "target": "r-tfautograph"
+          },
+          {
+            "source": "r-backports",
+            "target": "r-tuneranger"
           },
           {
             "source": "r-bacondecomp",
@@ -2857,10 +2827,6 @@
           {
             "source": "r-bbmisc",
             "target": "r-mlr"
-          },
-          {
-            "source": "r-bbmisc",
-            "target": "r-mlrmbo"
           },
           {
             "source": "r-bbmisc",
@@ -5992,10 +5958,6 @@
           },
           {
             "source": "r-checkmate",
-            "target": "r-mlrmbo"
-          },
-          {
-            "source": "r-checkmate",
             "target": "r-mmrm"
           },
           {
@@ -6137,6 +6099,10 @@
           {
             "source": "r-checkmate",
             "target": "r-tern"
+          },
+          {
+            "source": "r-checkmate",
+            "target": "r-tuneranger"
           },
           {
             "source": "r-checkmate",
@@ -11140,10 +11106,6 @@
           },
           {
             "source": "r-data.table",
-            "target": "r-mlrmbo"
-          },
-          {
-            "source": "r-data.table",
             "target": "r-mltools"
           },
           {
@@ -11545,6 +11507,10 @@
           {
             "source": "r-data.table",
             "target": "r-tsstudio"
+          },
+          {
+            "source": "r-data.table",
+            "target": "r-tuneranger"
           },
           {
             "source": "r-data.table",
@@ -34612,10 +34578,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34745,6 +34707,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -35445,10 +35411,6 @@
           {
             "source": "r-lhs",
             "target": "r-inaparc"
-          },
-          {
-            "source": "r-lhs",
-            "target": "r-mlrmbo"
           },
           {
             "source": "r-lhs",
@@ -43787,18 +43749,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-mlrmbo",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mlrmbo",
-            "target": "r-tuneranger"
-          },
-          {
-            "source": "r-mlr",
-            "target": "r-mlrmbo"
-          },
-          {
             "source": "r-mlr",
             "target": "r-tuneranger"
           },
@@ -44949,6 +44899,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -47568,7 +47526,7 @@
           },
           {
             "source": "r-parallelmap",
-            "target": "r-mlrmbo"
+            "target": "r-tuneranger"
           },
           {
             "source": "r-parallelplot",
@@ -47665,10 +47623,6 @@
           {
             "source": "r-paramhelpers",
             "target": "r-mlr"
-          },
-          {
-            "source": "r-paramhelpers",
-            "target": "r-mlrmbo"
           },
           {
             "source": "r-paramhelpers",
@@ -71361,10 +71315,6 @@
           {
             "source": "r-smoof",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-smoof",
-            "target": "r-mlrmbo"
           },
           {
             "source": "r-smoof",
@@ -97724,12 +97674,6 @@
             }
           },
           {
-            "id": "r-mlrmbo",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mlrmbo.json"
-            }
-          },
-          {
             "id": "r-mltools",
             "payload": {
               "__lazy_json__": "node_attrs/r-mltools.json"
@@ -98279,6 +98223,12 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
+            }
+          },
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
