@@ -101,10 +101,6 @@
         "links": [
           {
             "source": "ocaml-base",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-base",
             "target": "ocaml-ppx-optcomp"
           },
           {
@@ -112,20 +108,8 @@
             "target": "ocaml-stdio"
           },
           {
-            "source": "ocaml-cmdliner",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-compiler-libs",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "ocaml-compiler-libs",
             "target": "ocaml-ppxlib"
-          },
-          {
-            "source": "ocaml-cppo",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-cppo",
@@ -141,15 +125,7 @@
           },
           {
             "source": "ocaml-csexp",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-csexp",
             "target": "ocaml-dune-configurator"
-          },
-          {
-            "source": "ocaml-dune-configurator",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-dune-configurator",
@@ -158,10 +134,6 @@
           {
             "source": "ocaml-dune-configurator",
             "target": "ocaml-lwt-split"
-          },
-          {
-            "source": "ocaml-dune",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-dune",
@@ -252,32 +224,12 @@
             "target": "opam"
           },
           {
-            "source": "ocaml-findlib",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-gen",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "ocaml-gen",
             "target": "ocaml-sedlex"
           },
           {
             "source": "ocaml-intrinsics-kernel",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-intrinsics-kernel",
             "target": "ocaml-base"
-          },
-          {
-            "source": "ocaml-lwt-split",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-menhir",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-menhir",
@@ -285,15 +237,7 @@
           },
           {
             "source": "ocaml-ocplib-endian",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-ocplib-endian",
             "target": "ocaml-lwt-split"
-          },
-          {
-            "source": "ocaml-ppx-derivers",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-ppx-derivers",
@@ -301,19 +245,7 @@
           },
           {
             "source": "ocaml-ppx-devtools-optcomp",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-ppx-devtools-optcomp",
             "target": "ocaml-lwt-split"
-          },
-          {
-            "source": "ocaml-ppx-optcomp",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-ppxlib",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-ppxlib",
@@ -332,24 +264,8 @@
             "target": "ocaml-sedlex"
           },
           {
-            "source": "ocaml-re",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-sedlex",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-seq",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "ocaml-seq",
             "target": "ocaml-gen"
-          },
-          {
-            "source": "ocaml-sexplib0",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-sexplib0",
@@ -361,45 +277,19 @@
           },
           {
             "source": "ocaml-stdio",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocaml-stdio",
             "target": "ocaml-ppx-optcomp"
-          },
-          {
-            "source": "ocaml-stdlib-shims",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "ocaml-stdlib-shims",
             "target": "ocaml-ppxlib"
           },
           {
-            "source": "ocaml-yojson",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "ocamlbuild",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "ocamlbuild",
             "target": "ocaml-cppo"
-          },
-          {
-            "source": "opam",
-            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
         "nodes": [
-          {
-            "id": "conda-forge-pinning",
-            "payload": {
-              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
-            }
-          },
           {
             "id": "ocaml-cppo",
             "payload": {
