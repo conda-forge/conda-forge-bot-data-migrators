@@ -100,40 +100,12 @@
         },
         "links": [
           {
-            "source": "adios2",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "hdf5plugin",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "hdf5plugin",
             "target": "rubinenv"
           },
           {
-            "source": "imagecodecs",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "pytables",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "pytables",
             "target": "rubinenv"
-          },
-          {
-            "source": "python-blosc2",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "rubinenv",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "tiledb",
-            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
@@ -142,12 +114,6 @@
             "id": "adios2",
             "payload": {
               "__lazy_json__": "node_attrs/adios2.json"
-            }
-          },
-          {
-            "id": "conda-forge-pinning",
-            "payload": {
-              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
@@ -286,7 +252,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 7,
+    "pr_limit": 6,
     "top_level": {
       "__set__": true,
       "elements": []
