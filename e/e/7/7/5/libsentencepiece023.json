@@ -101,33 +101,11 @@
         "links": [
           {
             "source": "curated-tokenizers",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "curated-tokenizers",
             "target": "torchtext"
-          },
-          {
-            "source": "deepsearch-glm",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "openvino-tokenizers",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "torchtext",
-            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
         "nodes": [
-          {
-            "id": "conda-forge-pinning",
-            "payload": {
-              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
-            }
-          },
           {
             "id": "curated-tokenizers",
             "payload": {
