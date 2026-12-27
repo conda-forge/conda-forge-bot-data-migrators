@@ -56,27 +56,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-clustree",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-clustree.json"
-            }
-          },
-          {
-            "id": "r-ggdag",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggdag.json"
-            }
-          },
-          {
             "id": "r-goat",
             "payload": {
               "__lazy_json__": "node_attrs/r-goat.json"
-            }
-          },
-          {
-            "id": "r-henna",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-henna.json"
             }
           },
           {
@@ -92,15 +74,9 @@
             }
           },
           {
-            "id": "r-scholar",
+            "id": "r-jupyter.notifications",
             "payload": {
-              "__lazy_json__": "node_attrs/r-scholar.json"
-            }
-          },
-          {
-            "id": "r-specr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-specr.json"
+              "__lazy_json__": "node_attrs/r-jupyter.notifications.json"
             }
           }
         ]
@@ -33162,6 +33138,10 @@
           },
           {
             "source": "r-juniperkernel",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-jupyter.notifications",
             "target": "conda-forge-pinning"
           },
           {
@@ -109057,6 +109037,12 @@
             "id": "r-hera",
             "payload": {
               "__lazy_json__": "node_attrs/r-hera.json"
+            }
+          },
+          {
+            "id": "r-jupyter.notifications",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.notifications.json"
             }
           }
         ]
