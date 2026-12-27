@@ -68,9 +68,15 @@
             }
           },
           {
-            "id": "r-diversity",
+            "id": "r-dlookr",
             "payload": {
-              "__lazy_json__": "node_attrs/r-diversity.json"
+              "__lazy_json__": "node_attrs/r-dlookr.json"
+            }
+          },
+          {
+            "id": "r-finalfit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-finalfit.json"
             }
           },
           {
@@ -86,9 +92,9 @@
             }
           },
           {
-            "id": "r-ggiraphextra",
+            "id": "r-ggmice",
             "payload": {
-              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
+              "__lazy_json__": "node_attrs/r-ggmice.json"
             }
           },
           {
@@ -98,15 +104,39 @@
             }
           },
           {
-            "id": "r-graphicalvar",
+            "id": "r-hardyweinberg",
             "payload": {
-              "__lazy_json__": "node_attrs/r-graphicalvar.json"
+              "__lazy_json__": "node_attrs/r-hardyweinberg.json"
             }
           },
           {
             "id": "r-jfa",
             "payload": {
               "__lazy_json__": "node_attrs/r-jfa.json"
+            }
+          },
+          {
+            "id": "r-logistf",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-logistf.json"
+            }
+          },
+          {
+            "id": "r-matchthem",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-matchthem.json"
+            }
+          },
+          {
+            "id": "r-miceadds",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-miceadds.json"
+            }
+          },
+          {
+            "id": "r-missmda",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-missmda.json"
             }
           },
           {
@@ -122,9 +152,15 @@
             }
           },
           {
-            "id": "r-popgenreport",
+            "id": "r-mvn",
             "payload": {
-              "__lazy_json__": "node_attrs/r-popgenreport.json"
+              "__lazy_json__": "node_attrs/r-mvn.json"
+            }
+          },
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
@@ -149,6 +185,12 @@
             "id": "r-seurat",
             "payload": {
               "__lazy_json__": "node_attrs/r-seurat.json"
+            }
+          },
+          {
+            "id": "r-weights",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-weights.json"
             }
           },
           {
@@ -34660,10 +34702,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34793,6 +34831,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -44997,6 +45039,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98327,6 +98377,12 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
+            }
+          },
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
