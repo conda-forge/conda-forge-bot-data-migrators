@@ -56,18 +56,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-bayesforecast",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-bayesforecast.json"
-            }
-          },
-          {
-            "id": "r-bigsnpr",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-bigsnpr.json"
-            }
-          },
-          {
             "id": "r-brms",
             "payload": {
               "__lazy_json__": "node_attrs/r-brms.json"
@@ -98,27 +86,21 @@
             }
           },
           {
+            "id": "r-ggiraphextra",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggiraphextra.json"
+            }
+          },
+          {
             "id": "r-ggquickeda",
             "payload": {
               "__lazy_json__": "node_attrs/r-ggquickeda.json"
             }
           },
           {
-            "id": "r-ggraph",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-ggraph.json"
-            }
-          },
-          {
             "id": "r-graphicalvar",
             "payload": {
               "__lazy_json__": "node_attrs/r-graphicalvar.json"
-            }
-          },
-          {
-            "id": "r-gunifrac",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-gunifrac.json"
             }
           },
           {
@@ -140,9 +122,9 @@
             }
           },
           {
-            "id": "r-modeltime",
+            "id": "r-modeltime.resample",
             "payload": {
-              "__lazy_json__": "node_attrs/r-modeltime.json"
+              "__lazy_json__": "node_attrs/r-modeltime.resample.json"
             }
           },
           {
@@ -155,12 +137,6 @@
             "id": "r-multiclasspairs",
             "payload": {
               "__lazy_json__": "node_attrs/r-multiclasspairs.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
@@ -185,6 +161,12 @@
             "id": "r-rcppplanc",
             "payload": {
               "__lazy_json__": "node_attrs/r-rcppplanc.json"
+            }
+          },
+          {
+            "id": "r-rfpermute",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rfpermute.json"
             }
           },
           {
@@ -218,9 +200,9 @@
             }
           },
           {
-            "id": "r-survxai",
+            "id": "r-statsexpressions",
             "payload": {
-              "__lazy_json__": "node_attrs/r-survxai.json"
+              "__lazy_json__": "node_attrs/r-statsexpressions.json"
             }
           },
           {
@@ -230,21 +212,15 @@
             }
           },
           {
-            "id": "r-swfscmisc",
+            "id": "r-tidypopgen",
             "payload": {
-              "__lazy_json__": "node_attrs/r-swfscmisc.json"
+              "__lazy_json__": "node_attrs/r-tidypopgen.json"
             }
           },
           {
             "id": "r-tmap",
             "payload": {
               "__lazy_json__": "node_attrs/r-tmap.json"
-            }
-          },
-          {
-            "id": "r-wrs2",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-wrs2.json"
             }
           },
           {
@@ -34756,6 +34732,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34885,10 +34865,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45093,14 +45069,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98431,12 +98399,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
