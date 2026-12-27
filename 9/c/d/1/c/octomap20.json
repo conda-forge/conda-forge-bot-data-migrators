@@ -101,10 +101,6 @@
         "links": [
           {
             "source": "coal",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "coal",
             "target": "hpp-constraints"
           },
           {
@@ -140,28 +136,12 @@
             "target": "roboplan"
           },
           {
-            "source": "dartsim",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "fcl",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "fcl",
             "target": "dartsim"
           },
           {
             "source": "gepetto-viewer",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "gepetto-viewer",
             "target": "hpp-gepetto-viewer"
-          },
-          {
-            "source": "hpp-constraints",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "hpp-constraints",
@@ -189,10 +169,6 @@
           },
           {
             "source": "hpp-core",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "hpp-core",
             "target": "hpp-gepetto-viewer"
           },
           {
@@ -212,20 +188,8 @@
             "target": "hpp-python"
           },
           {
-            "source": "hpp-gepetto-viewer",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "hpp-manipulation-corba",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "hpp-manipulation-corba",
             "target": "hpp-gepetto-viewer"
-          },
-          {
-            "source": "hpp-manipulation-urdf",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "hpp-manipulation-urdf",
@@ -238,10 +202,6 @@
           {
             "source": "hpp-manipulation-urdf",
             "target": "hpp-python"
-          },
-          {
-            "source": "hpp-manipulation",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "hpp-manipulation",
@@ -258,10 +218,6 @@
           {
             "source": "hpp-manipulation",
             "target": "hpp-python"
-          },
-          {
-            "source": "hpp-pinocchio",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "hpp-pinocchio",
@@ -293,15 +249,7 @@
           },
           {
             "source": "hpp-python",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "hpp-python",
             "target": "hpp-gepetto-viewer"
-          },
-          {
-            "source": "pinocchio",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "pinocchio",
@@ -318,14 +266,6 @@
           {
             "source": "pinocchio",
             "target": "roboplan"
-          },
-          {
-            "source": "pyoctomap",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "roboplan",
-            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
@@ -334,12 +274,6 @@
             "id": "coal",
             "payload": {
               "__lazy_json__": "node_attrs/coal.json"
-            }
-          },
-          {
-            "id": "conda-forge-pinning",
-            "payload": {
-              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
