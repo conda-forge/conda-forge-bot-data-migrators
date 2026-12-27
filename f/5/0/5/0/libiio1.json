@@ -100,20 +100,8 @@
         },
         "links": [
           {
-            "source": "gnss-sdr",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "gnuradio",
-            "target": "conda-forge-pinning"
-          },
-          {
             "source": "gnuradio",
             "target": "gnss-sdr"
-          },
-          {
-            "source": "libad9361-iio",
-            "target": "conda-forge-pinning"
           },
           {
             "source": "libad9361-iio",
@@ -126,24 +114,10 @@
           {
             "source": "libad9361-iio",
             "target": "soapysdr-module-plutosdr"
-          },
-          {
-            "source": "libm2k",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "soapysdr-module-plutosdr",
-            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
         "nodes": [
-          {
-            "id": "conda-forge-pinning",
-            "payload": {
-              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
-            }
-          },
           {
             "id": "gnss-sdr",
             "payload": {
