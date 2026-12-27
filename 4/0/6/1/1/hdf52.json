@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "openmodelica",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmodelica.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1070,6 +1077,10 @@
           {
             "source": "openmc",
             "target": "pyne"
+          },
+          {
+            "source": "openmodelica",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "opennavsurf-bag",
@@ -2102,6 +2113,12 @@
             "id": "openmc",
             "payload": {
               "__lazy_json__": "node_attrs/openmc.json"
+            }
+          },
+          {
+            "id": "openmodelica",
+            "payload": {
+              "__lazy_json__": "node_attrs/openmodelica.json"
             }
           },
           {
