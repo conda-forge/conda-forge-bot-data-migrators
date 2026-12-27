@@ -12471,10 +12471,6 @@
           },
           {
             "source": "cargo-bundle-licenses",
-            "target": "biome"
-          },
-          {
-            "source": "cargo-bundle-licenses",
             "target": "biotite"
           },
           {
@@ -19067,10 +19063,6 @@
           },
           {
             "source": "cmake",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "cmake",
             "target": "libignition-launch"
           },
           {
@@ -19483,10 +19475,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -19600,6 +19588,10 @@
           {
             "source": "cmake",
             "target": "multinest"
+          },
+          {
+            "source": "cmake",
+            "target": "mumps"
           },
           {
             "source": "cmake",
@@ -48051,10 +48043,6 @@
           },
           {
             "source": "libiconv",
-            "target": "biome"
-          },
-          {
-            "source": "libiconv",
             "target": "bison"
           },
           {
@@ -48335,10 +48323,6 @@
           },
           {
             "source": "libignition-cmake0",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "libignition-cmake0",
             "target": "libignition-launch"
           },
           {
@@ -48375,10 +48359,6 @@
           },
           {
             "source": "libignition-common",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "libignition-common",
             "target": "libignition-launch"
           },
           {
@@ -48402,14 +48382,6 @@
             "target": "libignition-launch"
           },
           {
-            "source": "libignition-gui",
-            "target": "libignition-gazebo"
-          },
-          {
-            "source": "libignition-gui",
-            "target": "libignition-launch"
-          },
-          {
             "source": "libignition-math4",
             "target": "libignition-common"
           },
@@ -48420,10 +48392,6 @@
           {
             "source": "libignition-math4",
             "target": "libignition-gazebo"
-          },
-          {
-            "source": "libignition-math4",
-            "target": "libignition-gui"
           },
           {
             "source": "libignition-math4",
@@ -48452,10 +48420,6 @@
           {
             "source": "libignition-msgs1",
             "target": "libignition-gazebo"
-          },
-          {
-            "source": "libignition-msgs1",
-            "target": "libignition-gui"
           },
           {
             "source": "libignition-msgs1",
@@ -48479,10 +48443,6 @@
           },
           {
             "source": "libignition-plugin",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "libignition-plugin",
             "target": "libignition-launch"
           },
           {
@@ -48503,7 +48463,7 @@
           },
           {
             "source": "libignition-rendering4",
-            "target": "libignition-gui"
+            "target": "libignition-launch"
           },
           {
             "source": "libignition-rendering4",
@@ -48520,10 +48480,6 @@
           {
             "source": "libignition-tools",
             "target": "libignition-gazebo"
-          },
-          {
-            "source": "libignition-tools",
-            "target": "libignition-gui"
           },
           {
             "source": "libignition-tools",
@@ -48547,10 +48503,6 @@
           },
           {
             "source": "libignition-transport4",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "libignition-transport4",
             "target": "libignition-launch"
           },
           {
@@ -48563,7 +48515,11 @@
           },
           {
             "source": "libignition-utils",
-            "target": "libignition-gui"
+            "target": "libignition-gazebo"
+          },
+          {
+            "source": "libignition-utils",
+            "target": "libignition-launch"
           },
           {
             "source": "libignition-utils",
@@ -49784,10 +49740,6 @@
           {
             "source": "libprotobuf",
             "target": "libignition-gazebo"
-          },
-          {
-            "source": "libprotobuf",
-            "target": "libignition-gui"
           },
           {
             "source": "libprotobuf",
@@ -53739,10 +53691,6 @@
           },
           {
             "source": "make",
-            "target": "biome"
-          },
-          {
-            "source": "make",
             "target": "bison"
           },
           {
@@ -55579,10 +55527,6 @@
           },
           {
             "source": "make",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "make",
             "target": "libignition-launch"
           },
           {
@@ -56031,10 +55975,6 @@
           },
           {
             "source": "make",
-            "target": "metis"
-          },
-          {
-            "source": "make",
             "target": "metplus"
           },
           {
@@ -56068,6 +56008,10 @@
           {
             "source": "make",
             "target": "mne-lsl"
+          },
+          {
+            "source": "make",
+            "target": "moab"
           },
           {
             "source": "make",
@@ -63840,86 +63784,6 @@
           {
             "source": "metaio",
             "target": "lalmetaio"
-          },
-          {
-            "source": "metis",
-            "target": "cadet"
-          },
-          {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cppad-mixed"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "finesse"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "moab"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "photospline"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-sparse"
-          },
-          {
-            "source": "metis",
-            "target": "scikit-umfpack"
-          },
-          {
-            "source": "metis",
-            "target": "scilab"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
           },
           {
             "source": "metview",
@@ -75351,7 +75215,11 @@
           },
           {
             "source": "ogre",
-            "target": "libignition-gui"
+            "target": "libignition-gazebo"
+          },
+          {
+            "source": "ogre",
+            "target": "libignition-launch"
           },
           {
             "source": "ogre",
@@ -82920,10 +82788,6 @@
           {
             "source": "pkg-config",
             "target": "libignition-gazebo"
-          },
-          {
-            "source": "pkg-config",
-            "target": "libignition-gui"
           },
           {
             "source": "pkg-config",
@@ -104595,10 +104459,6 @@
           },
           {
             "source": "qt-main",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "qt-main",
             "target": "libignition-launch"
           },
           {
@@ -122251,10 +122111,6 @@
           },
           {
             "source": "tinyxml2",
-            "target": "libignition-gui"
-          },
-          {
-            "source": "tinyxml2",
             "target": "libignition-launch"
           },
           {
@@ -139269,12 +139125,6 @@
             }
           },
           {
-            "id": "biome",
-            "payload": {
-              "__lazy_json__": "node_attrs/biome.json"
-            }
-          },
-          {
             "id": "biopython",
             "payload": {
               "__lazy_json__": "node_attrs/biopython.json"
@@ -144795,12 +144645,6 @@
             }
           },
           {
-            "id": "libignition-gui",
-            "payload": {
-              "__lazy_json__": "node_attrs/libignition-gui.json"
-            }
-          },
-          {
             "id": "libignition-launch",
             "payload": {
               "__lazy_json__": "node_attrs/libignition-launch.json"
@@ -146112,12 +145956,6 @@
             "id": "metaio",
             "payload": {
               "__lazy_json__": "node_attrs/metaio.json"
-            }
-          },
-          {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
             }
           },
           {
