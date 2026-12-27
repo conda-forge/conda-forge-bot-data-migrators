@@ -78,6 +78,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-jupyter.notifications.json"
             }
+          },
+          {
+            "id": "r-jupyter.display",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.display.json"
+            }
+          },
+          {
+            "id": "r-jupyter.errors",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.errors.json"
+            }
           }
         ]
       }
@@ -2471,6 +2483,10 @@
           {
             "source": "r-base64enc",
             "target": "r-jmvcore"
+          },
+          {
+            "source": "r-base64enc",
+            "target": "r-jupyter.display"
           },
           {
             "source": "r-base64enc",
@@ -7011,6 +7027,14 @@
           {
             "source": "r-cli",
             "target": "r-jtools"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-jupyter.errors"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-jupyter.notifications"
           },
           {
             "source": "r-cli",
@@ -27862,6 +27886,18 @@
           },
           {
             "source": "r-hera",
+            "target": "r-jupyter.display"
+          },
+          {
+            "source": "r-hera",
+            "target": "r-jupyter.errors"
+          },
+          {
+            "source": "r-hera",
+            "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-hera",
             "target": "xeus-r"
           },
           {
@@ -28559,6 +28595,10 @@
           {
             "source": "r-htmltools",
             "target": "r-jshintr"
+          },
+          {
+            "source": "r-htmltools",
+            "target": "r-jupyter.display"
           },
           {
             "source": "r-htmltools",
@@ -33138,6 +33178,14 @@
           },
           {
             "source": "r-juniperkernel",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-jupyter.display",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-jupyter.errors",
             "target": "conda-forge-pinning"
           },
           {
@@ -54646,6 +54694,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-r6",
             "target": "r-keras"
           },
           {
@@ -63779,6 +63831,18 @@
           {
             "source": "r-rlang",
             "target": "r-jtools"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.display"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.errors"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.notifications"
           },
           {
             "source": "r-rlang",
@@ -109043,6 +109107,18 @@
             "id": "r-jupyter.notifications",
             "payload": {
               "__lazy_json__": "node_attrs/r-jupyter.notifications.json"
+            }
+          },
+          {
+            "id": "r-jupyter.display",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.display.json"
+            }
+          },
+          {
+            "id": "r-jupyter.errors",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.errors.json"
             }
           }
         ]
