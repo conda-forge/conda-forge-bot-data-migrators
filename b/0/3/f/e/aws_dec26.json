@@ -100,6 +100,10 @@
         },
         "links": [
           {
+            "source": "arrow-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "aws-c-io",
             "target": "aws-c-s3"
           },
@@ -110,6 +114,10 @@
           {
             "source": "aws-c-io",
             "target": "awscrt"
+          },
+          {
+            "source": "aws-c-io",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "aws-c-io",
@@ -126,6 +134,10 @@
           {
             "source": "aws-c-s3",
             "target": "awscrt"
+          },
+          {
+            "source": "aws-c-s3",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "aws-c-s3",
@@ -145,6 +157,10 @@
           },
           {
             "source": "aws-crt-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aws-crt-cpp",
             "target": "tiledb"
           },
           {
@@ -153,7 +169,19 @@
           },
           {
             "source": "aws-sdk-cpp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "aws-sdk-cpp",
             "target": "tiledb"
+          },
+          {
+            "source": "awscrt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hdf5",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "s2n",
@@ -165,7 +193,15 @@
           },
           {
             "source": "s2n",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "s2n",
             "target": "tiledb"
+          },
+          {
+            "source": "tiledb",
+            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
@@ -204,6 +240,12 @@
             "id": "awscrt",
             "payload": {
               "__lazy_json__": "node_attrs/awscrt.json"
+            }
+          },
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
@@ -326,7 +368,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
