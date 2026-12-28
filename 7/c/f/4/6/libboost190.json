@@ -476,6 +476,10 @@
             "target": "pixsfm"
           },
           {
+            "source": "coolprop",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "cp2k",
             "target": "conda-forge-pinning"
           },
@@ -2994,6 +2998,12 @@
             "id": "conda-forge-pinning",
             "payload": {
               "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
+          {
+            "id": "coolprop",
+            "payload": {
+              "__lazy_json__": "node_attrs/coolprop.json"
             }
           },
           {
