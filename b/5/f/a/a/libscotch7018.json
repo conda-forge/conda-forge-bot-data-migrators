@@ -100,12 +100,40 @@
         },
         "links": [
           {
+            "source": "code-aster",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fenics-dolfinx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fenics",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "freefem",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mmgsuite",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "mmgsuite",
             "target": "freefem"
           },
           {
+            "source": "mumps4py",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "mumps",
             "target": "code-aster"
+          },
+          {
+            "source": "mumps",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "mumps",
@@ -124,8 +152,28 @@
             "target": "petsc"
           },
           {
+            "source": "neper",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openfoam",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "opensees",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pastix",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "petsc",
             "target": "code-aster"
+          },
+          {
+            "source": "petsc",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "petsc",
@@ -150,6 +198,12 @@
             "id": "code-aster",
             "payload": {
               "__lazy_json__": "node_attrs/code-aster.json"
+            }
+          },
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
