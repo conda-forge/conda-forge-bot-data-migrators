@@ -56,15 +56,21 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-networktools",
+            "id": "r-mycor",
             "payload": {
-              "__lazy_json__": "node_attrs/r-networktools.json"
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
             "id": "r-emoji",
             "payload": {
               "__lazy_json__": "node_attrs/r-emoji.json"
+            }
+          },
+          {
+            "id": "r-jupyter.statusbar",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.statusbar.json"
             }
           }
         ]
@@ -7011,6 +7017,10 @@
           {
             "source": "r-cli",
             "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-jupyter.statusbar"
           },
           {
             "source": "r-cli",
@@ -27882,6 +27892,10 @@
           },
           {
             "source": "r-hera",
+            "target": "r-jupyter.statusbar"
+          },
+          {
+            "source": "r-hera",
             "target": "xeus-r"
           },
           {
@@ -33177,6 +33191,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-jupyter.statusbar",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-justifyalpha",
             "target": "conda-forge-pinning"
           },
@@ -34618,10 +34636,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34751,6 +34765,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -44957,6 +44975,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
+          },
+          {
             "source": "r-n1qn1",
             "target": "conda-forge-pinning"
           },
@@ -54674,6 +54700,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-jupyter.statusbar"
+          },
+          {
+            "source": "r-r6",
             "target": "r-keras"
           },
           {
@@ -63819,6 +63849,10 @@
           {
             "source": "r-rlang",
             "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.statusbar"
           },
           {
             "source": "r-rlang",
@@ -83506,6 +83540,10 @@
           },
           {
             "source": "r-withr",
+            "target": "r-jupyter.statusbar"
+          },
+          {
+            "source": "r-withr",
             "target": "r-learnr"
           },
           {
@@ -98316,6 +98354,12 @@
             }
           },
           {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          },
+          {
             "id": "r-n1qn1",
             "payload": {
               "__lazy_json__": "node_attrs/r-n1qn1.json"
@@ -109107,6 +109151,12 @@
             "id": "r-emoji",
             "payload": {
               "__lazy_json__": "node_attrs/r-emoji.json"
+            }
+          },
+          {
+            "id": "r-jupyter.statusbar",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.statusbar.json"
             }
           }
         ]
