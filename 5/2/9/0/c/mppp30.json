@@ -101,7 +101,19 @@
         "links": [
           {
             "source": "audi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "audi",
             "target": "pyaudi"
+          },
+          {
+            "source": "heyoka.py",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "heyoka",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "heyoka",
@@ -113,7 +125,15 @@
           },
           {
             "source": "obake",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "obake",
             "target": "pyaudi"
+          },
+          {
+            "source": "pyaudi",
+            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
@@ -122,6 +142,12 @@
             "id": "audi",
             "payload": {
               "__lazy_json__": "node_attrs/audi.json"
+            }
+          },
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
@@ -248,7 +274,7 @@
         "name": "pypiorgmigrator"
       }
     ],
-    "pr_limit": 6,
+    "pr_limit": 7,
     "top_level": {
       "__set__": true,
       "elements": []
