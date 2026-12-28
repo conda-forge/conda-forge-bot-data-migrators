@@ -100,6 +100,18 @@
         },
         "links": [
           {
+            "source": "basemap",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "exactextract",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gdal",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "gdal",
             "target": "exactextract"
           },
@@ -136,8 +148,28 @@
             "target": "sedonadb"
           },
           {
+            "source": "geopolars",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gmt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "grass",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "librttopo",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "librttopo",
             "target": "libspatialite"
+          },
+          {
+            "source": "libspatialite",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "libspatialite",
@@ -148,8 +180,36 @@
             "target": "qgis"
           },
           {
+            "source": "mapserver",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "meos",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "postgis",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "postgis",
             "target": "meos"
+          },
+          {
+            "source": "qgis",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-exactextractr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-lwgeom",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-sf",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-sf",
@@ -161,7 +221,19 @@
           },
           {
             "source": "r-terra",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-terra",
             "target": "r-exactextractr"
+          },
+          {
+            "source": "sedonadb",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "shapely",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "shapely",
@@ -178,6 +250,12 @@
             "id": "basemap",
             "payload": {
               "__lazy_json__": "node_attrs/basemap.json"
+            }
+          },
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
             }
           },
           {
