@@ -101,7 +101,27 @@
         "links": [
           {
             "source": "flux-core",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "flux-core",
             "target": "flux-sched"
+          },
+          {
+            "source": "flux-sched",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "gromacs",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "hpx",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "intel-compiler-repack",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "intel-compiler-repack",
@@ -184,6 +204,22 @@
             "target": "tt-metalium"
           },
           {
+            "source": "kokkos",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libnvshmem",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "libplanc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mpich",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "mpich",
             "target": "flux-core"
           },
@@ -193,7 +229,15 @@
           },
           {
             "source": "mvapich",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "mvapich",
             "target": "petsc"
+          },
+          {
+            "source": "openmpi",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "openmpi",
@@ -209,6 +253,10 @@
           },
           {
             "source": "openpmix",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openpmix",
             "target": "openmpi"
           },
           {
@@ -220,8 +268,36 @@
             "target": "psmpi"
           },
           {
+            "source": "pastix",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "petsc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pocl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "prrte",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "prrte",
             "target": "psmpi"
+          },
+          {
+            "source": "psmpi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "spral",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tbb",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "tbb",
@@ -302,10 +378,24 @@
           {
             "source": "tbb",
             "target": "tt-metalium"
+          },
+          {
+            "source": "tblis",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tt-metalium",
+            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
           {
             "id": "flux-core",
             "payload": {
