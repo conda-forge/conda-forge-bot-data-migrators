@@ -101,7 +101,15 @@
         "links": [
           {
             "source": "dagmc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "dagmc",
             "target": "openmc"
+          },
+          {
+            "source": "double-down",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "double-down",
@@ -109,11 +117,25 @@
           },
           {
             "source": "openmc",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "openmc",
             "target": "pyne"
+          },
+          {
+            "source": "pyne",
+            "target": "conda-forge-pinning"
           }
         ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
           {
             "id": "dagmc",
             "payload": {
