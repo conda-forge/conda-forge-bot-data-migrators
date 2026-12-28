@@ -98,9 +98,48 @@
             ]
           }
         },
-        "links": [],
+        "links": [
+          {
+            "source": "gazebo",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "imagemagick",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ledger",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "plantuml",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pygraphviz",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "qgv",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "root",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "topologytoolkit",
+            "target": "conda-forge-pinning"
+          }
+        ],
         "multigraph": false,
         "nodes": [
+          {
+            "id": "conda-forge-pinning",
+            "payload": {
+              "__lazy_json__": "node_attrs/conda-forge-pinning.json"
+            }
+          },
           {
             "id": "gazebo",
             "payload": {
