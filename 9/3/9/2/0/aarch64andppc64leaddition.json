@@ -3183,10 +3183,6 @@
           },
           {
             "source": "automake",
-            "target": "cusparselt"
-          },
-          {
-            "source": "automake",
             "target": "cutensor"
           },
           {
@@ -3732,6 +3728,10 @@
           {
             "source": "automake",
             "target": "pyqt"
+          },
+          {
+            "source": "automake",
+            "target": "pytorch-cpu"
           },
           {
             "source": "automake",
@@ -5911,10 +5911,6 @@
           },
           {
             "source": "bash",
-            "target": "cusparselt"
-          },
-          {
-            "source": "bash",
             "target": "cutde"
           },
           {
@@ -7740,10 +7736,6 @@
           {
             "source": "bash",
             "target": "metaio"
-          },
-          {
-            "source": "bash",
-            "target": "metis"
           },
           {
             "source": "bash",
@@ -20607,10 +20599,6 @@
           },
           {
             "source": "cmake",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cmake",
             "target": "cutde"
           },
           {
@@ -22027,10 +22015,6 @@
           },
           {
             "source": "cmake",
-            "target": "metis"
-          },
-          {
-            "source": "cmake",
             "target": "metplus"
           },
           {
@@ -22468,6 +22452,10 @@
           {
             "source": "cmake",
             "target": "picojson"
+          },
+          {
+            "source": "cmake",
+            "target": "pikepdf"
           },
           {
             "source": "cmake",
@@ -24947,6 +24935,10 @@
           },
           {
             "source": "coverage",
+            "target": "pikepdf"
+          },
+          {
+            "source": "coverage",
             "target": "pillow"
           },
           {
@@ -26991,10 +26983,6 @@
           },
           {
             "source": "cuda-cudart",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cuda-cudart",
             "target": "cutensor"
           },
           {
@@ -27352,10 +27340,6 @@
           {
             "source": "cuda-nvrtc",
             "target": "cupy"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "cusparselt"
           },
           {
             "source": "cuda-nvrtc",
@@ -27920,10 +27904,6 @@
           {
             "source": "curl",
             "target": "zchunk"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -33474,6 +33454,10 @@
             "target": "matplotlib"
           },
           {
+            "source": "fonttools",
+            "target": "pikepdf"
+          },
+          {
             "source": "fox",
             "target": "quippy"
           },
@@ -36400,10 +36384,6 @@
           {
             "source": "git",
             "target": "cuquantum"
-          },
-          {
-            "source": "git",
-            "target": "cusparselt"
           },
           {
             "source": "git",
@@ -44463,10 +44443,6 @@
           },
           {
             "source": "libcusparse",
-            "target": "cusparselt"
-          },
-          {
-            "source": "libcusparse",
             "target": "dgl"
           },
           {
@@ -48955,10 +48931,6 @@
           },
           {
             "source": "libtool",
-            "target": "cusparselt"
-          },
-          {
-            "source": "libtool",
             "target": "cutde"
           },
           {
@@ -50784,10 +50756,6 @@
           {
             "source": "libtool",
             "target": "metaio"
-          },
-          {
-            "source": "libtool",
-            "target": "metis"
           },
           {
             "source": "libtool",
@@ -57855,6 +57823,10 @@
           },
           {
             "source": "lxml",
+            "target": "pikepdf"
+          },
+          {
+            "source": "lxml",
             "target": "provstore-api"
           },
           {
@@ -60534,62 +60506,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -63107,10 +63023,6 @@
           },
           {
             "source": "ninja",
-            "target": "cusparselt"
-          },
-          {
-            "source": "ninja",
             "target": "cutde"
           },
           {
@@ -64652,6 +64564,10 @@
           {
             "source": "ninja",
             "target": "photutils"
+          },
+          {
+            "source": "ninja",
+            "target": "pikepdf"
           },
           {
             "source": "ninja",
@@ -72092,6 +72008,10 @@
           {
             "source": "pillow",
             "target": "openslide-python"
+          },
+          {
+            "source": "pillow",
+            "target": "pikepdf"
           },
           {
             "source": "pillow",
@@ -80235,10 +80155,6 @@
           },
           {
             "source": "python",
-            "target": "cusparselt"
-          },
-          {
-            "source": "python",
             "target": "cutde"
           },
           {
@@ -82452,6 +82368,10 @@
           {
             "source": "python",
             "target": "photutils"
+          },
+          {
+            "source": "python",
+            "target": "pikepdf"
           },
           {
             "source": "python",
@@ -87280,6 +87200,10 @@
           {
             "source": "qhull",
             "target": "pinocchio"
+          },
+          {
+            "source": "qpdf",
+            "target": "pikepdf"
           },
           {
             "source": "qscintilla2",
@@ -98767,6 +98691,10 @@
           },
           {
             "source": "rpds-py",
+            "target": "pikepdf"
+          },
+          {
+            "source": "rpds-py",
             "target": "pillow"
           },
           {
@@ -107328,6 +107256,10 @@
           {
             "source": "uv",
             "target": "photutils"
+          },
+          {
+            "source": "uv",
+            "target": "pikepdf"
           },
           {
             "source": "uv",
@@ -119115,12 +119047,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cutde",
             "payload": {
               "__lazy_json__": "node_attrs/cutde.json"
@@ -123765,12 +123691,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -125502,6 +125422,12 @@
             "id": "pigz",
             "payload": {
               "__lazy_json__": "node_attrs/pigz.json"
+            }
+          },
+          {
+            "id": "pikepdf",
+            "payload": {
+              "__lazy_json__": "node_attrs/pikepdf.json"
             }
           },
           {
