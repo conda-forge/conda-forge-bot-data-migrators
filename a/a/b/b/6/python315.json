@@ -62,6 +62,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/arcticdb.json"
             }
+          },
+          {
+            "id": "chianti-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/chianti-tools.json"
+            }
           }
         ]
       }
@@ -10675,6 +10681,10 @@
           },
           {
             "source": "chi2comb-py",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "chianti-tools",
             "target": "conda-forge-pinning"
           },
           {
@@ -35848,6 +35858,10 @@
           {
             "source": "numpy",
             "target": "chgnet"
+          },
+          {
+            "source": "numpy",
+            "target": "chianti-tools"
           },
           {
             "source": "numpy",
@@ -65111,6 +65125,10 @@
           },
           {
             "source": "scipy",
+            "target": "chianti-tools"
+          },
+          {
+            "source": "scipy",
             "target": "cis"
           },
           {
@@ -71776,6 +71794,10 @@
           {
             "source": "tbb",
             "target": "chi2comb-py"
+          },
+          {
+            "source": "tbb",
+            "target": "chianti-tools"
           },
           {
             "source": "tbb",
@@ -109724,6 +109746,12 @@
             "id": "tldextract-rs",
             "payload": {
               "__lazy_json__": "node_attrs/tldextract-rs.json"
+            }
+          },
+          {
+            "id": "chianti-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/chianti-tools.json"
             }
           }
         ]
