@@ -54,14 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -21204,10 +21197,6 @@
           },
           {
             "source": "r-geojsonsf",
-            "target": "r-leafgl"
-          },
-          {
-            "source": "r-geojsonsf",
             "target": "r-mapdeck"
           },
           {
@@ -31884,10 +31873,6 @@
           },
           {
             "source": "r-jsonify",
-            "target": "r-leafgl"
-          },
-          {
-            "source": "r-jsonify",
             "target": "r-mapdeck"
           },
           {
@@ -34632,6 +34617,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34761,10 +34750,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -44965,14 +44950,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -85547,6 +85524,10 @@
             "target": "r-gdalraster"
           },
           {
+            "source": "r-yyjsonr",
+            "target": "r-leafgl"
+          },
+          {
             "source": "r-zcompositions",
             "target": "conda-forge-pinning"
           },
@@ -98355,12 +98336,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
