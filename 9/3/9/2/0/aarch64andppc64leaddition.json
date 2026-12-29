@@ -45,7 +45,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-hypergeo",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hypergeo.json"
+            }
+          }
+        ]
       }
     },
     "graph": {
@@ -9584,6 +9591,10 @@
           {
             "source": "bash",
             "target": "r-huge"
+          },
+          {
+            "source": "bash",
+            "target": "r-hypergeo"
           },
           {
             "source": "bash",
@@ -23956,6 +23967,10 @@
           {
             "source": "coreutils",
             "target": "r-hdf5r"
+          },
+          {
+            "source": "coreutils",
+            "target": "r-hypergeo"
           },
           {
             "source": "coreutils",
@@ -52636,6 +52651,10 @@
           {
             "source": "libtool",
             "target": "r-huge"
+          },
+          {
+            "source": "libtool",
+            "target": "r-hypergeo"
           },
           {
             "source": "libtool",
@@ -88519,6 +88538,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-hypergeo"
+          },
+          {
+            "source": "r-base",
             "target": "r-idpmisc"
           },
           {
@@ -90683,7 +90706,7 @@
           },
           {
             "source": "r-contfrac",
-            "target": "r-bayesfactor"
+            "target": "r-hypergeo"
           },
           {
             "source": "r-curl",
@@ -90843,11 +90866,11 @@
           },
           {
             "source": "r-desolve",
-            "target": "r-bayesfactor"
+            "target": "r-geiger"
           },
           {
             "source": "r-desolve",
-            "target": "r-geiger"
+            "target": "r-hypergeo"
           },
           {
             "source": "r-desolve",
@@ -92118,6 +92141,10 @@
             "target": "r-seurat"
           },
           {
+            "source": "r-hypergeo",
+            "target": "r-bayesfactor"
+          },
+          {
             "source": "r-igraph",
             "target": "r-adegenet"
           },
@@ -93132,6 +93159,10 @@
           {
             "source": "r-mass",
             "target": "r-huge"
+          },
+          {
+            "source": "r-mass",
+            "target": "r-hypergeo"
           },
           {
             "source": "r-mass",
@@ -94243,6 +94274,10 @@
           },
           {
             "source": "r-rcpparmadillo",
+            "target": "r-hypergeo"
+          },
+          {
+            "source": "r-rcpparmadillo",
             "target": "r-mcmcprecision"
           },
           {
@@ -94608,6 +94643,10 @@
           {
             "source": "r-rcpp",
             "target": "r-huge"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-hypergeo"
           },
           {
             "source": "r-rcpp",
@@ -101668,6 +101707,10 @@
           {
             "source": "sed",
             "target": "r-hdf5r"
+          },
+          {
+            "source": "sed",
+            "target": "r-hypergeo"
           },
           {
             "source": "sed",
@@ -114504,6 +114547,10 @@
           {
             "source": "zip",
             "target": "r-hdf5r"
+          },
+          {
+            "source": "zip",
+            "target": "r-hypergeo"
           },
           {
             "source": "zip",
@@ -127942,6 +127989,12 @@
             "id": "r-huge",
             "payload": {
               "__lazy_json__": "node_attrs/r-huge.json"
+            }
+          },
+          {
+            "id": "r-hypergeo",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-hypergeo.json"
             }
           },
           {
