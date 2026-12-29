@@ -456,10 +456,6 @@
           },
           {
             "source": "cccl",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cccl",
             "target": "cutensor"
           },
           {
@@ -1049,14 +1045,6 @@
           {
             "source": "cuquantum",
             "target": "qsimcirq"
-          },
-          {
-            "source": "cusparselt",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -1936,6 +1924,10 @@
           },
           {
             "source": "openmpi",
+            "target": "pymeep"
+          },
+          {
+            "source": "openmpi",
             "target": "sinabs-exodus"
           },
           {
@@ -2028,6 +2020,10 @@
           },
           {
             "source": "pyg-lib",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pymeep",
             "target": "conda-forge-pinning"
           },
           {
@@ -2752,12 +2748,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cutensor",
             "payload": {
               "__lazy_json__": "node_attrs/cutensor.json"
@@ -3361,6 +3351,12 @@
             "id": "pyg-lib",
             "payload": {
               "__lazy_json__": "node_attrs/pyg-lib.json"
+            }
+          },
+          {
+            "id": "pymeep",
+            "payload": {
+              "__lazy_json__": "node_attrs/pymeep.json"
             }
           },
           {
