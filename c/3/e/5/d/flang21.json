@@ -60,6 +60,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/coin-or-utils.json"
             }
+          },
+          {
+            "id": "chianti-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/chianti-tools.json"
+            }
           }
         ]
       }
@@ -572,6 +578,10 @@
           },
           {
             "source": "cgns",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "chianti-tools",
             "target": "conda-forge-pinning"
           },
           {
@@ -1180,6 +1190,10 @@
           },
           {
             "source": "numpy",
+            "target": "chianti-tools"
+          },
+          {
+            "source": "numpy",
             "target": "climlab-emanuel-convection"
           },
           {
@@ -1649,6 +1663,10 @@
           {
             "source": "scipy",
             "target": "capytaine"
+          },
+          {
+            "source": "scipy",
+            "target": "chianti-tools"
           },
           {
             "source": "scipy",
@@ -2839,6 +2857,12 @@
             "id": "rgpot",
             "payload": {
               "__lazy_json__": "node_attrs/rgpot.json"
+            }
+          },
+          {
+            "id": "chianti-tools",
+            "payload": {
+              "__lazy_json__": "node_attrs/chianti-tools.json"
             }
           }
         ]
