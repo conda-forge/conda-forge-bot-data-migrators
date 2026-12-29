@@ -56,7 +56,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "arcticdb",
+            "payload": {
+              "__lazy_json__": "node_attrs/arcticdb.json"
+            }
+          },
+          {
+            "id": "tldextract-rs",
+            "payload": {
+              "__lazy_json__": "node_attrs/tldextract-rs.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -82176,6 +82189,10 @@
           },
           {
             "source": "tbb",
+            "target": "tldextract-rs"
+          },
+          {
+            "source": "tbb",
             "target": "tlsh"
           },
           {
@@ -83756,6 +83773,10 @@
           },
           {
             "source": "tl2cgen",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "tldextract-rs",
             "target": "conda-forge-pinning"
           },
           {
@@ -109703,6 +109724,12 @@
             "id": "chematic",
             "payload": {
               "__lazy_json__": "node_attrs/chematic.json"
+            }
+          },
+          {
+            "id": "tldextract-rs",
+            "payload": {
+              "__lazy_json__": "node_attrs/tldextract-rs.json"
             }
           }
         ]
