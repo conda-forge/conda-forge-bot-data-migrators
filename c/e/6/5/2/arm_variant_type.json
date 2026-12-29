@@ -456,6 +456,10 @@
           },
           {
             "source": "cccl",
+            "target": "cusparselt"
+          },
+          {
+            "source": "cccl",
             "target": "cutensor"
           },
           {
@@ -764,6 +768,10 @@
           },
           {
             "source": "cccl",
+            "target": "pymeep"
+          },
+          {
+            "source": "cccl",
             "target": "pynvvideocodec"
           },
           {
@@ -1045,6 +1053,14 @@
           {
             "source": "cuquantum",
             "target": "qsimcirq"
+          },
+          {
+            "source": "cusparselt",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "cusparselt",
+            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -2745,6 +2761,12 @@
             "id": "cuquantum",
             "payload": {
               "__lazy_json__": "node_attrs/cuquantum.json"
+            }
+          },
+          {
+            "id": "cusparselt",
+            "payload": {
+              "__lazy_json__": "node_attrs/cusparselt.json"
             }
           },
           {
