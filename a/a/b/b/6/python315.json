@@ -9948,6 +9948,10 @@
           },
           {
             "source": "cffi",
+            "target": "pyfuse3"
+          },
+          {
+            "source": "cffi",
             "target": "pygit2"
           },
           {
@@ -14565,6 +14569,10 @@
           {
             "source": "cython",
             "target": "pyfqmr"
+          },
+          {
+            "source": "cython",
+            "target": "pyfuse3"
           },
           {
             "source": "cython",
@@ -51915,6 +51923,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "pyfuse3",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pyfvs",
             "target": "conda-forge-pinning"
           },
@@ -78568,6 +78580,10 @@
           },
           {
             "source": "tbb",
+            "target": "pyfuse3"
+          },
+          {
+            "source": "tbb",
             "target": "pyfvs"
           },
           {
@@ -102217,6 +102233,12 @@
             "id": "pyfqmr",
             "payload": {
               "__lazy_json__": "node_attrs/pyfqmr.json"
+            }
+          },
+          {
+            "id": "pyfuse3",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyfuse3.json"
             }
           },
           {
