@@ -62,6 +62,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/arcticdb.json"
             }
+          },
+          {
+            "id": "esl-psc",
+            "payload": {
+              "__lazy_json__": "node_attrs/esl-psc.json"
+            }
           }
         ]
       }
@@ -5380,6 +5386,10 @@
           {
             "source": "biopython",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "biopython",
+            "target": "esl-psc"
           },
           {
             "source": "biopython",
@@ -17714,6 +17724,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "esl-psc",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "esptool",
             "target": "conda-forge-pinning"
           },
@@ -28279,6 +28293,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "esl-psc"
+          },
+          {
+            "source": "matplotlib",
             "target": "esys-escript"
           },
           {
@@ -36671,6 +36689,10 @@
           },
           {
             "source": "numpy",
+            "target": "esl-psc"
+          },
+          {
+            "source": "numpy",
             "target": "esutil"
           },
           {
@@ -43988,6 +44010,10 @@
           {
             "source": "pandas",
             "target": "eo-learn-mask"
+          },
+          {
+            "source": "pandas",
+            "target": "esl-psc"
           },
           {
             "source": "pandas",
@@ -65471,6 +65497,10 @@
           },
           {
             "source": "scipy",
+            "target": "esl-psc"
+          },
+          {
+            "source": "scipy",
             "target": "esys-escript"
           },
           {
@@ -70003,6 +70033,10 @@
           },
           {
             "source": "statsmodels",
+            "target": "esl-psc"
+          },
+          {
+            "source": "statsmodels",
             "target": "fretbursts"
           },
           {
@@ -73332,6 +73366,10 @@
           {
             "source": "tbb",
             "target": "esi-core"
+          },
+          {
+            "source": "tbb",
+            "target": "esl-psc"
           },
           {
             "source": "tbb",
@@ -109746,6 +109784,12 @@
             "id": "chianti-tools",
             "payload": {
               "__lazy_json__": "node_attrs/chianti-tools.json"
+            }
+          },
+          {
+            "id": "esl-psc",
+            "payload": {
+              "__lazy_json__": "node_attrs/esl-psc.json"
             }
           }
         ]
