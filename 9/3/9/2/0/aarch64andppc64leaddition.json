@@ -2751,10 +2751,6 @@
           },
           {
             "source": "autoconf",
-            "target": "r-tiff"
-          },
-          {
-            "source": "autoconf",
             "target": "r-tkrplot"
           },
           {
@@ -3180,10 +3176,6 @@
           {
             "source": "automake",
             "target": "cuquantum"
-          },
-          {
-            "source": "automake",
-            "target": "cusparselt"
           },
           {
             "source": "automake",
@@ -3735,6 +3727,10 @@
           },
           {
             "source": "automake",
+            "target": "pytorch-cpu"
+          },
+          {
+            "source": "automake",
             "target": "qd"
           },
           {
@@ -4004,10 +4000,6 @@
           {
             "source": "automake",
             "target": "r-textshaping"
-          },
-          {
-            "source": "automake",
-            "target": "r-tiff"
           },
           {
             "source": "automake",
@@ -5911,10 +5903,6 @@
           },
           {
             "source": "bash",
-            "target": "cusparselt"
-          },
-          {
-            "source": "bash",
             "target": "cutde"
           },
           {
@@ -7740,10 +7728,6 @@
           {
             "source": "bash",
             "target": "metaio"
-          },
-          {
-            "source": "bash",
-            "target": "metis"
           },
           {
             "source": "bash",
@@ -10704,10 +10688,6 @@
           {
             "source": "bash",
             "target": "r-tidyr"
-          },
-          {
-            "source": "bash",
-            "target": "r-tiff"
           },
           {
             "source": "bash",
@@ -20635,10 +20615,6 @@
           },
           {
             "source": "cmake",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cmake",
             "target": "cutde"
           },
           {
@@ -22052,10 +22028,6 @@
           {
             "source": "cmake",
             "target": "memray"
-          },
-          {
-            "source": "cmake",
-            "target": "metis"
           },
           {
             "source": "cmake",
@@ -27043,10 +27015,6 @@
           },
           {
             "source": "cuda-cudart",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cuda-cudart",
             "target": "cutensor"
           },
           {
@@ -27404,10 +27372,6 @@
           {
             "source": "cuda-nvrtc",
             "target": "cupy"
-          },
-          {
-            "source": "cuda-nvrtc",
-            "target": "cusparselt"
           },
           {
             "source": "cuda-nvrtc",
@@ -27972,10 +27936,6 @@
           {
             "source": "curl",
             "target": "zchunk"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -36475,10 +36435,6 @@
           },
           {
             "source": "git",
-            "target": "cusparselt"
-          },
-          {
-            "source": "git",
             "target": "cutensor"
           },
           {
@@ -44555,10 +44511,6 @@
           },
           {
             "source": "libcusparse",
-            "target": "cusparselt"
-          },
-          {
-            "source": "libcusparse",
             "target": "dgl"
           },
           {
@@ -48411,10 +48363,6 @@
           },
           {
             "source": "libtiff",
-            "target": "r-tiff"
-          },
-          {
-            "source": "libtiff",
             "target": "root"
           },
           {
@@ -49048,10 +48996,6 @@
           {
             "source": "libtool",
             "target": "curl"
-          },
-          {
-            "source": "libtool",
-            "target": "cusparselt"
           },
           {
             "source": "libtool",
@@ -50880,10 +50824,6 @@
           {
             "source": "libtool",
             "target": "metaio"
-          },
-          {
-            "source": "libtool",
-            "target": "metis"
           },
           {
             "source": "libtool",
@@ -53840,10 +53780,6 @@
           {
             "source": "libtool",
             "target": "r-tidyr"
-          },
-          {
-            "source": "libtool",
-            "target": "r-tiff"
           },
           {
             "source": "libtool",
@@ -60658,62 +60594,6 @@
             "target": "lalmetaio"
           },
           {
-            "source": "metis",
-            "target": "ceres-solver"
-          },
-          {
-            "source": "metis",
-            "target": "cvxopt"
-          },
-          {
-            "source": "metis",
-            "target": "dgl"
-          },
-          {
-            "source": "metis",
-            "target": "gmsh"
-          },
-          {
-            "source": "metis",
-            "target": "julia"
-          },
-          {
-            "source": "metis",
-            "target": "kahip"
-          },
-          {
-            "source": "metis",
-            "target": "mumps"
-          },
-          {
-            "source": "metis",
-            "target": "octave"
-          },
-          {
-            "source": "metis",
-            "target": "opensees"
-          },
-          {
-            "source": "metis",
-            "target": "petsc"
-          },
-          {
-            "source": "metis",
-            "target": "pybammsolvers"
-          },
-          {
-            "source": "metis",
-            "target": "spral"
-          },
-          {
-            "source": "metis",
-            "target": "sundials"
-          },
-          {
-            "source": "metis",
-            "target": "superlu_dist"
-          },
-          {
             "source": "metview",
             "target": "metplus"
           },
@@ -63228,10 +63108,6 @@
           {
             "source": "ninja",
             "target": "cuda-nvcc-impl"
-          },
-          {
-            "source": "ninja",
-            "target": "cusparselt"
           },
           {
             "source": "ninja",
@@ -75203,10 +75079,6 @@
           },
           {
             "source": "pkgconf",
-            "target": "r-tiff"
-          },
-          {
-            "source": "pkgconf",
             "target": "r-websocket"
           },
           {
@@ -80383,10 +80255,6 @@
           },
           {
             "source": "python",
-            "target": "cusparselt"
-          },
-          {
-            "source": "python",
             "target": "cutde"
           },
           {
@@ -82864,10 +82732,6 @@
           {
             "source": "python",
             "target": "pygit2"
-          },
-          {
-            "source": "python",
-            "target": "pyglm"
           },
           {
             "source": "python",
@@ -89776,10 +89640,6 @@
           {
             "source": "r-base",
             "target": "r-tidyr"
-          },
-          {
-            "source": "r-base",
-            "target": "r-tiff"
           },
           {
             "source": "r-base",
@@ -119331,12 +119191,6 @@
             }
           },
           {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
-            }
-          },
-          {
             "id": "cutde",
             "payload": {
               "__lazy_json__": "node_attrs/cutde.json"
@@ -123981,12 +123835,6 @@
             }
           },
           {
-            "id": "metis",
-            "payload": {
-              "__lazy_json__": "node_attrs/metis.json"
-            }
-          },
-          {
             "id": "metplus",
             "payload": {
               "__lazy_json__": "node_attrs/metplus.json"
@@ -126258,12 +126106,6 @@
             "id": "pygit2",
             "payload": {
               "__lazy_json__": "node_attrs/pygit2.json"
-            }
-          },
-          {
-            "id": "pyglm",
-            "payload": {
-              "__lazy_json__": "node_attrs/pyglm.json"
             }
           },
           {
@@ -129822,12 +129664,6 @@
             "id": "r-tidyr",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidyr.json"
-            }
-          },
-          {
-            "id": "r-tiff",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tiff.json"
             }
           },
           {
