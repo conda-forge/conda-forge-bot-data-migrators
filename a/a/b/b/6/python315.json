@@ -58,6 +58,12 @@
         "multigraph": false,
         "nodes": [
           {
+            "id": "fmpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/fmpy.json"
+            }
+          },
+          {
             "id": "pyqt",
             "payload": {
               "__lazy_json__": "node_attrs/pyqt.json"
@@ -3256,6 +3262,10 @@
           {
             "source": "backports.zstd",
             "target": "flux-core"
+          },
+          {
+            "source": "backports.zstd",
+            "target": "fmpy"
           },
           {
             "source": "backports.zstd",
@@ -7168,6 +7178,10 @@
           {
             "source": "brotli",
             "target": "flux-core"
+          },
+          {
+            "source": "brotli",
+            "target": "fmpy"
           },
           {
             "source": "brotli",
@@ -11212,6 +11226,10 @@
           {
             "source": "contourpy",
             "target": "fluidimage"
+          },
+          {
+            "source": "contourpy",
+            "target": "fmpy"
           },
           {
             "source": "contourpy",
@@ -15891,6 +15909,10 @@
           },
           {
             "source": "cytoolz",
+            "target": "fmpy"
+          },
+          {
+            "source": "cytoolz",
             "target": "geocat-f2py"
           },
           {
@@ -18751,6 +18773,10 @@
           },
           {
             "source": "fmipp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fmpy",
             "target": "conda-forge-pinning"
           },
           {
@@ -25699,6 +25725,10 @@
           },
           {
             "source": "lxml",
+            "target": "fmpy"
+          },
+          {
+            "source": "lxml",
             "target": "forcebalance"
           },
           {
@@ -26020,6 +26050,10 @@
           {
             "source": "lz4",
             "target": "fluidimage"
+          },
+          {
+            "source": "lz4",
+            "target": "fmpy"
           },
           {
             "source": "lz4",
@@ -26736,6 +26770,10 @@
           {
             "source": "markupsafe",
             "target": "flux-core"
+          },
+          {
+            "source": "markupsafe",
+            "target": "fmpy"
           },
           {
             "source": "markupsafe",
@@ -32027,6 +32065,10 @@
           },
           {
             "source": "msgpack-python",
+            "target": "fmpy"
+          },
+          {
+            "source": "msgpack-python",
             "target": "funcparserlib"
           },
           {
@@ -36988,6 +37030,10 @@
           {
             "source": "numpy",
             "target": "fluidsim"
+          },
+          {
+            "source": "numpy",
+            "target": "fmpy"
           },
           {
             "source": "numpy",
@@ -44047,6 +44093,10 @@
           },
           {
             "source": "pandas",
+            "target": "fmpy"
+          },
+          {
+            "source": "pandas",
             "target": "fqe"
           },
           {
@@ -45972,6 +46022,10 @@
           {
             "source": "pillow",
             "target": "fluidsim"
+          },
+          {
+            "source": "pillow",
+            "target": "fmpy"
           },
           {
             "source": "pillow",
@@ -48287,6 +48341,10 @@
           },
           {
             "source": "psutil",
+            "target": "fmpy"
+          },
+          {
+            "source": "psutil",
             "target": "foam_ct_phantom"
           },
           {
@@ -50071,6 +50129,10 @@
           },
           {
             "source": "pyarrow",
+            "target": "fmpy"
+          },
+          {
+            "source": "pyarrow",
             "target": "geant4-python-application"
           },
           {
@@ -51144,6 +51206,10 @@
           {
             "source": "pydantic-core",
             "target": "filepattern"
+          },
+          {
+            "source": "pydantic-core",
+            "target": "fmpy"
           },
           {
             "source": "pydantic-core",
@@ -54711,6 +54777,10 @@
           },
           {
             "source": "pyside2",
+            "target": "fmpy"
+          },
+          {
+            "source": "pyside2",
             "target": "freecad"
           },
           {
@@ -57663,6 +57733,10 @@
           },
           {
             "source": "pywin32",
+            "target": "fmpy"
+          },
+          {
+            "source": "pywin32",
             "target": "fortran_kernel"
           },
           {
@@ -58916,6 +58990,10 @@
           {
             "source": "pyyaml",
             "target": "flux-sched"
+          },
+          {
+            "source": "pyyaml",
+            "target": "fmpy"
           },
           {
             "source": "pyyaml",
@@ -62220,6 +62298,10 @@
           {
             "source": "rpds-py",
             "target": "flux-sched"
+          },
+          {
+            "source": "rpds-py",
+            "target": "fmpy"
           },
           {
             "source": "rpds-py",
@@ -65576,6 +65658,10 @@
           {
             "source": "scipy",
             "target": "fluidsim"
+          },
+          {
+            "source": "scipy",
+            "target": "fmpy"
           },
           {
             "source": "scipy",
@@ -73888,6 +73974,10 @@
           {
             "source": "tbb",
             "target": "fmipp"
+          },
+          {
+            "source": "tbb",
+            "target": "fmpy"
           },
           {
             "source": "tbb",
@@ -84360,6 +84450,10 @@
           {
             "source": "tornado",
             "target": "fluidimage"
+          },
+          {
+            "source": "tornado",
+            "target": "fmpy"
           },
           {
             "source": "tornado",
@@ -95368,6 +95462,12 @@
             "id": "fmipp",
             "payload": {
               "__lazy_json__": "node_attrs/fmipp.json"
+            }
+          },
+          {
+            "id": "fmpy",
+            "payload": {
+              "__lazy_json__": "node_attrs/fmpy.json"
             }
           },
           {
