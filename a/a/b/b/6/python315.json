@@ -14088,6 +14088,10 @@
           },
           {
             "source": "cython",
+            "target": "ms_peak_picker"
+          },
+          {
+            "source": "cython",
             "target": "msglc"
           },
           {
@@ -31843,6 +31847,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "ms_peak_picker",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "ms_peak_picker",
+            "target": "ms_deisotope"
+          },
+          {
             "source": "msal_extensions",
             "target": "apache-airflow-backport-providers-cncf-kubernetes"
           },
@@ -38521,6 +38533,10 @@
           {
             "source": "numpy",
             "target": "ms_entropy"
+          },
+          {
+            "source": "numpy",
+            "target": "ms_peak_picker"
           },
           {
             "source": "numpy",
@@ -66352,6 +66368,10 @@
           },
           {
             "source": "scipy",
+            "target": "ms_peak_picker"
+          },
+          {
+            "source": "scipy",
             "target": "msmbuilder"
           },
           {
@@ -76529,6 +76549,10 @@
           {
             "source": "tbb",
             "target": "ms_entropy"
+          },
+          {
+            "source": "tbb",
+            "target": "ms_peak_picker"
           },
           {
             "source": "tbb",
@@ -99211,6 +99235,12 @@
             "id": "ms_entropy",
             "payload": {
               "__lazy_json__": "node_attrs/ms_entropy.json"
+            }
+          },
+          {
+            "id": "ms_peak_picker",
+            "payload": {
+              "__lazy_json__": "node_attrs/ms_peak_picker.json"
             }
           },
           {
