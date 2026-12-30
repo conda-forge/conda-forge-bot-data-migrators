@@ -90,6 +90,48 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-doubleml.json"
             }
+          },
+          {
+            "id": "r-shinychat",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-shinychat.json"
+            }
+          },
+          {
+            "id": "r-rpanelrev",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rpanelrev.json"
+            }
+          },
+          {
+            "id": "r-fnonlinear",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fnonlinear.json"
+            }
+          },
+          {
+            "id": "r-enrichit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-enrichit.json"
+            }
+          },
+          {
+            "id": "r-aisdk",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-aisdk.json"
+            }
+          },
+          {
+            "id": "r-rconvertu",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rconvertu.json"
+            }
+          },
+          {
+            "id": "r-rpanelauto",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rpanelauto.json"
+            }
           }
         ]
       }
@@ -758,6 +800,10 @@
           },
           {
             "source": "r-airr",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-aisdk",
             "target": "conda-forge-pinning"
           },
           {
@@ -2422,6 +2468,10 @@
           },
           {
             "source": "r-base64enc",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-base64enc",
             "target": "r-aws.s3"
           },
           {
@@ -2567,6 +2617,10 @@
           {
             "source": "r-base64enc",
             "target": "r-sendmailr"
+          },
+          {
+            "source": "r-base64enc",
+            "target": "r-shinychat"
           },
           {
             "source": "r-base64enc",
@@ -4762,6 +4816,10 @@
           },
           {
             "source": "r-bslib",
+            "target": "r-shinychat"
+          },
+          {
+            "source": "r-bslib",
             "target": "r-shinywidgets"
           },
           {
@@ -4967,6 +5025,10 @@
           {
             "source": "r-callr",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-callr",
+            "target": "r-aisdk"
           },
           {
             "source": "r-callr",
@@ -7382,6 +7444,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-shinychat"
+          },
+          {
+            "source": "r-cli",
             "target": "r-sinew"
           },
           {
@@ -9154,6 +9220,10 @@
           },
           {
             "source": "r-coro",
+            "target": "r-shinychat"
+          },
+          {
+            "source": "r-coro",
             "target": "r-torch"
           },
           {
@@ -10207,6 +10277,10 @@
           {
             "source": "r-curl",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-curl",
+            "target": "r-aisdk"
           },
           {
             "source": "r-curl",
@@ -12843,6 +12917,10 @@
           {
             "source": "r-digest",
             "target": "fastlowess"
+          },
+          {
+            "source": "r-digest",
+            "target": "r-aisdk"
           },
           {
             "source": "r-digest",
@@ -16869,6 +16947,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-ellmer",
+            "target": "r-shinychat"
+          },
+          {
             "source": "r-elpigraph.r",
             "target": "conda-forge-pinning"
           },
@@ -17054,6 +17136,10 @@
           },
           {
             "source": "r-enmeval",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-enrichit",
             "target": "conda-forge-pinning"
           },
           {
@@ -17870,6 +17956,10 @@
           },
           {
             "source": "r-fastmap",
+            "target": "r-shinychat"
+          },
+          {
+            "source": "r-fastmap",
             "target": "r-shinymeta"
           },
           {
@@ -17987,6 +18077,10 @@
           {
             "source": "r-fbasics",
             "target": "r-fmultivar"
+          },
+          {
+            "source": "r-fbasics",
+            "target": "r-fnonlinear"
           },
           {
             "source": "r-fbasics",
@@ -18671,6 +18765,10 @@
           {
             "source": "r-fnn",
             "target": "r-uwot"
+          },
+          {
+            "source": "r-fnonlinear",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-foci",
@@ -28846,6 +28944,10 @@
           },
           {
             "source": "r-htmltools",
+            "target": "r-shinychat"
+          },
+          {
+            "source": "r-htmltools",
             "target": "r-shinydashboard"
           },
           {
@@ -29487,6 +29589,10 @@
           {
             "source": "r-httr2",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-httr2",
+            "target": "r-aisdk"
           },
           {
             "source": "r-httr2",
@@ -31962,6 +32068,10 @@
           },
           {
             "source": "r-jsonlite",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-jsonlite",
             "target": "r-alphavantager"
           },
           {
@@ -32650,6 +32760,10 @@
           },
           {
             "source": "r-jsonlite",
+            "target": "r-rconvertu"
+          },
+          {
+            "source": "r-jsonlite",
             "target": "r-rcrossref"
           },
           {
@@ -32883,6 +32997,10 @@
           {
             "source": "r-jsonlite",
             "target": "r-shinybusy"
+          },
+          {
+            "source": "r-jsonlite",
+            "target": "r-shinychat"
           },
           {
             "source": "r-jsonlite",
@@ -36067,6 +36185,10 @@
           {
             "source": "r-lifecycle",
             "target": "r-shiny"
+          },
+          {
+            "source": "r-lifecycle",
+            "target": "r-shinychat"
           },
           {
             "source": "r-lifecycle",
@@ -40930,6 +41052,10 @@
           },
           {
             "source": "r-matrix",
+            "target": "r-enrichit"
+          },
+          {
+            "source": "r-matrix",
             "target": "r-epi"
           },
           {
@@ -42395,6 +42521,10 @@
           {
             "source": "r-memoise",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-memoise",
+            "target": "r-aisdk"
           },
           {
             "source": "r-memoise",
@@ -51358,6 +51488,10 @@
           },
           {
             "source": "r-processx",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-processx",
             "target": "r-callr"
           },
           {
@@ -51883,6 +52017,10 @@
           {
             "source": "r-promises",
             "target": "r-shiny"
+          },
+          {
+            "source": "r-promises",
+            "target": "r-shinychat"
           },
           {
             "source": "r-promises",
@@ -54498,6 +54636,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-r6",
             "target": "r-argparse"
           },
           {
@@ -55075,6 +55217,10 @@
           {
             "source": "r-r6",
             "target": "r-shiny.semantic"
+          },
+          {
+            "source": "r-r6",
+            "target": "r-shinychat"
           },
           {
             "source": "r-r6",
@@ -56473,6 +56619,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-rconvertu",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-rcppalgos",
             "target": "conda-forge-pinning"
           },
@@ -57323,6 +57473,10 @@
           {
             "source": "r-rcppeigen",
             "target": "r-discretecdalgorithm"
+          },
+          {
+            "source": "r-rcppeigen",
+            "target": "r-enrichit"
           },
           {
             "source": "r-rcppeigen",
@@ -58287,6 +58441,10 @@
           {
             "source": "r-rcpp",
             "target": "r-energy"
+          },
+          {
+            "source": "r-rcpp",
+            "target": "r-enrichit"
           },
           {
             "source": "r-rcpp",
@@ -62818,6 +62976,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-alakazam"
           },
           {
@@ -63327,6 +63489,10 @@
           {
             "source": "r-rlang",
             "target": "r-enmeval"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-enrichit"
           },
           {
             "source": "r-rlang",
@@ -64619,6 +64785,10 @@
           {
             "source": "r-rlang",
             "target": "r-shiny.router"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-shinychat"
           },
           {
             "source": "r-rlang",
@@ -66337,6 +66507,14 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-rpanelauto",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rpanelrev",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-rpart.plot",
             "target": "conda-forge-pinning"
           },
@@ -67995,6 +68173,10 @@
           {
             "source": "r-s7",
             "target": "r-shadowtext"
+          },
+          {
+            "source": "r-s7",
+            "target": "r-shinychat"
           },
           {
             "source": "r-sads",
@@ -70145,6 +70327,10 @@
             "target": "r-srs"
           },
           {
+            "source": "r-shinychat",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-shiny",
             "target": "conda-forge-pinning"
           },
@@ -70731,6 +70917,10 @@
           {
             "source": "r-shiny",
             "target": "r-shinybusy"
+          },
+          {
+            "source": "r-shiny",
+            "target": "r-shinychat"
           },
           {
             "source": "r-shiny",
@@ -76670,6 +76860,10 @@
           },
           {
             "source": "r-testthat",
+            "target": "r-rconvertu"
+          },
+          {
+            "source": "r-testthat",
             "target": "r-rgenoud"
           },
           {
@@ -76695,6 +76889,14 @@
           {
             "source": "r-testthat",
             "target": "r-rmzqc"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-rpanelauto"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-rpanelrev"
           },
           {
             "source": "r-testthat",
@@ -80174,6 +80376,10 @@
           },
           {
             "source": "r-timedate",
+            "target": "r-fnonlinear"
+          },
+          {
+            "source": "r-timedate",
             "target": "r-forecast"
           },
           {
@@ -80243,6 +80449,10 @@
           {
             "source": "r-timeseries",
             "target": "r-fgarch"
+          },
+          {
+            "source": "r-timeseries",
+            "target": "r-fnonlinear"
           },
           {
             "source": "r-timeseries",
@@ -81591,6 +81801,10 @@
           {
             "source": "r-utf8",
             "target": "r-pillar"
+          },
+          {
+            "source": "r-utf8",
+            "target": "r-rconvertu"
           },
           {
             "source": "r-utility",
@@ -85158,6 +85372,10 @@
           },
           {
             "source": "r-yaml",
+            "target": "r-aisdk"
+          },
+          {
+            "source": "r-yaml",
             "target": "r-attachment"
           },
           {
@@ -85551,6 +85769,10 @@
           {
             "source": "r-yulab.utils",
             "target": "r-aplot"
+          },
+          {
+            "source": "r-yulab.utils",
+            "target": "r-enrichit"
           },
           {
             "source": "r-yulab.utils",
@@ -109225,6 +109447,48 @@
             "id": "r-doubleml",
             "payload": {
               "__lazy_json__": "node_attrs/r-doubleml.json"
+            }
+          },
+          {
+            "id": "r-shinychat",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-shinychat.json"
+            }
+          },
+          {
+            "id": "r-rpanelrev",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rpanelrev.json"
+            }
+          },
+          {
+            "id": "r-fnonlinear",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-fnonlinear.json"
+            }
+          },
+          {
+            "id": "r-enrichit",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-enrichit.json"
+            }
+          },
+          {
+            "id": "r-aisdk",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-aisdk.json"
+            }
+          },
+          {
+            "id": "r-rconvertu",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rconvertu.json"
+            }
+          },
+          {
+            "id": "r-rpanelauto",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rpanelauto.json"
             }
           }
         ]
