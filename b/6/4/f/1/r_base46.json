@@ -78,6 +78,18 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-tidyseurat.json"
             }
+          },
+          {
+            "id": "r-dotenv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-dotenv.json"
+            }
+          },
+          {
+            "id": "r-doubleml",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-doubleml.json"
+            }
           }
         ]
       }
@@ -5798,6 +5810,10 @@
           },
           {
             "source": "r-checkmate",
+            "target": "r-doubleml"
+          },
+          {
+            "source": "r-checkmate",
             "target": "r-dunlin"
           },
           {
@@ -7719,6 +7735,10 @@
           {
             "source": "r-clustergeneration",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-clustergeneration",
+            "target": "r-doubleml"
           },
           {
             "source": "r-clustergeneration",
@@ -10870,6 +10890,10 @@
           },
           {
             "source": "r-data.table",
+            "target": "r-doubleml"
+          },
+          {
+            "source": "r-data.table",
             "target": "r-dplr"
           },
           {
@@ -13993,6 +14017,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-dotenv",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-dotty",
             "target": "conda-forge-pinning"
           },
@@ -14002,6 +14030,10 @@
           },
           {
             "source": "r-dotwhisker",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-doubleml",
             "target": "conda-forge-pinning"
           },
           {
@@ -43558,6 +43590,10 @@
           },
           {
             "source": "r-mlr3learners",
+            "target": "r-doubleml"
+          },
+          {
+            "source": "r-mlr3learners",
             "target": "r-mlr3mbo"
           },
           {
@@ -43603,6 +43639,10 @@
           {
             "source": "r-mlr3misc",
             "target": "r-bbotk"
+          },
+          {
+            "source": "r-mlr3misc",
+            "target": "r-doubleml"
           },
           {
             "source": "r-mlr3misc",
@@ -43698,6 +43738,10 @@
           },
           {
             "source": "r-mlr3",
+            "target": "r-doubleml"
+          },
+          {
+            "source": "r-mlr3",
             "target": "r-microbiomestat"
           },
           {
@@ -43767,6 +43811,10 @@
           {
             "source": "r-mlr3tuning",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mlr3tuning",
+            "target": "r-doubleml"
           },
           {
             "source": "r-mlr3tuning",
@@ -44667,6 +44715,10 @@
           {
             "source": "r-mvtnorm",
             "target": "r-dosefinding"
+          },
+          {
+            "source": "r-mvtnorm",
+            "target": "r-doubleml"
           },
           {
             "source": "r-mvtnorm",
@@ -54598,6 +54650,10 @@
           },
           {
             "source": "r-r6",
+            "target": "r-doubleml"
+          },
+          {
+            "source": "r-r6",
             "target": "r-dplyr"
           },
           {
@@ -60939,6 +60995,10 @@
           {
             "source": "r-readstata13",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-readstata13",
+            "target": "r-doubleml"
           },
           {
             "source": "r-readstata13",
@@ -109153,6 +109213,18 @@
             "id": "r-jupyter.statusbar",
             "payload": {
               "__lazy_json__": "node_attrs/r-jupyter.statusbar.json"
+            }
+          },
+          {
+            "id": "r-dotenv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-dotenv.json"
+            }
+          },
+          {
+            "id": "r-doubleml",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-doubleml.json"
             }
           }
         ]
