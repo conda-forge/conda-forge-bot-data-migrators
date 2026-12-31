@@ -62,15 +62,21 @@
             }
           },
           {
-            "id": "r-nlmixr2extra",
+            "id": "r-nlmixr2plot",
             "payload": {
-              "__lazy_json__": "node_attrs/r-nlmixr2extra.json"
+              "__lazy_json__": "node_attrs/r-nlmixr2plot.json"
             }
           },
           {
-            "id": "r-pagoda2",
+            "id": "r-sess",
             "payload": {
-              "__lazy_json__": "node_attrs/r-pagoda2.json"
+              "__lazy_json__": "node_attrs/r-sess.json"
+            }
+          },
+          {
+            "id": "r-mclink",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mclink.json"
             }
           }
         ]
@@ -11084,6 +11090,10 @@
           },
           {
             "source": "r-data.table",
+            "target": "r-mclink"
+          },
+          {
+            "source": "r-data.table",
             "target": "r-medrxivr"
           },
           {
@@ -15077,6 +15087,10 @@
           {
             "source": "r-dplyr",
             "target": "r-matlib"
+          },
+          {
+            "source": "r-dplyr",
+            "target": "r-mclink"
           },
           {
             "source": "r-dplyr",
@@ -42032,6 +42046,10 @@
           },
           {
             "source": "r-matrixstats",
+            "target": "r-mclink"
+          },
+          {
+            "source": "r-matrixstats",
             "target": "r-mgcviz"
           },
           {
@@ -42264,6 +42282,10 @@
           },
           {
             "source": "r-mcl",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mclink",
             "target": "conda-forge-pinning"
           },
           {
@@ -74520,6 +74542,10 @@
           },
           {
             "source": "r-stringr",
+            "target": "r-mclink"
+          },
+          {
+            "source": "r-stringr",
             "target": "r-mcp"
           },
           {
@@ -77861,6 +77887,10 @@
           {
             "source": "r-tibble",
             "target": "r-logrx"
+          },
+          {
+            "source": "r-tibble",
+            "target": "r-mclink"
           },
           {
             "source": "r-tibble",
@@ -109533,6 +109563,12 @@
             "id": "r-sess",
             "payload": {
               "__lazy_json__": "node_attrs/r-sess.json"
+            }
+          },
+          {
+            "id": "r-mclink",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mclink.json"
             }
           }
         ]
