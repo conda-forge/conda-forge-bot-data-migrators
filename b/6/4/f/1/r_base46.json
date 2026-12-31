@@ -72,6 +72,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-infercsn.json"
             }
+          },
+          {
+            "id": "r-quadmesh",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-quadmesh.json"
+            }
           }
         ]
       }
@@ -21412,6 +21418,10 @@
           },
           {
             "source": "r-geometry",
+            "target": "r-quadmesh"
+          },
+          {
+            "source": "r-geometry",
             "target": "r-skpr"
           },
           {
@@ -26669,6 +26679,10 @@
           {
             "source": "r-gridbase",
             "target": "r-nmf"
+          },
+          {
+            "source": "r-gridbase",
+            "target": "r-quadmesh"
           },
           {
             "source": "r-gridbase",
@@ -47571,6 +47585,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-palr",
+            "target": "r-quadmesh"
+          },
+          {
             "source": "r-pals",
             "target": "conda-forge-pinning"
           },
@@ -50729,6 +50747,10 @@
           {
             "source": "r-png",
             "target": "r-qgraph"
+          },
+          {
+            "source": "r-png",
+            "target": "r-quadmesh"
           },
           {
             "source": "r-png",
@@ -53895,6 +53917,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-quadmesh",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-quadprog",
             "target": "conda-forge-pinning"
           },
@@ -56021,6 +56047,10 @@
           {
             "source": "r-raster",
             "target": "r-qgisprocess"
+          },
+          {
+            "source": "r-raster",
+            "target": "r-quadmesh"
           },
           {
             "source": "r-raster",
@@ -61837,6 +61867,10 @@
           {
             "source": "r-reproj",
             "target": "r-osmdata"
+          },
+          {
+            "source": "r-reproj",
+            "target": "r-quadmesh"
           },
           {
             "source": "r-repr",
@@ -68932,6 +68966,10 @@
           },
           {
             "source": "r-scales",
+            "target": "r-quadmesh"
+          },
+          {
+            "source": "r-scales",
             "target": "r-radiant.data"
           },
           {
@@ -73036,6 +73074,10 @@
           },
           {
             "source": "r-sp",
+            "target": "r-quadmesh"
+          },
+          {
+            "source": "r-sp",
             "target": "r-raster"
           },
           {
@@ -76608,6 +76650,10 @@
           },
           {
             "source": "r-terra",
+            "target": "r-quadmesh"
+          },
+          {
+            "source": "r-terra",
             "target": "r-rangebuilder"
           },
           {
@@ -76921,6 +76967,10 @@
           {
             "source": "r-testthat",
             "target": "r-qgisprocess"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-quadmesh"
           },
           {
             "source": "r-testthat",
@@ -109675,6 +109725,12 @@
             "id": "r-infercsn",
             "payload": {
               "__lazy_json__": "node_attrs/r-infercsn.json"
+            }
+          },
+          {
+            "id": "r-quadmesh",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-quadmesh.json"
             }
           }
         ]
