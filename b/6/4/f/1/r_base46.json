@@ -56,12 +56,6 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
             "id": "r-nlmixr2plot",
             "payload": {
               "__lazy_json__": "node_attrs/r-nlmixr2plot.json"
@@ -77,6 +71,18 @@
             "id": "r-mclink",
             "payload": {
               "__lazy_json__": "node_attrs/r-mclink.json"
+            }
+          },
+          {
+            "id": "r-rclsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rclsp.json"
+            }
+          },
+          {
+            "id": "r-qcc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-qcc.json"
             }
           }
         ]
@@ -10659,6 +10665,10 @@
           {
             "source": "r-cvxr",
             "target": "r-plackettluce"
+          },
+          {
+            "source": "r-cvxr",
+            "target": "r-rclsp"
           },
           {
             "source": "r-cvxr",
@@ -28137,6 +28147,10 @@
             "target": "r-cvxr"
           },
           {
+            "source": "r-highs",
+            "target": "r-rclsp"
+          },
+          {
             "source": "r-hillr",
             "target": "conda-forge-pinning"
           },
@@ -34770,6 +34784,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34899,10 +34917,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -40322,6 +40336,10 @@
           },
           {
             "source": "r-mass",
+            "target": "r-qcc"
+          },
+          {
+            "source": "r-mass",
             "target": "r-qgg"
           },
           {
@@ -45147,14 +45165,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -53625,6 +53635,10 @@
             "target": "r-seriation"
           },
           {
+            "source": "r-qcc",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-qdap",
             "target": "conda-forge-pinning"
           },
@@ -56275,6 +56289,18 @@
           {
             "source": "r-rclone",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rclsp",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rclsp",
+            "target": "r-rlppinv"
+          },
+          {
+            "source": "r-rclsp",
+            "target": "r-rtmpinv"
           },
           {
             "source": "r-rcmdcheck",
@@ -65445,6 +65471,10 @@
             "target": "r-validata"
           },
           {
+            "source": "r-rlppinv",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-rlrsim",
             "target": "conda-forge-pinning"
           },
@@ -67735,6 +67765,18 @@
           {
             "source": "r-rtiff",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rtmpinv",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rtmpinvi",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rtmpinv",
+            "target": "r-rtmpinvi"
           },
           {
             "source": "r-rtriangle",
@@ -76882,6 +76924,10 @@
           },
           {
             "source": "r-testthat",
+            "target": "r-rclsp"
+          },
+          {
+            "source": "r-testthat",
             "target": "r-rconvertu"
           },
           {
@@ -76891,6 +76937,10 @@
           {
             "source": "r-testthat",
             "target": "r-rhino"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-rlppinv"
           },
           {
             "source": "r-testthat",
@@ -76923,6 +76973,10 @@
           {
             "source": "r-testthat",
             "target": "r-rstan"
+          },
+          {
+            "source": "r-testthat",
+            "target": "r-rtmpinv"
           },
           {
             "source": "r-testthat",
@@ -98688,12 +98742,6 @@
             }
           },
           {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
             "id": "r-n1qn1",
             "payload": {
               "__lazy_json__": "node_attrs/r-n1qn1.json"
@@ -109569,6 +109617,36 @@
             "id": "r-mclink",
             "payload": {
               "__lazy_json__": "node_attrs/r-mclink.json"
+            }
+          },
+          {
+            "id": "r-rtmpinvi",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rtmpinvi.json"
+            }
+          },
+          {
+            "id": "r-rtmpinv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rtmpinv.json"
+            }
+          },
+          {
+            "id": "r-rlppinv",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rlppinv.json"
+            }
+          },
+          {
+            "id": "r-rclsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rclsp.json"
+            }
+          },
+          {
+            "id": "r-qcc",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-qcc.json"
             }
           }
         ]
