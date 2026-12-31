@@ -56,9 +56,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-mycor",
+            "id": "r-crstools",
             "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
+              "__lazy_json__": "node_attrs/r-crstools.json"
             }
           }
         ]
@@ -6752,6 +6752,10 @@
           },
           {
             "source": "r-cli",
+            "target": "r-crstools"
+          },
+          {
+            "source": "r-cli",
             "target": "r-ctxr"
           },
           {
@@ -10053,6 +10057,10 @@
           {
             "source": "r-crs",
             "target": "r-np"
+          },
+          {
+            "source": "r-crstools",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-crul",
@@ -18232,6 +18240,10 @@
           },
           {
             "source": "r-fields",
+            "target": "r-crstools"
+          },
+          {
+            "source": "r-fields",
             "target": "r-downscaler"
           },
           {
@@ -22417,6 +22429,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-cplm"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-crstools"
           },
           {
             "source": "r-ggplot2",
@@ -31880,6 +31896,10 @@
           },
           {
             "source": "r-jpeg",
+            "target": "r-crstools"
+          },
+          {
+            "source": "r-jpeg",
             "target": "r-gglogo"
           },
           {
@@ -34776,6 +34796,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34905,10 +34929,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45161,14 +45181,6 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -63344,6 +63356,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-crstools"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-crul"
           },
           {
@@ -69889,6 +69905,10 @@
           {
             "source": "r-sf",
             "target": "r-concaveman"
+          },
+          {
+            "source": "r-sf",
+            "target": "r-crstools"
           },
           {
             "source": "r-sf",
@@ -76585,6 +76605,10 @@
           {
             "source": "r-terra",
             "target": "r-biomod2"
+          },
+          {
+            "source": "r-terra",
+            "target": "r-crstools"
           },
           {
             "source": "r-terra",
@@ -98790,12 +98814,6 @@
             }
           },
           {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          },
-          {
             "id": "r-n1qn1",
             "payload": {
               "__lazy_json__": "node_attrs/r-n1qn1.json"
@@ -109713,6 +109731,12 @@
             "id": "r-quadmesh",
             "payload": {
               "__lazy_json__": "node_attrs/r-quadmesh.json"
+            }
+          },
+          {
+            "id": "r-crstools",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-crstools.json"
             }
           }
         ]
