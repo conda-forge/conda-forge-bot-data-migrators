@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -34737,10 +34744,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34870,6 +34873,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45106,6 +45113,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -80280,6 +80295,22 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-tiff",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-tiff",
+            "target": "r-openimager"
+          },
+          {
+            "source": "r-tiff",
+            "target": "r-rayimage"
+          },
+          {
+            "source": "r-tiff",
+            "target": "r-readbitmap"
+          },
+          {
             "source": "r-tigerr",
             "target": "conda-forge-pinning"
           },
@@ -98615,6 +98646,12 @@
             }
           },
           {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          },
+          {
             "id": "r-n1qn1",
             "payload": {
               "__lazy_json__": "node_attrs/r-n1qn1.json"
@@ -107468,6 +107505,12 @@
             "id": "r-tidyxl",
             "payload": {
               "__lazy_json__": "node_attrs/r-tidyxl.json"
+            }
+          },
+          {
+            "id": "r-tiff",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-tiff.json"
             }
           },
           {
