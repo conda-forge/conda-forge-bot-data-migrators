@@ -72,6 +72,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-rlppinv.json"
             }
+          },
+          {
+            "id": "r-jupyter.progress",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.progress.json"
+            }
           }
         ]
       }
@@ -7053,6 +7059,10 @@
           {
             "source": "r-cli",
             "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-jupyter.progress"
           },
           {
             "source": "r-cli",
@@ -28024,6 +28034,10 @@
           },
           {
             "source": "r-hera",
+            "target": "r-jupyter.progress"
+          },
+          {
+            "source": "r-hera",
             "target": "r-jupyter.statusbar"
           },
           {
@@ -33356,6 +33370,10 @@
           },
           {
             "source": "r-jupyter.notifications",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-jupyter.progress",
             "target": "conda-forge-pinning"
           },
           {
@@ -51956,6 +51974,10 @@
           },
           {
             "source": "r-progressr",
+            "target": "r-jupyter.progress"
+          },
+          {
+            "source": "r-progressr",
             "target": "r-lava"
           },
           {
@@ -64177,6 +64199,10 @@
           {
             "source": "r-rlang",
             "target": "r-jupyter.notifications"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.progress"
           },
           {
             "source": "r-rlang",
@@ -109763,6 +109789,12 @@
             "id": "r-crstools",
             "payload": {
               "__lazy_json__": "node_attrs/r-crstools.json"
+            }
+          },
+          {
+            "id": "r-jupyter.progress",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.progress.json"
             }
           }
         ]
