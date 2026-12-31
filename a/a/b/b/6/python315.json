@@ -52143,6 +52143,10 @@
             "target": "pypeit"
           },
           {
+            "source": "pyglm",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pyglpk",
             "target": "conda-forge-pinning"
           },
@@ -78820,6 +78824,10 @@
           },
           {
             "source": "tbb",
+            "target": "pyglm"
+          },
+          {
+            "source": "tbb",
             "target": "pyglpk"
           },
           {
@@ -102517,6 +102525,12 @@
             "id": "pygit2",
             "payload": {
               "__lazy_json__": "node_attrs/pygit2.json"
+            }
+          },
+          {
+            "id": "pyglm",
+            "payload": {
+              "__lazy_json__": "node_attrs/pyglm.json"
             }
           },
           {
