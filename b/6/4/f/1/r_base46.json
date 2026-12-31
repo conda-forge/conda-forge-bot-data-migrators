@@ -74,24 +74,6 @@
             }
           },
           {
-            "id": "r-tidyseurat",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-tidyseurat.json"
-            }
-          },
-          {
-            "id": "r-dotenv",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-dotenv.json"
-            }
-          },
-          {
-            "id": "r-doubleml",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-doubleml.json"
-            }
-          },
-          {
             "id": "r-shinychat",
             "payload": {
               "__lazy_json__": "node_attrs/r-shinychat.json"
@@ -131,6 +113,24 @@
             "id": "r-rpanelauto",
             "payload": {
               "__lazy_json__": "node_attrs/r-rpanelauto.json"
+            }
+          },
+          {
+            "id": "r-jgd",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jgd.json"
+            }
+          },
+          {
+            "id": "r-ggarrow",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggarrow.json"
+            }
+          },
+          {
+            "id": "r-sess",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-sess.json"
             }
           }
         ]
@@ -6941,6 +6941,10 @@
           {
             "source": "r-cli",
             "target": "r-gganimate"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-ggarrow"
           },
           {
             "source": "r-cli",
@@ -21691,6 +21695,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-ggarrow",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-ggbeeswarm",
             "target": "conda-forge-pinning"
           },
@@ -22789,6 +22797,10 @@
           {
             "source": "r-ggplot2",
             "target": "r-gganimate"
+          },
+          {
+            "source": "r-ggplot2",
+            "target": "r-ggarrow"
           },
           {
             "source": "r-ggplot2",
@@ -31831,6 +31843,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-jgd",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-jinjar",
             "target": "conda-forge-pinning"
           },
@@ -32961,6 +32977,10 @@
           {
             "source": "r-jsonlite",
             "target": "r-servr"
+          },
+          {
+            "source": "r-jsonlite",
+            "target": "r-sess"
           },
           {
             "source": "r-jsonlite",
@@ -34580,6 +34600,10 @@
           },
           {
             "source": "r-later",
+            "target": "r-sess"
+          },
+          {
+            "source": "r-later",
             "target": "r-shiny"
           },
           {
@@ -35877,6 +35901,10 @@
           {
             "source": "r-lifecycle",
             "target": "r-gganimate"
+          },
+          {
+            "source": "r-lifecycle",
+            "target": "r-ggarrow"
           },
           {
             "source": "r-lifecycle",
@@ -50896,6 +50924,10 @@
           },
           {
             "source": "r-polyclip",
+            "target": "r-ggarrow"
+          },
+          {
+            "source": "r-polyclip",
             "target": "r-ggforce"
           },
           {
@@ -51561,6 +51593,10 @@
           {
             "source": "r-processx",
             "target": "r-selenider"
+          },
+          {
+            "source": "r-processx",
+            "target": "r-sess"
           },
           {
             "source": "r-processx",
@@ -63652,6 +63688,10 @@
           },
           {
             "source": "r-rlang",
+            "target": "r-ggarrow"
+          },
+          {
+            "source": "r-rlang",
             "target": "r-ggblanket"
           },
           {
@@ -67580,6 +67620,10 @@
           },
           {
             "source": "r-rstudioapi",
+            "target": "r-sess"
+          },
+          {
+            "source": "r-rstudioapi",
             "target": "r-shinytest"
           },
           {
@@ -68140,6 +68184,10 @@
           },
           {
             "source": "r-s7",
+            "target": "r-ggarrow"
+          },
+          {
+            "source": "r-s7",
             "target": "r-ggh4x"
           },
           {
@@ -68569,6 +68617,10 @@
           {
             "source": "r-scales",
             "target": "r-gganimate"
+          },
+          {
+            "source": "r-scales",
+            "target": "r-ggarrow"
           },
           {
             "source": "r-scales",
@@ -69593,6 +69645,10 @@
           {
             "source": "r-servr",
             "target": "r-xaringan"
+          },
+          {
+            "source": "r-sess",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "r-session",
@@ -80568,6 +80624,10 @@
           },
           {
             "source": "r-tinytest",
+            "target": "r-sess"
+          },
+          {
+            "source": "r-tinytest",
             "target": "r-tiledb"
           },
           {
@@ -82249,6 +82309,10 @@
           {
             "source": "r-vctrs",
             "target": "r-gganimate"
+          },
+          {
+            "source": "r-vctrs",
+            "target": "r-ggarrow"
           },
           {
             "source": "r-vctrs",
@@ -109489,6 +109553,24 @@
             "id": "r-rpanelauto",
             "payload": {
               "__lazy_json__": "node_attrs/r-rpanelauto.json"
+            }
+          },
+          {
+            "id": "r-jgd",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jgd.json"
+            }
+          },
+          {
+            "id": "r-ggarrow",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-ggarrow.json"
+            }
+          },
+          {
+            "id": "r-sess",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-sess.json"
             }
           }
         ]
