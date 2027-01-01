@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -317,6 +324,10 @@
           },
           {
             "source": "fenics",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fepx",
             "target": "conda-forge-pinning"
           },
           {
@@ -2504,6 +2515,12 @@
             "id": "triqs_modest",
             "payload": {
               "__lazy_json__": "node_attrs/triqs_modest.json"
+            }
+          },
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
             }
           }
         ]
