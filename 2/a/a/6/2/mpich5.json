@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -318,6 +325,10 @@
           {
             "source": "fenics",
             "target": "mshr"
+          },
+          {
+            "source": "fepx",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "fftw",
@@ -618,6 +629,10 @@
           {
             "source": "hdf5",
             "target": "fenics-dolfinx"
+          },
+          {
+            "source": "hdf5",
+            "target": "fepx"
           },
           {
             "source": "hdf5",
@@ -2812,6 +2827,12 @@
             "id": "amgx",
             "payload": {
               "__lazy_json__": "node_attrs/amgx.json"
+            }
+          },
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
             }
           }
         ]
