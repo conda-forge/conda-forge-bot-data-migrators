@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-clarabel",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-clarabel.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -490,6 +497,10 @@
           {
             "source": "blas",
             "target": "pyshtools"
+          },
+          {
+            "source": "blas",
+            "target": "r-clarabel"
           },
           {
             "source": "blas",
@@ -1600,6 +1611,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-clarabel",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-jfa",
             "target": "conda-forge-pinning"
           },
@@ -2604,6 +2619,12 @@
             "id": "quasielasticbayes",
             "payload": {
               "__lazy_json__": "node_attrs/quasielasticbayes.json"
+            }
+          },
+          {
+            "id": "r-clarabel",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-clarabel.json"
             }
           },
           {
