@@ -54,7 +54,20 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          },
+          {
+            "id": "r-jupyter.run",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.run.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -7038,6 +7051,10 @@
           {
             "source": "r-cli",
             "target": "r-jupyter.progress"
+          },
+          {
+            "source": "r-cli",
+            "target": "r-jupyter.run"
           },
           {
             "source": "r-cli",
@@ -28013,6 +28030,10 @@
           },
           {
             "source": "r-hera",
+            "target": "r-jupyter.run"
+          },
+          {
+            "source": "r-hera",
             "target": "r-jupyter.statusbar"
           },
           {
@@ -33352,6 +33373,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "r-jupyter.run",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "r-jupyter.statusbar",
             "target": "conda-forge-pinning"
           },
@@ -34801,10 +34826,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34934,6 +34955,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45182,6 +45207,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -64174,6 +64207,10 @@
           {
             "source": "r-rlang",
             "target": "r-jupyter.progress"
+          },
+          {
+            "source": "r-rlang",
+            "target": "r-jupyter.run"
           },
           {
             "source": "r-rlang",
@@ -98839,6 +98876,12 @@
             }
           },
           {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
+            }
+          },
+          {
             "id": "r-n1qn1",
             "payload": {
               "__lazy_json__": "node_attrs/r-n1qn1.json"
@@ -109768,6 +109811,12 @@
             "id": "r-jupyter.progress",
             "payload": {
               "__lazy_json__": "node_attrs/r-jupyter.progress.json"
+            }
+          },
+          {
+            "id": "r-jupyter.run",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-jupyter.run.json"
             }
           }
         ]
