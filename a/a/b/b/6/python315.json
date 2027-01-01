@@ -56,7 +56,26 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pylibscrypt",
+            "payload": {
+              "__lazy_json__": "node_attrs/pylibscrypt.json"
+            }
+          },
+          {
+            "id": "pad_python",
+            "payload": {
+              "__lazy_json__": "node_attrs/pad_python.json"
+            }
+          },
+          {
+            "id": "fast-tsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/fast-tsp.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -18108,6 +18127,10 @@
           },
           {
             "source": "fast-text-splitter",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "fast-tsp",
             "target": "conda-forge-pinning"
           },
           {
@@ -36840,6 +36863,10 @@
           },
           {
             "source": "numpy",
+            "target": "fast-tsp"
+          },
+          {
+            "source": "numpy",
             "target": "fast3tree"
           },
           {
@@ -39033,6 +39060,10 @@
           {
             "source": "numpy",
             "target": "pacman"
+          },
+          {
+            "source": "numpy",
+            "target": "pad_python"
           },
           {
             "source": "numpy",
@@ -43549,6 +43580,10 @@
           {
             "source": "pacman",
             "target": "muscat-split"
+          },
+          {
+            "source": "pad_python",
+            "target": "conda-forge-pinning"
           },
           {
             "source": "padel",
@@ -73648,6 +73683,10 @@
           },
           {
             "source": "tbb",
+            "target": "fast-tsp"
+          },
+          {
+            "source": "tbb",
             "target": "fast3tree"
           },
           {
@@ -77481,6 +77520,10 @@
           {
             "source": "tbb",
             "target": "pacman"
+          },
+          {
+            "source": "tbb",
+            "target": "pad_python"
           },
           {
             "source": "tbb",
@@ -109897,6 +109940,18 @@
             "id": "cripser",
             "payload": {
               "__lazy_json__": "node_attrs/cripser.json"
+            }
+          },
+          {
+            "id": "pad_python",
+            "payload": {
+              "__lazy_json__": "node_attrs/pad_python.json"
+            }
+          },
+          {
+            "id": "fast-tsp",
+            "payload": {
+              "__lazy_json__": "node_attrs/fast-tsp.json"
             }
           }
         ]
