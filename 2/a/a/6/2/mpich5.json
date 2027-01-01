@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "sbd-eigensolver-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/sbd-eigensolver-python.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -1145,6 +1152,10 @@
           },
           {
             "source": "mpi4py",
+            "target": "sbd-eigensolver-python"
+          },
+          {
+            "source": "mpi4py",
             "target": "trilinos"
           },
           {
@@ -1525,6 +1536,10 @@
           },
           {
             "source": "qpad",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "sbd-eigensolver-python",
             "target": "conda-forge-pinning"
           },
           {
@@ -2826,6 +2841,12 @@
             "id": "fepx",
             "payload": {
               "__lazy_json__": "node_attrs/fepx.json"
+            }
+          },
+          {
+            "id": "sbd-eigensolver-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/sbd-eigensolver-python.json"
             }
           }
         ]
