@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "sbd-eigensolver-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/sbd-eigensolver-python.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -31768,6 +31775,10 @@
           },
           {
             "source": "mpi4py",
+            "target": "sbd-eigensolver-python"
+          },
+          {
+            "source": "mpi4py",
             "target": "schwimmbad"
           },
           {
@@ -40933,6 +40944,10 @@
           {
             "source": "numpy",
             "target": "sbank"
+          },
+          {
+            "source": "numpy",
+            "target": "sbd-eigensolver-python"
           },
           {
             "source": "numpy",
@@ -63527,6 +63542,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "sbd-eigensolver-python",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "scalable-vs-packs",
             "target": "conda-forge-pinning"
           },
@@ -81053,6 +81072,10 @@
           {
             "source": "tbb",
             "target": "sbank"
+          },
+          {
+            "source": "tbb",
+            "target": "sbd-eigensolver-python"
           },
           {
             "source": "tbb",
@@ -109933,6 +109956,12 @@
             "id": "fast-tsp",
             "payload": {
               "__lazy_json__": "node_attrs/fast-tsp.json"
+            }
+          },
+          {
+            "id": "sbd-eigensolver-python",
+            "payload": {
+              "__lazy_json__": "node_attrs/sbd-eigensolver-python.json"
             }
           }
         ]
