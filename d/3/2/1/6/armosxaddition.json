@@ -58379,6 +58379,10 @@
           },
           {
             "source": "make",
+            "target": "r-rcppthread"
+          },
+          {
+            "source": "make",
             "target": "r-rcpptoml"
           },
           {
@@ -106071,6 +106075,10 @@
           },
           {
             "source": "r-base",
+            "target": "r-rcppthread"
+          },
+          {
+            "source": "r-base",
             "target": "r-rcpptoml"
           },
           {
@@ -110540,6 +110548,10 @@
           {
             "source": "r-rcpp",
             "target": "rhumba"
+          },
+          {
+            "source": "r-rcppthread",
+            "target": "r-seurat"
           },
           {
             "source": "r-rcpptoml",
@@ -151822,6 +151834,12 @@
             "id": "r-rcppspdlog",
             "payload": {
               "__lazy_json__": "node_attrs/r-rcppspdlog.json"
+            }
+          },
+          {
+            "id": "r-rcppthread",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rcppthread.json"
             }
           },
           {
