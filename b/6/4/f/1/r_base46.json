@@ -60,6 +60,12 @@
             "payload": {
               "__lazy_json__": "node_attrs/r-mycor.json"
             }
+          },
+          {
+            "id": "r-rtmb",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rtmb.json"
+            }
           }
         ]
       }
@@ -40472,6 +40478,10 @@
           },
           {
             "source": "r-mass",
+            "target": "r-rtmb"
+          },
+          {
+            "source": "r-mass",
             "target": "r-rvaidememoire"
           },
           {
@@ -41721,6 +41731,10 @@
           {
             "source": "r-matrix",
             "target": "r-rsvd"
+          },
+          {
+            "source": "r-matrix",
+            "target": "r-rtmb"
           },
           {
             "source": "r-matrix",
@@ -59936,6 +59950,10 @@
           },
           {
             "source": "r-rcpp",
+            "target": "r-rtmb"
+          },
+          {
+            "source": "r-rcpp",
             "target": "r-rtsne"
           },
           {
@@ -67856,6 +67874,10 @@
           },
           {
             "source": "r-rtiff",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-rtmb",
             "target": "conda-forge-pinning"
           },
           {
@@ -80905,6 +80927,10 @@
           {
             "source": "r-tmb",
             "target": "r-mmrm"
+          },
+          {
+            "source": "r-tmb",
+            "target": "r-rtmb"
           },
           {
             "source": "r-tmb",
@@ -109811,6 +109837,12 @@
             "id": "r-jupyter.run",
             "payload": {
               "__lazy_json__": "node_attrs/r-jupyter.run.json"
+            }
+          },
+          {
+            "id": "r-rtmb",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-rtmb.json"
             }
           }
         ]
