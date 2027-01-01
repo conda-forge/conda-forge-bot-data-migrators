@@ -54,14 +54,7 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": [
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
-            }
-          }
-        ]
+        "nodes": []
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -34808,6 +34801,10 @@
           },
           {
             "source": "r-lattice",
+            "target": "r-ggiraphextra"
+          },
+          {
+            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34937,10 +34934,6 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
-          },
-          {
-            "source": "r-lattice",
-            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45191,14 +45184,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-mycor",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "r-mycor",
-            "target": "r-ggiraphextra"
-          },
-          {
             "source": "r-n1qn1",
             "target": "conda-forge-pinning"
           },
@@ -50089,6 +50074,10 @@
           {
             "source": "r-pls",
             "target": "r-rvaidememoire"
+          },
+          {
+            "source": "r-pls",
+            "target": "r-seurat"
           },
           {
             "source": "r-pls",
@@ -60425,6 +60414,10 @@
           {
             "source": "r-rcppthread",
             "target": "r-rvinecopulib"
+          },
+          {
+            "source": "r-rcppthread",
+            "target": "r-seurat"
           },
           {
             "source": "r-rcppthread",
@@ -98843,12 +98836,6 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
-            }
-          },
-          {
-            "id": "r-mycor",
-            "payload": {
-              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
