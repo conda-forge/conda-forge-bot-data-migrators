@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "polymerfts",
+            "payload": {
+              "__lazy_json__": "node_attrs/polymerfts.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -461,6 +468,10 @@
           },
           {
             "source": "pixsfm",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "polymerfts",
             "target": "conda-forge-pinning"
           },
           {
@@ -1280,6 +1291,12 @@
             "id": "xcfun",
             "payload": {
               "__lazy_json__": "node_attrs/xcfun.json"
+            }
+          },
+          {
+            "id": "polymerfts",
+            "payload": {
+              "__lazy_json__": "node_attrs/polymerfts.json"
             }
           }
         ]
