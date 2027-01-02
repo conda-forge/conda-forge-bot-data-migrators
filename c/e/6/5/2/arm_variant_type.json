@@ -456,10 +456,6 @@
           },
           {
             "source": "cccl",
-            "target": "cusparselt"
-          },
-          {
-            "source": "cccl",
             "target": "cutensor"
           },
           {
@@ -749,6 +745,10 @@
           {
             "source": "cccl",
             "target": "pocl"
+          },
+          {
+            "source": "cccl",
+            "target": "polymerfts"
           },
           {
             "source": "cccl",
@@ -1053,14 +1053,6 @@
           {
             "source": "cuquantum",
             "target": "qsimcirq"
-          },
-          {
-            "source": "cusparselt",
-            "target": "conda-forge-pinning"
-          },
-          {
-            "source": "cusparselt",
-            "target": "pytorch-cpu"
           },
           {
             "source": "cutensor",
@@ -2007,6 +1999,10 @@
             "target": "seekr2_openmm_plugin"
           },
           {
+            "source": "polymerfts",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "pp-sketchlib",
             "target": "conda-forge-pinning"
           },
@@ -2761,12 +2757,6 @@
             "id": "cuquantum",
             "payload": {
               "__lazy_json__": "node_attrs/cuquantum.json"
-            }
-          },
-          {
-            "id": "cusparselt",
-            "payload": {
-              "__lazy_json__": "node_attrs/cusparselt.json"
             }
           },
           {
@@ -3739,6 +3729,12 @@
             "id": "amgx",
             "payload": {
               "__lazy_json__": "node_attrs/amgx.json"
+            }
+          },
+          {
+            "id": "polymerfts",
+            "payload": {
+              "__lazy_json__": "node_attrs/polymerfts.json"
             }
           }
         ]
