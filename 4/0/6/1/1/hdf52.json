@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "neper",
+            "payload": {
+              "__lazy_json__": "node_attrs/neper.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -968,6 +975,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "neper",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "nest-simulator",
             "target": "conda-forge-pinning"
           },
@@ -1458,6 +1469,10 @@
           {
             "source": "vtk",
             "target": "freefem"
+          },
+          {
+            "source": "vtk",
+            "target": "neper"
           },
           {
             "source": "vtk",
@@ -2034,6 +2049,12 @@
             "id": "nco",
             "payload": {
               "__lazy_json__": "node_attrs/nco.json"
+            }
+          },
+          {
+            "id": "neper",
+            "payload": {
+              "__lazy_json__": "node_attrs/neper.json"
             }
           },
           {
