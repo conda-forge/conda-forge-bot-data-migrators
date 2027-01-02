@@ -56,7 +56,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "polymerfts",
+            "payload": {
+              "__lazy_json__": "node_attrs/polymerfts.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -29052,6 +29059,10 @@
           },
           {
             "source": "matplotlib",
+            "target": "polymerfts"
+          },
+          {
+            "source": "matplotlib",
             "target": "polytri"
           },
           {
@@ -39340,6 +39351,10 @@
           },
           {
             "source": "numpy",
+            "target": "polymerfts"
+          },
+          {
+            "source": "numpy",
             "target": "polyscope"
           },
           {
@@ -47040,6 +47055,10 @@
           },
           {
             "source": "polymer",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "polymerfts",
             "target": "conda-forge-pinning"
           },
           {
@@ -59616,6 +59635,10 @@
           },
           {
             "source": "pyyaml",
+            "target": "polymerfts"
+          },
+          {
+            "source": "pyyaml",
             "target": "porespy"
           },
           {
@@ -66740,6 +66763,10 @@
           },
           {
             "source": "scipy",
+            "target": "polymerfts"
+          },
+          {
+            "source": "scipy",
             "target": "porespy"
           },
           {
@@ -69565,6 +69592,10 @@
           {
             "source": "spglib",
             "target": "openmc"
+          },
+          {
+            "source": "spglib",
+            "target": "polymerfts"
           },
           {
             "source": "spglib",
@@ -77981,6 +78012,10 @@
           {
             "source": "tbb",
             "target": "polymer"
+          },
+          {
+            "source": "tbb",
+            "target": "polymerfts"
           },
           {
             "source": "tbb",
@@ -109937,6 +109972,12 @@
             "id": "sbd-eigensolver-python",
             "payload": {
               "__lazy_json__": "node_attrs/sbd-eigensolver-python.json"
+            }
+          },
+          {
+            "id": "polymerfts",
+            "payload": {
+              "__lazy_json__": "node_attrs/polymerfts.json"
             }
           }
         ]
