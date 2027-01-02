@@ -62,6 +62,12 @@
             }
           },
           {
+            "id": "r-leidenalg",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-leidenalg.json"
+            }
+          },
+          {
             "id": "r-mycor",
             "payload": {
               "__lazy_json__": "node_attrs/r-mycor.json"
@@ -40805,10 +40811,6 @@
             "target": "conda-forge-pinning"
           },
           {
-            "source": "r-matrix.utils",
-            "target": "r-leidenalg"
-          },
-          {
             "source": "r-matrixcalc",
             "target": "conda-forge-pinning"
           },
@@ -62871,6 +62873,10 @@
           {
             "source": "r-rjags",
             "target": "r-robma"
+          },
+          {
+            "source": "r-rjags",
+            "target": "r-runjags"
           },
           {
             "source": "r-rjags",
