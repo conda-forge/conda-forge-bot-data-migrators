@@ -56,9 +56,9 @@
         "multigraph": false,
         "nodes": [
           {
-            "id": "r-param6",
+            "id": "r-mycor",
             "payload": {
-              "__lazy_json__": "node_attrs/r-param6.json"
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           }
         ]
@@ -34816,10 +34816,6 @@
           },
           {
             "source": "r-lattice",
-            "target": "r-ggiraphextra"
-          },
-          {
-            "source": "r-lattice",
             "target": "r-ggtern"
           },
           {
@@ -34949,6 +34945,10 @@
           {
             "source": "r-lattice",
             "target": "r-mstate"
+          },
+          {
+            "source": "r-lattice",
+            "target": "r-mycor"
           },
           {
             "source": "r-lattice",
@@ -45205,6 +45205,14 @@
           {
             "source": "r-mxmmod",
             "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "r-mycor",
+            "target": "r-ggiraphextra"
           },
           {
             "source": "r-n1qn1",
@@ -98875,6 +98883,12 @@
             "id": "r-mxmmod",
             "payload": {
               "__lazy_json__": "node_attrs/r-mxmmod.json"
+            }
+          },
+          {
+            "id": "r-mycor",
+            "payload": {
+              "__lazy_json__": "node_attrs/r-mycor.json"
             }
           },
           {
