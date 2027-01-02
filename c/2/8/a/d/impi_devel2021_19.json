@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -124,6 +131,10 @@
             "target": "scifem"
           },
           {
+            "source": "fepx",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "hdf5",
             "target": "adios2"
           },
@@ -138,6 +149,10 @@
           {
             "source": "hdf5",
             "target": "fenics-dolfinx"
+          },
+          {
+            "source": "hdf5",
+            "target": "fepx"
           },
           {
             "source": "hdf5",
@@ -384,6 +399,12 @@
             "id": "stopt",
             "payload": {
               "__lazy_json__": "node_attrs/stopt.json"
+            }
+          },
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
             }
           }
         ]
