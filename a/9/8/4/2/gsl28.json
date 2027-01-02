@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "stellarsolver",
+            "payload": {
+              "__lazy_json__": "node_attrs/stellarsolver.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -788,6 +795,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "stellarsolver",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "tempo2",
             "target": "conda-forge-pinning"
           },
@@ -1452,6 +1463,12 @@
             "id": "herwig",
             "payload": {
               "__lazy_json__": "node_attrs/herwig.json"
+            }
+          },
+          {
+            "id": "stellarsolver",
+            "payload": {
+              "__lazy_json__": "node_attrs/stellarsolver.json"
             }
           }
         ]
