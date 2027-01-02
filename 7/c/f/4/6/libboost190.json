@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "pprepair",
+            "payload": {
+              "__lazy_json__": "node_attrs/pprepair.json"
+            }
+          }
+        ]
       }
     },
     "force_pr_after_solver_attempts": 10,
@@ -314,6 +321,10 @@
           {
             "source": "cgal-cpp",
             "target": "pixsfm"
+          },
+          {
+            "source": "cgal-cpp",
+            "target": "pprepair"
           },
           {
             "source": "cgal-cpp",
@@ -1613,6 +1624,10 @@
           },
           {
             "source": "libkml",
+            "target": "pprepair"
+          },
+          {
+            "source": "libkml",
             "target": "prepair"
           },
           {
@@ -2077,6 +2092,10 @@
           },
           {
             "source": "povray",
+            "target": "conda-forge-pinning"
+          },
+          {
+            "source": "pprepair",
             "target": "conda-forge-pinning"
           },
           {
@@ -4762,6 +4781,12 @@
             "id": "octave-dynare",
             "payload": {
               "__lazy_json__": "node_attrs/octave-dynare.json"
+            }
+          },
+          {
+            "id": "pprepair",
+            "payload": {
+              "__lazy_json__": "node_attrs/pprepair.json"
             }
           }
         ]
