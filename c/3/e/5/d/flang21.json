@@ -54,7 +54,14 @@
         },
         "links": [],
         "multigraph": false,
-        "nodes": []
+        "nodes": [
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
+            }
+          }
+        ]
       }
     },
     "exclude": [
@@ -760,6 +767,10 @@
             "target": "conda-forge-pinning"
           },
           {
+            "source": "fepx",
+            "target": "conda-forge-pinning"
+          },
+          {
             "source": "fformat",
             "target": "conda-forge-pinning"
           },
@@ -862,6 +873,10 @@
           {
             "source": "hdf5",
             "target": "fabmos"
+          },
+          {
+            "source": "hdf5",
+            "target": "fepx"
           },
           {
             "source": "hdf5",
@@ -2864,6 +2879,12 @@
             "id": "chianti-tools",
             "payload": {
               "__lazy_json__": "node_attrs/chianti-tools.json"
+            }
+          },
+          {
+            "id": "fepx",
+            "payload": {
+              "__lazy_json__": "node_attrs/fepx.json"
             }
           }
         ]
